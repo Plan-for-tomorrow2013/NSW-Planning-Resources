@@ -1,13 +1,13 @@
 {
  "feed_version": 1,
- "generated": "2026-11-26T11:27:35+13:00",
+ "generated": "2026-11-29T21:17:00+13:00",
  "master_folder": "00 NSW-Planning-Resources/dcp",
  "match_key": "MDPath",
- "entry_count": 862,
+ "entry_count": 864,
  "counts": {
-  "DCP": 30,
+  "DCP": 31,
   "Stand-alone plan": 3,
-  "Chapter": 726,
+  "Chapter": 727,
   "Supporting guide": 80,
   "Retired (replaced)": 23
  },
@@ -208,6 +208,72 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/blue-mountains-development-control-plan-2015, blue-mountains-development-control-plan-2015"
+    }
+   ]
+  },
+  {
+   "MDPath": "bonnyrigg-town-centre-development-control-plan-2018",
+   "Title": "DCP-NSW-BONNYRIGG-TOWN-CENTRE-2018",
+   "RowLevel": "DCP",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "NSW-C-FAIRFIELD",
+   "LEP": "LEP-NSW-FAIRFIELD-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Bonnyrigg Town Centre Development Control Plan 2018",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "DCP"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Bonnyrigg Town Centre Development Control Plan 2018"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/bonnyrigg-town-centre-development-control-plan-2018, bonnyrigg-town-centre-development-control-plan-2018"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "bonnyrigg-town-centre-development-control-plan-2018"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "Bonnyrigg Town Centre DCP 2018 → bonnyrigg-town-centre-dcp-2018/"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · master status: OK · current_from not in master · 1 chapter(s) published."
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.fairfieldcity.nsw.gov.au/Planning-and-Building/Developments-and-Buildings/Development-Control-and-Structure-Plans, https://www.fairfieldcity.nsw.gov.au/Planning-and-Building/Developments-and-Buildings/Development-Control-and-Structure-Plans"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/bonnyrigg-town-centre-development-control-plan-2018, bonnyrigg-town-centre-development-control-plan-2018"
     }
    ]
   },
@@ -4580,6 +4646,76 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/blue-mountains-development-control-plan-2015/part-l-maps, part-l-maps"
+    }
+   ]
+  },
+  {
+   "MDPath": "bonnyrigg-town-centre-development-control-plan-2018/bonnyrigg-town-centre-dcp-2018",
+   "Title": "DCP-NSW-BONNYRIGG-TOWN-CENTRE-2018--BONNYRIGG-TOWN-CENTRE-DCP-2018",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "bonnyrigg-town-centre-development-control-plan-2018",
+   "ParentDCP": "DCP-NSW-BONNYRIGG-TOWN-CENTRE-2018",
+   "Counci": "NSW-C-FAIRFIELD",
+   "LEP": "LEP-NSW-FAIRFIELD-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Bonnyrigg Town Centre Development Control Plan 2018 - Bonnyrigg Town Centre DCP 2018",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Bonnyrigg Town Centre Development Control Plan 2018"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Bonnyrigg Town Centre DCP 2018"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/bonnyrigg-town-centre-development-control-plan-2018/bonnyrigg-town-centre-dcp-2018, bonnyrigg-town-centre-dcp-2018"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "bonnyrigg-town-centre-development-control-plan-2018/bonnyrigg-town-centre-dcp-2018"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.1 PLAN NAME AND COMMENCEMENT → 01-1-1-plan-name-and-commencement.md\n1.2 BACKGROUND → 02-1-2-background.md\n1.3 PURPOSE OF THE PLAN → 03-1-3-purpose-of-the-plan.md\n1.4 LAND TO WHICH THIS PLAN APPLIES → 04-1-4-land-to-which-this-plan-applies.md\n1.5 RELATIONSHIP OF PLAN WITH OTHER PLANS → 05-1-5-relationship-of-plan-with-other-plans.md\n1.6 APPLICATION OF FAIRFIELD CITY WIDE DCP 2013 → 06-1-6-application-of-fairfield-city-wide-dcp.md\n1.7 AMENDMENTS → 07-1-7-amendments.md\n2.1 EXISTING CONTEXT → 08-2-1-existing-context.md\n2.2 COMMUNITY PROFILE → 09-2-2-community-profile.md\n2.3 URBAN STRUCTURE & BUILT FORM → 10-2-3-urban-structure-and-built-form.md\n2.4 ENVIRONMENTAL CHARACTERISTICS → 11-2-4-environmental-characteristics.md\n2.5 HERITAGE → 12-2-5-heritage.md\n2.6 CONNECTIVITY → 13-2-6-connectivity.md\n2.7 PUBLIC TRANSPORT → 14-2-7-public-transport.md\n2.8 PEDESTRIAN ACCESS → 15-2-8-pedestrian-access.md\n2.9 ROAD HIERARCHY AND ACCESS → 16-2-9-road-hierarchy-and-access.md\n1 HE VISION FOR BONNYRIGG → 17-1-he-vision-for-bonnyrigg.md\n3.1 COMMUNITY WELL-BEING → 18-3-1-community-well-being.md\n3.2 ECONOMIC DEVELOPMENT → 19-3-2-economic-development.md\n3.3 NATURAL ENVIRONMENT → 20-3-3-natural-environment.md\n3.4 CULTURAL IDENTITY → 21-3-4-cultural-identity.md\n4.1 ACCESS & CIRCULATION → 22-4-1-access-and-circulation.md\n4.2 STREET NETWORK → 23-4-2-street-network.md\n4.3 PEDESTRIAN NETWORK → 24-4-3-pedestrian-network.md\n4.4 PARKING → 25-4-4-parking.md\n5.1 DESIGN CONTROLS → 26-5-1-design-controls.md\n5.2 URBAN DESIGN REQUIREMENTS → 27-5-2-urban-design-requirements.md\n5.3 TOWN CENTRE PRECINCTS → 28-5-3-town-centre-precincts.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "car parking, heritage items and conservation areas"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/1/documents/plan_build/bonnyrigg-town-centre-development-control-plan-2018.pdf, https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/1/documents/plan_build/bonnyrigg-town-centre-development-control-plan-2018.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Bonnyrigg Town Centre DCP 2018"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/bonnyrigg-town-centre-development-control-plan-2018/bonnyrigg-town-centre-dcp-2018, bonnyrigg-town-centre-dcp-2018"
     }
    ]
   },
