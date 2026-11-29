@@ -1,11 +1,11 @@
 {
  "feed_version": 1,
- "generated": "2026-11-29T21:17:00+13:00",
+ "generated": "2026-11-30T10:09:42+13:00",
  "master_folder": "00 NSW-Planning-Resources/dcp",
  "match_key": "MDPath",
- "entry_count": 864,
+ "entry_count": 865,
  "counts": {
-  "DCP": 31,
+  "DCP": 32,
   "Stand-alone plan": 3,
   "Chapter": 727,
   "Supporting guide": 80,
@@ -340,6 +340,72 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/burwood-development-control-plan, burwood-development-control-plan"
+    }
+   ]
+  },
+  {
+   "MDPath": "cabramatta-town-centre-dcp",
+   "Title": "DCP-NSW-CABRAMATTA-TOWN-CENTRE",
+   "RowLevel": "DCP",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "NSW-C-FAIRFIELD",
+   "LEP": "LEP-NSW-FAIRFIELD-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Cabramatta Town Centre DCP",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "DCP"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Cabramatta Town Centre DCP"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/cabramatta-town-centre-dcp, cabramatta-town-centre-dcp"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "cabramatta-town-centre-dcp"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · master status: Check · current_from not in master · 0 chapter(s) published, 1 waiting for check."
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.fairfieldcity.nsw.gov.au/Planning-and-Building/Developments-and-Buildings/Development-Control-and-Structure-Plans, https://www.fairfieldcity.nsw.gov.au/Planning-and-Building/Developments-and-Buildings/Development-Control-and-Structure-Plans"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/cabramatta-town-centre-dcp, cabramatta-town-centre-dcp"
     }
    ]
   },
