@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 zone_code: W3
 zone: "Working Waterways"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [W3]
 tags: [land-use-table, waterway-zones]
 ---

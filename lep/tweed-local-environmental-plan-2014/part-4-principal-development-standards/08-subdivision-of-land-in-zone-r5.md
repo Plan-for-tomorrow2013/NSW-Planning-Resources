@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2A"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [R5]
 tags: [lot-size, subdivision]
 defined_terms: ["Lot Size Map", "rainwater tank", "sewage reticulation system", "sewerage system", "water reticulation system"]

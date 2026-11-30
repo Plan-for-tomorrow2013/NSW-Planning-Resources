@@ -2,7 +2,7 @@
 title: "Schedule 5 — Environmental heritage"
 council: "The Hills Shire Council"
 document_type: LEP
-last_verified: 2026-11-20
+last_verified: 2026-11-27
 ---
 
 # Schedule 5 Environmental heritage

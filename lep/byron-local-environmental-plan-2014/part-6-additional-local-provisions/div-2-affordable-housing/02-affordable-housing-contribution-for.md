@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 2 Affordable housing"
 clause: "6.18"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 tags: [affordable-housing, subdivision]
 defined_terms: ["affordable housing", "Affordable Housing Contribution Scheme Map", "residential accommodation"]
 ---

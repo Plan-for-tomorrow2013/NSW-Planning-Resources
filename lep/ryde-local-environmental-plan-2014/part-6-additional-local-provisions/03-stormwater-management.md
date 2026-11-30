@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.4"
-last_verified: 2026-09-18
+last_verified: 2026-11-27
 zones: [W4]
 tags: [bushland, groundwater]
 ---

@@ -3,7 +3,7 @@ title: "Dictionary — B"
 council: "Byron Shire Council"
 document_type: LEP
 dictionary_range: "B"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 tags: [dictionary]
 ---
 

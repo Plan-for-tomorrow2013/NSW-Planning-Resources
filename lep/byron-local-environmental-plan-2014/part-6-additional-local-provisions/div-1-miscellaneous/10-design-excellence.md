@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Miscellaneous"
 clause: "6.13"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 tags: [design-excellence, heritage, heritage-items]
 defined_terms: ["Design Excellence Map", "dwelling", "function centre", "gross floor area", "heritage item", "small bar", "the Act"]
 ---

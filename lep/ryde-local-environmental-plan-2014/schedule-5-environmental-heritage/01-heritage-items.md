@@ -3,7 +3,7 @@ title: "Schedule 5, Part 1 — Heritage items"
 council: "City of Ryde"
 document_type: LEP
 clause: "Schedule 5 (Clause 5.10)"
-last_verified: 2026-09-18
+last_verified: 2026-11-27
 tags: [heritage, heritage-items]
 ---
 

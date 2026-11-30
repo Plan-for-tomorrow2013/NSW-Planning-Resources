@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.20"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [RU2]
 tags: [community-title, subdivision]
 defined_terms: ["dwelling"]

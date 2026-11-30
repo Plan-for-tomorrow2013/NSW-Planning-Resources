@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 zone_code: C2
 zone: "Environmental Conservation"
-last_verified: 2026-09-18
+last_verified: 2026-11-27
 zones: [C2]
 tags: [conservation-zones, land-use-table]
 ---

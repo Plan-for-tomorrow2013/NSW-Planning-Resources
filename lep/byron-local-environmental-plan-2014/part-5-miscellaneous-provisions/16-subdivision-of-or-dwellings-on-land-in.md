@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.16"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 zones: [RU1, RU2, R5, C2, C3, C4]
 tags: [existing-use, subdivision]
 defined_terms: ["dwelling"]

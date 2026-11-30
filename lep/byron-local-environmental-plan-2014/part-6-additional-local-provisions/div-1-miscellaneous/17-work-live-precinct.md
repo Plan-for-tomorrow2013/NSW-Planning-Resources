@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Miscellaneous"
 clause: "6.16D"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 zones: [E3]
 tags: [subdivision]
 defined_terms: ["attached dwelling", "dwelling", "Local Clauses Map", "multi dwelling housing", "residential flat building"]

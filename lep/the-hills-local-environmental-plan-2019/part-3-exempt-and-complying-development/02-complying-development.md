@@ -4,7 +4,7 @@ council: "The Hills Shire Council"
 document_type: LEP
 part: "3 — Exempt and complying development"
 clause: "3.2"
-last_verified: 2026-11-20
+last_verified: 2026-11-27
 tags: [complying-development]
 ---
 

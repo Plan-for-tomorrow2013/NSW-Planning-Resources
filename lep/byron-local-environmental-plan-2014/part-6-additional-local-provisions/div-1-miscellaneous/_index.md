@@ -2,7 +2,7 @@
 title: "Division 1 Miscellaneous"
 council: "Byron Shire Council"
 document_type: LEP
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 ---
 
 # Division 1 Miscellaneous
@@ -29,3 +29,4 @@ last_verified: 2026-07-03
 | 6.16C | Use of land at Settlement Road, Main Arm | [16-use-of-land-at-settlement-road-main-arm.md](16-use-of-land-at-settlement-road-main-arm.md) |
 | 6.16D | Work-live precinct | [17-work-live-precinct.md](17-work-live-precinct.md) |
 | 6.16E | Use of certain land at 32 Grays Lane, Tyagarah | [18-use-of-certain-land-at-32-grays-lane.md](18-use-of-certain-land-at-32-grays-lane.md) |
+| 6.16F | Temporary social housing | [19-temporary-social-housing.md](19-temporary-social-housing.md) |

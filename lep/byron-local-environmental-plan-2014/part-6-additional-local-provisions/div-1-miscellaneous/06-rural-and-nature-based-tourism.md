@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Miscellaneous"
 clause: "6.8"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 zones: [RU1, RU2]
 tags: [agritourism, dual-occupancy, dwelling-houses]
 defined_terms: ["bed and breakfast accommodation", "camping ground", "classified road", "dual occupancy", "dwelling house", "farm stay accommodation"]

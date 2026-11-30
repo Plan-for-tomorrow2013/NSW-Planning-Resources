@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1D"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 zones: [RU1, RU2, SP3, C2, C3]
 tags: [lot-size, subdivision]
 defined_terms: ["Lot Size Map"]

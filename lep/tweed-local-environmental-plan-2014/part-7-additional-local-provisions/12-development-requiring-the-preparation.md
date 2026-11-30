@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.13"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 tags: [acid-sulfate-soils, biodiversity, flood, subdivision, waterways-and-wetlands]
 defined_terms: ["acid sulfate soils", "Key Sites Map", "native flora", "watercourse", "wetland"]
 ---

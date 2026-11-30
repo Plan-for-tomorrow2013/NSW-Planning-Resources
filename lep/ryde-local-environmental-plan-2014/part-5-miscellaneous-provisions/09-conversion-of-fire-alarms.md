@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.8"
-last_verified: 2026-09-18
+last_verified: 2026-11-27
 tags: [complying-development]
 ---
 

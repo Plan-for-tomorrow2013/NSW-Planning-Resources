@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1E"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 zones: [RU1, RU2, RU5, R2, R3, R5]
 tags: [complying-development, dual-occupancy, lot-size]
 defined_terms: ["attached dwelling", "dual occupancy (attached)", "dual occupancy (detached)", "dwelling", "multi dwelling housing", "residential flat building"]

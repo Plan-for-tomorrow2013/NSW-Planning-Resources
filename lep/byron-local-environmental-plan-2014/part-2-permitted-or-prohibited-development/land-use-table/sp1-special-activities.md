@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 zone_code: SP1
 zone: "Special Activities"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 zones: [SP1]
 tags: [land-use-table, special-purpose-zones]
 ---

@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.4A"
-last_verified: 2026-09-18
+last_verified: 2026-11-27
 zones: [R2]
 tags: [floor-space-ratio]
 defined_terms: ["Centres Map", "floor space ratio", "Floor Space Ratio Map", "Macquarie Park Corridor", "mixed use development", "multi dwelling housing", "site area"]

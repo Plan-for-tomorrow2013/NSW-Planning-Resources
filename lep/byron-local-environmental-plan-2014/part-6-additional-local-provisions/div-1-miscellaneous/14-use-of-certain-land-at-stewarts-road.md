@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Miscellaneous"
 clause: "6.16A"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 tags: [dwelling-houses]
 defined_terms: ["dwelling house"]
 ---

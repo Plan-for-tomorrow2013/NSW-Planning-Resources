@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.2"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 tags: [affordable-housing, heritage]
 defined_terms: ["affordable housing", "agriculture", "ecologically sustainable development", "the Act", "waterway"]
 ---

@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Tweed Shire Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 ---
 
 # Amendment history
 
-90 instruments have amended this LEP.
+92 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -103,6 +103,8 @@ last_verified: 2026-07-01
 | 2025 | (511) | *Standard Instrument (Local Environmental Plans) Amendment (Group Homes) Order 2025*. LW 19.9.2025. Date of commencement, on publication on LW, cl 2. |
 | 2026 | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
 |  | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
+|  | (621) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) (No 2) 2026*. LW 6.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (684) | *Tweed Local Environmental Plan 2014 (Amendment No 43)*. LW 27.11.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
@@ -139,8 +141,10 @@ last_verified: 2026-07-01
 | Cl 7.18 | Ins 2022 (831), Sch 1.24[8]. |
 | Cl 7.19 | Ins 2022 (831), Sch 1.24[8]. Am 2024 (42), Sch 1.48[4] |
 | Cl 7.20 | Ins 2024 (655), Sch 1. |
-| Sch 1 | Am 2015 (131), cl 5; 2015 (669), cl 5; 2015 (729), cl 5; 2016 (38), cl 5; 2016 (39), cl 5; 2016 (330), cl 5; 2017 (179), Sch 1 [8]; 2018 (436), cl 5; 2019 (15), Sch 1; 2019 (419), Sch 1; 2021 (341), cl 5; 2022 (831), Sch 1.24[9] [10] (subst 2023 (82), Sch 1.5[30]); 2024 (574), Sch 1. |
+| Cl 7.21 | Ins 2026 (684), Sch 1[1]. |
+| Cl 7.22 | Ins 2026 (684), Sch 1[1]. |
+| Sch 1 | Am 2015 (131), cl 5; 2015 (669), cl 5; 2015 (729), cl 5; 2016 (38), cl 5; 2016 (39), cl 5; 2016 (330), cl 5; 2017 (179), Sch 1 [8]; 2018 (436), cl 5; 2019 (15), Sch 1; 2019 (419), Sch 1; 2021 (341), cl 5; 2022 (831), Sch 1.24[9] [10] (subst 2023 (82), Sch 1.5[30]); 2024 (574), Sch 1; 2026 (684), Sch 1[2]. |
 | Sch 4 | Am 2023 (459), cl 4. |
 | Sch 5 | Am 2017 (179), Sch 1 [9]-[11]. |
-| Dictionary | Am 2017 (179), Sch 1 [12]; 2019 (532), Sch 1[2]; 2022 (258), cl 4(2). |
+| Dictionary | Am 2017 (179), Sch 1 [12]; 2019 (532), Sch 1[2]; 2022 (258), cl 4(2); 2026 (621), Sch 2.36[1]; 2026 (684), Sch 1[3]. |
 | Maps | Am 2014 (693), cl 4; 2015 (131), cl 4; 2015 (383), cl 4; 2015 (454), cl 4; 2015 (468), cl 4; 2015 (580), cl 4; 2015 (669), cl 4; 2015 (729), cl 4; 2016 (38), cl 4; 2016 (39), cl 4; 2016 (252), cl 4; 2016 (330), cl 4; 2017 (27), cl 4; 2017 (179), cl 4; 2017 (753), cl 4; 2018 (436), cl 4; 2019 (15), cl 4; 2019 (101), cl 3; 2019 (419), cl 4; 2020 (38), cl 4; 2020 (336), cl 4; 2021 (5), cl 4; 2021 (70), cl 4; 2021 (341), cl 4. Entries discontinued from July 2021 when responsibility for map updates moved to Department of Planning, Industry and Environment. |

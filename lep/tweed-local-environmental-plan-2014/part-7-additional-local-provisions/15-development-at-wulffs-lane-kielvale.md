@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.16"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [RU5]
 tags: [flood, floor-space-ratio, height-of-buildings, lot-size]
 defined_terms: ["Floor Space Ratio Map", "Height of Buildings Map", "Lot Size Map"]

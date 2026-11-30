@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Byron Shire Council"
 document_type: LEP
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 ---
 
 # Amendment history
 
-102 instruments have amended this LEP.
+104 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -115,6 +115,8 @@ last_verified: 2026-07-03
 | 2026 | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
 |  | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
 |  | (335) | *Byron Local Environmental Plan 2014 (Amendment No 52)*. LW 3.7.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (621) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) (No 2) 2026*. LW 6.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (677) | *Byron Local Environmental Plan 2014 (Amendment No 54)*. LW 27.11.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
@@ -163,6 +165,7 @@ last_verified: 2026-07-03
 | Cl 6.16C | Ins 2024 (489), Sch 1. |
 | Cl 6.16D | Ins 2025 (245), Sch 1[1]. |
 | Cl 6.16E | Ins 2026 (335), Sch 1. |
+| Cl 6.16F | Ins 2026 (677), Sch 1[1]. |
 | Part 6, Div 2 | Ins 2023 (3), Sch 1[3]. |
 | Cl 6.17 | Ins 2023 (3), Sch 1[3]. Am 2024 (42), Sch 1.9[1]-[3]; 2024 (483), Sch 1[8]. |
 | Cl 6.18 | Ins 2023 (3), Sch 1[3]. Am 2025 (550), Sch 1[1] [2]. |
@@ -174,5 +177,5 @@ last_verified: 2026-07-03
 | Sch 2 | Am 2016 (451), Sch 1 [7]; 2021 (638), Sch 1[13]; 2022 (72), Sch 1.13[4]; 2022 (388), cl 4; 2022 (828), Sch 1.6[11] [12]; 2023 (178), cl 4(1) (2); 2023 (432), cl 4; 2024 (483), Sch 1[10]; 2025 (246), Sch 1. |
 | Sch 4 | Am 2015 (375), cl 4; 2015 (633), Sch 1 [2]; 2016 (30), cl 5; 2018 (249), cl 5 (1). |
 | Sch 5 | Am 2017 (87), Sch 1 [5] [6]; 2017 (529), Sch 1 [22]; 2020 (381), Sch 1[1]-[6]; 2024 (291), Sch 1. |
-| Dictionary | Am 2017 (529), Sch 1 [23]; 2018 (249), cl 5 (2); 2021 (467), Sch 1[3]; 2023 (3), Sch 1[4]; 2024 (483), Sch 1[11]; 2025 (39), Sch 1[3]; 2025 (245), Sch 1[3]. |
+| Dictionary | Am 2017 (529), Sch 1 [23]; 2018 (249), cl 5 (2); 2021 (467), Sch 1[3]; 2023 (3), Sch 1[4]; 2024 (483), Sch 1[11]; 2025 (39), Sch 1[3]; 2025 (245), Sch 1[3]; 2026 (621), Sch 2.6[1]. |
 | Maps | Am 2015 (431), cl 4; 2015 (432), cl 4; 2015 (633), cl 4; 2016 (29), cl 4; 2016 (30), cl 4; 2016 (81), cl 4; 2017 (87), cl 4; 2017 (529), cl 4; 2017 (530), cl 4; 2018 (249), cl 4; 2019 (478), cl 4; 2020 (66), cl 4; 2020 (381), cl 4; 2020 (482), cl 4; 2021 (28), cl 4; 2021 (47), cl 4; 2021 (48), cl 4; 2021 (82), cl 4; 2021 (222), cl 4. Entries discontinued from July 2021 when responsibility for map updates moved to Department of Planning, Industry and Environment. |

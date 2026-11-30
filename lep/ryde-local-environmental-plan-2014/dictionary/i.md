@@ -3,7 +3,7 @@ title: "Dictionary — I"
 council: "City of Ryde"
 document_type: LEP
 dictionary_range: "I"
-last_verified: 2026-09-18
+last_verified: 2026-11-27
 tags: [dictionary]
 ---
 

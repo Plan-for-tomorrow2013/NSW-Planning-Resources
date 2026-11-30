@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 zone_code: E3
 zone: "Productivity Support"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [E3]
 tags: [employment-zones, land-use-table]
 ---

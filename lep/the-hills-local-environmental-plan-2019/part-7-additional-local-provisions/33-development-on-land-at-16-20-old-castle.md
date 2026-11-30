@@ -4,7 +4,7 @@ council: "The Hills Shire Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.37"
-last_verified: 2026-11-20
+last_verified: 2026-11-27
 tags: [floor-space-ratio]
 defined_terms: ["floor space ratio"]
 ---

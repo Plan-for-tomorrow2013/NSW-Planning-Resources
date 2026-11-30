@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "City of Ryde"
 document_type: LEP
-last_verified: 2026-09-18
+last_verified: 2026-11-27
 ---
 
 # Amendment history
 
-85 instruments have amended this LEP.
+86 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -98,6 +98,7 @@ last_verified: 2026-09-18
 |  | (597) | *Mosman Local Environmental Plan Amendment (Exempt and Complying Development Codes and Housing—Dual Occupancies) 2025*. LW 31.10.2025. Date of commencement, on publication on LW, cl 2. |
 | 2026 | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
 |  | (523) | *Ryde Local Environmental Plan 2014 (Amendment No 35)*. LW 18.9.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (681) | *Ryde Local Environmental Plan 2014 (Amendment No 36)*. LW 27.11.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
@@ -129,6 +130,7 @@ last_verified: 2026-09-18
 | Cl 6.13 | Ins 2020 (93), Sch 1[1]. Am 2023 (523), Sch 1.9[1] [2]; 2023 (698), Sch 1.9[1]-[4]; 2024 (594), Sch 5.1[2]; 2024 (597), Sch 1[5]. |
 | Cl 6.14 | Ins 2024 (597), Sch 1[6]. Am 2025 (494), Sch 1[1]. |
 | Cl 6.15 | Ins 2026 (523), Sch 1[1]. |
+| Cl 6.16 | Ins 2026 (681), Sch 1[1]. |
 | Part 7 | Ins 2024 (597), Sch 1[7]. |
 | Part 7, Div 1 | Ins 2024 (597), Sch 1[7]. |
 | Cl 7.1 | Ins 2024 (597), Sch 1[7]. |

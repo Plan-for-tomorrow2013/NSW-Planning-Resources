@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.3A"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 tags: [flood, height-of-buildings]
 defined_terms: ["building height", "Building Height Allowance Map"]
 ---

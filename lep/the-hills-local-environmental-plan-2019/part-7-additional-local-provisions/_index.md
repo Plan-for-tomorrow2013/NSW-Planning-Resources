@@ -2,7 +2,7 @@
 title: "Part 7 — Additional local provisions"
 council: "The Hills Shire Council"
 document_type: LEP
-last_verified: 2026-11-20
+last_verified: 2026-11-27
 ---
 
 # Part 7 — Additional local provisions
@@ -46,3 +46,4 @@ last_verified: 2026-11-20
 | 7.35 | Development at Middleton Avenue, Castle Hill | [31-development-at-middleton-avenue-castle.md](31-development-at-middleton-avenue-castle.md) |
 | 7.36 | Development at 2 Fishburn Crescent, Castle Hill | [32-development-at-2-fishburn-crescent.md](32-development-at-2-fishburn-crescent.md) |
 | 7.37 | Development on land at 16-20 Old Castle Hill Road, Castle Hill | [33-development-on-land-at-16-20-old-castle.md](33-development-on-land-at-16-20-old-castle.md) |
+| 7.38 | Development on certain land in West Gables | [34-development-on-certain-land-in-west.md](34-development-on-certain-land-in-west.md) |

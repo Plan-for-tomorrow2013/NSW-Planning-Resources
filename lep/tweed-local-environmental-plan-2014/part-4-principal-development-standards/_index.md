@@ -2,7 +2,7 @@
 title: "Part 4 — Principal development standards"
 council: "Tweed Shire Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 ---
 
 # Part 4 — Principal development standards

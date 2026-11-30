@@ -3,7 +3,7 @@ title: "Dictionary — A"
 council: "Tweed Shire Council"
 document_type: LEP
 dictionary_range: "A"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 tags: [dictionary]
 ---
 
@@ -31,6 +31,10 @@ tags: [dictionary]
 ### Acid Sulfate Soils Map
 
 *Acid Sulfate Soils Map* means the *Tweed Local Environmental Plan 2014 Acid Sulfate Soils Map*.
+
+### Active Street Frontages Map
+
+*Active Street Frontages Map* means the *Tweed Local Environmental Plan 2014 Active Street Frontages Map*.
 
 ### Additional Permitted Uses Map
 

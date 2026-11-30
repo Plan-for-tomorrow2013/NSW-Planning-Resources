@@ -1,7 +1,7 @@
 ---
 title: "Tweed Local Environmental Plan 2014"
 document_id: epi-2014-0177
-current_from: 2026-07-01
+current_from: 2026-11-27
 council: "Tweed Shire Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Tweed Shire Council"
 - Instrument number: [2014-177]
 - Made: 2014-04-04
 - Gazette reference: LW 4 April 2014
-- This version valid from: 2026-07-01
-- Latest amendment included: epi-2026-0285 epi-2026-0286
+- This version valid from: 2026-11-27
+- Latest amendment included: epi-2026-0684
 
 ## Parts
 
@@ -40,7 +40,7 @@ council: "Tweed Shire Council"
 
 ## Dictionary
 
-[`dictionary/_index.md`](dictionary/_index.md) — 320 defined terms, one file per starting letter.
+[`dictionary/_index.md`](dictionary/_index.md) — 321 defined terms, one file per starting letter.
 
 ## Amendment history
 

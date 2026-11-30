@@ -3,7 +3,7 @@ title: "Dictionary — D"
 council: "Tweed Shire Council"
 document_type: LEP
 dictionary_range: "D"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 tags: [dictionary]
 ---
 

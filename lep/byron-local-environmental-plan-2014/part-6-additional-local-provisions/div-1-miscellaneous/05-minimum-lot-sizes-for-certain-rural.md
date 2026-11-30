@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Miscellaneous"
 clause: "6.7"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 zones: [RU1, RU2]
 tags: [agritourism, lot-size, tourist-accommodation]
 defined_terms: ["bed and breakfast accommodation", "farm stay accommodation", "tourist and visitor accommodation"]

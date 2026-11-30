@@ -3,10 +3,10 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Tweed Shire Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [E3]
 tags: [additional-permitted-uses, aquaculture, dwelling-houses, earthworks, waterways-and-wetlands]
-defined_terms: ["Additional Permitted Uses Map", "camping ground", "car park", "caravan park", "community facility", "depot", "dwelling house", "earthworks", "environmental protection works", "extensive agriculture", "food and drink premises", "highway service centre", "kiosk", "neighbourhood shop", "office premises", "recreation area", "residential accommodation", "shop top housing", "signage", "take away food and drink premises", "water storage facility", "waterway"]
+defined_terms: ["Additional Permitted Uses Map", "camping ground", "car park", "caravan park", "commercial premises", "community facility", "depot", "dwelling house", "earthworks", "environmental protection works", "extensive agriculture", "food and drink premises", "highway service centre", "kiosk", "neighbourhood shop", "office premises", "recreation area", "residential accommodation", "shop top housing", "signage", "take away food and drink premises", "water storage facility", "waterway"]
 ---
 
 # Schedule 1 Additional permitted uses
@@ -252,3 +252,11 @@ This clause applies to land identified as "26" on the *Additional Permitted Uses
 
 **(2)**
 Development for the purposes of depots is permitted with development consent.
+
+## 24 Use of certain land at 4-8 Bells Boulevard, Kingscliff
+
+**(1)**
+This clause applies to Lot 2, DP 1310938, 4-8 Bells Boulevard, Kingscliff.
+
+**(2)**
+Development for the purposes of commercial premises is permitted with development consent.

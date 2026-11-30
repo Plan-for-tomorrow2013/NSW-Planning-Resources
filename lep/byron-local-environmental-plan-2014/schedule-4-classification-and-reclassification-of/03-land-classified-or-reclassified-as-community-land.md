@@ -3,7 +3,7 @@ title: "Schedule 4, Part 3 — Land classified, or reclassified, as community la
 council: "Byron Shire Council"
 document_type: LEP
 clause: "Schedule 4 (Clause 5.2)"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 tags: [public-land-classification]
 ---
 

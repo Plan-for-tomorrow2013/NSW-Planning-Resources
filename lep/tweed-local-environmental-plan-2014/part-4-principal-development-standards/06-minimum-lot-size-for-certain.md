@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1D"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [RU5, R2, E4]
 tags: [complying-development, dual-occupancy, lot-size]
 defined_terms: ["dwelling", "multi dwelling housing", "residential accommodation", "semi-detached dwelling"]

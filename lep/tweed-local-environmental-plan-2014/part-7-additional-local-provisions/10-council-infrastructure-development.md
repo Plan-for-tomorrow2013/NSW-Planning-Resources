@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.11"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 tags: [complying-development, exempt-development, heritage, heritage-conservation-areas, heritage-items]
 defined_terms: ["heritage conservation area", "heritage item"]
 ---

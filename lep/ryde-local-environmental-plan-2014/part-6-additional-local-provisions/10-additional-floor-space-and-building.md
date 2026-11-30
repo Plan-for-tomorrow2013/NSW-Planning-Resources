@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.14"
-last_verified: 2026-09-18
+last_verified: 2026-11-27
 tags: [affordable-housing, floor-space-ratio, height-of-buildings]
 defined_terms: ["affordable housing", "floor space ratio", "gross floor area", "recreation area", "registered community housing provider"]
 ---

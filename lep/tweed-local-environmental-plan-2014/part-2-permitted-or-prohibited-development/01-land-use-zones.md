@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.1"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [RU1, RU2, RU5, R1, R2, R3, R5, E1, E2, E3, E4, MU1, SP1, SP2, SP3, RE1, RE2, C1, C2, C3, W1, W2, W3, W4]
 tags: [waterways-and-wetlands]
 defined_terms: ["waterway"]

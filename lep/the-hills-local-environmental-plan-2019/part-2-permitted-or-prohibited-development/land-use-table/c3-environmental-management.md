@@ -4,7 +4,7 @@ council: "The Hills Shire Council"
 document_type: LEP
 zone_code: C3
 zone: "Environmental Management"
-last_verified: 2026-11-20
+last_verified: 2026-11-27
 zones: [C3]
 tags: [conservation-zones, land-use-table]
 ---

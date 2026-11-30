@@ -2,7 +2,7 @@
 title: "Land Use Table"
 council: "Tweed Shire Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 ---
 
 # Land Use Table

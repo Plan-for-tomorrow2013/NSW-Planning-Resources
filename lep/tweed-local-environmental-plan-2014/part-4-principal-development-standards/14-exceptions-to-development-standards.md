@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.6"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [RU1, RU2, R5, C2, C3]
 tags: [complying-development, subdivision]
 defined_terms: ["the Act"]

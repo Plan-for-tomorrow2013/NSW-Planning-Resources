@@ -2,7 +2,7 @@
 title: "Division 2 Development on key sites"
 council: "City of Ryde"
 document_type: LEP
-last_verified: 2026-09-18
+last_verified: 2026-11-27
 ---
 
 # Division 2 Development on key sites

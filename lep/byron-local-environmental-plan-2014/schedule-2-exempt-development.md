@@ -3,7 +3,7 @@ title: "Schedule 2 — Exempt development"
 council: "Byron Shire Council"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 zones: [RU1, RU2, RU5, R1, R2, R3, R5, E1, E3, E4, MU1, RE1]
 tags: [acid-sulfate-soils, boarding-houses, bush-fire, complying-development, exempt-development, flood, strata-title, subdivision, waterways-and-wetlands]
 defined_terms: ["acid sulfate soils", "Acid Sulfate Soils Map", "bed and breakfast accommodation", "boarding house", "bush fire prone land", "business premises", "classified road", "curtilage", "dwelling", "function centre", "gross floor area", "landholding", "temporary structure", "the Act", "watercourse", "waterway"]

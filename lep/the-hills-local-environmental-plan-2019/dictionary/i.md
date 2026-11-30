@@ -3,7 +3,7 @@ title: "Dictionary — I"
 council: "The Hills Shire Council"
 document_type: LEP
 dictionary_range: "I"
-last_verified: 2026-11-20
+last_verified: 2026-11-27
 tags: [dictionary]
 ---
 

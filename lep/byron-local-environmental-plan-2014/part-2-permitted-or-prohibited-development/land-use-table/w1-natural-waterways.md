@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 zone_code: W1
 zone: "Natural Waterways"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 zones: [W1]
 tags: [land-use-table, waterway-zones]
 ---

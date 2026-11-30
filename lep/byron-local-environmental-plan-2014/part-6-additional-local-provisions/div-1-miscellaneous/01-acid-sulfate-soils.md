@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Miscellaneous"
 clause: "6.1"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 tags: [acid-sulfate-soils, coastal, waterways-and-wetlands]
 defined_terms: ["acid sulfate soils", "Acid Sulfate Soils Manual", "Acid Sulfate Soils Map", "agriculture", "public authority", "wetland"]
 ---

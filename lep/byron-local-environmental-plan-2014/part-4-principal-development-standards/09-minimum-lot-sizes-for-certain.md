@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1G"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 zones: [R2, R3]
 tags: [dual-occupancy, lot-size]
 defined_terms: ["dual occupancy (attached)", "dual occupancy (detached)", "dwelling", "multi dwelling housing", "West Byron Bay site"]

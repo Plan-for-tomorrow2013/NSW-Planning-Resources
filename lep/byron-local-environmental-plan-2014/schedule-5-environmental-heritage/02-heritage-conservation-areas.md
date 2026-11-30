@@ -3,7 +3,7 @@ title: "Schedule 5, Part 2 — Heritage conservation areas"
 council: "Byron Shire Council"
 document_type: LEP
 clause: "Schedule 5 (Clause 5.10)"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 tags: [heritage, heritage-conservation-areas]
 ---
 

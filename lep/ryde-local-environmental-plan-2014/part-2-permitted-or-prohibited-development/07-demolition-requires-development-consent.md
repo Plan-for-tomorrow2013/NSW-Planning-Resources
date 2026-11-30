@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.7"
-last_verified: 2026-09-18
+last_verified: 2026-11-27
 tags: [complying-development, exempt-development]
 defined_terms: ["the Act"]
 ---

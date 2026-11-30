@@ -4,7 +4,7 @@ council: "The Hills Shire Council"
 document_type: LEP
 zone_code: MU1
 zone: "Mixed Use"
-last_verified: 2026-11-20
+last_verified: 2026-11-27
 zones: [MU1]
 tags: [land-use-table, mixed-use-zones]
 ---

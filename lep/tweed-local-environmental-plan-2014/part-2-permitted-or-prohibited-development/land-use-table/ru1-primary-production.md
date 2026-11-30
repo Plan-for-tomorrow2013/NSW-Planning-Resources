@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 zone_code: RU1
 zone: "Primary Production"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [RU1]
 tags: [land-use-table, rural-zones]
 ---

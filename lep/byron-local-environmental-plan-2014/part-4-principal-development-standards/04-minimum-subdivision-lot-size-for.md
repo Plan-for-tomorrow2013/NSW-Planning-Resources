@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1B"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 tags: [biodiversity, community-title, lot-size, subdivision]
 defined_terms: ["agriculture", "biodiversity", "dwelling", "environmental facility", "environmental protection works", "Lot Size Map", "multi dwelling housing", "Multiple Occupancy and Community Title Map", "recreation area"]
 ---

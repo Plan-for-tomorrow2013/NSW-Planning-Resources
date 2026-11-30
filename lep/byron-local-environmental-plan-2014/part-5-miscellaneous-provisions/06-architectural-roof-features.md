@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.6"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 defined_terms: ["advertising structure", "signage"]
 ---
 

@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "3 — Exempt and complying development"
 clause: "3.3"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 tags: [biodiversity, coastal, complying-development, heritage, waterways-and-wetlands]
 defined_terms: ["Asbestos Encapsulation Area Map", "biodiversity", "coastal lake", "coastal waters of the State", "wetland"]
 ---

@@ -3,7 +3,7 @@ title: "Dictionary — U"
 council: "Byron Shire Council"
 document_type: LEP
 dictionary_range: "U"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 tags: [dictionary]
 ---
 
@@ -22,4 +22,4 @@ but does not include open cut mining.
 
 ### Urban Release Area Map
 
-*Urban Release Area Map* means the *Byron Local Environmental Plan 2014 Urban Release Area Map*.
+*Urban Release Area Map* has the same meaning as in *State Environmental Planning Policy (Planning Systems) 2021*, section 4.42.

@@ -1,7 +1,7 @@
 ---
 title: "Byron Local Environmental Plan 2014"
 document_id: epi-2014-0297
-current_from: 2026-07-03
+current_from: 2026-11-27
 council: "Byron Shire Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Byron Shire Council"
 - Instrument number: [2014-297]
 - Made: 2014-05-30
 - Gazette reference: LW 30 May 2014
-- This version valid from: 2026-07-03
-- Latest amendment included: epi-2026-0335
+- This version valid from: 2026-11-27
+- Latest amendment included: epi-2026-0677
 
 ## Parts
 

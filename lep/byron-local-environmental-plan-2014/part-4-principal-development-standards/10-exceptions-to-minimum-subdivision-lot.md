@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1H"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 zones: [R2, R3]
 tags: [dwelling-houses, lot-size, subdivision]
 defined_terms: ["attached dwelling", "dwelling house", "Lot Size Map", "semi-detached dwelling", "West Byron Bay site"]

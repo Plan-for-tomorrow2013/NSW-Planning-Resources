@@ -3,7 +3,7 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Byron Shire Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 zones: [E1]
 tags: [additional-permitted-uses, dwelling-houses, tourist-accommodation]
 defined_terms: ["Additional Permitted Uses Map", "attached dwelling", "business premises", "dwelling house", "entertainment facility", "function centre", "ground level (existing)", "group home (transitional)", "information and education facility", "light industry", "Local Clauses Map", "mixed use development", "multi dwelling housing", "office premises", "passenger transport facility", "recreation area", "recreation facility (major)", "recreation facility (outdoor)", "registered club", "residential flat building", "restaurant or cafe", "tourist and visitor accommodation"]

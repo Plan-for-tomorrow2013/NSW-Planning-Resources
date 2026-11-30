@@ -4,7 +4,7 @@ council: "The Hills Shire Council"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.8"
-last_verified: 2026-11-20
+last_verified: 2026-11-27
 tags: [temporary-uses]
 defined_terms: ["dwelling"]
 ---

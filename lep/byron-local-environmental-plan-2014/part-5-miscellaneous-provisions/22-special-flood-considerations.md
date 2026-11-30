@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.22"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 tags: [boarding-houses, flood, seniors-housing, tourist-accommodation]
 defined_terms: ["boarding house", "caravan park", "correctional centre", "educational establishment", "group home", "hazardous storage establishment", "hospital", "hostel", "respite day care centre", "seniors housing", "sewerage system", "tourist and visitor accommodation", "water supply system"]
 ---

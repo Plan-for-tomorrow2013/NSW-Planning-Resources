@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1A"
-last_verified: 2026-09-18
+last_verified: 2026-11-27
 tags: [dual-occupancy, strata-title, subdivision]
 defined_terms: ["dual occupancy", "dwelling"]
 ---

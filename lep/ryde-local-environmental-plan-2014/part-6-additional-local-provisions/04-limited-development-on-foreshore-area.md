@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.5"
-last_verified: 2026-09-18
+last_verified: 2026-11-27
 tags: [coastal, flood, waterways-and-wetlands]
 defined_terms: ["boat shed", "Foreshore Building Line Map", "swimming pool", "waterway", "wetland"]
 ---

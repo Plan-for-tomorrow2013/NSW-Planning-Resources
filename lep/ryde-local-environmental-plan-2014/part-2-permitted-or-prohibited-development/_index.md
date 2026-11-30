@@ -2,7 +2,7 @@
 title: "Part 2 — Permitted or prohibited development"
 council: "City of Ryde"
 document_type: LEP
-last_verified: 2026-09-18
+last_verified: 2026-11-27
 ---
 
 # Part 2 — Permitted or prohibited development

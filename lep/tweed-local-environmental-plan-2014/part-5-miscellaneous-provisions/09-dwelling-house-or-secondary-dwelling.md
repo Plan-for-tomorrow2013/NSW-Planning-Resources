@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.9"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 tags: [dwelling-houses, not-adopted, secondary-dwellings]
 ---
 

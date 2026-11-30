@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2D"
-last_verified: 2026-07-03
+last_verified: 2026-11-27
 zones: [RU1, RU2]
 tags: [dual-occupancy, secondary-dwellings]
 defined_terms: ["agriculture", "dual occupancy (detached)", "dwelling", "secondary dwelling"]

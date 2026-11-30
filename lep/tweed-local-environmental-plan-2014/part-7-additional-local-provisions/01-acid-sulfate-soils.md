@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.1"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 tags: [acid-sulfate-soils, coastal, waterways-and-wetlands]
 defined_terms: ["acid sulfate soils", "Acid Sulfate Soils Manual", "Acid Sulfate Soils Map", "agriculture", "public authority", "wetland"]
 ---

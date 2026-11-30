@@ -2,7 +2,7 @@
 title: "Part 6 — Additional local provisions"
 council: "City of Ryde"
 document_type: LEP
-last_verified: 2026-09-18
+last_verified: 2026-11-27
 ---
 
 # Part 6 — Additional local provisions
@@ -22,3 +22,4 @@ last_verified: 2026-09-18
 | 6.13 | Design excellence | [09-design-excellence.md](09-design-excellence.md) |
 | 6.14 | Additional floor space and building heights for land at 3 Halifax Street, Macquarie Park | [10-additional-floor-space-and-building.md](10-additional-floor-space-and-building.md) |
 | 6.15 | Development at Eltham Street and Victoria Road, Gladesville | [11-development-at-eltham-street-and.md](11-development-at-eltham-street-and.md) |
+| 6.16 | Development at 96 Anzac Avenue, West Ryde | [12-development-at-96-anzac-avenue-west-ryde.md](12-development-at-96-anzac-avenue-west-ryde.md) |

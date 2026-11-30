@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "7 — Macquarie Park Transport Oriented Development Precinct / Division 1 General"
 clause: "7.5"
-last_verified: 2026-09-18
+last_verified: 2026-11-27
 tags: [affordable-housing, boarding-houses]
 defined_terms: ["affordable housing", "boarding house", "dwelling", "gross floor area", "group home", "hostel", "Macquarie Park Affordable Housing Map"]
 ---

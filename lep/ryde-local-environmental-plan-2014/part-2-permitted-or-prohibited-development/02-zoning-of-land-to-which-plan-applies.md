@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.2"
-last_verified: 2026-09-18
+last_verified: 2026-11-27
 defined_terms: ["Land Zoning Map"]
 ---
 

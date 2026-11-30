@@ -2,7 +2,7 @@
 title: "Part 8 — Bella Vista and Kellyville Station Precincts"
 council: "The Hills Shire Council"
 document_type: LEP
-last_verified: 2026-11-20
+last_verified: 2026-11-27
 ---
 
 # Part 8 — Bella Vista and Kellyville Station Precincts

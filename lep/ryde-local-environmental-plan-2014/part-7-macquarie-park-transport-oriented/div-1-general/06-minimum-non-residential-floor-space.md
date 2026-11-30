@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "7 — Macquarie Park Transport Oriented Development Precinct / Division 1 General"
 clause: "7.6"
-last_verified: 2026-09-18
+last_verified: 2026-11-27
 tags: [floor-space-ratio, tourist-accommodation]
 defined_terms: ["car park", "floor space ratio", "gross floor area", "Macquarie Park Transport Oriented Development Precinct", "Non-Residential Floor Space Ratio Map", "residential accommodation", "site area", "tourist and visitor accommodation"]
 ---
