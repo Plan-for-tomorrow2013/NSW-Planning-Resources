@@ -1,13 +1,13 @@
 {
  "feed_version": 1,
- "generated": "2026-11-30T10:09:42+13:00",
+ "generated": "2026-12-01T12:07:07+13:00",
  "master_folder": "00 NSW-Planning-Resources/dcp",
  "match_key": "MDPath",
- "entry_count": 865,
+ "entry_count": 867,
  "counts": {
-  "DCP": 32,
+  "DCP": 33,
   "Stand-alone plan": 3,
-  "Chapter": 727,
+  "Chapter": 728,
   "Supporting guide": 80,
   "Retired (replaced)": 23
  },
@@ -604,6 +604,72 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canada-bay-development-control-plan, canada-bay-development-control-plan"
+    }
+   ]
+  },
+  {
+   "MDPath": "canley-corridor-dcp",
+   "Title": "DCP-NSW-CANLEY-CORRIDOR",
+   "RowLevel": "DCP",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "NSW-C-FAIRFIELD",
+   "LEP": "LEP-NSW-FAIRFIELD-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Canley Corridor DCP",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "DCP"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Canley Corridor DCP"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canley-corridor-dcp, canley-corridor-dcp"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "canley-corridor-dcp"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2025-11-28"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "Canley Corridor DCP → canley-corridor-dcp/"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · master status: OK · 1 chapter(s) published."
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.fairfieldcity.nsw.gov.au/Planning-and-Building/Developments-and-Buildings/Development-Control-and-Structure-Plans, https://www.fairfieldcity.nsw.gov.au/Planning-and-Building/Developments-and-Buildings/Development-Control-and-Structure-Plans"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canley-corridor-dcp, canley-corridor-dcp"
     }
    ]
   },
@@ -11292,6 +11358,76 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canada-bay-development-control-plan/part-l-definitions, part-l-definitions"
+    }
+   ]
+  },
+  {
+   "MDPath": "canley-corridor-dcp/canley-corridor-dcp",
+   "Title": "DCP-NSW-CANLEY-CORRIDOR--CANLEY-CORRIDOR-DCP",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "canley-corridor-dcp",
+   "ParentDCP": "DCP-NSW-CANLEY-CORRIDOR",
+   "Counci": "NSW-C-FAIRFIELD",
+   "LEP": "LEP-NSW-FAIRFIELD-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Canley Corridor DCP",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Canley Corridor DCP"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Canley Corridor DCP"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canley-corridor-dcp/canley-corridor-dcp, canley-corridor-dcp"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "canley-corridor-dcp/canley-corridor-dcp"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2025-11-28"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Introduction → 01-introduction.md\n2 Local Context Analysis → 02-local-context-analysis.md\n3 Vision for Local Town Centres → 03-vision-for-local-town-centres.md\n4 Development Controls → 04-development-controls.md\n5.0 Design Controls → 05-5-0-design-controls.md\n6 Public Domain Issues → 06-public-domain-issues.md\n7 The Development Application Process → 07-the-development-application-process.md\nAppendix 1 Definitions and Explanations → 08-appendix-1-definitions-and-explanations.md\nAppendix 2 Change of Use Applications → 09-appendix-2-change-of-use-applications.md\nAppendix 4 Site Specific DCP Sites → 10-appendix-4-site-specific-dcp-sites.md\nAppendix 3 - Development Application Requirements → 11-appendix-3-development-application-requirements.md\nAppendix 5 Parking requirements → 12-appendix-5-parking-requirements.md\nAppendix 6 Canley Corridor Public Arts Strategy → 13-appendix-6-canley-corridor-public-arts-strategy.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "car parking"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/3/documents/plan_build/canley-corridor-dcp-amendment-no-10.pdf, https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/3/documents/plan_build/canley-corridor-dcp-amendment-no-10.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canley-corridor-dcp/canley-corridor-dcp, canley-corridor-dcp"
     }
    ]
   },
