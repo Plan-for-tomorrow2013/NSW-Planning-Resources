@@ -1,7 +1,7 @@
 ---
 title: "Biodiversity Conservation Act 2016"
 document_id: act-2016-063
-current_from: 2026-10-09
+current_from: 2026-11-27
 ---
 
 # Biodiversity Conservation Act 2016

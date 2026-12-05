@@ -1,7 +1,7 @@
 ---
 title: "Biodiversity Conservation Act 2016"
 document_id: act-2016-063
-current_from: 2026-10-09
+current_from: 2026-11-27
 ---
 
 # Biodiversity Conservation Act 2016
@@ -40,7 +40,7 @@ current_from: 2026-10-09
 |  | Sun Valley Cabbage Gum Forest in the Sydney Basin Bioregion (as described in the final determination of the Scientific Committee to list the ecological community) |
 | * | Sydney Turpentine-Ironbark Forest in the Sydney Basin Bioregion (as described in the notice of, and reasons for, the final determination of the Scientific Committee to list the ecological community) |
 |  | Werriwa Tablelands Cool Temperate Grassy Woodland in the South Eastern Highlands and South East Corner Bioregions (as described in the notice of, and reasons for, the Final Determination of the Scientific Committee to list the ecological community) |
-| * | White Box - Yellow Box - Blakely’s Red Gum Grassy Woodland and Derived Native Grassland in the NSW North Coast, New England Tableland, Nandewar, Brigalow Belt South, Sydney Basin, South Eastern Highlands, NSW South Western Slopes, South East Corner and Riverina Bioregions (as described in the notice of, and reasons for, the Final Determination of the Scientific Committee to list the ecological community) |
+| * | White Box - Yellow Box - Blakely’s Red Gum Grassy Woodland and Derived Native Grassland in the NSW North Coast, New England Tableland, Nandewar, Brigalow Belt South, Sydney Basin, South Eastern Highlands, NSW South Western Slopes, South East Corner and Riverina Bioregions (as described in the notice of, and reasons for, the final determination of the Scientific Committee to list the ecological community as amended on 30 October 2026) |
 |  | Windswept Feldmark in the Australian Alps Bioregion (as described in the final determination of the Scientific Committee to list the ecological community) |
 
 ### Part 2 Endangered ecological communities
@@ -138,4 +138,4 @@ current_from: 2026-10-09
 |  | Hunter Valley Footslopes Slaty Gum Woodland in the Sydney Basin Bioregion (as described in the final determination of the Scientific Committee to list the ecological community) |
 |  | Lower Hunter Valley Dry Rainforest in the Sydney Basin and NSW North Coast Bioregions (as described in the determination of the Scientific Committee under Division 5 of Part 2 of the TSC Act) |
 
-**sch 2:** Am 2017 (433), Sch 1.2 [1] [2]; 2017 No 63, Sch 1.2 [10] [11]; 2017 (670); 2018 (168); 2019 (218); 2019 (220); 2019 (221); 2019 (283); 2020 (410); 2021 (38); 2021 (60).
+**sch 2:** Am 2017 (433), Sch 1.2 [1] [2]; 2017 No 63, Sch 1.2 [10] [11]; 2017 (670); 2018 (168); 2019 (218); 2019 (220); 2019 (221); 2019 (283); 2020 (410); 2021 (38); 2021 (60); 2026 (594).

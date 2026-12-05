@@ -1,7 +1,7 @@
 ---
 title: "Biodiversity Conservation Act 2016"
 document_id: act-2016-063
-current_from: 2026-10-09
+current_from: 2026-11-27
 ---
 
 # Biodiversity Conservation Act 2016
@@ -97,10 +97,13 @@ current_from: 2026-10-09
 
 |  |  |  |
 |---|---|---|
+| **Camaenidae** |  |  |
+|  | *Austrochloritis kippara* Stanisic, 2010 | Kippara forest bristle snail |
 | **Charopidae** |  |  |
 | * | *Mystivagor mastersi* (Brazier, 1872) | Masters Charopid Land Snail |
 | * | *Pseudocharopa ledgbirdi* (Etheridge, 1889) | Mount Lidgbird Charopid Land Snail |
 | * | *Pseudocharopa whiteleggei* (Etheridge, 1889) | Whitelegge’s Land Snail |
+|  | *Rhophodon mcgradyorum* Hyman & Stanisic, 2005 | Mcgrady’s pinwheel snail |
 | **Helicarionidae** |  |  |
 | * | *Gudeoconcha sophiae magnifica* Iredale, 1944 | Magnificent Helicarionid Land Snail |
 
@@ -178,7 +181,7 @@ current_from: 2026-10-09
 | * | *Acacia constablei* Tindale |  |
 |  | *Acacia dangarensis* Tindale & Kodela |  |
 |  | *Bossiaea bombayensis* K.L.McDougall |  |
-| * | *Bossiaea fragrans* K.L. McDougall |  |
+| * | *Bossiaea fragrans* K.L.McDougall subsp. *fragrans* |  |
 |  | *Carmichaelia exsul* F. Muell. |  |
 | * | *Glycine latrobeana* (Meisn.) Benth. |  |
 | * | *Pultenaea elusa* (J.D.Briggs & Crisp) de Kok |  |
@@ -196,6 +199,7 @@ current_from: 2026-10-09
 |  | *Prostanthera gilesii* Althofer ex B.J.Conn & T.C.Wilson |  |
 | * | *Prostanthera marifolia* R. Br. |  |
 | * | *Prostanthera palustris* B.J.Conn |  |
+| * | *Prostanthera staurophylla* F.Muell. |  |
 | **Loganiaceae** |  |  |
 |  | *Geniostoma huttonii* B.J.Conn |  |
 | **Malvaceae** |  |  |
@@ -209,13 +213,16 @@ current_from: 2026-10-09
 |  | *Eucalyptus boliviana* J.B.Williams & K.D.Hill |  |
 | * | *Eucalyptus cryptica* T.C.Wilson, S.Rutherf. & S.M.Douglas |  |
 | * | *Eucalyptus imlayensis* Crisp & Brooker |  |
+| * | *Eucalyptus paliformis* L.A.S.Johnson & Blaxell | Wadbilliga ash |
 | * | *Eucalyptus recurva* Crisp |  |
+| * | *Eucalyptus scopulorum* K.D.Hill |  |
 | * | *Homoranthus bebo* L.M.Copel. |  |
 |  | *Homoranthus bruhlii* L.M.Copel. |  |
 |  | *Homoranthus croftianus* J.T.Hunter |  |
 |  | *Homoranthus elusus* L.M.Copel. |  |
 |  | *Kardomia prominens* (A.R.Bean) Peter G.Wilson |  |
 |  | *Lenwebbia* sp. Main Range (P.R.Sharpe+ 4877) |  |
+| * | *Leptospermum crassifolium* Joy Thomps. |  |
 | * | *Leptospermum petraeum* Joy Thomps. |  |
 | * | *Rhodamnia maideniana* C.T.White |  |
 |  | *Rhodamnia rubescens* (Benth.) Miq. |  |
@@ -264,6 +271,7 @@ current_from: 2026-10-09
 | * | *Grevillea iaspicula* McGill. |  |
 |  | *Grevillea ilicifolia* (R.Br.) R.Br. subsp. *ilicifolia* |  |
 | * | *Grevillea rivularis* L.A.S.Johnson & McGill. |  |
+|  | *Grevillea scortechinii* subsp. *sarmentosa* (Blakely & McKie) McGill. |  |
 | * | *Grevillea wilkinsonii* Makinson |  |
 | * | *Hakea dohertyi* Haegi |  |
 | * | *Persoonia pauciflora* P.H. Weston | North Rothbury Persoonia |
@@ -284,6 +292,7 @@ current_from: 2026-10-09
 |  | *Boronia boliviensis* J.B.Williams & J.T.Hunter |  |
 | * | *Boronia imlayensis* Duretto |  |
 |  | *Boronia inflexa* subsp. *torringtonensis* Duretto |  |
+|  | *Boronia ruppii* Cheel |  |
 | * | *Leionema ceratogynum* N.G.Walsh |  |
 |  | *Leionema lamprophyllum* subsp. *fractum* S.A.J.Bell. |  |
 |  | *Leionema westonii* L.M.Copel. & I. Telford |  |
@@ -333,6 +342,10 @@ Nil
 | * | *Litoria raniformis* (Keferstein, 1867) | Southern Bell Frog |
 | * | *Litoria verreauxii alpina* (Fry, 1915) | Alpine Tree Frog |
 |  | *Litoria watsoni* Mahony, Moses, Mahony, Lemckert & Donnellan 2020 | Watson’s Tree Frog |
+| **Limnodynastidae** |  |  |
+| * | *Heleioporus australiacus australiacus* (Shaw & Nodder, 1795) | giant burrowing frog |
+| * | *Heleioporus australiacus flavopunctatus* Mahony, Penman, Bertozzi, Lemckert, Bilney & Donnellan, 2021 | southern giant burrowing frog |
+| * | *Philoria knowlesi* Mahony M, Hines, Mahony S & Donnellan, 2022 | Mount Ballow mountain frog |
 | **Myobatrachidae** |  |  |
 | * | *Crinia sloanei* Littlejohn, 1958 | Sloane’s Froglet |
 | * | *Mixophyes balbus* Straughan, 1968 | Stuttering Frog |
@@ -500,6 +513,8 @@ Nil
 |  | *Meridolum maryae* (Clark, 2009) | Maroubra Woodland Snail |
 | * | *Pommerhelix duralensis* (Cox, 1868) | Dural Land Snail |
 | * | *Thersites mitchellae* (Cox, 1864) | a land snail |
+| **Charopidae** |  |  |
+|  | *Luturopa macleayensis* Stanisic, 2010 | Macleay waxy pinwheel snail |
 
 **Arthropoda**
 
@@ -589,6 +604,7 @@ Nil
 | * | *Calotis moorei* P.S.Short |  |
 |  | *Calotis pubescens* N.G. Walsh & K.L. McDougall |  |
 | * | *Cassinia heleniae* Orchard |  |
+| * | *Cassinia theodorii* F.Muell. |  |
 |  | *Cratystylis conocephala* (F. Muell.) S. Moore |  |
 |  | *Erodiophyllum elderi* F. Muell. |  |
 |  | *Kippistia suaedifolia* F. Muell. |  |
@@ -749,7 +765,6 @@ Nil
 | * | *Plectranthus nitidus* P.I.Forst. |  |
 | * | *Prostanthera askania* B.J. Conn |  |
 | * | *Prostanthera junonis* B.J. Conn |  |
-| * | *Prostanthera staurophylla* F.Muell. |  |
 | * | *Prostanthera tallowa* B.J.Conn & T.C.Wilson |  |
 | * | *Westringia kydrensis* B.J.Conn |  |
 | **Lauraceae** |  |  |
@@ -801,6 +816,7 @@ Nil
 |  | *Eucalyptus saxatilis* J.B.Kirkp. & Brooker |  |
 | * | *Eucalyptus scoparia* Maiden |  |
 | * | *Eucalyptus stenostoma* L.A.S.Johnson & Blaxell |  |
+| * | *Eucalyptus tetrapleura* L.A.S.Johnson |  |
 | * | *Gossia fragrantissima* (F. Muell. ex Benth.) N. Snow & Guymer |  |
 |  | *Homoranthus binghiensis* J.T. Hunter |  |
 |  | *Kardomia silvestris* (A.R. Bean) Peter G. Wilson |  |
@@ -862,6 +878,7 @@ Nil
 |  | *Austrostipa nullanulla* (J. Everett & S.W.L. Jacobs) S.W.L. Jacobs & J. Everett |  |
 | * | *Austrostipa wakoolica* (Vickery, S.W.L. Jacobs & J. Everett) S.W.L. Jacobs & J. Everett |  |
 | * | *Deyeuxia appressa* Vickery |  |
+| * | *Deyeuxia talariata* N.G.Walsh |  |
 |  | *Digitaria porrecta* S.T. Blake |  |
 |  | *Distichlis distichophylla* (Labill.) Fassett |  |
 |  | *Elionurus citreus* (R. Br.) Munro ex Benth. |  |
@@ -921,8 +938,9 @@ Nil
 | **Rutaceae** |  |  |
 | * | *Acronychia littoralis* T.G.Hartley & J.B.Williams |  |
 | * | *Asterolasia elegans* L.McDougall & Porteners |  |
+| * | *Boronia deanei* Maiden & Betche subsp. *deanei* |  |
+| * | *Boronia deanei* subsp. *acutifolia* Duretto |  |
 | * | *Boronia repanda* (F. Muell. ex Maiden & Betche) Maiden & Betche |  |
-|  | *Boronia ruppii* Cheel |  |
 | * | *Boronia subulifolia* Cheel |  |
 |  | *Coatesia paniculata* F. Muell. |  |
 | * | *Correa lawrenceana* var. *genoensis* Paul G. Wilson |  |
@@ -1103,7 +1121,6 @@ Nil
 | **Myobatrachidae** |  |  |
 |  | *Assa darlingtoni* (Loveridge, 1933) | Pouched Frog |
 |  | *Crinia tinnula* Straughan & Main, 1966 | Wallum Froglet |
-| * | *Heleioporus australiacus* (Shaw & Nodder, 1795) | Giant Burrowing Frog |
 | * | *Mixophyes iteratus* Straughan, 1968 | Giant Barred Frog |
 |  | *Philoria sphagnicolus* (Moore, 1958) | Sphagnum Frog |
 |  | *Pseudophryne australis* (Gray, 1835) | Red-crowned Toadlet |
@@ -1350,6 +1367,8 @@ Nil
 
 |  |  |  |
 |---|---|---|
+| **Delphinidae** |  |  |
+| * | *Sousa sahulensis* Jefferson & Rosenbaum, 2014 | Australian humpback dolphin |
 | **Otariidae** |  |  |
 |  | *Arctocephalus forsteri* (Lesson, 1828) | New Zealand Fur-seal |
 |  | *Arctocephalus pusillus doriferus* Jones, 1925 | Australian Fur-seal |
@@ -1524,7 +1543,6 @@ Nil
 | * | *Eucalyptus robertsonii* subsp. *hemisphaerica* L.A.S.Johnson & K.D.Hill |  |
 | * | *Eucalyptus rubida* subsp. *barbigerorum* L.A.S.Johnson & K.D.Hill |  |
 |  | *Eucalyptus sturgissiana* L.A.S.Johnson & Blaxell |  |
-| * | *Eucalyptus tetrapleura* L.A.S.Johnson |  |
 | * | *Gaudium deanei* (Joy Thomps.) Peter G.Wilson |  |
 | * | *Homoranthus darwinioides* (Maiden & Betche) Cheel |  |
 |  | *Homoranthus floydii* Craven & S.R. Jones |  |
@@ -1590,7 +1608,6 @@ Nil
 | * | *Grevillea parviflora* R. Br. subsp. *parviflora* |  |
 | * | *Grevillea quadricauda* Olde & Marriott |  |
 |  | *Grevillea raybrownii* Olde & Marriott |  |
-|  | *Grevillea scortechinii* subsp. *sarmentosa* (Blakely & McKie) McGill. |  |
 | * | *Grevillea shiressii* Blakely |  |
 | * | *Hakea archaeoides* W.R. Barker |  |
 | * | *Hakea fraseri* R. Br. |  |
@@ -1614,7 +1631,6 @@ Nil
 | **Rubiaceae** |  |  |
 | * | *Asperula asthenes* Airy Shaw & Turrill |  |
 | **Rutaceae** |  |  |
-| * | *Boronia deanei* Maiden & Betche |  |
 | * | *Boronia granitica* Maiden & Betche |  |
 | * | *Boronia umbellata* P.H.Weston |  |
 | * | *Bosistoa transversa* J.F. Bailey & C.T. White |  |
@@ -1646,4 +1662,4 @@ Nil
 
 #### Division 4 Populations
 
-**sch 1:** Am 2017 (433), Sch 1.1 [1]–[56]; 2017 No 63, Sch 1.2 [4]–[7] [9]; 2017 (669); 2017 (670); 2018 (167); 2018 (625); 2018 (679); 2018 (680); 2018 (681); 2018 (682); 2019 (45); 2019 (46); 2019 (47); 2019 (215); 2019 (216); 2019 (217); 2019 (219); 2019 (221); 2019 (543); 2020 (199); 2020 (200); 2020 (201); 2020 (202); 2020 (203); 2020 (204); 2020 (407); 2020 (408); 2020 (409); 2021 (37); 2021 (38); 2021 (39); 2021 (59); 2021 (231); 2021 (232); 2021 (553); 2021 (554); 2021 (605); 2021 (674); 2021 (675); 2021 (676); 2022 (11); 2022 (12); 2022 (35); 2022 (36); 2022 (223); 2022 (245); 2022 (277); 2022 (334); 2022 (413); 2022 (434); 2022 (490); 2022 (491); 2022 (637); 2022 (638); 2022 (703); 2022 (704); 2022 (705); 2022 (707); 2022 (793); 2022 (794); 2023 (22); 2023 (213); 2023 (214); 2023 (215); 2023 (216); 2023 (351); 2023 (352); 2023 (353); 2023 (354); 2023 (355); 2023 (425); 2023 (426); 2023 (427); 2023 (428); 2023(429); 2023 (467); 2023 (468); 2023 (469); 2023 (470); 2023 (634); 2023 (635); 2023 (636); 2023 (637); 2023 (638); 2023 (639); 2023 (640); 2023 (641); 2023 (650); 2023 (671); 2023 (672); 2023 (673); 2023 (674); 2023 (675); 2023 (676); 2024 (95); 2024 (98); 2024 (99); 2024 (100); 2024 (101); 2024 (102); 2024 (103); 2024 (104); 2024 (105); 2024 (106); 2024 (107); 2024 (108); 2024 (109); 2024 (110); 2024 (161); 2024 (162); 2024 (163); 2024 (164); 2024 (165); 2024 (166); 2024 (247); 2024 (248); 2024 (249); 2024 (342); 2024 (343); 2024 (344); 2024 (345); 2024 (346); 2024 (347); 2024 (348); 2024 (349); 2024 (350); 2024 (351); 2024 (352); 2024 (353); 2024 (354); 2024 (355); 2024 (356); 2024 (357); 2024 (358); 2024 (359); 2024 (360); 2024 (361); 2024 (473); 2024 (474); 2024 (475); 2024 (476); 2024 (523); 2024 (544); 2024 (602); 2024 (632); 2025 (5); 2025 (56); 2025 (57); 2025 (58); 2025 (59); 2025 (60); 2025 (61); 2025 (62); 2025 (63); 2025 (64); 2025 (65); 2025 (66); 2025 (67); 2025 (68); 2025 (69); 2025 (70); 2025 (71); 2025 (72); 2025 (73); 2025 (74); 2025 (75); 2025 (76); 2025 (77); 2025 (78); 2025 (162); 2025 (211); 2025 (299); 2025 (369); 2025 (456); 2025 (517); 2025 (518); 2025 (588); 2025 (653); 2026 (60); 2026 (150); 2026 (192); 2026 (254); 2026 (346); 2026 (554).
+**sch 1:** Am 2017 (433), Sch 1.1 [1]–[56]; 2017 No 63, Sch 1.2 [4]–[7] [9]; 2017 (669); 2017 (670); 2018 (167); 2018 (625); 2018 (679); 2018 (680); 2018 (681); 2018 (682); 2019 (45); 2019 (46); 2019 (47); 2019 (215); 2019 (216); 2019 (217); 2019 (219); 2019 (221); 2019 (543); 2020 (199); 2020 (200); 2020 (201); 2020 (202); 2020 (203); 2020 (204); 2020 (407); 2020 (408); 2020 (409); 2021 (37); 2021 (38); 2021 (39); 2021 (59); 2021 (231); 2021 (232); 2021 (553); 2021 (554); 2021 (605); 2021 (674); 2021 (675); 2021 (676); 2022 (11); 2022 (12); 2022 (35); 2022 (36); 2022 (223); 2022 (245); 2022 (277); 2022 (334); 2022 (413); 2022 (434); 2022 (490); 2022 (491); 2022 (637); 2022 (638); 2022 (703); 2022 (704); 2022 (705); 2022 (707); 2022 (793); 2022 (794); 2023 (22); 2023 (213); 2023 (214); 2023 (215); 2023 (216); 2023 (351); 2023 (352); 2023 (353); 2023 (354); 2023 (355); 2023 (425); 2023 (426); 2023 (427); 2023 (428); 2023(429); 2023 (467); 2023 (468); 2023 (469); 2023 (470); 2023 (634); 2023 (635); 2023 (636); 2023 (637); 2023 (638); 2023 (639); 2023 (640); 2023 (641); 2023 (650); 2023 (671); 2023 (672); 2023 (673); 2023 (674); 2023 (675); 2023 (676); 2024 (95); 2024 (98); 2024 (99); 2024 (100); 2024 (101); 2024 (102); 2024 (103); 2024 (104); 2024 (105); 2024 (106); 2024 (107); 2024 (108); 2024 (109); 2024 (110); 2024 (161); 2024 (162); 2024 (163); 2024 (164); 2024 (165); 2024 (166); 2024 (247); 2024 (248); 2024 (249); 2024 (342); 2024 (343); 2024 (344); 2024 (345); 2024 (346); 2024 (347); 2024 (348); 2024 (349); 2024 (350); 2024 (351); 2024 (352); 2024 (353); 2024 (354); 2024 (355); 2024 (356); 2024 (357); 2024 (358); 2024 (359); 2024 (360); 2024 (361); 2024 (473); 2024 (474); 2024 (475); 2024 (476); 2024 (523); 2024 (544); 2024 (602); 2024 (632); 2025 (5); 2025 (56); 2025 (57); 2025 (58); 2025 (59); 2025 (60); 2025 (61); 2025 (62); 2025 (63); 2025 (64); 2025 (65); 2025 (66); 2025 (67); 2025 (68); 2025 (69); 2025 (70); 2025 (71); 2025 (72); 2025 (73); 2025 (74); 2025 (75); 2025 (76); 2025 (77); 2025 (78); 2025 (162); 2025 (211); 2025 (299); 2025 (369); 2025 (456); 2025 (517); 2025 (518); 2025 (588); 2025 (653); 2026 (60); 2026 (150); 2026 (192); 2026 (254); 2026 (346); 2026 (554); 2026 (593); 2026 (594); 2026 (639); 2026 (667).
