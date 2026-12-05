@@ -6,7 +6,7 @@ generated_by: build_indexes.py
 
 # Development control plans - index
 
-Council DCPs converted from the councils' PDFs, one folder per DCP (runner: `Python Scripts\DCP_pdf_to_md`). 33 titles. This file is generated; it is rewritten when a folder changes (the old copy is kept in `Python Scripts\build-indexes\old-version`). Do not edit it by hand.
+Council DCPs converted from the councils' PDFs, one folder per DCP (runner: `Python Scripts\DCP_pdf_to_md`). 34 titles. This file is generated; it is rewritten when a folder changes (the old copy is kept in `Python Scripts\build-indexes\old-version`). Do not edit it by hand.
 
 | Title | Council | ID | Current from | Markdown files | Last published | Folder |
 |---|---|---|---|---|---|---|
@@ -37,6 +37,7 @@ Council DCPs converted from the councils' PDFs, one folder per DCP (runner: `Pyt
 | [Newcastle Development Control Plan 2023](newcastle-development-control-plan-2023/_index.md) | City of Newcastle | DCP-NSW-NEWCASTLE-2023 | 2025-08-25 | 587 | 2026-11-21 | [newcastle-development-control-plan-2023/](newcastle-development-control-plan-2023/) |
 | [Parramatta Development Control Plan 2023](parramatta-development-control-plan-2023/_index.md) | City of Parramatta Council | DCP-NSW-PARRAMATTA-2023 | 2023-12-01 | 822 | 2026-11-21 | [parramatta-development-control-plan-2023/](parramatta-development-control-plan-2023/) |
 | [Randwick Development Control Plan](randwick-development-control-plan/_index.md) | Randwick City Council | DCP-NSW-RANDWICK | 2026-07-27 | 795 | 2026-11-21 | [randwick-development-control-plan/](randwick-development-control-plan/) |
+| [Shellharbour Development Control Plan](shellharbour-development-control-plan/_index.md) | Shellharbour City Council | DCP-NSW-SHELLHARBOUR | 2013-06-26 | 349 | 2026-12-06 | [shellharbour-development-control-plan/](shellharbour-development-control-plan/) |
 | [Hawkesbury City Council Growth Centres Precinct Development Control Plan 2017](vineyard-precinct-stage-1-development-control-plan/_index.md) | Hawkesbury City Council | SEPP-PRECINCT-HAWKESBURY | 2018-01-18 | 8 | 2026-11-21 | [vineyard-precinct-stage-1-development-control-plan/](vineyard-precinct-stage-1-development-control-plan/) |
 | [Walgett Shire Development Control Plan 2016](walgett-shire-development-control-plan-2016/_index.md) | Walgett Shire Council | DCP-NSW-WALGETT-SHIRE-2016 | 2016-08 | 54 | 2026-11-21 | [walgett-shire-development-control-plan-2016/](walgett-shire-development-control-plan-2016/) |
 | [Waverley Development Control Plan 2022](waverley-development-control-plan-2022/_index.md) | Waverley Council | DCP-NSW-WAVERLEY-2022 | 2026-04-18 | 229 | 2026-11-26 | [waverley-development-control-plan-2022/](waverley-development-control-plan-2022/) |

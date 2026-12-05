@@ -1,0 +1,12 @@
+---
+title: "13 – Parking, Traffic and Transport"
+document_id: shellharbour-development-control-plan/part-03-provisions-applying-to-various-types-of-uses/13-parking-traffic-and-transport
+register_id: DCP-NSW-SHELLHARBOUR
+current_from: 2013-06-26
+authoritative_url: "https://online.fliphtml5.com/usyo/ukjv/"
+---
+## Chapter 13 – Parking, Traffic and Transport
+
+| Land use | Minimum Parking Requirement |
+|---|---|
+| + additional parking may be required where classes are run ‘back-to-back’ to accommodate the ’over-lap’ period between classes., or 1 space / 2 students (based on maximum number of students in a class) + additional parking may be required where classes are run ‘back-to-back’ to accommodate the ’over-lap’ period between classes. Basic car parking requirement may be reduced if a set- down/pick up drive through area is provided. The set-down/pick up area must not disrupt car parking manoeuvring and must be of sufficient length so cars do not extend onto the street. The exclusion of reception, office and amenities from floor area calculations will be considered on merit by Council. Gymnasium 1 space / employee + Whichever is the greater of 1 space / 20m2 gross floor area + additional parking may be required where classes are run ‘back-to-back’ to accommodate the over-lap period between classes, or 1 space / 2 students (based on maximum possible number of students in a class) + additional parking may be required where classes are run ‘back-to-back’ to accommodate the over-lap period between classes. The exclusion of reception, office and amenities from floor area calculations will be considered on merit by Council Indoor cricket /netball/soccer courts 1 space / employee + 15 spaces / court Indoor recreational / amusement 1 space / employee facility + Whichever is the greater of 1 space / 30m2 gross floor area (excluding reception/ office/store/food preparation/serving areas), or 1 space / 4 seats + 2 / party room (where applicable) Squash courts / tennis courts / 1 space / employee bowling alley / table tennis / snooker + 3 spaces per court or alley or table Swimming pools 1 space / employee + Whichever is the greater of 7 spaces per swimming lane, or 8 spaces per 60sq.m pool (water) area, or 1 space / 2 students (based on maximum possible number of students in a class) Where classes are proposed, details of class type, class size, class duration and frequency are required. Classes run ‘back- to-back’ may require additional parking to accommodate the over-lap period between classes. |  |

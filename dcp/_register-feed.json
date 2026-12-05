@@ -1,13 +1,13 @@
 {
  "feed_version": 1,
- "generated": "2026-12-01T12:07:07+13:00",
+ "generated": "2026-12-06T06:56:58+13:00",
  "master_folder": "00 NSW-Planning-Resources/dcp",
  "match_key": "MDPath",
- "entry_count": 867,
+ "entry_count": 875,
  "counts": {
-  "DCP": 33,
+  "DCP": 34,
   "Stand-alone plan": 3,
-  "Chapter": 728,
+  "Chapter": 735,
   "Supporting guide": 80,
   "Retired (replaced)": 23
  },
@@ -1792,6 +1792,72 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/randwick-development-control-plan, randwick-development-control-plan"
+    }
+   ]
+  },
+  {
+   "MDPath": "shellharbour-development-control-plan",
+   "Title": "DCP-NSW-SHELLHARBOUR",
+   "RowLevel": "DCP",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "NSW-C-SHELLHARBOUR",
+   "LEP": "LEP-NSW-SHELLHARBOUR-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Shellharbour Development Control Plan",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "DCP"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Shellharbour Development Control Plan"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/shellharbour-development-control-plan, shellharbour-development-control-plan"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "shellharbour-development-control-plan"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2013-06-26"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "Cover and Contents → cover-and-contents/\nPart 1 About This Development Control Plan and the Development Process → part-01-about-this-development-control-plan-and-the-develo/\nPart 2 Provisions for Specific Uses of Land → part-02-provisions-for-specific-uses-of-land/\nPart 3 Provisions Applying to Various Types of Uses → part-03-provisions-applying-to-various-types-of-uses/\nPart 4 Appendices Relating to Part 2 - Provisions for Specific Uses of Land → part-04-appendices-relating-to-part-2-provisions-for-speci/\nPart 5 Appendices Relating to Part 3 - Provisions for Various Types of Landuses → part-05-appendices-relating-to-part-3-provisions-for-vario/\nPart 6 Tullimbar → part-06-tullimbar/"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · master status: OK · 7 chapter(s) published."
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.shellharbour.nsw.gov.au/plan-and-build/planning-controls-and-guidelines/development-control-plan-dcp, https://www.shellharbour.nsw.gov.au/plan-and-build/planning-controls-and-guidelines/development-control-plan-dcp"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/shellharbour-development-control-plan, shellharbour-development-control-plan"
     }
    ]
   },
@@ -44328,6 +44394,496 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/randwick-development-control-plan/part-f2-outdoor-advertising-and-signage, part-f2-outdoor-advertising-and-signage"
+    }
+   ]
+  },
+  {
+   "MDPath": "shellharbour-development-control-plan/cover-and-contents",
+   "Title": "DCP-NSW-SHELLHARBOUR--COVER-AND-CONTENTS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "shellharbour-development-control-plan",
+   "ParentDCP": "DCP-NSW-SHELLHARBOUR",
+   "Counci": "NSW-C-SHELLHARBOUR",
+   "LEP": "LEP-NSW-SHELLHARBOUR-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Shellharbour Development Control Plan - Cover and Contents",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Shellharbour Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Cover and Contents"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/shellharbour-development-control-plan/cover-and-contents, cover-and-contents"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "shellharbour-development-control-plan/cover-and-contents"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2013-06-26"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "CHAPTER 30 - BUILDING HEIGHT IN AREAS WITH NO MAPPED LEP HEIGHT PROVISION & BUILDING HEIGHT VICINITY\nCHAPTER 31 - ACOUSTIC PROTECTION FOR NOISE SENSITIVE USES SUCH AS CHILD CARE CENTRES AND RESIDENTIAL\nPART 5 - APPENDICES RELATING TO PART 3 - PROVISIONS FOR VARIOUS TYPES OF LANDUSES"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "centre-based child care, noise"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.shellharbour.nsw.gov.au/plan-and-build/planning-controls-and-guidelines/development-control-plan-dcp, https://www.shellharbour.nsw.gov.au/plan-and-build/planning-controls-and-guidelines/development-control-plan-dcp"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/shellharbour-development-control-plan/cover-and-contents, cover-and-contents"
+    }
+   ]
+  },
+  {
+   "MDPath": "shellharbour-development-control-plan/part-01-about-this-development-control-plan-and-the-develo",
+   "Title": "DCP-NSW-SHELLHARBOUR--PART-01-ABOUT-THIS-DEVELOPMENT-CONTROL-PLAN-AND-THE-DEVELO",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "shellharbour-development-control-plan",
+   "ParentDCP": "DCP-NSW-SHELLHARBOUR",
+   "Counci": "NSW-C-SHELLHARBOUR",
+   "LEP": "LEP-NSW-SHELLHARBOUR-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Shellharbour Development Control Plan - Part 1 About This Development Control Plan and the Development Process",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Shellharbour Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 1 About This Development Control Plan and the Development Process"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/shellharbour-development-control-plan/part-01-about-this-development-control-plan-and-the-develo, part-01-about-this-development-control-plan-and-the-develo"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "shellharbour-development-control-plan/part-01-about-this-development-control-plan-and-the-develo"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2013-06-26"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.1 - Land to which this plan applies → 01-1-1-land-to-which-this-plan-applies.md\n1.2 - Relationship to other planning related policy → 02-1-2-relationship-to-other-planning-related.md\n2.1 - What to do before lodging a Development Application → 03-2-1-what-to-do-before-lodging-a-development.md\n2.3 - DA determination, post determination and amended development applications → 04-2-3-da-determination-post-determination-and.md\n2.4 – Development Contributions → 05-2-4-development-contributions.md\n2.5 - Variations to development provisions → 06-2-5-variations-to-development-provisions.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://online.fliphtml5.com/usyo/ukjv/, https://online.fliphtml5.com/usyo/ukjv/"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/shellharbour-development-control-plan/part-01-about-this-development-control-plan-and-the-develo, part-01-about-this-development-control-plan-and-the-develo"
+    }
+   ]
+  },
+  {
+   "MDPath": "shellharbour-development-control-plan/part-02-provisions-for-specific-uses-of-land",
+   "Title": "DCP-NSW-SHELLHARBOUR--PART-02-PROVISIONS-FOR-SPECIFIC-USES-OF-LAND",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "shellharbour-development-control-plan",
+   "ParentDCP": "DCP-NSW-SHELLHARBOUR",
+   "Counci": "NSW-C-SHELLHARBOUR",
+   "LEP": "LEP-NSW-SHELLHARBOUR-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Shellharbour Development Control Plan - Part 2 Provisions for Specific Uses of Land",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Shellharbour Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 2 Provisions for Specific Uses of Land"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/shellharbour-development-control-plan/part-02-provisions-for-specific-uses-of-land, part-02-provisions-for-specific-uses-of-land"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "shellharbour-development-control-plan/part-02-provisions-for-specific-uses-of-land"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2013-06-26"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "6 extensive street planting to enhance the public domain → 01-6-extensive-street-planting-to-enhance-the.md\n8 standard building setbacks → 02-8-standard-building-setbacks.md\n4 – Subdivision - Infill and Greenfield → 03-4-subdivision-infill-and-greenfield.md\n4 – Subdivision - Infill and Greenfield → 04-subdivision-infill-and-greenfield.md\n4 – Subdivision - Infill and Greenfield → 05-4-subdivision-infill-and-greenfield.md\n4 – Subdivision - Infill and Greenfield → 06-4-subdivision-infill-and-greenfield.md\n5 – Greenfield Subdivision → 07-5-greenfield-subdivision.md\n5 – Greenfield Subdivision → 08-5-greenfield-subdivision.md\n5 – Greenfield Subdivision → 09-5-greenfield-subdivision.md\n5 – Greenfield Subdivision → 10-5-greenfield-subdivision.md\n5 – Greenfield Subdivision → 11-5-greenfield-subdivision.md\n5 – Greenfield Subdivision → 12-5-greenfield-subdivision.md\n5 – Greenfield Subdivision → 13-5-greenfield-subdivision.md\n5 – Greenfield Subdivision → 14-5-greenfield-subdivision.md\n5 – Greenfield Subdivision → 15-5-greenfield-subdivision.md\n5 – Greenfield Subdivision → 16-5-greenfield-subdivision.md\n5 – Greenfield Subdivision → 17-5-greenfield-subdivision.md\n5 – Greenfield Subdivision → 18-5-greenfield-subdivision.md\n5 – Greenfield Subdivision → 19-5-greenfield-subdivision.md\n5 – Greenfield Subdivision → 20-5-greenfield-subdivision.md\n5 – Greenfield Subdivision → 21-5-greenfield-subdivision.md\n9 Entry point to pedestrian ramp and access stair → 22-9-entry-point-to-pedestrian-ramp-and.md\n8 2 - 2.5m top floor setback with corner articulation → 23-8-2-2-5m-top-floor-setback-with-corner.md\n8 Residential entry point clearly articulated → 24-8-residential-entry-point-clearly.md\n3 The need for street tree planting and other landscape treatments to be accommodated → 25-3-the-need-for-street-tree-planting-and.md\n5 The ability to provide for north facing outdoor spaces on the southern side of Tongarra → 26-5-the-ability-to-provide-for-north-facing.md\n9 Create sense of enclosure with blinds/signage → 27-9-create-sense-of-enclosure-with-blinds.md\n12 4 metre setback for fourth level → 28-12-4-metre-setback-for-fourth-level.md\n7 2m setback to level 3 → 29-7-2m-setback-to-level-3.md\nRE1 Public Recreation zoned land → 30-re1-public-recreation-zoned-land.md\n6 Standardised signage element to existing buildings → 31-6-standardised-signage-element-to-existing.md\n4 Existing building → 32-4-existing-building.md\n5 Sun control to commercial level – vertical on west and east – horizontal on north → 33-5-sun-control-to-commercial-level-vertical.md\n7 Clearly defined entry → 34-7-clearly-defined-entry.md\n7 – Shellharbour City Centre Commercial Development → 35-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 36-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 37-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development d. Commercial → 38-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 39-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 40-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 41-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 42-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 43-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 44-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 45-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 46-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 47-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 48-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 49-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 50-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 51-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 52-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 53-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 54-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 55-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 56-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 57-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 58-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 59-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 60-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 61-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 62-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 63-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 64-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 65-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 66-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 67-7-shellharbour-city-centre-commercial.md\n7 – Shellharbour City Centre Commercial Development → 68-7-shellharbour-city-centre-commercial.md\n8 – Child Care Centres → 69-8-child-care-centres.md\n9 – Industrial Development → 70-9-industrial-development.md\n9 – Industrial Development → 71-9-industrial-development.md\n9 – Industrial Development → 72-9-industrial-development.md\n9 – Industrial Development → 73-9-industrial-development.md\n9 – Industrial Development → 74-9-industrial-development.md\n9 – Industrial Development → 75-9-industrial-development.md\n9 – Industrial Development → 76-9-industrial-development.md\n10 – Advertising and Signage → 77-10-advertising-and-signage.md\n10 – Advertising and Signage → 78-10-advertising-and-signage.md\n10 – Advertising and Signage → 79-10-advertising-and-signage.md\n10 – Advertising and Signage → 80-10-advertising-and-signage.md\n10 – Advertising and Signage → 81-10-advertising-and-signage.md\n10 – Advertising and Signage → 82-10-advertising-and-signage.md\n10 – Advertising and Signage → 83-10-advertising-and-signage.md\n10 – Advertising and Signage → 84-10-advertising-and-signage.md\n10 – Advertising and Signage → 85-10-advertising-and-signage.md\n10 – Advertising and Signage → 86-10-advertising-and-signage.md\n11 - Telecommunications and Radio Communications → 87-11-telecommunications-and-radio.md\n11 - Telecommunications and Radio Communications → 88-11-telecommunications-and-radio.md\n12 - Bank Stabilisation: Rivers, Lakes, Estuaries, other Water Bodies → 89-12-bank-stabilisation-rivers-lakes.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "centre-based child care, commercial premises, industries, signage, telecommunications facilities, subdivision, landscaping, trees"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://online.fliphtml5.com/usyo/ukjv/, https://online.fliphtml5.com/usyo/ukjv/"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/shellharbour-development-control-plan/part-02-provisions-for-specific-uses-of-land, part-02-provisions-for-specific-uses-of-land"
+    }
+   ]
+  },
+  {
+   "MDPath": "shellharbour-development-control-plan/part-03-provisions-applying-to-various-types-of-uses",
+   "Title": "DCP-NSW-SHELLHARBOUR--PART-03-PROVISIONS-APPLYING-TO-VARIOUS-TYPES-OF-USES",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "shellharbour-development-control-plan",
+   "ParentDCP": "DCP-NSW-SHELLHARBOUR",
+   "Counci": "NSW-C-SHELLHARBOUR",
+   "LEP": "LEP-NSW-SHELLHARBOUR-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Shellharbour Development Control Plan - Part 3 Provisions Applying to Various Types of Uses",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Shellharbour Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 3 Provisions Applying to Various Types of Uses"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/shellharbour-development-control-plan/part-03-provisions-applying-to-various-types-of-uses, part-03-provisions-applying-to-various-types-of-uses"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "shellharbour-development-control-plan/part-03-provisions-applying-to-various-types-of-uses"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2013-06-26"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "13 – Parking, Traffic and Transport → 001-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 002-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 003-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 004-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 005-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 006-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 007-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 008-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 009-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 010-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 011-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 012-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 013-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 014-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 015-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 016-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 017-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 018-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 019-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 020-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 021-13-parking-traffic-and-transport.md\n13 – Parking, Traffic and Transport → 022-13-parking-traffic-and-transport.md\n14 – Shellharbour City Centre Vehicular Access, Parking & Servicing → 023-14-shellharbour-city-centre-vehicular.md\n14 – Shellharbour City Centre Vehicular Access, Parking & Servicing → 024-14-shellharbour-city-centre-vehicular.md\n14 – Shellharbour City Centre Vehicular Access, Parking & Servicing → 025-14-shellharbour-city-centre-vehicular.md\n14 – Shellharbour City Centre Vehicular Access, Parking & Servicing → 026-14-shellharbour-city-centre-vehicular.md\n14 – Shellharbour City Centre Vehicular Access, Parking & Servicing → 027-14-shellharbour-city-centre-vehicular.md\n14 – Shellharbour City Centre Vehicular Access, Parking & Servicing → 028-14-shellharbour-city-centre-vehicular.md\n14 – Shellharbour City Centre Vehicular Access, Parking & Servicing → 029-14-shellharbour-city-centre-vehicular.md\n14 – Shellharbour City Centre Vehicular Access, Parking & Servicing → 030-14-shellharbour-city-centre-vehicular.md\n14 – Shellharbour City Centre Vehicular Access, Parking & Servicing → 031-14-shellharbour-city-centre-vehicular.md\n14 – Shellharbour City Centre Vehicular Access, Parking & Servicing → 032-14-shellharbour-city-centre-vehicular.md\n14 – Shellharbour City Centre Vehicular Access, Parking & Servicing → 033-14-shellharbour-city-centre-vehicular.md\n15 – Waste Minimisation and Management → 034-15-waste-minimisation-and-management.md\n15 – Waste Minimisation and Management → 035-15-waste-minimisation-and-management.md\n15 – Waste Minimisation and Management → 036-15-waste-minimisation-and-management.md\n15 – Waste Minimisation and Management → 037-15-waste-minimisation-and-management.md\n15 – Waste Minimisation and Management → 038-15-waste-minimisation-and-management.md\n16 – Access for People with a Disability → 039-16-access-for-people-with-a-disability.md\n16 – Access for People with a Disability → 040-16-access-for-people-with-a-disability.md\n16 – Access for People with a Disability → 041-16-access-for-people-with-a-disability.md\n16 – Access for People with a Disability → 042-16-access-for-people-with-a-disability.md\n17 – Crime Prevention Through Environmental Design (CPTED) → 043-17-crime-prevention-through-environmental.md\n17 – Crime Prevention Through Environmental Design (CPTED) → 044-17-crime-prevention-through-environmental.md\n17 – Crime Prevention Through Environmental Design (CPTED) → 045-17-crime-prevention-through-environmental.md\n17 – Crime Prevention Through Environmental Design (CPTED) → 046-17-crime-prevention-through-environmental.md\n17 – Crime Prevention Through Environmental Design (CPTED) → 047-17-crime-prevention-through-environmental.md\n17 – Crime Prevention Through Environmental Design (CPTED) → 048-17-crime-prevention-through-environmental.md\n17 – Crime Prevention Through Environmental Design (CPTED) → 049-17-crime-prevention-through-environmental.md\n17 – Crime Prevention Through Environmental Design (CPTED) → 050-17-crime-prevention-through-environmental.md\n17 – Crime Prevention Through Environmental Design (CPTED) → 051-17-crime-prevention-through-environmental.md\n18 – Public Art → 052-18-public-art.md\n19 – Reflectivity → 053-19-reflectivity.md\n20 – Landscaping → 054-20-landscaping.md\n20 – Landscaping → 055-20-landscaping.md\n20 – Landscaping → 056-20-landscaping.md\n20 – Landscaping → 057-20-landscaping.md\n20 – Landscaping → 058-20-landscaping.md\n20 – Landscaping → 059-20-landscaping.md\n20 – Landscaping → 060-20-landscaping.md\n20 – Landscaping → 061-20-landscaping.md\n20 – Landscaping → 062-20-landscaping.md\n20 – Landscaping → 063-20-landscaping.md\n20 – Landscaping → 064-20-landscaping.md\n20 – Landscaping → 065-20-landscaping.md\n21 – Preservation and Removal of Trees or Vegetation → 066-21-preservation-and-removal-of-trees-or.md\n21 – Preservation and Removal of Trees or Vegetation → 067-21-preservation-and-removal-of-trees-or.md\n21 – Preservation and Removal of Trees or Vegetation → 068-21-preservation-and-removal-of-trees-or.md\n21 – Preservation and Removal of Trees or Vegetation → 069-21-preservation-and-removal-of-trees-or.md\n22 – Contamination Remediation → 070-22-contamination-remediation.md\n23 – Cutting, Filling and Retaining Walls → 071-23-cutting-filling-and-retaining-walls.md\n23 – Cutting, Filling and Retaining Walls → 072-23-cutting-filling-and-retaining-walls.md\n23 – Cutting, Filling and Retaining Walls → 073-23-cutting-filling-and-retaining-walls.md\n23 – Cutting, Filling and Retaining Walls → 074-23-cutting-filling-and-retaining-walls.md\n23 – Cutting, Filling and Retaining Walls → 075-23-cutting-filling-and-retaining-walls.md\n24 – Floodplain Risk Management → 076-24-floodplain-risk-management.md\n24 – Floodplain Risk Management → 077-24-floodplain-risk-management.md\n25 – Stormwater Management → 078-25-stormwater-management.md\n26 – Bushfire Hazard → 079-26-bushfire-hazard.md\n27 – Aboriginal Heritage → 080-27-aboriginal-heritage.md\n27 – Aboriginal Heritage → 081-27-aboriginal-heritage.md\n27 – Aboriginal Heritage → 082-27-aboriginal-heritage.md\n27 – Aboriginal Heritage → 083-27-aboriginal-heritage.md\n27 – Aboriginal Heritage → 084-27-aboriginal-heritage.md\n27 – Aboriginal Heritage → 085-27-aboriginal-heritage.md\n27 – Aboriginal Heritage → 086-27-aboriginal-heritage.md\n27 – Aboriginal Heritage → 087-27-aboriginal-heritage.md\n27 – Aboriginal Heritage → 088-27-aboriginal-heritage.md\n27 – Aboriginal Heritage → 089-27-aboriginal-heritage.md\n28 – European Heritage → 090-28-european-heritage.md\n28 – European Heritage → 091-28-european-heritage.md\n28 – European Heritage → 092-28-european-heritage.md\n28 – European Heritage → 093-28-european-heritage.md\n28 – European Heritage → 094-28-european-heritage.md\n28 – European Heritage → 095-28-european-heritage.md\n28 – European Heritage → 096-28-european-heritage.md\n28 – European Heritage → 097-28-european-heritage.md\n28 – European Heritage → 098-28-european-heritage.md\n28 – European Heritage → 099-28-european-heritage.md\n28 – European Heritage → 100-28-european-heritage.md\n28 – European Heritage → 101-28-european-heritage.md\n28 – European Heritage → 102-28-european-heritage.md\n28 – European Heritage → 103-28-european-heritage.md\n28 – European Heritage → 104-28-european-heritage.md\n28 – European Heritage → 105-28-european-heritage.md\n29 – Social Impact Assessment → 106-29-social-impact-assessment.md\n30 – Building Height in Areas with no Mapped LEP Height Provision & Building Height Vicinity of the Airport → 107-30-building-height-in-areas-with-no-mapped.md\n31 – Acoustic Protection for Noise Sensitive Uses such as Child Care Centres and Residential Development → 108-31-acoustic-protection-for-noise-sensitive.md\n31 – Acoustic Protection for Noise Sensitive Uses such as Child Care Centres and Residential Development → 109-31-acoustic-protection-for-noise-sensitive.md\n32 – Airport and Environs Development → 110-32-airport-and-environs-development.md\n32 – Airport and Environs Development → 111-32-airport-and-environs-development.md\n33 - Areas Deferred Under Lep 2013 → 112-33-areas-deferred-under-lep-2013.md\n34 – Visual Landsape Character → 113-34-visual-landsape-character.md\n34 – Visual Landsape Character → 114-34-visual-landsape-character.md\n34 – Visual Landsape Character → 115-34-visual-landsape-character.md\n34 – Visual Landsape Character → 116-34-visual-landsape-character.md\n34 – Visual Landsape Character → 117-34-visual-landsape-character.md\n34 – Visual Landsape Character → 118-34-visual-landsape-character.md\n34 – Visual Landsape Character → 119-34-visual-landsape-character.md\n34 – Visual Landsape Character → 120-34-visual-landsape-character.md\n34 – Visual Landsape Character → 121-34-visual-landsape-character.md\n34 – Visual Landsape Character → 122-34-visual-landsape-character.md\n34 – Visual Landsape Character → 123-34-visual-landsape-character.md\n34 – Visual Landsape Character → 124-34-visual-landsape-character.md\n34 – Visual Landsape Character → 125-34-visual-landsape-character.md\n35 – Views And View Sharing → 126-35-views-and-view-sharing.md\n35 – Views And View Sharing → 127-35-views-and-view-sharing.md\n36 – Podium Design And Treatment → 128-36-podium-design-and-treatment.md\n36 – Podium Design And Treatment → 129-36-podium-design-and-treatment.md\n37 - Fire Hydrants, Other Plant And Equipment → 130-37-fire-hydrants-other-plant-and-equipment.md\n38 - Sites With Split Zones Or In Close Proximity To A Zone Boundary → 131-38-sites-with-split-zones-or-in-close.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "centre-based child care, car parking, heritage items and conservation areas, landscaping, trees, waste management, stormwater, flood-prone land, bushfire-prone land, contaminated land, noise"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://online.fliphtml5.com/usyo/ukjv/, https://online.fliphtml5.com/usyo/ukjv/"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/shellharbour-development-control-plan/part-03-provisions-applying-to-various-types-of-uses, part-03-provisions-applying-to-various-types-of-uses"
+    }
+   ]
+  },
+  {
+   "MDPath": "shellharbour-development-control-plan/part-04-appendices-relating-to-part-2-provisions-for-speci",
+   "Title": "DCP-NSW-SHELLHARBOUR--PART-04-APPENDICES-RELATING-TO-PART-2-PROVISIONS-FOR-SPECI",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "shellharbour-development-control-plan",
+   "ParentDCP": "DCP-NSW-SHELLHARBOUR",
+   "Counci": "NSW-C-SHELLHARBOUR",
+   "LEP": "LEP-NSW-SHELLHARBOUR-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Shellharbour Development Control Plan - Part 4 Appendices Relating to Part 2 - Provisions for Specific Uses of Land",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Shellharbour Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 4 Appendices Relating to Part 2 - Provisions for Specific Uses of Land"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/shellharbour-development-control-plan/part-04-appendices-relating-to-part-2-provisions-for-speci, part-04-appendices-relating-to-part-2-provisions-for-speci"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "shellharbour-development-control-plan/part-04-appendices-relating-to-part-2-provisions-for-speci"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2013-06-26"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "A1.1 - Definitions → 01-a1-1-definitions.md\nA1.2 - Installation approval and accreditation → 02-a1-2-installation-approval-and-accreditation.md\nA1.3 - Treatment systems Primary treatment - septic tanks → 03-a1-3-treatment-systems-primary-treatment.md\nA1.4 - Water conservation and improving wastewater quality → 04-a1-4-water-conservation-and-improving.md\nA1.5 - Land application options → 05-a1-5-land-application-options.md\nA1.6 - Site and soil assessment → 06-a1-6-site-and-soil-assessment.md\nA1.7 - Reporting requirements for different levels of development → 07-a1-7-reporting-requirements-for-different.md\nA1.8 - References → 08-a1-8-references.md\nAppendix 2 – Outdoor Dining → 09-appendix-2-outdoor-dining.md\nA3.3 - Public domain works Streetscape materials → 10-a3-3-public-domain-works-streetscape.md\nA3.4 - Site specific works → 11-a3-4-site-specific-works.md\nA3.5 - Cultural requirements → 12-a3-5-cultural-requirements.md\nA3.6 - Site integration → 13-a3-6-site-integration.md\nA3.7 - Place making → 14-a3-7-place-making.md\nAppendix 4 – Telecommunications and Radio Communications → 15-appendix-4-telecommunications-and-radio.md\nAppendix 4 – Telecommunications and Radio Communications → 16-appendix-4-telecommunications-and-radio.md\nA4.3 - Siting guidelines Visual amenity → 17-a4-3-siting-guidelines-visual-amenity.md\nAppendix 4 – Telecommunications and Radio Communications → 18-appendix-4-telecommunications-and-radio.md\nAppendix 4 – Telecommunications and Radio Communications → 19-appendix-4-telecommunications-and-radio.md\nA4.4 - Development applications requirements → 20-a4-4-development-applications-requirements.md\nA4.5 - Policy compliance checklist → 21-a4-5-policy-compliance-checklist.md\nAppendix 4 – Telecommunications and Radio Communications → 22-appendix-4-telecommunications-and-radio.md\nAppendix 4 – Telecommunications and Radio Communications → 23-appendix-4-telecommunications-and-radio.md\nAppendix 5 – Bank Stabilisation → 24-appendix-5-bank-stabilisation.md\nAppendix 5 – Bank Stabilisation → 25-appendix-5-bank-stabilisation.md\nAppendix 5 – Bank Stabilisation → 26-appendix-5-bank-stabilisation.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "outdoor dining, telecommunications facilities, waste management"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://online.fliphtml5.com/usyo/ukjv/, https://online.fliphtml5.com/usyo/ukjv/"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/shellharbour-development-control-plan/part-04-appendices-relating-to-part-2-provisions-for-speci, part-04-appendices-relating-to-part-2-provisions-for-speci"
+    }
+   ]
+  },
+  {
+   "MDPath": "shellharbour-development-control-plan/part-05-appendices-relating-to-part-3-provisions-for-vario",
+   "Title": "DCP-NSW-SHELLHARBOUR--PART-05-APPENDICES-RELATING-TO-PART-3-PROVISIONS-FOR-VARIO",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "shellharbour-development-control-plan",
+   "ParentDCP": "DCP-NSW-SHELLHARBOUR",
+   "Counci": "NSW-C-SHELLHARBOUR",
+   "LEP": "LEP-NSW-SHELLHARBOUR-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Shellharbour Development Control Plan - Part 5 Appendices Relating to Part 3 - Provisions for Various Types of Landuses",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Shellharbour Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 5 Appendices Relating to Part 3 - Provisions for Various Types of Landuses"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/shellharbour-development-control-plan/part-05-appendices-relating-to-part-3-provisions-for-vario, part-05-appendices-relating-to-part-3-provisions-for-vario"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "shellharbour-development-control-plan/part-05-appendices-relating-to-part-3-provisions-for-vario"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2013-06-26"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "Appendix 6 – Access for People with a Disability → 01-appendix-6-access-for-people-with-a-disability.md\nAppendix 6 – Access for People with a Disability → 02-appendix-6-access-for-people-with-a-disability.md\nA6.2 - Responsibility for complying with the Premises Standards → 03-a6-2-responsibility-for-complying-with-the.md\nAppendix 6 – Access for People with a Disability → 04-appendix-6-access-for-people-with-a-disability.md\nAppendix 6 – Access for People with a Disability → 05-appendix-6-access-for-people-with-a-disability.md\nA6.3 - Responsibilities at the development consent stage → 06-a6-3-responsibilities-at-the-development.md\nAppendix 6 – Access for People with a Disability → 07-appendix-6-access-for-people-with-a-disability.md\nA6.4 - Providing access reports at construction certification stage → 08-a6-4-providing-access-reports-at-construction.md\nA6.5 - Public places and landscaping → 09-a6-5-public-places-and-landscaping.md\nAppendix 6 – Access for People with a Disability → 10-appendix-6-access-for-people-with-a-disability.md\nAppendix 6 – Access for People with a Disability → 11-appendix-6-access-for-people-with-a-disability.md\nAppendix 7 – Plant Lists for Shellharbour LGA → 12-appendix-7-plant-lists-for-shellharbour-lga.md\nAppendix 7 – Plant Lists for Shellharbour LGA → 13-appendix-7-plant-lists-for-shellharbour-lga.md\nAppendix 7 – Plant Lists for Shellharbour LGA → 14-appendix-7-plant-lists-for-shellharbour-lga.md\nAppendix 7 – Plant Lists for Shellharbour LGA → 15-appendix-7-plant-lists-for-shellharbour-lga.md\nAppendix 7 – Plant Lists for Shellharbour LGA → 16-appendix-7-plant-lists-for-shellharbour-lga.md\nAppendix 7 – Plant Lists for Shellharbour LGA → 17-appendix-7-plant-lists-for-shellharbour-lga.md\nAppendix 7 – Plant Lists for Shellharbour LGA → 18-appendix-7-plant-lists-for-shellharbour-lga.md\nAppendix 7 – Plant Lists for Shellharbour LGA → 19-appendix-7-plant-lists-for-shellharbour-lga.md\nAppendix 7 – Plant Lists for Shellharbour LGA → 20-appendix-7-plant-lists-for-shellharbour-lga.md\nAppendix 7 – Plant Lists for Shellharbour LGA → 21-appendix-7-plant-lists-for-shellharbour-lga.md\nAppendix 7 – Plant Lists for Shellharbour LGA → 22-appendix-7-plant-lists-for-shellharbour-lga.md\nA7.2 - Unsuitable plant species → 23-a7-2-unsuitable-plant-species.md\nAppendix 7 – Plant Lists for Shellharbour LGA → 24-appendix-7-plant-lists-for-shellharbour-lga.md\nAppendix 7 – Plant Lists for Shellharbour LGA → 25-appendix-7-plant-lists-for-shellharbour-lga.md\nAppendix 7 – Plant Lists for Shellharbour LGA → 26-appendix-7-plant-lists-for-shellharbour-lga.md\nAppendix 7 – Plant Lists for Shellharbour LGA → 27-appendix-7-plant-lists-for-shellharbour-lga.md\nAppendix 7 – Plant Lists for Shellharbour LGA → 28-appendix-7-plant-lists-for-shellharbour-lga.md\nA8.2 - Contamination assessment requirements → 29-a8-2-contamination-assessment-requirements.md\nAppendix 8 – Contamination Remediation → 30-appendix-8-contamination-remediation.md\nA8.3 - Stages of addressing site contamination → 31-a8-3-stages-of-addressing-site-contamination.md\nAppendix 8 – Contamination Remediation → 32-appendix-8-contamination-remediation.md\nAppendix 8 – Contamination Remediation → 33-appendix-8-contamination-remediation.md\nA8.4 - Remediation work Category 1 remediation work → 34-a8-4-remediation-work-category-1-remediation.md\nAppendix 8 – Contamination Remediation → 35-appendix-8-contamination-remediation.md\nA9.2 - Flood Risk Precincts → 36-a9-2-flood-risk-precincts.md\nAppendix 9 – Floodplain Risk Management → 37-appendix-9-floodplain-risk-management.md\nA9.3 - Development controls → 38-a9-3-development-controls.md\nAppendix 9 – Floodplain Risk Management → 39-appendix-9-floodplain-risk-management.md\nA9.4 - Car parking requirements Objectives → 40-a9-4-car-parking-requirements-objectives.md\nAppendix 9 – Floodplain Risk Management → 41-appendix-9-floodplain-risk-management.md\nA9.5 - Fencing requirements Objectives → 42-a9-5-fencing-requirements-objectives.md\nA9.6 - Filling of flood prone land → 43-a9-6-filling-of-flood-prone-land.md\nAppendix 9 – Floodplain Risk Management → 44-appendix-9-floodplain-risk-management.md\nAppendix 9 – Floodplain Risk Management → 45-appendix-9-floodplain-risk-management.md\nA9.8 - Flood Compatible Materials Table A9.1 - Flood Compatible Materials → 46-a9-8-flood-compatible-materials-table-a9-1.md\nAppendix 9 – Floodplain Risk Management → 47-appendix-9-floodplain-risk-management.md\nA9.9 - Land use categories → 48-a9-9-land-use-categories.md\nAppendix 9 – Floodplain Risk Management → 49-appendix-9-floodplain-risk-management.md\nA9.10 - Schedules → 50-a9-10-schedules.md\n3 Flood Affectation → 51-3-flood-affectation.md\n5 Management and Design → 52-5-management-and-design.md\nAppendix 9 – Floodplain Risk Management → 53-appendix-9-floodplain-risk-management.md\nAppendix 9 – Floodplain Risk Management → 54-appendix-9-floodplain-risk-management.md\nAppendix 9 – Floodplain Risk Management → 55-appendix-9-floodplain-risk-management.md\nA10.2 - Disposal of property runoff General → 56-a10-2-disposal-of-property-runoff-general.md\nA10.3 - Stormwater quality management General → 57-a10-3-stormwater-quality-management-general.md\nA10.4 - Water conservation measures Stormwater reuse → 58-a10-4-water-conservation-measures-stormwater.md\nA10.5 - Stormwater inundation due to overland flow Introduction → 59-a10-5-stormwater-inundation-due-to-overland.md\nA10.6 - Standards enforcement General submission information Submission details → 60-a10-6-standards-enforcement-general-submission.md\nA10.8 - Definitions → 61-a10-8-definitions.md\nAppendix 11 – Bushfire Hazard → 62-appendix-11-bushfire-hazard.md\nAppendix 11 – Bushfire Hazard → 63-appendix-11-bushfire-hazard.md\nAppendix 11 – Bushfire Hazard → 64-appendix-11-bushfire-hazard.md\nAppendix 11 – Bushfire Hazard → 65-appendix-11-bushfire-hazard.md\nAppendix 11 – Bushfire Hazard → 66-appendix-11-bushfire-hazard.md\nAppendix 11 – Bushfire Hazard → 67-appendix-11-bushfire-hazard.md\nA12.3 - Social Impact Assessment toolkit Introduction to toolkit → 68-a12-3-social-impact-assessment-toolkit.md\nA12.4 - How to assess a social impact assessment → 69-a12-4-how-to-assess-a-social-impact-assessment.md\nA12.5 - Healthy Living → 70-a12-5-healthy-living.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "car parks, car parking, health services facilities, landscaping, stormwater, flood-prone land, bushfire-prone land, contaminated land"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://online.fliphtml5.com/usyo/ukjv/, https://online.fliphtml5.com/usyo/ukjv/"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/shellharbour-development-control-plan/part-05-appendices-relating-to-part-3-provisions-for-vario, part-05-appendices-relating-to-part-3-provisions-for-vario"
+    }
+   ]
+  },
+  {
+   "MDPath": "shellharbour-development-control-plan/part-06-tullimbar",
+   "Title": "DCP-NSW-SHELLHARBOUR--PART-06-TULLIMBAR",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "shellharbour-development-control-plan",
+   "ParentDCP": "DCP-NSW-SHELLHARBOUR",
+   "Counci": "NSW-C-SHELLHARBOUR",
+   "LEP": "LEP-NSW-SHELLHARBOUR-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Shellharbour Development Control Plan - Part 6 Tullimbar",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Shellharbour Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 6 Tullimbar"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/shellharbour-development-control-plan/part-06-tullimbar, part-06-tullimbar"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "shellharbour-development-control-plan/part-06-tullimbar"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2013-06-26"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "A13.1 - Subject land → 01-a13-1-subject-land.md\nA13.2 - Other related documents → 02-a13-2-other-related-documents.md\nA13.3 - Background information → 03-a13-3-background-information.md\nA13.4 - Objectives → 04-a13-4-objectives.md\nA13.5 - Tullimbar Village structure plan → 05-a13-5-tullimbar-village-structure-plan.md\nA13.6 - Tullimbar Village urban development precincts → 06-a13-6-tullimbar-village-urban-development.md\nA13.7 - Development incentives → 07-a13-7-development-incentives.md\nA13.8 - Provisions → 08-a13-8-provisions.md\nA13.9 - Water and stream management Objectives → 09-a13-9-water-and-stream-management-objectives.md\nA13.10 - Bushland protection Objectives → 10-a13-10-bushland-protection-objectives.md\nA13.11 - Parklands and public recreation Objectives → 11-a13-11-parklands-and-public-recreation.md\nA13.12 - Schools and community facilities Objectives → 12-a13-12-schools-and-community-facilities.md\nA13.13 - Utilities Objectives → 13-a13-13-utilities-objectives.md\nA13.14 - Street network Objectives → 14-a13-14-street-network-objectives.md\nA13.15 - Street design Objectives → 15-a13-15-street-design-objectives.md\nA13.16 - Lot density and configuration Objectives → 16-a13-16-lot-density-and-configuration-objectives.md\nA13.17 - Building Access Guidelines (BAG's) → 17-a13-17-building-access-guidelines-bag-s.md\nA13.18 - Village and neighbourhood centres Objectives → 18-a13-18-village-and-neighbourhood-centres.md\nA13.19 - Review → 19-a13-19-review.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "schools"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://online.fliphtml5.com/usyo/ukjv/, https://online.fliphtml5.com/usyo/ukjv/"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/shellharbour-development-control-plan/part-06-tullimbar, part-06-tullimbar"
     }
    ]
   },

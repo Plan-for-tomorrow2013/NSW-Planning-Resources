@@ -1,0 +1,14 @@
+---
+title: "13 – Parking, Traffic and Transport"
+document_id: shellharbour-development-control-plan/part-03-provisions-applying-to-various-types-of-uses/13-parking-traffic-and-transport
+register_id: DCP-NSW-SHELLHARBOUR
+current_from: 2013-06-26
+authoritative_url: "https://online.fliphtml5.com/usyo/ukjv/"
+---
+## Chapter 13 – Parking, Traffic and Transport
+
+| Land use | Minimum Parking Requirement |
+|---|---|
+|  | + adequate provision on-site for all vehicles likely to be |
+|  | required to access the development |
+| Residential Development Note: Please refer to Chapter 4 for visitor parking requirements for dwellings on battleaxe lots. Dwellings 2 spaces per dwelling, one of which must be behind the building line and must be at least 900mm from the side boundary. It is desirable that at least 1 space is enclosed (as a garage) behind the building line. Stack parking is permissible where the lot fronts the street. A stack parking space is counted as one parking space. Stack car parking must comply with the cross fall, longitudinal grades and dimension requirements for an open car space. Dual Occupancy 2 spaces with a minimum of 1 enclosed space located behind the building line per dwelling. A carport is not considered an enclosed space. + 1 visitor car parking space for lots located within a bulb, or part thereof, of a cul-de-sac, the head of a T or Y shaped no- through road. Visitor parking must not be located forward of the building line. Stack parking is permissible only where both lots front the street. A stack parking space is counted as one parking space. Stack parking is not permissible on properties located in the bulb of a cul-de-sac, the heads of a Y or T shaped road or which utilise part or the full length of a battleaxe type driveway or access handle or on classified roads. Stack car parking must comply with the cross fall, longitudinal grades and dimension requirements of an open car space. Multi-Dwelling Housing Resident parking & Shop-Top Housing 1 space / one bedroom dwelling & & Residential Flat Buildings 1.5 space / two + bedroom dwellings & Mixed Use Development with a minimum of 1 enclosed space located behind the building line per dwelling. A carport is not considered an enclosed space. Stack parking will be considered on merit and only in multi- dwelling housing and residential flat buildings. Where a double garage is to accommodate the parking requirements for more than 1 dwelling, an internal dividing wall is required. Visitor parking 0.25 space / one bedroom dwelling 0.5 space / two + bedroom dwellings Visitor car parking must be provided as open car parking. Visitor car parking cannot be satisfied by stack parking Visitor car parking must not be located within 2 metres of the primary (front) or secondary boundary. Exception to visitor car parking - For multi-dwelling housing developments that do not have a shared common driveway, visitor parking is not required where: |  |
