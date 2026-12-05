@@ -1,0 +1,26 @@
+---
+title: "State Environmental Planning Policies - index"
+document_type: folder-index
+generated_by: build_indexes.py
+---
+
+# State Environmental Planning Policies - index
+
+SEPPs as converted word for word from the NSW legislation XML (runner: `Python Scripts\SEPP_xml_to_md`). 14 titles. This file is generated; it is rewritten when a folder changes (the old copy is kept in `Python Scripts\build-indexes\old-version`). Do not edit it by hand.
+
+| Title | ID | Current from | Markdown files | Last published | Folder |
+|---|---|---|---|---|---|
+| [State Environmental Planning Policy (Biodiversity and Conservation) 2021](state-environmental-planning-policy-biodiversity-and-conservation-2021/00-title.md) | epi-2021-0722 | 2026-10-23 | 31 | 2026-10-29 | [state-environmental-planning-policy-biodiversity-and-conservation-2021/](state-environmental-planning-policy-biodiversity-and-conservation-2021/) |
+| [State Environmental Planning Policy (Exempt and Complying Development Codes) 2008](state-environmental-planning-policy-exempt-and-complying-development-codes-2008/00-title.md) | epi-2008-0572 | 2026-10-23 | 33 | 2026-10-29 | [state-environmental-planning-policy-exempt-and-complying-development-codes-2008/](state-environmental-planning-policy-exempt-and-complying-development-codes-2008/) |
+| [State Environmental Planning Policy (Housing) 2021](state-environmental-planning-policy-housing-2021/00-title.md) | epi-2021-0714 | 2026-10-23 | 38 | 2026-10-29 | [state-environmental-planning-policy-housing-2021/](state-environmental-planning-policy-housing-2021/) |
+| [State Environmental Planning Policy (Industry and Employment) 2021](state-environmental-planning-policy-industry-and-employment-2021/00-title.md) | epi-2021-0723 | 2026-10-23 | 18 | 2026-10-29 | [state-environmental-planning-policy-industry-and-employment-2021/](state-environmental-planning-policy-industry-and-employment-2021/) |
+| [State Environmental Planning Policy (Planning Systems) 2021](state-environmental-planning-policy-planning-systems-2021/00-title.md) | epi-2021-0724 | 2026-10-23 | 21 | 2026-10-29 | [state-environmental-planning-policy-planning-systems-2021/](state-environmental-planning-policy-planning-systems-2021/) |
+| [State Environmental Planning Policy (Precincts—Central River City) 2021](state-environmental-planning-policy-precincts-central-river-city-2021/00-title.md) | epi-2021-0725 | 2026-10-23 | 48 | 2026-10-29 | [state-environmental-planning-policy-precincts-central-river-city-2021/](state-environmental-planning-policy-precincts-central-river-city-2021/) |
+| [State Environmental Planning Policy (Precincts—Eastern Harbour City) 2021](state-environmental-planning-policy-precincts-eastern-harbour-city-2021/00-title.md) | epi-2021-0726 | 2026-10-23 | 38 | 2026-10-29 | [state-environmental-planning-policy-precincts-eastern-harbour-city-2021/](state-environmental-planning-policy-precincts-eastern-harbour-city-2021/) |
+| [State Environmental Planning Policy (Precincts—Regional) 2021](state-environmental-planning-policy-precincts-regional-2021/00-title.md) | epi-2021-0727 | 2026-10-23 | 45 | 2026-10-29 | [state-environmental-planning-policy-precincts-regional-2021/](state-environmental-planning-policy-precincts-regional-2021/) |
+| [State Environmental Planning Policy (Precincts—Western Parkland City) 2021](state-environmental-planning-policy-precincts-western-parkland-city-2021/00-title.md) | epi-2021-0728 | 2026-10-23 | 56 | 2026-10-29 | [state-environmental-planning-policy-precincts-western-parkland-city-2021/](state-environmental-planning-policy-precincts-western-parkland-city-2021/) |
+| [State Environmental Planning Policy (Primary Production) 2021](state-environmental-planning-policy-primary-production-2021/00-title.md) | epi-2021-0729 | 2026-07-01 | 15 | 2026-10-19 | [state-environmental-planning-policy-primary-production-2021/](state-environmental-planning-policy-primary-production-2021/) |
+| [State Environmental Planning Policy (Resilience and Hazards) 2021](state-environmental-planning-policy-resilience-and-hazards-2021/00-title.md) | epi-2021-0730 | 2023-08-04 | 13 | 2026-10-19 | [state-environmental-planning-policy-resilience-and-hazards-2021/](state-environmental-planning-policy-resilience-and-hazards-2021/) |
+| [State Environmental Planning Policy (Resources and Energy) 2021](state-environmental-planning-policy-resources-and-energy-2021/00-title.md) | epi-2021-0731 | 2026-07-01 | 17 | 2026-10-19 | [state-environmental-planning-policy-resources-and-energy-2021/](state-environmental-planning-policy-resources-and-energy-2021/) |
+| [State Environmental Planning Policy (Sustainable Buildings) 2022](state-environmental-planning-policy-sustainable-buildings-2022/00-title.md) | epi-2022-0521 | 2025-10-31 | 10 | 2026-10-19 | [state-environmental-planning-policy-sustainable-buildings-2022/](state-environmental-planning-policy-sustainable-buildings-2022/) |
+| [State Environmental Planning Policy (Transport and Infrastructure) 2021](state-environmental-planning-policy-transport-and-infrastructure-2021/00-title.md) | epi-2021-0732 | 2026-10-23 | 31 | 2026-10-29 | [state-environmental-planning-policy-transport-and-infrastructure-2021/](state-environmental-planning-policy-transport-and-infrastructure-2021/) |
