@@ -11,8 +11,8 @@ sepp_precinct: "Appendix 5 State significant precinct—Calderwood site"
 sepp_precinct_id: SEPP-PRECINCT-CALDERWOOD
 authoritative_url: "https://www.shellharbour.nsw.gov.au/plan-and-build/planning-controls-and-guidelines/calderwood-urban-development-project"
 chapters: 0
-status: OK
-flow_note: "0 chapter(s) published."
+status: Check
+flow_note: "0 chapter(s) published, 1 waiting for check."
 ---
 # Calderwood Urban Development Area
 
@@ -20,3 +20,4 @@ Contents of this DCP as converted. Each chapter is an exact copy of the council'
 
 | Chapter | Title | Type | Current from | Source | Authoritative URL |
 |---|---|---|---|---|---|
+|  | Calderwood Consolidated Development Control Strategy (August 2021) - *waiting for check* | Chapter |  | calderwooddevelopmentcontrolstrategyaugust2021.pdf | https://cdn.shellharbour.nsw.gov.au/sites/default/files/calderwooddevelopmentcontrolstrategyaugust2021.pdf |
