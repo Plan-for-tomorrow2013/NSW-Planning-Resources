@@ -6,7 +6,7 @@ generated_by: build_indexes.py
 
 # Development control plans - index
 
-Council DCPs converted from the councils' PDFs, one folder per DCP (runner: `Python Scripts\DCP_pdf_to_md`). 34 titles. This file is generated; it is rewritten when a folder changes (the old copy is kept in `Python Scripts\build-indexes\old-version`). Do not edit it by hand.
+Council DCPs converted from the councils' PDFs, one folder per DCP (runner: `Python Scripts\DCP_pdf_to_md`). 35 titles. This file is generated; it is rewritten when a folder changes (the old copy is kept in `Python Scripts\build-indexes\old-version`). Do not edit it by hand.
 
 | Title | Council | ID | Current from | Markdown files | Last published | Folder |
 |---|---|---|---|---|---|---|
@@ -16,6 +16,7 @@ Council DCPs converted from the councils' PDFs, one folder per DCP (runner: `Pyt
 | [Bonnyrigg Town Centre Development Control Plan 2018](bonnyrigg-town-centre-development-control-plan-2018/_index.md) | Fairfield City Council | DCP-NSW-BONNYRIGG-TOWN-CENTRE-2018 |  | 30 | 2026-11-29 | [bonnyrigg-town-centre-development-control-plan-2018/](bonnyrigg-town-centre-development-control-plan-2018/) |
 | [Burwood Development Control Plan](burwood-development-control-plan/_index.md) | Burwood Council | DCP-NSW-BURWOOD | 2026-03-05 | 297 | 2026-11-21 | [burwood-development-control-plan/](burwood-development-control-plan/) |
 | [Cabramatta Town Centre DCP](cabramatta-town-centre-dcp/_index.md) | Fairfield City Council | DCP-NSW-CABRAMATTA-TOWN-CENTRE |  | 1 | 2026-11-30 | [cabramatta-town-centre-dcp/](cabramatta-town-centre-dcp/) |
+| [Calderwood Urban Development Area](calderwood-urban-development-area/_index.md) | Shellharbour City Council | DCP-NSW-CALDERWOOD |  | 1 | 2026-12-06 | [calderwood-urban-development-area/](calderwood-urban-development-area/) |
 | [Camden Development Control Plan 2019](camden-development-control-plan-2019/_index.md) | Camden Council | DCP-NSW-CAMDEN-2019 | 2024-09-19 | 282 | 2026-11-21 | [camden-development-control-plan-2019/](camden-development-control-plan-2019/) |
 | [Campbelltown Sustainable City Development Control Plan 2015](campbelltown-sustainable-city-development-control-plan-2015/_index.md) | Campbelltown City Council | DCP-NSW-CAMPBELLTOWN-SUSTAINABLE-CITY-2015 | 2026-02-06 | 600 | 2026-11-21 | [campbelltown-sustainable-city-development-control-plan-2015/](campbelltown-sustainable-city-development-control-plan-2015/) |
 | [Canada Bay Development Control Plan](canada-bay-development-control-plan/_index.md) | City of Canada Bay Council | DCP-NSW-CANADA-BAY | 2025-09-16 | 372 | 2026-11-21 | [canada-bay-development-control-plan/](canada-bay-development-control-plan/) |

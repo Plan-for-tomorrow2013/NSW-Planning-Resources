@@ -1,11 +1,11 @@
 {
  "feed_version": 1,
- "generated": "2026-12-06T06:56:58+13:00",
+ "generated": "2026-12-06T13:36:01+13:00",
  "master_folder": "00 NSW-Planning-Resources/dcp",
  "match_key": "MDPath",
- "entry_count": 875,
+ "entry_count": 876,
  "counts": {
-  "DCP": 34,
+  "DCP": 35,
   "Stand-alone plan": 3,
   "Chapter": 735,
   "Supporting guide": 80,
@@ -406,6 +406,72 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/cabramatta-town-centre-dcp, cabramatta-town-centre-dcp"
+    }
+   ]
+  },
+  {
+   "MDPath": "calderwood-urban-development-area",
+   "Title": "DCP-NSW-CALDERWOOD",
+   "RowLevel": "DCP",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "NSW-C-SHELLHARBOUR",
+   "LEP": "",
+   "instrument_type": "SEPP precinct",
+   "SEPPPrecinct": "SEPP-PRECINCT-CALDERWOOD",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Calderwood Urban Development Area",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "DCP"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Calderwood Urban Development Area"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/calderwood-urban-development-area, calderwood-urban-development-area"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "calderwood-urban-development-area"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · master status: OK · current_from not in master · 0 chapter(s) published."
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.shellharbour.nsw.gov.au/plan-and-build/planning-controls-and-guidelines/calderwood-urban-development-project, https://www.shellharbour.nsw.gov.au/plan-and-build/planning-controls-and-guidelines/calderwood-urban-development-project"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/calderwood-urban-development-area, calderwood-urban-development-area"
     }
    ]
   },
