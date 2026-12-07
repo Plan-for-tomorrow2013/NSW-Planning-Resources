@@ -1,7 +1,7 @@
 ---
 title: "Parramatta Local Environmental Plan 2023"
 document_id: epi-2023-0117
-current_from: 2026-11-06
+current_from: 2026-11-13
 council: "City of Parramatta Council"
 ---
 
@@ -12,8 +12,8 @@ council: "City of Parramatta Council"
 - Instrument number: [2023-117]
 - Made: 2023-03-02
 - Gazette reference: LW 2 March 2023
-- This version valid from: 2026-11-06
-- Latest amendment included: epi-2026-0620
+- This version valid from: 2026-11-13
+- Latest amendment included: epi-2026-0635
 
 ## Parts
 

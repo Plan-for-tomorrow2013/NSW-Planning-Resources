@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "City of Parramatta Council"
 document_type: LEP
-last_verified: 2026-11-06
+last_verified: 2026-11-13
 ---
 
 # Amendment history
 
-42 instruments have amended this LEP.
+43 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -55,6 +55,7 @@ last_verified: 2026-11-06
 |  | (409) | *State Environmental Planning Policy Amendment (Parramatta North Precinct) 2026*. LW 7.8.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (498) | *Parramatta Local Environmental Plan 2023 (Amendment No 26)*. LW 4.9.2026. Date of commencement, on publication on LW, cl 2. |
 |  | (620) | *Parramatta Local Environmental Plan 2023 (Amendment No 25)*. LW 6.11.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (635) | *Parramatta Local Environmental Plan 2023 (Amendment No 28)*. LW 13.11.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
@@ -101,6 +102,7 @@ last_verified: 2026-11-06
 | Cl 7.28A | Ins 2023 (117), Sch 7[2]. Am 2026 (155), Sch 1[1] [2]. |
 | Cl 7.29 | Am 2025 (645), Sch 1[1]-[7]. |
 | Cl 7.39 | Am 2026 (286), Sch 2.60[1]. |
+| Cl 7.40 | Am 2026 (635), Sch 1[1]. |
 | Cl 7.42 | Am 2024 (158), Sch 1[5]. |
 | Cl 7.44 | Ins 2023 (310), Sch 1[2]. Am 2023 (691), Sch 1[2]; 2025 (156), Sch 1. |
 | Cl 7.45 | Ins 2023 (457), Sch 1. |
@@ -130,7 +132,7 @@ last_verified: 2026-11-06
 | Cl 11.5 | Ins 2026 (409), Sch 1[2]. |
 | Cl 11.6 | Ins 2026 (409), Sch 1[2]. |
 | Cl 11.7 | Ins 2026 (409), Sch 1[2]. |
-| Sch 1 | Am 2023 (117), Sch 7[4]; 2023 (310), Sch 1[3]; 2023 (365), cl 5; 2024 (484), Sch 1[1] [2]; 2025 (645), Sch 1[8]; 2026 (217), Sch 1; 2026 (248), Sch 1[3]; 2026 (260), Sch 1[2]; 2026 (498), Sch 1[1]; 2026 (620), Sch 1[16]. |
+| Sch 1 | Am 2023 (117), Sch 7[4]; 2023 (310), Sch 1[3]; 2023 (365), cl 5; 2024 (484), Sch 1[1] [2]; 2025 (645), Sch 1[8]; 2026 (217), Sch 1; 2026 (248), Sch 1[3]; 2026 (260), Sch 1[2]; 2026 (498), Sch 1[1]; 2026 (620), Sch 1[16]; 2026 (635), Sch 1[2]. |
 | Sch 2 | Am 2026 (620), Sch 1[17]. |
 | Sch 5 | Am 2024 (492), Sch 1; 2025 (207), Sch 1[6] [7]; 2025 (470), Sch 1[1] [2]; 2026 (620), Sch 1[18]. |
 | Sch 7 | Am 2023 (338), cl 5(1) (2). Rep 2023 (117), Sch 7[6]. |

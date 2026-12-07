@@ -4,7 +4,7 @@ council: "City of Parramatta Council"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.8A"
-last_verified: 2026-11-06
+last_verified: 2026-11-13
 tags: [flood, savings-and-transitional]
 defined_terms: ["Parramatta North Precinct", "the Act"]
 ---

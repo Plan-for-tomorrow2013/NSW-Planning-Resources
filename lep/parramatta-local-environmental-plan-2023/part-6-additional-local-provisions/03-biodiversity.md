@@ -4,7 +4,7 @@ council: "City of Parramatta Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.3"
-last_verified: 2026-11-06
+last_verified: 2026-11-13
 tags: [biodiversity]
 defined_terms: ["biodiversity", "Biodiversity Map", "native fauna"]
 ---

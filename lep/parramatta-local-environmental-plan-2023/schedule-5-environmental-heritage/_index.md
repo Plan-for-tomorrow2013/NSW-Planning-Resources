@@ -2,7 +2,7 @@
 title: "Schedule 5 — Environmental heritage"
 council: "City of Parramatta Council"
 document_type: LEP
-last_verified: 2026-11-06
+last_verified: 2026-11-13
 ---
 
 # Schedule 5 Environmental heritage

@@ -4,7 +4,7 @@ council: "City of Parramatta Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.12"
-last_verified: 2026-11-06
+last_verified: 2026-11-13
 zones: [E1]
 defined_terms: ["car park", "mixed use development", "residential accommodation", "serviced apartment"]
 ---

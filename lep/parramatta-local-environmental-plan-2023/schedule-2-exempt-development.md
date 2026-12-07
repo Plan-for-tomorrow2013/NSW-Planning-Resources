@@ -3,7 +3,7 @@ title: "Schedule 2 — Exempt development"
 council: "City of Parramatta Council"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-11-06
+last_verified: 2026-11-13
 zones: [RE1]
 tags: [complying-development, exempt-development]
 defined_terms: ["the Act"]

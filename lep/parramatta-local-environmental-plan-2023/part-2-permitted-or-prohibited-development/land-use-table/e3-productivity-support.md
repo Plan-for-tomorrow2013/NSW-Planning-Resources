@@ -4,7 +4,7 @@ council: "City of Parramatta Council"
 document_type: LEP
 zone_code: E3
 zone: "Productivity Support"
-last_verified: 2026-11-06
+last_verified: 2026-11-13
 zones: [E3]
 tags: [employment-zones, land-use-table]
 ---

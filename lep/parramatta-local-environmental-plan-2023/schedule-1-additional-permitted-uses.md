@@ -3,7 +3,7 @@ title: "Schedule 1 — Additional permitted uses"
 council: "City of Parramatta Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-11-06
+last_verified: 2026-11-13
 zones: [E2]
 tags: [additional-permitted-uses, boarding-houses]
 defined_terms: ["Additional Permitted Uses Map", "basement", "boarding house", "boat launching ramp", "boat shed", "business premises", "car park", "co-living housing", "commercial premises", "food and drink premises", "function centre", "gross floor area", "hotel or motel accommodation", "marina", "medical centre", "multi dwelling housing", "neighbourhood supermarket", "office premises", "parking space", "residential flat building", "retail premises", "shop top housing", "take away food and drink premises"]
@@ -296,3 +296,16 @@ The gross floor area used for the following purposes on the land must not exceed
 - (a) for commercial premises, other than retail premises—850m2,
 - (b) for food and drink premises—150m2,
 - (c) for recreation facilities (indoor)—1,100m2.
+
+## 29 Use of land at 10 Valentine Avenue, Parramatta
+
+**(1)**
+This clause applies to 10 Valentine Avenue, Parramatta.
+
+**(2)**
+Development for the following purposes is permitted with development consent—
+- (a) co-living housing,
+- (b) shop top housing.
+
+**(3)**
+This clause ceases to have effect on 30 November 2026.

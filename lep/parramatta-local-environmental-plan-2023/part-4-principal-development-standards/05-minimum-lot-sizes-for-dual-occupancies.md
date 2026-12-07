@@ -4,7 +4,7 @@ council: "City of Parramatta Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1C"
-last_verified: 2026-11-06
+last_verified: 2026-11-13
 zones: [R2, R3, R4]
 tags: [complying-development, dual-occupancy, lot-size]
 defined_terms: ["private open space"]

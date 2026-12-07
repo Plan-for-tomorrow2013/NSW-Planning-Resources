@@ -4,7 +4,7 @@ council: "City of Parramatta Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.20"
-last_verified: 2026-11-06
+last_verified: 2026-11-13
 zones: [R4, MU1]
 tags: [height-of-buildings]
 defined_terms: ["business premises", "Height of Buildings Map", "Key Sites Map", "retail premises", "site area"]

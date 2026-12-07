@@ -4,7 +4,7 @@ council: "City of Parramatta Council"
 document_type: LEP
 part: "7 — Additional local provisions—Parramatta City Centre / Division 5 Provisions for Parramatta City Centre other than \"Area A\""
 clause: "7.25"
-last_verified: 2026-11-06
+last_verified: 2026-11-13
 tags: [height-of-buildings]
 defined_terms: ["additional GFA", "BASIX target", "building line", "dwelling", "estimated development cost", "gross floor area", "hotel or motel accommodation", "maximum permissible FSR", "mixed use development", "office premises", "residential accommodation", "residential flat building", "retail premises", "serviced apartment", "site area", "storey"]
 ---

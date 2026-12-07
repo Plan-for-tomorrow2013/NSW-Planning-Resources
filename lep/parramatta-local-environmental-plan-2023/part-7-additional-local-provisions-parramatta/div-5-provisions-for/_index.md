@@ -2,7 +2,7 @@
 title: "Division 5 Provisions for Parramatta City Centre other than \"Area A\""
 council: "City of Parramatta Council"
 document_type: LEP
-last_verified: 2026-11-06
+last_verified: 2026-11-13
 ---
 
 # Division 5 Provisions for Parramatta City Centre other than "Area A"

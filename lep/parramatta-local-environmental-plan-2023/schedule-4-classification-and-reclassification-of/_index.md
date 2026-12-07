@@ -2,7 +2,7 @@
 title: "Schedule 4 — Classification and reclassification of public land"
 council: "City of Parramatta Council"
 document_type: LEP
-last_verified: 2026-11-06
+last_verified: 2026-11-13
 ---
 
 # Schedule 4 Classification and reclassification of public land

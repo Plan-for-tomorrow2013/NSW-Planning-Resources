@@ -2,7 +2,7 @@
 title: "Part 6 — Additional local provisions"
 council: "City of Parramatta Council"
 document_type: LEP
-last_verified: 2026-11-06
+last_verified: 2026-11-13
 ---
 
 # Part 6 — Additional local provisions

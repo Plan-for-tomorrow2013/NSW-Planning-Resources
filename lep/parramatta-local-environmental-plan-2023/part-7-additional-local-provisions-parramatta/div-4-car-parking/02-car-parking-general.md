@@ -4,7 +4,7 @@ council: "City of Parramatta Council"
 document_type: LEP
 part: "7 — Additional local provisions—Parramatta City Centre / Division 4 Car parking"
 clause: "7.17"
-last_verified: 2026-11-06
+last_verified: 2026-11-13
 tags: [dual-occupancy, dwelling-houses, floor-space-ratio]
 defined_terms: ["attached dwelling", "business premises", "car parking space", "dwelling", "dwelling house", "floor space ratio", "gross floor area", "health consulting rooms", "hotel or motel accommodation", "Land Use and Transport Integration Map", "medical centre", "multi dwelling housing", "office premises", "residential accommodation", "residential flat building", "retail premises", "semi-detached dwelling", "serviced apartment", "Special Provisions Area Map"]
 ---

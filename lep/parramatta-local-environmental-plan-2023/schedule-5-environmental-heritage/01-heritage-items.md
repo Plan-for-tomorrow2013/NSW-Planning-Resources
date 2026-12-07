@@ -3,7 +3,7 @@ title: "Schedule 5, Part 1 — Heritage items"
 council: "City of Parramatta Council"
 document_type: LEP
 clause: "Schedule 5 (clause 5.10)"
-last_verified: 2026-11-06
+last_verified: 2026-11-13
 tags: [archaeological-sites, bushland, heritage, heritage-items, waterways-and-wetlands]
 ---
 

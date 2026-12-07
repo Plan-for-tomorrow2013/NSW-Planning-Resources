@@ -4,7 +4,7 @@ council: "City of Parramatta Council"
 document_type: LEP
 part: "10 — Additional local provisions—North Rocks Village Precinct"
 clause: "10.4"
-last_verified: 2026-11-06
+last_verified: 2026-11-13
 tags: [floor-space-ratio]
 defined_terms: ["floor space ratio", "public authority", "site area"]
 ---

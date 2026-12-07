@@ -4,7 +4,7 @@ council: "City of Parramatta Council"
 document_type: LEP
 part: "8 — Additional local provisions—Carter Street Precinct"
 clause: "8.4"
-last_verified: 2026-11-06
+last_verified: 2026-11-13
 zones: [E1]
 defined_terms: ["Active Frontages Map", "car park", "mixed use development", "residential accommodation", "serviced apartment"]
 ---
