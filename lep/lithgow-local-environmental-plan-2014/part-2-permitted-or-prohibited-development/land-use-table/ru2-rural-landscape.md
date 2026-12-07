@@ -4,7 +4,7 @@ council: "Lithgow City Council"
 document_type: LEP
 zone_code: RU2
 zone: "Rural Landscape"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [RU2]
 tags: [land-use-table, rural-zones]
 ---

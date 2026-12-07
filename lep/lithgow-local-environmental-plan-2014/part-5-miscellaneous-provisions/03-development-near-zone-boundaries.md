@@ -4,7 +4,7 @@ council: "Lithgow City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.3"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [RU2, RU3, R1, R2, R5, E1, E3, MU1, RE1, C1, C3, C4]
 tags: [zone-boundaries]
 defined_terms: ["coastal zone", "restricted premises", "sex services"]

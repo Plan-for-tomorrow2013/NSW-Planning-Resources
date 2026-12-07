@@ -2,12 +2,12 @@
 title: "Dictionary"
 council: "Lithgow City Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 ---
 
 # Dictionary
 
-320 defined terms, split one file per starting letter.
+322 defined terms, split one file per starting letter.
 
 | Letter | Terms | File |
 |---|---|---|
@@ -32,6 +32,6 @@ last_verified: 2026-07-01
 | T | 11 | [t.md](t.md) |
 | U | 3 | [u.md](u.md) |
 | V | 5 | [v.md](v.md) |
-| W | 18 | [w.md](w.md) |
+| W | 20 | [w.md](w.md) |
 
 > Note: The Act and the *Interpretation Act 1987* contain definitions and other provisions that affect the interpretation and application of this Plan.

@@ -3,7 +3,7 @@ title: "Dictionary — E"
 council: "Lithgow City Council"
 document_type: LEP
 dictionary_range: "E"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 tags: [dictionary]
 ---
 

@@ -4,7 +4,7 @@ council: "Lithgow City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1A"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [RU5, R1, R2]
 tags: [dual-occupancy, lot-size]
 defined_terms: ["dual occupancy", "dual occupancy (attached)", "dual occupancy (detached)", "dwelling", "Lot Size Map", "multi dwelling housing", "residential flat building"]

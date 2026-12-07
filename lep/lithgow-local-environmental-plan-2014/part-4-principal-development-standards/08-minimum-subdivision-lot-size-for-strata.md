@@ -4,7 +4,7 @@ council: "Lithgow City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2C"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [RU1, RU2, C3, C4]
 tags: [agritourism, complying-development, lot-size, strata-title, subdivision]
 defined_terms: ["bed and breakfast accommodation", "dwelling", "farm stay accommodation", "Lot Size Map"]

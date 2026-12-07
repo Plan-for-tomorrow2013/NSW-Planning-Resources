@@ -4,7 +4,7 @@ council: "Lithgow City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.13"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [R1, R2, RE1]
 defined_terms: ["centre-based child care facility", "community facility", "place of public worship", "school", "sex services premises"]
 ---

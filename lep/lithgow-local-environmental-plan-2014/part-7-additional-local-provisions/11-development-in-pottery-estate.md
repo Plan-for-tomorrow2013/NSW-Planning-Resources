@@ -4,7 +4,7 @@ council: "Lithgow City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.12"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 tags: [biodiversity, bush-fire, flood, height-of-buildings, heritage, heritage-items, mining-and-extractive]
 defined_terms: ["building height", "heritage item", "heritage significance", "Pottery Estate Development Map", "public land", "watercourse"]
 ---

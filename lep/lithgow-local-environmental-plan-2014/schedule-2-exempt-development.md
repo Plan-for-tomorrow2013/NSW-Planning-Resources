@@ -3,7 +3,7 @@ title: "Schedule 2 — Exempt development"
 council: "Lithgow City Council"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 tags: [complying-development, exempt-development]
 defined_terms: ["the Act"]
 ---

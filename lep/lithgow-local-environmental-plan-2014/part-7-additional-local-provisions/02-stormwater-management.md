@@ -4,7 +4,7 @@ council: "Lithgow City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.3"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [RU5]
 tags: [bushland, groundwater]
 ---

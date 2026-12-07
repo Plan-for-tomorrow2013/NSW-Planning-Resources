@@ -3,7 +3,7 @@ title: "Dictionary — U"
 council: "Lithgow City Council"
 document_type: LEP
 dictionary_range: "U"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 tags: [dictionary]
 ---
 
@@ -18,8 +18,8 @@ but does not include open cut mining.
 
 ### urban release area
 
-*urban release area* means the area of land identified as "Urban Release Area" on the *Urban Release Area Map*.
+*urban release area* means land identified as "Urban Release Area" on the *Urban Release Area Map*.
 
 ### Urban Release Area Map
 
-*Urban Release Area Map* means the *Lithgow Local Environmental Plan 2014 Urban Release Area Map*.
+*Urban Release Area Map* has the same meaning as in *State Environmental Planning Policy (Planning Systems) 2021*, section 4.42.

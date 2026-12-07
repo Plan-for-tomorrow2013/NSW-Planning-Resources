@@ -4,7 +4,7 @@ council: "Lithgow City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.9"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [E1]
 defined_terms: ["Active Street Frontages Map", "business premises", "mixed use development", "retail premises"]
 ---

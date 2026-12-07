@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Lithgow City Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 ---
 
 # Amendment history
 
-51 instruments have amended this LEP.
+53 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -64,6 +64,8 @@ last_verified: 2026-07-01
 | 2025 | (511) | *Standard Instrument (Local Environmental Plans) Amendment (Group Homes) Order 2025*. LW 19.9.2025. Date of commencement, on publication on LW, cl 2. |
 | 2026 | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
 |  | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
+|  | (621) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) (No 2) 2026*. LW 6.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (682) | *State Environmental Planning Policy Amendment (Wallerawang Power Station Precinct) 2026*. LW 27.11.2026. Date of commencement, on publication on LW, sec 2. |
 
 ## Table of amendments
 
@@ -73,8 +75,8 @@ last_verified: 2026-07-01
 | Cl 1.8 | Am 2022 (156), Sch 1[2] [3]. |
 | Cl 1.8A | Am 2019 (621), Sch 5[1]. |
 | Cl 1.9A | Am 2019 (621), Sch 5[2]-[4]. |
-| Cl 2.1 | Am 2022 (829), Sch 1.13[1]. |
-| Land Use Table | Am 2017 (493), Sch 1.1 [1] [2]; 2018 (488), Sch 1.1 [1]; 2018 No 68, Sch 2.19; 2019 (137), Sch 6 [1]; 2019 (621), Sch 3; 2022 (314), Sch 1; 2022 (829), Sch 1.13[2]; 2023 (458), Sch 2.53. |
+| Cl 2.1 | Am 2022 (829), Sch 1.13[1]; 2026 (682), Sch 1[1]. |
+| Land Use Table | Am 2017 (493), Sch 1.1 [1] [2]; 2018 (488), Sch 1.1 [1]; 2018 No 68, Sch 2.19; 2019 (137), Sch 6 [1]; 2019 (621), Sch 3; 2022 (314), Sch 1; 2022 (829), Sch 1.13[2]; 2023 (458), Sch 2.53; 2026 (682), Sch 1[2]. |
 | Cl 4.1AA | Am 2022 (829), Sch 1.13[3]. |
 | Cl 4.1B | Ins 2017 (573), Sch 1. Am 2022 (829), Sch 1.13[4]-[6]. |
 | Cl 4.2A | Am 2022 (829), Sch 1.13[3] [7]. |
@@ -90,7 +92,8 @@ last_verified: 2026-07-01
 | Cl 7.3 | Am 2022 (829), Sch 1.13[9]. |
 | Cl 7.9 | Am 2022 (829), Sch 1.13[10]. |
 | Cl 7.13 | Am 2017 (493), Sch 1.2 [1]. |
-| Sch 1 | Am 2015 (691), cl 5 (1); 2021 (541), cl 5(1); 2022 (156), Sch 1[4]; 2022 (179), cl 5; 2022 (829), Sch 1.13[11] [12]. |
+| Cl 7.14 | Ins 2026 (682), Sch 1[3]. |
+| Sch 1 | Am 2015 (691), cl 5 (1); 2021 (541), cl 5(1); 2022 (156), Sch 1[4]; 2022 (179), cl 5; 2022 (829), Sch 1.13[11] [12]; 2026 (682), Sch 1[4]. |
 | Sch 5 | Am 2015 No 15, Sch 2.31; 2015 (691), cl 5 (2)-(4). |
-| Dictionary | Am 2021 (225), Sch 1; 2021 (541), cl 5(2). |
+| Dictionary | Am 2021 (225), Sch 1; 2021 (541), cl 5(2); 2026 (621), Sch 2.24[1]; 2026 (682), Sch 1[5]. |
 | Maps | Am 2015 (691), cl 4; 2019 (193), cl 4. Entries discontinued from July 2021 when responsibility for map updates moved to Department of Planning, Industry and Environment. |

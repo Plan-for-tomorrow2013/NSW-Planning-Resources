@@ -4,7 +4,7 @@ council: "Lithgow City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.16"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [RU1, RU2, RU3, R5, C3, C4]
 tags: [existing-use, subdivision]
 defined_terms: ["dwelling"]

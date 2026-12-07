@@ -4,7 +4,7 @@ council: "Lithgow City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.3"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 tags: [height-of-buildings, not-adopted]
 ---
 

@@ -4,7 +4,7 @@ council: "Lithgow City Council"
 document_type: LEP
 zone_code: E5
 zone: "Heavy Industrial"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [E5]
 tags: [employment-zones, land-use-table]
 ---

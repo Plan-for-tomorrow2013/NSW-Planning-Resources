@@ -2,7 +2,7 @@
 title: "Land Use Table"
 council: "Lithgow City Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 ---
 
 # Land Use Table
@@ -22,6 +22,7 @@ last_verified: 2026-07-01
 | E5 | Heavy Industrial | [e5-heavy-industrial.md](e5-heavy-industrial.md) |
 | MU1 | Mixed Use | [mu1-mixed-use.md](mu1-mixed-use.md) |
 | SP2 | Infrastructure | [sp2-infrastructure.md](sp2-infrastructure.md) |
+| SP4 | Enterprise | [sp4-enterprise.md](sp4-enterprise.md) |
 | RE1 | Public Recreation | [re1-public-recreation.md](re1-public-recreation.md) |
 | RE2 | Private Recreation | [re2-private-recreation.md](re2-private-recreation.md) |
 | C1 | National Parks and Nature Reserves | [c1-national-parks-and-nature-reserves.md](c1-national-parks-and-nature-reserves.md) |

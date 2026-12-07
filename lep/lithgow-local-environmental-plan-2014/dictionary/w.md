@@ -3,11 +3,19 @@ title: "Dictionary — W"
 council: "Lithgow City Council"
 document_type: LEP
 dictionary_range: "W"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 tags: [dictionary]
 ---
 
 # Dictionary — W
+
+### Wallerawang Power Station Precinct
+
+*Wallerawang Power Station Precinct* means land identified as "Wallerawang Power Station Precinct" on the *Wallerawang Power Station Precinct Map*.
+
+### Wallerawang Power Station Precinct Map
+
+*Wallerawang Power Station Precinct Map* means the *Lithgow Local Environmental Plan 2014 Wallerawang Power Station Precinct Map*.
 
 ### warehouse or distribution centre
 

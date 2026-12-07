@@ -4,7 +4,7 @@ council: "Lithgow City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2B"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [RU5, R5]
 tags: [dual-occupancy, dwelling-houses, essential-services, lot-size, secondary-dwellings, subdivision]
 defined_terms: ["dual occupancy", "dwelling house", "Lot Size Map", "secondary dwelling"]

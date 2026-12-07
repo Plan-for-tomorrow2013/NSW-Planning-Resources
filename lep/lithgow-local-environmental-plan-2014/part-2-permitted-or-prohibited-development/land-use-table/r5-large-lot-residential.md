@@ -4,7 +4,7 @@ council: "Lithgow City Council"
 document_type: LEP
 zone_code: R5
 zone: "Large Lot Residential"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [R5]
 tags: [land-use-table, residential-zones]
 ---

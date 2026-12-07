@@ -4,7 +4,7 @@ council: "Lithgow City Council"
 document_type: LEP
 zone_code: RE2
 zone: "Private Recreation"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 zones: [RE2]
 tags: [land-use-table, recreation-zones]
 ---

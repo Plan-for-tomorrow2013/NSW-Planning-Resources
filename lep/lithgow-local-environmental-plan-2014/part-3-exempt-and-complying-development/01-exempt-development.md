@@ -4,7 +4,7 @@ council: "Lithgow City Council"
 document_type: LEP
 part: "3 — Exempt and complying development"
 clause: "3.1"
-last_verified: 2026-07-01
+last_verified: 2026-11-27
 tags: [biodiversity, exempt-development, heritage]
 ---
 
