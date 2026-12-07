@@ -1,7 +1,7 @@
 ---
 title: "Environmental Planning and Assessment Regulation 2021"
 document_id: sl-2021-0759
-current_from: 2026-09-01
+current_from: 2026-12-03
 ---
 
 # Environmental Planning and Assessment Regulation 2021
@@ -331,7 +331,7 @@ In this Part—
 | 9.3 | Submitting complying development certificate on the NSW planning portal | 0.36 fee units |
 | 9.4 | Submitting application for construction certificate, subdivision works certificate, occupation certificate, subdivision certificate or building information certificate on the NSW planning portal | 0.40 fee units |
 | 9.5 | Payment of monetary contribution or levy under the Act, Division 7.1 on the NSW planning portal | 0.05 fee units |
-| 9.6 | Submitting construction certificate, subdivision works certificate, occupation certificate, subdivision certificate, complying development certificate or planning agreement on the NSW planning portal | 0.05 fee units |
+| 9.6 | Submitting construction certificate, subdivision works certificate, occupation certificate, subdivision certificate, complying development certificate on the NSW planning portal | 0.05 fee units |
 | 9.7 | Application for planning certificate under the Act, section 10.7(1) | 0.62 fee units |
 | 9.8 | Additional fee if planning certificate includes advice under the Act, section 10.7(5) | 0.94 fee units |
 | 9.9 | Provision of certified copy of a document, map or plan under the Act, section 10.8(2) | 0.62 fee units |
@@ -342,4 +342,4 @@ In this Part—
 | 9.12 | Further assessment of request referred to in item 9.11 involving a lot with an area of more than 2ha under *State Environmental Planning Policy (Biodiversity and Conservation) 2021*, section 13.16D | $14,000 |
 | 9.13 | Maximum additional fee if application to modify biodiversity certification requires the Minister to review significant ecological data | $15,000 |
 
-**sch 4:** Am 2022 (40), Sch 1[60] [61]; 2022 (142), Sch 1[13] [14]; 2022 (244), Sch 1[3] [4]; 2022 (752), Sch 1[3]; 2023 (277), sec 3; 2023 (512), Sch 1[8]–[15]; 2025 No 71, Sch 2[36] [37]; 2026 (272), Sch 1[30]–[34]; 2026 (463), Sch 2[5]–[7].
+**sch 4:** Am 2022 (40), Sch 1[60] [61]; 2022 (142), Sch 1[13] [14]; 2022 (244), Sch 1[3] [4]; 2022 (752), Sch 1[3]; 2023 (277), sec 3; 2023 (512), Sch 1[8]–[15]; 2025 No 71, Sch 2[36] [37]; 2026 (272), Sch 1[30]–[34]; 2026 (463), Sch 2[5]–[7]; 2026 (647), Sch 1[24].

@@ -1,7 +1,7 @@
 ---
 title: "Environmental Planning and Assessment Regulation 2021"
 document_id: sl-2021-0759
-current_from: 2026-09-01
+current_from: 2026-12-03
 ---
 
 # Environmental Planning and Assessment Regulation 2021
@@ -41,7 +41,7 @@ current_from: 2026-09-01
 (2) The site plan of the land must be drawn to a suitable scale and indicate the following—
 
 - (a) the location, boundary dimensions, site area and north point of the land,
-- (b) existing vegetation and trees on the land,
+- (b) existing vegetation on the land,
 - (c) the location and uses of existing buildings on the land,
 - (d) existing levels of the land in relation to buildings and roads,
 - (e) the location and uses of buildings on sites adjoining the land,
@@ -61,6 +61,8 @@ current_from: 2026-09-01
 - (h) proposed landscaping and treatment of the land, indicating plant types and their height and maturity,
 - (i) proposed methods of draining the land,
 - (j) if the application is accompanied by a BASIX certificate—the other matters required by a relevant BASIX certificate.
+
+**s 121:** Am 2026 (574), Sch 2[1].
 
 #### 122 Complying development involving building work
 
@@ -622,6 +624,15 @@ Maximum penalty—
 
 **s 138:** Am 2022 (40), Sch 1[35]–[37]; 2022 (333), sec 3(2) (3).
 
+#### 138A No complying development certificate if vegetation cleared without permit or approval
+
+A certifier must not issue a complying development certificate for development if the certifier knows, or ought reasonably to know, that vegetation on the land was cleared in contravention of *State Environmental Planning Policy (Biodiversity and Conservation) 2021*, section 2.6 unless—
+
+- (a) the clearing occurred more than 5 years before the proposed issue of the certificate, and
+- (b) if a development control order is issued in relation to the clearing—the conditions of the order have been satisfied.
+
+**s 138A:** Ins 2026 (574), Sch 2[2].
+
 #### 139 Site inspection required
 
 (1) A certifier must not issue a complying development certificate for development unless a council or registered certifier has carried out an inspection of the site of the development.
@@ -942,6 +953,28 @@ If an application for a complying development certificate is required to be acco
 (1) This section applies to a complying development certificate that involves building work or subdivision work.
 
 (2) The complying development certificate must be issued subject to the condition that the principal certifier for the building work or subdivision work, and over which the principal certifier has control, must be satisfied that any preconditions in relation to the work that are required to be met before the work commences have been met before the work commences.
+
+#### 158A Vegetation cleared without permit or approval
+
+(1) This section applies to a complying development certificate that involves building work or subdivision work.
+
+(2) The complying development certificate must be issued subject to the condition that no building work or subdivision work may be carried out on a lot if vegetation on the lot was cleared in contravention of *State Environmental Planning Policy (Biodiversity and Conservation) 2021*, section 2.6 until the later of—
+
+- (a) 5 years after the clearing of the vegetation, or
+- (b) the day on which the conditions of a development control order relating to the clearing are satisfied.
+
+**s 158A:** Ins 2026 (574), Sch 2[3].
+
+#### 158B Replacement vegetation
+
+(1) This section applies to a complying development certificate that involves building work or subdivision work on land—
+
+- (a) on which vegetation was cleared, and
+- (b) for which an environmental planning instrument requires the replacement of the vegetation on the land (the ***replacement vegetation***).
+
+(2) The complying development certificate must be issued subject to the condition replacement vegetation is retained and maintained on the land.
+
+**s 158B:** Ins 2026 (574), Sch 2[3].
 
 ### Division 6 Miscellaneous
 

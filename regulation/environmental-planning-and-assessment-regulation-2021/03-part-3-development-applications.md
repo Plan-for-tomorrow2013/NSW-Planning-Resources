@@ -1,7 +1,7 @@
 ---
 title: "Environmental Planning and Assessment Regulation 2021"
 document_id: sl-2021-0759
-current_from: 2026-09-01
+current_from: 2026-12-03
 ---
 
 # Environmental Planning and Assessment Regulation 2021
@@ -832,7 +832,10 @@ Before a consent authority refers a development application to which this divisi
   - (i) the public authorities that, in the consent authority’s opinion, may have an interest in the determination of the application, and
   - (ii) the persons that own or occupy the land adjoining the land to which the application relates.
 
-(3) Subsection (2)(b)(i) does not require notice to be given to relevant concurrence authorities or approval bodies.
+(3) Subsection (2)(b)(i) does not require notice to be given to—
+
+- (a) relevant referral authorities or approval bodies, or
+- (b) DCA authorities.
 
 (4) Subsection (2)(b)(ii) does not apply to a notice that relates to an application for public notification development or designated development.
 
@@ -860,7 +863,46 @@ Before a consent authority refers a development application to which this divisi
 
 (8) In this section—
 
+***Dams Safety NSW*** means Dams Safety NSW constituted under the *Dams Safety Act 2015*, section 6(1).
+
+***DCA authorities*** means the following—
+
+- (a) Dams Safety NSW,
+- (b) EPA,
+- (c) Fire and Rescue NSW,
+- (d) Hunter Water Corporation,
+- (e) NSW Rural Fire Service,
+- (f) NSW State Emergency Service,
+- (g) NSW Trains,
+- (h) Subsidence Advisory NSW,
+- (i) Sydney Metro,
+- (j) Sydney Trains,
+- (k) Sydney Water Corporation,
+- (l) the Department of Climate Change, Energy, the Environment and Water,
+- (m) the Department of Primary Industries and Regional Development,
+- (n) TfNSW.
+
+***EPA*** means the Environment Protection Authority constituted under the *Protection of the Environment Administration Act 1991*, section 5(1).
+
 ***freehold strata scheme*** and ***leasehold strata scheme*** have the same meaning as in the *Strata Schemes Development Act 2015*.
+
+***Hunter Water Corporation*** means the Hunter Water Corporation constituted under the *Hunter Water Act 1991*, section 4(1).
+
+***NSW State Emergency Service*** means the NSW State Emergency Service established under the *State Emergency Service Act 1989*, section 7(1).
+
+***NSW Trains*** means NSW Trains constituted under the *Transport Administration Act 1988*, section 37(1).
+
+***Subsidence Advisory NSW*** means the group of staff known as Subsidence Advisory NSW employed in the Department of Customer Service.
+
+***Sydney Metro*** means Sydney Metro constituted under the *Transport Administration Act 1988*, section 38(1).
+
+***Sydney Trains*** means Sydney Trains constituted under the *Transport Administration Act 1988*, section 36(1).
+
+***Sydney Water Corporation*** means the Sydney Water Corporation constituted under the *Sydney Water Act 1994*, section 4(1).
+
+***TfNSW*** means Transport for NSW constituted under the *Transport Administration Act 1988*, section 3C(1).
+
+**s 56:** Am 2026 (689), Sch 1[3] [4].
 
 #### 57 Notice not required in certain circumstances
 

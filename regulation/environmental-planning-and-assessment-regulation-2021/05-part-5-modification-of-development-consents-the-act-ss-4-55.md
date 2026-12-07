@@ -1,7 +1,7 @@
 ---
 title: "Environmental Planning and Assessment Regulation 2021"
 document_id: sl-2021-0759
-current_from: 2026-09-01
+current_from: 2026-12-03
 ---
 
 # Environmental Planning and Assessment Regulation 2021
@@ -441,9 +441,11 @@ For the Act, section 4.57(1)(a)(ii), the period of 25 years is prescribed.
 
 #### 118A Failure to determine certain modification applications
 
-For the Act, section 4.55A(2), the prescribed period is 14 days after the modification application is lodged.
+(1) For the Act, section 4.55A(2), the prescribed period is 14 days after the modification application is lodged.
 
-**s 118A:** Ins 2025 No 71, Sch 2[15].
+(2) For subsection (1), the period between 20 December and 10 January, inclusive, is excluded from the calculation of days in a prescribed period.
+
+**s 118A:** Ins 2025 No 71, Sch 2[15]. Subst 2026 (689), Sch 1[11].
 
 #### 119 Effect of failure to determine modification applications—deemed refusals
 

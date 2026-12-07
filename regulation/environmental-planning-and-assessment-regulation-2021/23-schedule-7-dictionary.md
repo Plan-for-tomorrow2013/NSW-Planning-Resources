@@ -1,7 +1,7 @@
 ---
 title: "Environmental Planning and Assessment Regulation 2021"
 document_id: sl-2021-0759
-current_from: 2026-09-01
+current_from: 2026-12-03
 ---
 
 # Environmental Planning and Assessment Regulation 2021
@@ -92,6 +92,11 @@ section 3
 - (b) otherwise—the class to which the building or part of a building belongs, as ascertained in accordance with the *Building Code of Australia*.
 
 ***Class 1 aquaculture development*** means development that is categorised as Class 1 under *State Environmental Planning Policy (Primary Production) 2021*, Part 2.5.
+
+***clear***, in relation to vegetation, includes the following—
+
+- (a) cut down, fell, uproot, kill, poison, ringbark, burn or otherwise destroy the vegetation,
+- (b) lop or otherwise remove a substantial part of the vegetation.
 
 ***co-owner*** of a lot, for Part 10—see section 223.
 
@@ -320,6 +325,8 @@ section 3
 
 ***urban release area***, for Part 14—see section 270.
 
+***vegetation*** means a tree or other plant.
+
 ***vessel***, for Schedule 4, Part 5—see Schedule 4, Part 5, section 2.
 
-**sch 7:** Am 2022 (40), Sch 1[64]–[70]; 2022 (520), Sch 2[6] (am 2023 (531), Sch 1[17] [18]); 2022 (530), Sch 1[7]; 2022 (579), Sch 1[4]; 2023 (71), Sch 1.3[10] [11]; 2023 (512), Sch 1[17]–[19]; 2023 (531), Sch 2[3]; 2023 (662), Sch 1[17]; 2024 (631), Sch 1[4]; 2025 (300), Sch 1[3]; 2025 No 71, Sch 2[41]; 2026 (272), Sch 1[36].
+**sch 7:** Am 2022 (40), Sch 1[64]–[70]; 2022 (520), Sch 2[6] (am 2023 (531), Sch 1[17] [18]); 2022 (530), Sch 1[7]; 2022 (579), Sch 1[4]; 2023 (71), Sch 1.3[10] [11]; 2023 (512), Sch 1[17]–[19]; 2023 (531), Sch 2[3]; 2023 (662), Sch 1[17]; 2024 (631), Sch 1[4]; 2025 (300), Sch 1[3]; 2025 No 71, Sch 2[41]; 2026 (272), Sch 1[36]; 2026 (574), Sch 2[5].

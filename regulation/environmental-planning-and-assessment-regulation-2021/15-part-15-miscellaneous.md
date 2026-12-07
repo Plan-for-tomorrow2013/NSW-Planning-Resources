@@ -1,7 +1,7 @@
 ---
 title: "Environmental Planning and Assessment Regulation 2021"
 document_id: sl-2021-0759
-current_from: 2026-09-01
+current_from: 2026-12-03
 ---
 
 # Environmental Planning and Assessment Regulation 2021
@@ -134,6 +134,8 @@ The maximum amount that may be required to be paid under a compliance cost notic
 
 (1) A relevant authority may, through the NSW planning portal, give a document or information to an applicant, or request a document or information from an applicant, even if this Regulation requires or permits the document or information to be given in another way.
 
+(1A) A relevant authority may, through the NSW planning portal, give a document or information to the Development Coordination Authority or another relevant authority, even if this regulation requires or permits the document or information to be given in another way.
+
 (2) For the purposes of this Regulation—
 
 - (a) the time at which a document or information is provided by a relevant authority through the NSW planning portal is the time when the document or information is shown on the NSW planning portal to have been provided by the relevant authority, and
@@ -152,32 +154,19 @@ The maximum amount that may be required to be paid under a compliance cost notic
 - (e) a registered certifier,
 - (f) the Planning Secretary.
 
-**s 285:** Am 2023 (350), Sch 1[6].
+**s 285:** Am 2023 (350), Sch 1[6]; 2026 (689), Sch 1[15].
 
 #### 286 Use of NSW planning portal for consultation, concurrence and approval
 
-(1) For the purposes of the Act, sections 4.13(1) and 4.64(1)(i), a consent authority must consult with, or obtain the concurrence of, a relevant authority through the NSW planning portal.
+(1) For the purposes of the Act, sections 4.13(1) and 4.64(1)(i), a consent authority must consult with, or obtain the concurrence of, a referral authority through the NSW planning portal.
 
-(2) For the purposes of the Act, sections 4.47(2) and 4.64(1)(o), a consent authority must obtain the general terms of an approval proposed to be granted by a relevant authority in relation to integrated development through the NSW planning portal.
+(2) For the purposes of the Act, sections 4.47(2) and 4.64(1)(o), a consent authority must obtain the general terms of an approval proposed to be granted by the Development Coordination Authority in relation to integrated development through the NSW planning portal.
 
-(3) A response to the consent authority’s consultation, or request for concurrence or for general terms of an approval, must be made by a relevant authority through the NSW planning portal.
+(3) A response to the consent authority’s consultation, or request for concurrence or for general terms of an approval, must be made by a referral authority through the NSW planning portal.
 
-(4) In this section—
+(4) [Repealed]
 
-***electricity supply authority*** means a person engaged in the distribution of electricity to the public or in the generation of electricity for supply, directly or indirectly, to the public, whether by statute, franchise agreement or otherwise, and includes—
-
-- (a) an energy services corporation within the meaning of the *Energy Services Corporations Act 1995*, and
-- (b) a transmission operator or distributor that holds a licence under the *Electricity Supply Act 1995*.
-
-***relevant authority*** means the following—
-
-- (a) an approval body,
-- (b) a concurrence authority,
-- (c) an electricity supply authority,
-- (d) the Planning Secretary,
-- (e) a public authority.
-
-**s 286:** Am 2023 (350), Sch 1[7].
+**s 286:** Am 2023 (350), Sch 1[7]; 2026 (689), Sch 1[16]–[18].
 
 #### 287 Use of NSW planning portal for development if Minister, Planning Secretary or Independent Planning Commission is consent authority—the Act, Sch 1, cl 22
 

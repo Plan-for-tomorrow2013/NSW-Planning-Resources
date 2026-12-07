@@ -1,7 +1,7 @@
 ---
 title: "Environmental Planning and Assessment Regulation 2021"
 document_id: sl-2021-0759
-current_from: 2026-09-01
+current_from: 2026-12-03
 ---
 
 # Environmental Planning and Assessment Regulation 2021
@@ -94,6 +94,11 @@ current_from: 2026-09-01
 |  | (399) | *Environmental Planning and Assessment Amendment (Cherrybrook Station Precinct) Regulation 2026*. LW 7.8.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (463) | *Environmental Planning and Assessment Amendment (Community Participation Plans) Regulation 2026*. LW 24.8.2026. Date of commencement, 1.9.2026, sec 2. |
 |  | (470) | *Environmental Planning and Assessment Amendment (Canada Bay Development Levy) Regulation 2026*. LW 28.8.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (574) | *Environmental Planning and Assessment Amendment (Vegetation) Regulation 2026*. LW 23.10.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (629) | *Environmental Planning and Assessment Amendment (Penrith City Centre) Regulation 2026*. LW 13.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (640) | *Environmental Planning and Assessment Amendment (Orchard Hills Precinct) Regulation 2026*. LW 17.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (647) | *Environmental Planning and Assessment Amendment (Local Infrastructure Contributions and Finance) Regulation 2026*. LW 20.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (689) | *Environmental Planning and Assessment Amendment (Planning System Reforms) Regulation (No 2) 2026*. LW 3.12.2026. Date of commencement of Sch 1[1] [2] [5]–[10] [20] and [21]: not in force; date of commencement of Sch 1[3] [4] and [11]–[19], on publication on LW, sec 2(a). |
 
 ### Table of amendments
 
@@ -146,10 +151,11 @@ current_from: 2026-09-01
 | Sec 53 | Rep 2026 (272), Sch 1[7]. |
 | Sec 54 | Rep 2026 (272), Sch 1[7]. |
 | Sec 55 | Rep 2026 (272), Sch 1[7]. |
+| Sec 56 | Am 2026 (689), Sch 1[3] [4]. |
 | Sec 59 | Am 2022 (142), Sch 1[1]; 2023 (350), Sch 1[1]. |
-| Sec 61 | Am 2022 (39), sec 3(1) (2); 2022 (40), Sch 1[14]; 2022 (142), Sch 1[2]; 2022 (656), sec 3(1) (2); 2022 (702), Sch 1[6]; 2023 (67), sec 3(1). |
+| Sec 61 | Am 2022 (39), sec 3(1) (2); 2022 (40), Sch 1[14]; 2022 (142), Sch 1[2]; 2022 (656), sec 3(1) (2); 2022 (702), Sch 1[6]; 2023 (67), sec 3(1); 2026 (629), Sch 2[1]. |
 | Sec 65A | Ins 2025 No 71, Sch 2[3]. |
-| Sec 66 | Am 2022 (40), Sch 1[15]–[17]; 2022 (142), Sch 1[3]; 2025 (501), Sch 1[1]. |
+| Sec 66 | Am 2022 (40), Sch 1[15]–[17]; 2022 (142), Sch 1[3]; 2025 (501), Sch 1[1]; 2026 (640), Sch 1[1] [2]. |
 | Sec 66A | Ins 2022 (579), Sch 1[2]. Am 2023 (95), sec 4(1) (2). |
 | Sec 69 | Am 2023 (30), Sch 2[1] [2]; 2023 (71), Sch 1.3[2]. |
 | Sec 79A | Ins 2022 (520), Sch 2[4] (am 2023 (531), Sch 1[13]–[15]). |
@@ -161,6 +167,7 @@ current_from: 2026-09-01
 | Sec 86A | Ins 2024 (134), Sch 1. |
 | Sec 87 | Am 2022 (40), Sch 1[21] [22]; 2022 (530), Sch 1[1]. |
 | Sec 88 | Am 2022 (530), Sch 1[2]. |
+| Sec 89 | Am 2026 (647), Sch 1[1]. |
 | Sec 90A | Ins 2023 (513), Sch 1[2]. |
 | Sec 94 | Am 2026 (272), Sch 1[8]–[13]. |
 | Sec 97A | Ins 2023 No 53, Sch 4.2. Subst 2024 (562), Sch 1. |
@@ -179,8 +186,9 @@ current_from: 2026-09-01
 | Sec 115 | Am 2026 (272), Sch 1[19] [20]. |
 | Sec 116A | Ins 2025 No 71, Sch 2[12]. |
 | Sec 118 | Am 2022 (530), Sch 1[3] [4]. |
-| Sec 118A | Ins 2025 No 71, Sch 2[15]. |
+| Sec 118A | Ins 2025 No 71, Sch 2[15]. Subst 2026 (689), Sch 1[11]. |
 | Sec 119 | Ins 2025 No 71, Sch 2[16] [17]. |
+| Sec 121 | Am 2026 (574), Sch 2[1]. |
 | Sec 122 | Am 2023 (71), Sch 1.3[3]. |
 | Sec 126 | Am 2022 (40), Sch 1[22] [25]. Subst 2022 (244), Sch 1[1]. Am 2022 (789), Sch 1[2]; 2023 (94), sec 3(2); 2023 (620), Sch 1[1]; 2025 (501), Sch 1[2]. |
 | Sec 127 | Am 2022 (40), Sch 1[22] [26]. Rep 2022 (244), Sch 1[1]. Ins 2022 (791), Sch 1[1]. |
@@ -196,10 +204,13 @@ current_from: 2026-09-01
 | Sec 136 | Am 2022 (702), Sch 1[11] [12]; 2025 (17), Sch 2[1]. |
 | Sec 137 | Am 2022 (702), Sch 1[13]–[16]; 2022 (789), Sch 1[3]; 2023 (71), Sch 1.3[3] [5] [6]; 2023 No 7, Sch 2.26[1]; 2024 (631), Sch 1[2]; 2025 (17), Sch 2[2]. |
 | Sec 138 | Am 2022 (40), Sch 1[35]–[37]; 2022 (333), sec 3(2) (3). |
+| Sec 138A | Ins 2026 (574), Sch 2[2]. |
 | Sec 141 | Am 2022 (789), Sch 1[4]–[6]; 2023 (350), Sch 1[1]. |
 | Sec 146 | Am 2023 (71), Sch 1.3[2]. |
 | Sec 155 | Am 2022 (142), Sch 1[5]. |
 | Sec 157 | Am 2023 (512), Sch 1[3]. |
+| Sec 158A | Ins 2026 (574), Sch 2[3]. |
+| Sec 158B | Ins 2026 (574), Sch 2[3]. |
 | Sec 169 | Subst 2022 (146), sec 3. Am 2022 (266), sec 3(1); 2022 (654), sec 3(1) (2). |
 | Sec 171 | Am 2022 (40), Sch 1[38]; 2022 (702), Sch 1[17]; 2023 (512), Sch 1[2]; 2024 (577), Sch 1[1]. |
 | Sec 171A | Ins 2022 (621), Sch 1. |
@@ -219,12 +230,20 @@ current_from: 2026-09-01
 | Part 8, Div 7 | Ins 2022 (460), Sch 1[3]. |
 | Sec 201A | Ins 2022 (460), Sch 1[3]. Am 2022 (752), Sch 1[1]. |
 | Sec 201B | Ins 2024 (577), Sch 1[2]. |
-| Sec 206 | Am 2021 (759), Sch 8[2] [3]. |
+| Sec 203 | Am 2026 (647), Sch 1[2] [3]. |
+| Sec 204 | Am 2026 (647), Sch 1[4]. |
+| Sec 206 | Am 2021 (759), Sch 8[2] [3]; 2026 (647), Sch 1[5]–[11]. |
+| Sec 207 | Subst 2026 (647), Sch 1[12]. |
+| Sec 208 | Am 2026 (647), Sch 1[13]. |
 | Sec 209 | Am 2022 (540), Sch 1[1] [2]; 2023 (350), Sch 1[5]; 2024 (297), Sch 1[1] [2]; 2024 (588), Sch 1[3]; 2024 (589), Sch 1[3]; 2024 (629), Sch 1[1]–[3]; 2026 (45), Sch 1; 2026 (273), Sch 1[1] [2]; 2026 (399), Sch 1[3]; 2026 (470), Sch 1. |
-| Sec 217 | Am 2021 (759), Sch 8[4]. |
+| Sec 212 | Am 2026 (647), Sch 1[14]–[17]. |
+| Sec 215 | Am 2026 (647), Sch 1[18]. |
+| Sec 216 | Am 2026 (647), Sch 1[19]. |
+| Sec 217 | Am 2021 (759), Sch 8[4]; 2026 (647), Sch 1[20] [21]. |
 | Sec 218 | Am 2021 (759), Sch 8[5]–[7]. |
 | Sec 218A | Ins 2021 (759), Sch 8[8]. |
-| Sec 220 | Am 2021 (759), Sch 8[9] [10]. |
+| Sec 219 | Am 2026 (647), Sch 1[22]. |
+| Sec 220 | Am 2021 (759), Sch 8[9] [10]; 2026 (647), Sch 1[23]. |
 | Part 9, Div 6 | Ins 2023 (530), sec 3. |
 | Sec 222A | Ins 2023 (530), sec 3. Am 2023 (547), Sch 1[1]–[4]. |
 | Sec 222B | Ins 2024 (631), Sch 1[3]. Rep 2025 No 24, Sch 2[3]. Ins 2025 (340), Sch 1[1]. |
@@ -234,10 +253,11 @@ current_from: 2026-09-01
 | Sec 244 | Am 2025 No 71, Sch 2[20]. |
 | Sec 245 | Am 2023 (350), Sch 1[1]. |
 | Sec 246 | Am 2022 (530), Sch 1[5]. |
-| Sec 246A | Ins 2026 (272), Sch 1[24]. |
+| Sec 246A | Ins 2026 (272), Sch 1[24]. Am 2026 (689), Sch 1[12]. |
+| Sec 247 | Subst 2026 (689), Sch 1[13]. |
 | Sec 251 | Subst 2023 (512), Sch 1[4]. |
 | Sec 252 | Am 2026 (272), Sch 1[25]. |
-| Sec 253 | Am 2026 (272), Sch 1[26]–[28]. |
+| Sec 253 | Am 2026 (272), Sch 1[26]–[28]; 2026 (689), Sch 1[14]. |
 | Sec 254 | Am 2026 (463), Sch 2[2]–[4]. |
 | Sec 266 | Am 2023 (512), Sch 1[5] [6]. |
 | Sec 267 | Am 2023 (512), Sch 1[7]. |
@@ -249,8 +269,8 @@ current_from: 2026-09-01
 | Sec 272 | Am 2023 (71), Sch 1.3[9]. |
 | Sec 275 | Am 2024 (325), Sch 1[1]; 2025 (706), Sch 1. |
 | Sec 282 | Am 2026 No 8, Sch 2[1]. |
-| Sec 285 | Am 2023 (350), Sch 1[6]. |
-| Sec 286 | Am 2023 (350), Sch 1[7]. |
+| Sec 285 | Am 2023 (350), Sch 1[6]; 2026 (689), Sch 1[15]. |
+| Sec 286 | Am 2023 (350), Sch 1[7]; 2026 (689), Sch 1[16]–[18]. |
 | Sec 287 | Subst 2023 (350), Sch 1[8]. |
 | Sec 287A | Ins 2023 (350), Sch 1[8]. |
 | Part 15, Div 4A | Ins 2023 (662), Sch 1[15]. |
@@ -265,13 +285,13 @@ current_from: 2026-09-01
 | Sec 299 | Ins 2024 (630), Sch 1. |
 | Sec 300 | Ins 2025 No 24, Sch 2[4]. Am 2025 No 71, Sch 2[35]. |
 | Sch 1 | Am 2022 (40), Sch 1[31] [46]–[49]; 2022 (333), sec 3(4); 2023 (31), sec 3; 2024 (315), Sch 1[1] [2]; 2024 (577), Sch 1[4]; 2025 (300), Sch 1[1]. |
-| Sch 2 | Am 2022 (40), Sch 1[50]–[54]; 2023 (547), Sch 1[5]; 2023 (602), Sch 1; 2024 (97), Sch 1[3]; 2025 (300), Sch 1[2]; 2025 (667), Sch 1. |
+| Sch 2 | Am 2022 (40), Sch 1[50]–[54]; 2023 (547), Sch 1[5]; 2023 (602), Sch 1; 2024 (97), Sch 1[3]; 2025 (300), Sch 1[2]; 2025 (667), Sch 1; 2026 (689), Sch 1[19]. |
 | Sch 3 | Am 2022 (40), Sch 1[23] [25] [55]–[59]; 2022 (142), Sch 1[12]; 2022 (333), sec 3(5); 2022 (656), sec 3(3); 2022 (702), Sch 1[19]–[21]; 2022 (753), sec 3(3); 2023 No 7, Sch 2.26[2]; 2023 (620), Sch 1[2]; 2025 (666), Sch 1. |
-| Sch 4 | Am 2022 (40), Sch 1[60] [61]; 2022 (142), Sch 1[13] [14]; 2022 (244), Sch 1[3] [4]; 2022 (752), Sch 1[3]; 2023 (277), sec 3; 2023 (512), Sch 1[8]–[15]; 2025 No 71, Sch 2[36] [37]; 2026 (272), Sch 1[30]–[34]; 2026 (463), Sch 2[5]–[7]. |
-| Sch 5 | Am 2022 (40), Sch 1[62] [63]; 2022 (266), sec 3(2) (3); 2022 (789), Sch 1[7]; 2026 No 8, Sch 2[2]. |
+| Sch 4 | Am 2022 (40), Sch 1[60] [61]; 2022 (142), Sch 1[13] [14]; 2022 (244), Sch 1[3] [4]; 2022 (752), Sch 1[3]; 2023 (277), sec 3; 2023 (512), Sch 1[8]–[15]; 2025 No 71, Sch 2[36] [37]; 2026 (272), Sch 1[30]–[34]; 2026 (463), Sch 2[5]–[7]; 2026 (647), Sch 1[24]. |
+| Sch 5 | Am 2022 (40), Sch 1[62] [63]; 2022 (266), sec 3(2) (3); 2022 (789), Sch 1[7]; 2026 No 8, Sch 2[2]; 2026 (574), Sch 2[4]. |
 | Sch 5A | Ins 2023 (662), Sch 1[16]. |
 | Sch 6 | Am 2021 (759), Sch 8[11]; 2022 (142), Sch 1[15]–[17]; 2022 (530), Sch 1[6] (am 2022 (702), Sch 2.1[2]); 2022 (702), Sch 1[22]–[24]; 2023 (30), Sch 2[3]; 2023 (67), sec 3(2); 2023 (71), Sch 1.3[12]; 2023 (95), sec 4(3); 2023 (512), Sch 1[16]; 2023 (513), Sch 1[3]; 2023 (547), Sch 1[6]; 2024 (97), Sch 1[4]; 2024 (588), Sch 1[4]; 2024 (589), Sch 1[4]; 2025 (501), Sch 1[3]; 2025 No 71, Sch 2[40]; 2025 (705), Sch 1[1]–[3]; 2026 (72), Sch 1[4]; 2026 (272), Sch 1[35]; 2026 (299), Sch 1[1]–[13]; 2026 (326), Sch 1; 2026 (399), Sch 1[4]; 2026 (463), Sch 2[8] [9]. |
-| Sch 7 | Am 2022 (40), Sch 1[64]–[70]; 2022 (520), Sch 2[6] (am 2023 (531), Sch 1[17] [18]); 2022 (530), Sch 1[7]; 2022 (579), Sch 1[4]; 2023 (71), Sch 1.3[10] [11]; 2023 (512), Sch 1[17]–[19]; 2023 (531), Sch 2[3]; 2023 (662), Sch 1[17]; 2024 (631), Sch 1[4]; 2025 (300), Sch 1[3]; 2025 No 71, Sch 2[41]; 2026 (272), Sch 1[36]. |
+| Sch 7 | Am 2022 (40), Sch 1[64]–[70]; 2022 (520), Sch 2[6] (am 2023 (531), Sch 1[17] [18]); 2022 (530), Sch 1[7]; 2022 (579), Sch 1[4]; 2023 (71), Sch 1.3[10] [11]; 2023 (512), Sch 1[17]–[19]; 2023 (531), Sch 2[3]; 2023 (662), Sch 1[17]; 2024 (631), Sch 1[4]; 2025 (300), Sch 1[3]; 2025 No 71, Sch 2[41]; 2026 (272), Sch 1[36]; 2026 (574), Sch 2[5]. |
 | Sch 8 | Am 2022 (40), Sch 1[71] [72]. Rep 2022 (702), Sch 1[25]. |
 | Sch 9 | Rep 2022 (40), Sch 1[73]. |
 | Sch 10 | Rep 2022 (702), Sch 1[25]. |

@@ -1,7 +1,7 @@
 ---
 title: "Environmental Planning and Assessment Regulation 2021"
 document_id: sl-2021-0759
-current_from: 2026-09-01
+current_from: 2026-12-03
 ---
 
 # Environmental Planning and Assessment Regulation 2021
@@ -215,7 +215,7 @@ If *State Environmental Planning Policy (Housing) 2021*, Chapter 3, Part 5 appli
 - (a) the period for which the certificate is current, and
 - (b) that a copy may be obtained from the Department.
 
-(2) If *State Environmental Planning Policy (Housing) 2021*, Chapter 2, Part 2, Division 1 or 5 applies to the land, any conditions of a development consent in relation to the land that are of a kind referred to in that Policy, section 21(1) or 40(1).
+(2) If *State Environmental Planning Policy (Housing) 2021*, Chapter 2, Part 2, Division 1 or 5 applies to the land, any conditions of a development consent in relation to the land that are prescribed by this regulation, section 82 or 84.
 
 (3) Any conditions of a development consent in relation to land that are of a kind referred to in *State Environmental Planning Policy (Affordable Rental Housing) 2009*, clause 17(1) or 38(1).
 
@@ -237,4 +237,4 @@ Whether the land or part of the land is in a special entertainment precinct with
 
 If *State Environmental Planning Policy (Transport and Infrastructure) 2021*, section 4.7A applies to the land, a condition of a development consent granted in relation to the land that is a condition of the concurrence granted by Transport for NSW under that section.
 
-**sch 2:** Am 2022 (40), Sch 1[50]–[54]; 2023 (547), Sch 1[5]; 2023 (602), Sch 1; 2024 (97), Sch 1[3]; 2025 (300), Sch 1[2]; 2025 (667), Sch 1.
+**sch 2:** Am 2022 (40), Sch 1[50]–[54]; 2023 (547), Sch 1[5]; 2023 (602), Sch 1; 2024 (97), Sch 1[3]; 2025 (300), Sch 1[2]; 2025 (667), Sch 1; 2026 (689), Sch 1[19].

@@ -1,7 +1,7 @@
 ---
 title: "Environmental Planning and Assessment Regulation 2021"
 document_id: sl-2021-0759
-current_from: 2026-09-01
+current_from: 2026-12-03
 ---
 
 # Environmental Planning and Assessment Regulation 2021
@@ -29,10 +29,10 @@ current_from: 2026-09-01
 (1) A planning agreement must be—
 
 - (a) written, and
-- (b) signed by the parties to the agreement, and
-- (c) submitted on the NSW planning portal.
+- (b) signed by the parties to the agreement.
+- (c) [Repealed]
 
-(2) The fee for submitting a planning agreement on the NSW planning portal is specified in Schedule 4.
+(2) [Repealed]
 
 (3) A planning agreement is not entered into until it is signed by all the parties to the agreement.
 
@@ -47,22 +47,25 @@ current_from: 2026-09-01
 
 (7) A council that is negotiating or entering into a planning agreement must consider any relevant practice notes.
 
+**s 203:** Am 2026 (647), Sch 1[2] [3].
+
 #### 204 Public notice of planning agreements—the Act, s 7.5(2)
 
-(1) If a planning authority proposes to enter into, amend or revoke a planning agreement, in connection with a development application or a change to a local environmental plan, notice of the planning authority’s proposal must be given as part of, and at the same time and in the same way as, the notice of—
+(1) This section applies if a planning authority proposes to enter into, amend or revoke a planning agreement.
 
-- (a) the development application to which the proposal relates, or
-- (b) the planning proposal for the change to the local environmental plan to which the proposal relates.
+(2) Notice of the planning authority’s proposal must be given in the following ways—
 
-(2) The Planning Secretary must give notice of any other planning agreement that requires public notice under the Act, section 7.5—
-
-- (a) at least 28 days before the agreement is entered into, amended or revoked, and
-- (b) in the way agreed to by the planning authorities that are parties to the agreement.
+- (a) for a planning agreement in connection with a development application or a change to a local environmental plan—as part of, and at the same time and in the same way as, the notice of—
+  - (i) the development application to which the proposal relates, or
+  - (ii) the planning proposal for the change to the local environmental plan to which the proposal relates,
+- (b) otherwise—in the way agreed to by the planning authorities who are party to the agreement.
 
 (3) If it is not practicable for notice to be given as required under this section, the notice must be given—
 
 - (a) as soon as practicable, and
 - (b) in a way agreed to by the planning authorities that are parties to the agreement.
+
+**s 204:** Am 2026 (647), Sch 1[4].
 
 #### 205 Explanatory notes for planning agreements
 
@@ -88,36 +91,44 @@ current_from: 2026-09-01
 - (c) a description of the development to which the agreement relates, if relevant,
 - (d) the land to which the agreement applies.
 
-(2) The planning authority must publish the following on the NSW planning portal and the planning authority’s website—
+(2) The planning authority must publish the following on the planning authority’s website—
 
 - (a) the register under subsection (1),
 - (b) each relevant planning agreement,
-- (c) the explanatory note under section 205 relating to each relevant planning agreement,
-- (d) records for each financial year that show—
-  - (i) the monetary amounts received by the planning authority under the relevant planning agreements, and
-  - (ii) the value of works contributed under the relevant planning agreements, including assets provided to, or held by, the planning authority in relation to the works, and
-  - (iii) the value of land contributed under the relevant planning agreements.
+- (c) the explanatory note under section 205 relating to each relevant planning agreement.
+- (d) [Repealed]
+
+(2A) The planning authority must publish, on the planning authority’s website, financial reports for each financial year that contain the following information—
+
+- (a) the monetary amounts received by the planning authority under the relevant planning agreements,
+- (b) the value of works contributed under the relevant planning agreements, including assets provided to, or held by, the planning authority in relation to the works,
+- (c) the value of land contributed under the relevant planning agreements.
 
 (3) The functions of the Minister as a planning authority under this section must be exercised by the Planning Secretary.
 
-(4) This section extends to a planning agreement entered into before the commencement of this section.
+(4) Subsection (2A) extends to a planning agreement entered into on and after 1 July 2022.
 
-(5) Subsection (2) applies to a planning authority that is not a council or the Minister on and from until 1 July 2022 only.
+(5) [Repealed]
 
 (6) In this section—
 
 ***relevant planning agreement*** means—
 
-- (a) if the planning authority is a council—a planning agreement that applies to the area of the council, including an amendment to the planning agreement, whether or not the council is a party to the agreement, and
+- (a) if the planning authority is a council—a planning agreement that applies to the area of the council, including an amendment to the planning agreement, if the council is a party to the agreement, and
 - (b) otherwise—a planning agreement to which the planning authority is a party, including an amendment to the planning agreement.
 
-**s 206:** Am 2021 (759), Sch 8[2] [3].
+**s 206:** Am 2021 (759), Sch 8[2] [3]; 2026 (647), Sch 1[5]–[11].
 
 ### Division 2 Development contributions and development levies
 
-#### 207 Indexation of monetary development contribution—the Act, s 7.11(3)
+#### 207 Indexation of costs for recoupment—the Act, s 7.11(3)
 
-The cost of providing public amenities and public services must be indexed quarterly or annually, as specified in the relevant contributions plan, in accordance with movements in the Consumer Price Index.
+The cost of providing public amenities or public services must be indexed, in relation to the calculation of the cost for recoupment—
+
+- (a) quarterly or annually, as specified in the relevant contributions plan, and
+- (b) in accordance with the Consumer Price Index.
+
+**s 207:** Subst 2026 (647), Sch 1[12].
 
 #### 208 Determination of proposed cost of development—the Act, s 7.12(5)(a)
 
@@ -153,9 +164,9 @@ The cost of providing public amenities and public services must be indexed quart
 
 (5) The proposed cost may be adjusted before payment of a development levy, as specified in a contributions plan, to reflect quarterly or annual variations to readily accessible index figures adopted by the plan between the day on which the proposed cost was determined by the consent authority and the day by which the development levy must be paid.
 
-> **Example—** A contributions plan may adopt the Consumer Price Index.
-
 (6) To avoid doubt, this section does not affect the determination of the fee payable for a development application.
+
+**s 208:** Am 2026 (647), Sch 1[13].
 
 #### 209 Maximum percentage of development levy—the Act, s 7.12(5)(b)
 
@@ -326,25 +337,25 @@ If a condition is imposed on a development consent under the Act, section 7.32 t
 - (e) the development contribution rates for different types of development, as specified in a schedule to the plan,
 - (f) a map showing the specific public amenities and public services that will be provided by the council,
 - (g) a works schedule that contains an estimate of the cost and staging of the public amenities and public services, whether by reference to dates or thresholds,
-- (h) if the plan authorises monetary development contributions or development levies paid for different purposes to be pooled and applied progressively for the different purposes—the priorities for the expenditure of the development contributions or development levies, by reference to a works schedule.
+- (h) if the plan authorises monetary development contributions or development levies paid for different purposes to be pooled and applied progressively for the different purposes—the priorities for the expenditure of the development contributions or development levies, by reference to a works schedule,
+- (i) the following information about the council’s policy—
+  - (A) the timing of the payment of monetary development contributions and development levies,
+  - (B) the imposition of development contribution conditions or development levy conditions that allow deferred or periodic payment.
 
 (2) If a contributions plan authorises the imposition of a development levy condition, the plan must contain—
 
 - (a) the percentage of the development levy for each type of development, as specified in a schedule to the plan, and
 - (b) the method, if any, of adjusting the proposed cost of carrying out the development, after being determined by the consent authority, to reflect quarterly or annual variations to readily accessible index figures adopted by the plan between the day of the determination and the day by which the levy must be paid.
-  > **Example—** A contributions plan may adopt the Consumer Price Index.
 
-(3) A contributions plan must contain information about the council’s policy about the following—
-
-- (a) the timing of the payment of monetary development contributions,
-- (b) development levies,
-- (c) the imposition of development contribution conditions or development levy conditions that allow deferred or periodic payment.
+(3) [Repealed]
 
 (4) A contributions plan that provides for the imposition of development contribution conditions or development levy conditions in relation to the issue of a complying development certificate must provide that monetary payments in accordance with the conditions must be made before the commencement of the building work or subdivision work authorised by the certificate.
 
 (5) In determining the development contribution rates or development levy percentages for different types of development, the council must consider the conditions that may be imposed under the Act, section 4.17(6)(b) or the *Local Government Act 1993*, section 97(1)(b).
 
-(6) A contributions plan may authorise monetary development contributions or development levies paid for different purposes to be pooled and applied progressively for the different purposes only if the council is satisfied that the pooling and progressive application will not unreasonably prejudice the carrying into effect, within a reasonable time, of the purposes for which the money was originally paid.
+(6) [Repealed]
+
+**s 212:** Am 2026 (647), Sch 1[14]–[17].
 
 #### 213 Public exhibition of draft contributions plans
 
@@ -392,15 +403,22 @@ If a condition is imposed on a development consent under the Act, section 7.32 t
 
 - (a) minor typographical corrections,
 - (b) changes to the rates of development contributions set out in the plan to reflect quarterly or annual variations to—
-  - (i) readily accessible index figures adopted by the plan, such as the Consumer Price Index, or
+  - (i) readily accessible index figures adopted by the plan, or
   - (ii) index figures prepared by or on behalf of the council from time to time that are adopted by the plan,
 - (c) the omission of details of works that have been completed.
 
+**s 215:** Am 2026 (647), Sch 1[18].
+
 #### 216 Review of contributions plan
 
-(1) A council must keep a contributions plan under review and, if the plan specifies a date by which a review must be done, must review the plan by the date.
+(1) A council must review a contributions plan by the earliest of the following dates—
+
+- (a) if the plan specifies a date by which a review must be carried out—the specified date,
+- (b) otherwise—the date that is 10 years after the contributions plan is last approved, made or amended.
 
 (2) A council must also consider any submissions about contributions plans received from public authorities or the public.
+
+**s 216:** Am 2026 (647), Sch 1[19].
 
 ### Division 4 Records to be kept by councils—the Act, Part 7
 
@@ -414,7 +432,7 @@ If a condition is imposed on a development consent under the Act, section 7.32 t
   - (i) the development application to which the development consent relates,
   - (ii) the relevant consent authority,
   - (iii) the day on which the development consent was granted,
-- (b) the nature and extent of the development contribution or development levy required by the condition for each public amenity or public service, including the following—
+- (b) information about the nature and extent of the development contribution or development levy required by the condition in relation to public amenities or public services, including the following—
   - (i) the purpose for which the contribution or levy was received,
   - (ii) the value and location of any land dedicated or material public benefit provided,
   - (iii) the total contribution or levy payable,
@@ -422,7 +440,7 @@ If a condition is imposed on a development consent under the Act, section 7.32 t
 - (c) the contributions plan under which the development contribution condition or development levy condition was imposed,
 - (d) the day on which the development contribution or development levy required by the condition was received, and its nature and extent.
 
-**s 217:** Am 2021 (759), Sch 8[4].
+**s 217:** Am 2021 (759), Sch 8[4]; 2026 (647), Sch 1[20] [21].
 
 #### 218 Councils must keep accounting records for development contributions and development levies
 
@@ -487,11 +505,16 @@ If a condition is imposed on a development consent under the Act, section 7.32 t
 
 (1) As soon as practicable after the end of each financial year, a council must prepare an annual statement for the contributions plans in force in its area.
 
-(2) The annual statement must disclose, for each contributions plan, the information required by this Division to be included in its accounting records or notes to its annual financial report.
+(2) The annual statement must disclose, for each contributions plan, the following information—
+
+- (a) the accounting records for the contributions plan kept under section 218,
+- (b) the notes to the council’s annual financial report.
+
+**s 219:** Am 2026 (647), Sch 1[22].
 
 #### 220 Councils must keep certain records publicly available
 
-(1) A council must publish the following on the NSW planning portal and the council’s website—
+(1) A council must publish the following on the council’s website—
 
 - (a) each current contributions plan,
 - (b) the current development contribution rates under each contributions plan,
@@ -502,7 +525,7 @@ If a condition is imposed on a development consent under the Act, section 7.32 t
 
 (3) Subject to the *Local Government Act 1993*, section 428, the annual statement may be included in, or form part of, the annual report prepared by the council under that section.
 
-**s 220:** Am 2021 (759), Sch 8[9] [10].
+**s 220:** Am 2021 (759), Sch 8[9] [10]; 2026 (647), Sch 1[23].
 
 ### Division 5 Development areas
 

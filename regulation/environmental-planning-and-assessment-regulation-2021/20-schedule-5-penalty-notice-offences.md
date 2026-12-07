@@ -1,7 +1,7 @@
 ---
 title: "Environmental Planning and Assessment Regulation 2021"
 document_id: sl-2021-0759
-current_from: 2026-09-01
+current_from: 2026-12-03
 ---
 
 # Environmental Planning and Assessment Regulation 2021
@@ -49,7 +49,9 @@ current_from: 2026-09-01
 | - (d) otherwise | $3,000 | $6,000 |
 | Section 4.3— |  |  |
 | - (a) for a contravention of *State Environmental Planning Policy (Industry and Employment) 2021*, section 3.26(1) | $1,500 | $3,000 |
-| - (b) otherwise | $3,000 | $6,000 |
+| - (b) for a contravention of *State Environmental Planning Policy (Biodiversity and Conservation) 2021*, section 2.6(1)(a) or 2.6(2)(a) | $3,000 | $9,000 |
+| - (c) for a contravention of *State Environmental Planning Policy (Biodiversity and Conservation) 2021*, section 2.6(1)(b) or 2.6(2)(b) | $6,000 | $18,000 |
+| - (d) otherwise | $3,000 | $6,000 |
 | Section 5.14 | $7,500 | $15,000 |
 | Section 6.3 |  |  |
 | - (a) for a work or activity involving a class 1a or class 10 building | $1,500 | $3,000 |
@@ -70,4 +72,4 @@ current_from: 2026-09-01
 | Section 137(4) | $1,500 | $3,000 |
 | Section 141(3)–(5) | $1,500 | $3,000 |
 
-**sch 5:** Am 2022 (40), Sch 1[62] [63]; 2022 (266), sec 3(2) (3); 2022 (789), Sch 1[7]; 2026 No 8, Sch 2[2].
+**sch 5:** Am 2022 (40), Sch 1[62] [63]; 2022 (266), sec 3(2) (3); 2022 (789), Sch 1[7]; 2026 No 8, Sch 2[2]; 2026 (574), Sch 2[4].

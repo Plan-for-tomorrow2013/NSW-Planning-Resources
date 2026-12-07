@@ -1,7 +1,7 @@
 ---
 title: "Environmental Planning and Assessment Regulation 2021"
 document_id: sl-2021-0759
-current_from: 2026-09-01
+current_from: 2026-12-03
 ---
 
 # Environmental Planning and Assessment Regulation 2021
@@ -82,7 +82,7 @@ In this Part—
 
 > **Example—** A consent authority may refund the whole or part of an application fee paid in relation to a development application that is withdrawn before it is determined.
 
-(2) The Development Coordination Authority may waive all or part of a fee payable to the authority for its concurrence or approval by giving written notice to—
+(2) The Development Coordination Authority may waive all or part of a fee payable to the authority for its consultation, concurrence or approval by giving written notice to—
 
 - (a) a consent authority, in relation to consultation, concurrence or approval fees collected by the consent authority, or
 - (b) the Planning Secretary, in relation to consultation, concurrence or approval fees collected through the NSW planning portal.
@@ -93,7 +93,7 @@ In this Part—
 - (b) in relation to a particular class of applications, or
 - (c) in relation to a particular application.
 
-**s 253:** Am 2026 (272), Sch 1[26]–[28].
+**s 253:** Am 2026 (272), Sch 1[26]–[28]; 2026 (689), Sch 1[14].
 
 #### 254 Circumstances in which refund of fees required
 

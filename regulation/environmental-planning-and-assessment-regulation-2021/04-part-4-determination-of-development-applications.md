@@ -1,7 +1,7 @@
 ---
 title: "Environmental Planning and Assessment Regulation 2021"
 document_id: sl-2021-0759
-current_from: 2026-09-01
+current_from: 2026-12-03
 ---
 
 # Environmental Planning and Assessment Regulation 2021
@@ -31,11 +31,9 @@ current_from: 2026-09-01
 
 (5) Subsection (4) applies only if the consent authority is satisfied there is not a development control plan that adequately addresses the development.
 
-(6) In determining a development application for development for the erection of a building for residential purposes on land in Penrith City Centre, within the meaning of *Penrith Local Environmental Plan 2010*, the consent authority must consider the *Development Assessment Guideline: An Adaptive Response to Flood Risk Management for Residential Development in the Penrith City Centre* published by the Department on 28 June 2019.
+(6)–(8) [Repealed]
 
-(7)–(8) [Repealed]
-
-**s 61:** Am 2022 (39), sec 3(1) (2); 2022 (40), Sch 1[14]; 2022 (142), Sch 1[2]; 2022 (656), sec 3(1) (2); 2022 (702), Sch 1[6]; 2023 (67), sec 3(1).
+**s 61:** Am 2022 (39), sec 3(1) (2); 2022 (40), Sch 1[14]; 2022 (142), Sch 1[2]; 2022 (656), sec 3(1) (2); 2022 (702), Sch 1[6]; 2023 (67), sec 3(1); 2026 (629), Sch 2[1].
 
 #### 62 Consideration of fire safety
 
@@ -94,13 +92,14 @@ In determining a development application for the erection of a temporary structu
 
 **s 65A:** Ins 2025 No 71, Sch 2[3].
 
-#### 66 Contributions plans for certain areas in Sydney—the Act, s 4.16(1)
+#### 66 Contributions plans for certain areas in Sydney—the Act, s 4.16(11)
 
 (1) A development application for development on the following land must not be determined by the consent authority unless a contributions plan has been approved for the land to which the application relates—
 
 - (a) land in Zone IN1 General Industrial under *State Environmental Planning Policy (Industry and Employment) 2021*, Chapter 2,
 - (b) land in a residential, business or industrial zone, Zone C4 Environmental Living or Zone 1 Urban Development under a Precinct Plan in *State Environmental Planning Policy (Precincts—Central River City) 2021*, Chapter 3 or *State Environmental Planning Policy (Precincts—Western Parkland City) 2021*, Chapter 3,
-- (c) land shown on the *Land Application Map* under *State Environmental Planning Policy (Precincts—Western Parkland City) 2021*, Chapter 4.
+- (c) land shown on the *Land Application Map* under *State Environmental Planning Policy (Precincts—Western Parkland City) 2021*, Chapter 4,
+- (d) land identified as “Orchard Hills Precinct” on the *Clause Application Map*, within the meaning of *Penrith Local Environmental Plan 2010*.
 
 (2) The consent authority may dispense with the requirement for a contributions plan if—
 
@@ -109,7 +108,7 @@ In determining a development application for the erection of a temporary structu
 
 (3) [Repealed]
 
-**s 66:** Am 2022 (40), Sch 1[15]–[17]; 2022 (142), Sch 1[3]; 2025 (501), Sch 1[1].
+**s 66:** Am 2022 (40), Sch 1[15]–[17]; 2022 (142), Sch 1[3]; 2025 (501), Sch 1[1]; 2026 (640), Sch 1[1] [2].
 
 #### 66A Council-related development applications—the Act, s 4.16(11)
 
@@ -660,7 +659,9 @@ In this Subdivision—
 - (a) if the condition was imposed under a contributions plan—
   - (i) the name of the contributions plan under which the condition is imposed, and
   - (ii) that the contributions plan is available on the council’s website, and
-- (b) for a condition under the Act, section 7.11—the specific public amenity or public service in relation to which the condition is imposed.
+- (b) for a condition under the Act, section 7.11—the kinds of public amenity or public service in relation to which the condition is imposed.
+
+**s 89:** Am 2026 (647), Sch 1[1].
 
 #### 90 Content of notice of determination for persons who made submissions
 

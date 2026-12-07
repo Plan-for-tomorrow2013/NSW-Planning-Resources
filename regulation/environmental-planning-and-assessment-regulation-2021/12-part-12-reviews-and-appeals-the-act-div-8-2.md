@@ -1,7 +1,7 @@
 ---
 title: "Environmental Planning and Assessment Regulation 2021"
 document_id: sl-2021-0759
-current_from: 2026-09-01
+current_from: 2026-12-03
 ---
 
 # Environmental Planning and Assessment Regulation 2021
@@ -72,7 +72,7 @@ current_from: 2026-09-01
 - (a) in the approved form, and
 - (b) submitted through the NSW planning portal.
 
-(2) An application for review must be submitted through the NSW planning portal no later than 28 days after the consent authority’s determination of the relevant development application.
+(2) An application for review must be submitted through the NSW planning portal no later than 28 days after the decision of the Development Coordination Authority.
 
 (3) The fees payable for an application for review are specified in Schedule 4 and determined in accordance with Part 13.
 
@@ -83,11 +83,15 @@ current_from: 2026-09-01
 - (a) the consent authority,
 - (b) the applicant.
 
-**s 246A:** Ins 2026 (272), Sch 1[24].
+**s 246A:** Ins 2026 (272), Sch 1[24]. Am 2026 (689), Sch 1[12].
 
 ### 247 Deemed refusal period for consent authority reviews
 
-A council is taken to have refused an application for review of a decision to reject and not determine a development application or modification application if it does not determine the application for review within 14 days after the application for review is made.
+(1) For the Act, section 8.2(1)(c), a council is taken to have refused an application for review of a decision to reject and not determine a development application if the council does not determine the application within 14 days after the application is made.
+
+(2) For subsection (1), the period between 20 December and 10 January, inclusive, is excluded from the calculation of days in a 14 day period.
+
+**s 247:** Subst 2026 (689), Sch 1[13].
 
 ### 248 Deemed refusal period for Court appeals
 
