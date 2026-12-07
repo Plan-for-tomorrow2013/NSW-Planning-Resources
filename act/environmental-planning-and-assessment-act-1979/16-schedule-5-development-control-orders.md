@@ -1,7 +1,7 @@
 ---
 title: "Environmental Planning and Assessment Act 1979"
 document_id: act-1979-203
-current_from: 2026-09-01
+current_from: 2026-12-03
 ---
 
 # Environmental Planning and Assessment Act 1979
@@ -30,6 +30,7 @@ current_from: 2026-09-01
 | 13 | **Complete Works Order** To complete authorised works under a planning approval within a specified time | The authorised works have commenced but have not been completed. | The owner of the relevant land |
 | 14 | **Remedy or Restrain Breach Order** To do or refrain from doing any act to remedy or restrain a breach of Division 5.2 (or an approval under that Division) or a breach of a consent for State significant development | The breach has occurred, is occurring or is likely to occur | The person who caused, is causing or is likely to cause the breach, or the person entitled to act on the approval or consent |
 | 15 | **Stop Coastal Activities Order** To cease carrying out or conducting an activity on a beach, dune or foreshore (within the meaning of those terms in the *Coastal Management Act 2016*), whether or not the activity is subject to a development consent | The activity is being carried out in contravention of this Act | Any person apparently engaged in promoting, conducting or carrying out the activity |
+| 16 | **Vegetation Order** To stop clearing vegetation To carry out remediation work, including to replace cleared vegetation | Vegetation is cleared in contravention of this Act | - The owner of the premises or building - The person responsible for the clearing - The person carrying out, or apparently carrying out, the clearing |
 
 ### Part 2 Fire safety orders
 
@@ -590,4 +591,4 @@ If appropriate in the circumstances of the case, a development control order may
 
 Section 735A of the *Local Government Act 1993* applies to orders and notices under this Schedule in the same way as it applies to notices under that Act.
 
-**sch 5:** Ins 2017 No 60, Sch 9.1 [3]. Am 2016 No 20, Sch 4.1 [7] [8] [11]–[13]; 2018 No 25, Sch 4 [52]–[54]; 2018 (500), Sch 1 [2]; 2025 No 71, Sch 1[189]–[191].
+**sch 5:** Ins 2017 No 60, Sch 9.1 [3]. Am 2016 No 20, Sch 4.1 [7] [8] [11]–[13]; 2018 No 25, Sch 4 [52]–[54]; 2018 (500), Sch 1 [2]; 2025 No 71, Sch 1[189]–[191]; 2026 (574), Sch 1[1].

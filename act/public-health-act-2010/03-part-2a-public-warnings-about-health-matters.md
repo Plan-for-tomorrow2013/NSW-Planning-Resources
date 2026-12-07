@@ -1,7 +1,7 @@
 ---
 title: "Public Health Act 2010"
 document_id: act-2010-127
-current_from: 2026-10-28
+current_from: 2026-12-01
 ---
 
 # Public Health Act 2010

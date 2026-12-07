@@ -1,7 +1,7 @@
 ---
 title: "Crown Land Management Act 2016"
 document_id: act-2016-058
-current_from: 2024-11-21
+current_from: 2026-12-04
 ---
 
 # Crown Land Management Act 2016
@@ -159,6 +159,27 @@ does not affect the operation of the relevant instrument unless the provision is
 (5) The regulations may create offences punishable by a penalty not exceeding 50 penalty units.
 
 **s 13.5:** Am 2017 No 17, Sch 1 [30].
+
+### 13.5A Crown land management rules
+
+(1) The Minister may make rules (***Crown land management rules***), not inconsistent with this Act or the regulations, about matters arising under this Act.
+
+(2) The rules—
+
+- (a) must be published in the Gazette, and
+- (b) commence—
+  - (i) on the day on which the rules are published, or
+  - (ii) if a later date for commencement is specified in the rules—on the later date.
+
+(3) The rules may specify different commencement dates for different portions of the rules.
+
+(4) The Minister must make the rules publicly available on a website of the Department.
+
+(5) A failure to make the rules publicly available under subsection (4) does not affect the validity of the rules.
+
+(6) The rules are taken to be a statutory rule for the purposes of the *Interpretation Act 1987*, sections 42 and 43.
+
+**s 13.5A:** Ins 2026 No 31, Sch 1[91].
 
 ### 13.6 Review of Act
 

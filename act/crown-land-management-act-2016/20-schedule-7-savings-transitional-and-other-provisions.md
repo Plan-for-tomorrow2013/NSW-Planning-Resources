@@ -1,7 +1,7 @@
 ---
 title: "Crown Land Management Act 2016"
 document_id: act-2016-058
-current_from: 2024-11-21
+current_from: 2026-12-04
 ---
 
 # Crown Land Management Act 2016
@@ -1303,4 +1303,41 @@ In this Part—
 
 ***Metropolitan Memorial Parks Land Manager*** means the land manager of that name constituted under this Act.
 
-**sch 7:** Am 2017 No 17, Sch 1 [36]–[54]; 2018 (88), Sch 4.2 [1]–[8], 4.3 [1] [2], 4.4, 4.5, 4.6 [1] [2], 4.7 [19], 4.8 [1]–[4]; 2018 (229), Sch 2 [1]–[24]; 2018 No 25, Sch 1.8 [2]; 2019 (119), cl 3 (1)–(4); 2020 (310), cl 3(1) (2); 2020 (571), cl 3(1) (2); 2021 (344), cl 3(1) (2); 2021 (602), sec 3(1) (2); 2021 (754), sec 3(1) (2); 2024 (36), Sch 1[1] [2]; 2024 No 44, Sch 3.
+### Part 5 Provisions consequent on enactment of Crown Land Management Amendment (Statutory Review) Act 2026
+
+#### 1 Definition
+
+In this part—
+
+***amending Act*** means the *Crown Land Management Amendment (Statutory Review) Act 2026*.
+
+#### 2 Land appropriated by Half Monthly Return
+
+(1) The Minister may, by notice published in the Gazette, declare land to be dedicated or reserved Crown land under this Act if the land—
+
+- (a) was set aside permanently in the process known as appropriation by Half Monthly Return, and
+- (b) is vested in the Crown.
+
+(2) The land becomes dedicated or reserved Crown land—
+
+- (a) on the date the notice is published in the Gazette, or
+- (b) if the notice specifies a later date—on the later date.
+
+#### 3 Validation of grant of holdings
+
+(1) This clause applies if, before the substitution of section 1.15 by the amending Act, a grant of holding occurred under this Act, Part 2 that was invalid when the grant occurred because the tenure was in relation to Crown land managed under a relevant Act.
+
+(2) The grant of holding is taken to be, and to have always been, valid.
+
+(3) In this clause—
+
+***relevant Act*** means the following—
+
+- (a) the *Local Land Services Act 2013*,
+- (b) another Act prescribed by the regulations.
+
+#### 12 Correction of land description for Orange Show Ground
+
+Despite this schedule, Part 2, Orange Show Ground comprises Lots 1–6 and 13–17, Section 29, DP 5600.
+
+**sch 7:** Am 2017 No 17, Sch 1 [36]–[54]; 2018 (88), Sch 4.2 [1]–[8], 4.3 [1] [2], 4.4, 4.5, 4.6 [1] [2], 4.7 [19], 4.8 [1]–[4]; 2018 (229), Sch 2 [1]–[24]; 2018 No 25, Sch 1.8 [2]; 2019 (119), cl 3 (1)–(4); 2020 (310), cl 3(1) (2); 2020 (571), cl 3(1) (2); 2021 (344), cl 3(1) (2); 2021 (602), sec 3(1) (2); 2021 (754), sec 3(1) (2); 2024 (36), Sch 1[1] [2]; 2024 No 44, Sch 3; 2026 No 31, Sch 1[133].

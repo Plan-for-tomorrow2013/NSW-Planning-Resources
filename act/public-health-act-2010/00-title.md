@@ -1,7 +1,7 @@
 ---
 title: "Public Health Act 2010"
 document_id: act-2010-127
-current_from: 2026-10-28
+current_from: 2026-12-01
 ---
 
 # Public Health Act 2010
@@ -10,11 +10,7 @@ current_from: 2026-10-28
 
 *Public Health Amendment (Terramation) Bill 2026* No 51, Sch 1.1[1] (not commenced)
 
-**See also—**
-
-*Health Legislation Amendment (Miscellaneous Provisions) Bill 2026*
-
-*Public Health Amendment (Immunisation) Bill 2026* [Non-government Bill— the Hon John Ruddick, MLC]
+*Health Legislation Amendment (Miscellaneous Provisions) Act 2026* No 61, Sch 6 (not commenced)
 
 **whole Act:** Am 2015 No 38, Sch 4 [1] (“Director-General” and “Director-General’s” omitted wherever occurring, “Secretary” and “Secretary’s” inserted instead, respectively).
 

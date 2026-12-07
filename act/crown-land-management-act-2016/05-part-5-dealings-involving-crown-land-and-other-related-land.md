@@ -1,7 +1,7 @@
 ---
 title: "Crown Land Management Act 2016"
 document_id: act-2016-058
-current_from: 2024-11-21
+current_from: 2026-12-04
 ---
 
 # Crown Land Management Act 2016
@@ -122,7 +122,11 @@ In this Division—
 - (a) publicly exhibit a copy of the proposed strategy or amendment for a period of at least 28 days along with any other explanatory material that the Minister considers appropriate or necessary, and
 - (b) allow submissions to be made about the proposed strategy or amendment during the exhibition period.
 
+(4A) Despite subsection (4), the Minister is not required to exhibit an amendment to an approved community engagement strategy if the amendment relates to minor administrative changes.
+
 (5) The Secretary is to ensure that copies of any current community engagement strategies are made publicly available (for example, by posting them on the Department’s website or publishing them in the Gazette).
+
+**s 5.5:** Am 2026 No 31, Sch 1[48].
 
 #### 5.6 Content of community engagement strategies
 

@@ -1,7 +1,7 @@
 ---
 title: "Public Health Act 2010"
 document_id: act-2010-127
-current_from: 2026-10-28
+current_from: 2026-12-01
 ---
 
 # Public Health Act 2010
@@ -74,7 +74,7 @@ Pregnancy with a child having a congenital malformation (as described in the *In
 
 Rabies
 
-Rheumatic heart disease in a person under the age of 35 years
+Rheumatic heart disease
 
 Severe Acute Respiratory Syndrome
 
@@ -100,4 +100,4 @@ Viral haemorrhagic fevers
 
 Yellow fever
 
-**sch 2:** Am 2013 (560), cl 3 (2); 2015 (591), cl 3 (2); 2018 (644), cl 3 (2); 2020 (17), cl 3(3); 2020 (107), cl 3(5) (6); 2022 (241), sec 3(2); 2024 (497), Sch 1[3] [4]; 2025 (19), Sch 1[4]; 2026 (218), Sch 1[5].
+**sch 2:** Am 2013 (560), cl 3 (2); 2015 (591), cl 3 (2); 2018 (644), cl 3 (2); 2020 (17), cl 3(3); 2020 (107), cl 3(5) (6); 2022 (241), sec 3(2); 2024 (497), Sch 1[3] [4]; 2025 (19), Sch 1[4]; 2026 (218), Sch 1[5]; 2026 (613), Sch 1[1].

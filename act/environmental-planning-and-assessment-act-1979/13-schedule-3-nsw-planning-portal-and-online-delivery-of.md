@@ -1,7 +1,7 @@
 ---
 title: "Environmental Planning and Assessment Act 1979"
 document_id: act-1979-203
-current_from: 2026-09-01
+current_from: 2026-12-03
 ---
 
 # Environmental Planning and Assessment Act 1979

@@ -1,7 +1,7 @@
 ---
 title: "Environmental Planning and Assessment Act 1979"
 document_id: act-1979-203
-current_from: 2026-09-01
+current_from: 2026-12-03
 ---
 
 # Environmental Planning and Assessment Act 1979
@@ -262,6 +262,8 @@ current_from: 2026-09-01
 | **2026** | No 15 | *Statute Law (Miscellaneous Provisions) Act 2026*. Assented to 10.6.2026. Date of commencement of Sch 2.47, assent, sec 2(d). |
 |  | No 26 | *Building (Approvals and Practitioners) Act 2026*. Assented to 14.8.2026. Date of commencement of Sch 3[1]–[19] [21]–[44] [46]–[65]: not in force; date of commencement of Sch 3[20] and [45], assent, sec 2(a). |
 |  | (463) | *Environmental Planning and Assessment Amendment (Community Participation Plans) Regulation 2026*. LW 24.8.2026. Date of commencement, 1.9.2026, sec 2. |
+|  | (574) | *Environmental Planning and Assessment Amendment (Vegetation) Regulation 2026*. LW 23.10.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (688) | *Environmental Planning and Assessment Amendment (Complying Development) Regulation 2026*. LW 3.12.2026. Date of commencement of Sch 1, on publication on LW, sec 2(a). |
 
 Regulations amending this Act made prior to 1.4.2005 are listed only in the historical table of amendments in the Legislative history.
 
@@ -641,12 +643,12 @@ For information concerning this Act prior to the renumbering by 2017 No 60, see 
 | Secs 10.15, 10.16 | Ins 2017 No 60, Sch 10.1 [2]. |
 | Sec 10.17 | Ins 2020 No 1, Sch 2.8. Am 2021 No 5, Sch 1.12[2]. Rep 2022 No 5, Sch 1.8[1]. |
 | Sec 10.18 | Ins 2020 No 1, Sch 2.8. Rep 2022 No 5, Sch 1.8[1]. |
-| Sch 1 | Ins 2017 No 60, Sch 2.1 [2]. Am 2018 (500), Sch 1 [1]; 2019 (571), Sch 1[1] [2]; 2022 (579), sec 3; 2023 (95), sec 3; 2024 No 72, Sch 1[6]; 2025 No 24, Sch 1[40] [41]; 2025 No 71, Sch 1[154]–[158]; 2026 (463), Sch 1[1] [2]. |
+| Sch 1 | Ins 2017 No 60, Sch 2.1 [2]. Am 2018 (500), Sch 1 [1]; 2019 (571), Sch 1[1] [2]; 2022 (579), sec 3; 2023 (95), sec 3; 2024 No 72, Sch 1[6]; 2025 No 24, Sch 1[40] [41]; 2025 No 71, Sch 1[154]–[158]; 2026 (463), Sch 1[1] [2]; 2026 (688), Sch 1[1]. |
 | Sch 2 | Ins 2017 No 60, Sch 2.1 [3]. Am 2018 No 20, Sch 3.3 [6]; 2018 No 25, Schs 2.7, 4 [50]; 2018 (469), cl 3 (1) (2); 2018 No 66, Sch 1 [14] [15]; 2019 (74), cl 3; 2019 No 1, Sch 2.12 [2]; 2020 No 30, Sch 4.17; 2022 No 5, Sch 1.8[2]–[5]; 2022 No 8, Sch 4.1[14]; 2025 No 24, Sch 1[42]–[44]; 2025 No 71, Sch 1[161] [170] [178] [179] [184] [186]. |
 | Sch 3 | Ins 2017 No 60, Sch 2.1 [4]. Am 2018 No 25, Sch 4 [5]. |
 | Sch 4 (previously Sch 5A) | Renumbered 2017 No 60, Sch 10.2 [5]. Am 2018 (593), cl 3; 2020 (518), cl 3; 2020 (640), cl 3; 2021 (264), cl 3; 2022 (104), sec 3; 2022 (124), sec 3; 2022 (428), sec 3. Subst 2023 No 10, Sch 1[11]. Am 2023 No 52, Sch 1[19]; 2024 No 28, Sch 1[1]; 2025 No 24, Sch 1[45]. |
 | Sch 4B | Rep 2018 No 25, Sch 4 [51]. |
-| Sch 5 | Ins 2017 No 60, Sch 9.1 [3]. Am 2016 No 20, Sch 4.1 [7] [8] [11]–[13]; 2018 No 25, Sch 4 [52]–[54]; 2018 (500), Sch 1 [2]; 2025 No 71, Sch 1[189]–[191]. |
+| Sch 5 | Ins 2017 No 60, Sch 9.1 [3]. Am 2016 No 20, Sch 4.1 [7] [8] [11]–[13]; 2018 No 25, Sch 4 [52]–[54]; 2018 (500), Sch 1 [2]; 2025 No 71, Sch 1[189]–[191]; 2026 (574), Sch 1[1]. |
 | Sch 6 (previously Part 7A) | Renumbered 2017 No 60, Sch 10.2 [1]. Am 2018 No 63, Sch 3.3[16]. |
 | Sch 7 (previously Sch 5) | Renumbered 2017 No 60, Sch 10.2 [4]. Am 2018 No 25, Sch 4 [55]. |
 | Sch 8 (previously Sch 7) | Renumbered 2017 No 60, Sch 10.2 [8]. Am 1979 No 203, Sch 8, cl 12; 2020 No 40, Sch 6; 2024 No 28, Sch 1[2]; 2024 No 53, Sch 4.1; 2024 No 72, Sch 1[7]; 2024 No 76, Sch 5.1 (am 2025 No 73, Sch 3.1); 2024 No 91, Sch 1[2]; 2025 No 24, Sch 1[8]. |

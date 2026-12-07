@@ -1,7 +1,7 @@
 ---
 title: "Crown Land Management Act 2016"
 document_id: act-2016-058
-current_from: 2024-11-21
+current_from: 2026-12-04
 ---
 
 # Crown Land Management Act 2016
@@ -54,6 +54,8 @@ For the purposes of this Act, the ***principles of Crown land management*** are�
 
 (1) In this Act—
 
+***altered***, for Part 7—see section 7.1.
+
 ***appointment instrument***, in relation to a Crown land manager, means the appointment instrument referred to in section 3.3 (as varied from time to time) for the manager.
 
 ***asset*** means any legal or equitable estate or interest (whether present or future, whether vested or contingent and whether personal or assignable) in real or personal property of any description (including money), and includes securities, choses in action and documents.
@@ -100,7 +102,7 @@ For the purposes of this Act, the ***principles of Crown land management*** are�
 
 ***Crown land commissioner*** means a person appointed as a Crown land commissioner under section 12.2.
 
-***Crown land management rules*** is defined in section 3.15.
+***Crown land management rules*** has the same meaning as in section 13.5A(1).
 
 ***Crown land manager***, in relation to Crown land, means a person appointed as a Crown land manager of the land under Division 3.2.
 
@@ -123,6 +125,8 @@ For the purposes of this Act, the ***principles of Crown land management*** are�
 
 ***Eastern and Central Division*** is defined in section 1.6.
 
+***ecologically sustainable development*** has the same meaning as in the *Protection of the Environment Administration Act 1991*, section 6(2).
+
 ***enclosure permit*** is defined in section 5.34.
 
 ***filming project*** has the same meaning as in the *Local Government Act 1993*.
@@ -139,6 +143,8 @@ For the purposes of this Act, the ***principles of Crown land management*** are�
 - (b) Local Land Services,
 
 but does not include a local council or a Crown land manager.
+
+***government agency vesting notice***—see section 4.12.
 
 ***government sector agency*** has the same meaning as in the *Government Sector Employment Act 2013*.
 
@@ -159,7 +165,12 @@ but does not include a local council or a Crown land manager.
 - (c) a continued incomplete Western lands lease purchase (as defined in Schedule 3) that remains incomplete,
 - (d) a new incomplete purchase that remains incomplete.
 
-***land*** includes any waters on or under the surface of the land.
+***indigenous land use agreement*** has the same meaning as in the *Native Title Act 1993* of the Commonwealth.
+
+***land*** includes—
+
+- (a) waters on or under the surface of the land, and
+- (b) land that is temporarily or permanently under water.
 
 ***land of the Crown*** includes, but is not limited to, Crown land.
 
@@ -196,6 +207,8 @@ but does not include a local council or a Crown land manager.
 
 ***pollution*** has the same meaning as in the *Protection of the Environment Operations Act 1997*.
 
+***prescribed body corporate*** has the same meaning as in the *Native Title (Prescribed Bodies Corporate) Regulations 1999* of the Commonwealth.
+
 ***public authority*** means any of the following—
 
 - (a) a Minister,
@@ -213,6 +226,8 @@ but does not include a local council or a Crown land manager.
 ***purchasable lease*** is defined in Schedule 4.
 
 ***Register*** means the Register kept under the *Real Property Act 1900*.
+
+***registered native title body corporate*** has the same meaning as in the *Native Title Act 1993* of the Commonwealth.
 
 ***registered proprietor***, in relation to land, has the same meaning as in the *Real Property Act 1900*.
 
@@ -272,7 +287,7 @@ but does not include a local council or a Crown land manager.
 
 (5) Introductory and other notes included in this Act do not form part of this Act.
 
-**s 1.5:** Am 2017 No 17, Sch 1 [1]–[6]; 2019 No 1, Sch 1.3; 2024 No 82, Sch 2.4.
+**s 1.5:** Am 2017 No 17, Sch 1 [1]–[6]; 2019 No 1, Sch 1.3; 2024 No 82, Sch 2.4; 2026 No 31, Sch 1[3].
 
 #### 1.6 Divisions of State
 
@@ -405,11 +420,24 @@ This Division has effect despite anything contained in section 42 of the *Real P
 
 (2) This Act does not apply in relation to Lord Howe Island.
 
-#### 1.15 Dealings with Crown land generally subject to Act
+#### 1.15 Crown land must be dealt with in accordance with this Act
 
-(1) Crown land must not be occupied, used, sold, leased, licensed, dedicated, reserved or dealt with in any other way unless it is authorised by this Act.
+(1) Crown land must not be occupied, used, sold, leased, licensed, dedicated, reserved or otherwise dealt with except as authorised by this Act.
 
-(2) However, this Act does not affect the operation of another Act to the extent that it—
+(2) Subsection (1) does not affect the operation of another Act to the extent the other Act—
 
-- (a) makes special provision for particular Crown land or any particular kind of Crown land, or
-- (b) authorises Crown land to be dealt with in any manner inconsistent with this Act.
+- (a) makes specific provision for—
+  - (i) particular Crown land, or
+  - (ii) a particular kind of Crown land, or
+- (b) authorises Crown land to be dealt with in a way that is inconsistent with this Act.
+
+(3) The regulations may apply the following provisions of this Act to Crown land managed under another Act—
+
+- (a) Part 2 Dedicated or reserved Crown land,
+- (b) Part 9 Protection of Crown land,
+- (c) Part 10 Investigation of compliance,
+- (d) Part 11 Enforcement.
+
+(4) If a regulation applies a provision of this Act to Crown land managed under another Act, the applied provision has effect despite the other Act.
+
+**s 1.15:** Subst 2026 No 31, Sch 1[4].

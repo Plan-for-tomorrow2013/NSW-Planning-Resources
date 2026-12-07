@@ -1,7 +1,7 @@
 ---
 title: "Public Health Act 2010"
 document_id: act-2010-127
-current_from: 2026-10-28
+current_from: 2026-12-01
 ---
 
 # Public Health Act 2010
@@ -68,6 +68,7 @@ current_from: 2026-10-28
 |  | No 15 | *Statute Law (Miscellaneous Provisions) Act 2026*. Assented to 10.6.2026. Date of commencement of Sch 2.116, assent, sec 2(d). |
 |  | (403) | *Public Health Amendment (Motor Neurone Disease) Order 2026*. LW 7.8.2026. Date of commencement, 1.9.2026, sec 2. |
 |  | No 51 | *Public Health Amendment (Terramation) Act 2026*. Assented to 28.10.2026. Date of commencement of Sch 1.1[1]: not in force; date of commencement of Sch 1.1[2]–[4], assent, sec 2(b). |
+|  | (613) | *Public Health Amendment (Rheumatic Heart Disease) Order 2026*. LW 6.11.2026. Date of commencement, 1.12.2026, sec 2. |
 
 This Act has been amended by sec 30C of the *Interpretation Act 1987* No 15.
 
@@ -144,9 +145,9 @@ This Act has been amended by sec 30C of the *Interpretation Act 1987* No 15.
 | Sec 134 | Am 2017 No 43, Sch 1 [57]; 2024 No 22, Sch 8[2]; 2026 No 51, Sch 1.1[3] [4]. |
 | Sec 135 | Rep 1987 No 15, sec 30C. Ins 2021 No 4, Sch 1.23[2]. Am 2022 No 6, Sch 1.6[4] [5]. |
 | Sec 136 | Subst 2017 No 43, Sch 1 [58]. |
-| Sch 1 | Am 2012 (198), cl 3 (1)–(3); 2012 (569), cl 3; 2013 (560), cl 3 (1); 2014 (268), cl 3; 2014 (677), cl 3 (1) (2); 2015 (591), cl 3 (1); 2016 (67), cl 3; 2016 (132), cl 3; 2017 (129), cl 3; 2018 (644), cl 3 (1); 2019 (93), cl 3; 2020 (17), cl 3(1); 2020 (107), cl 3(1) (2); 2020 (296), cl 3(1) (2); 2020 (749), cl 3; 2022 (241), sec 3(1); 2022 (470), sec 3; 2023 (442), sec 3(1) (2); 2024 (456), Sch 1; 2024 (497), Sch 1[1] [2]; 2025 (19), Sch 1[1]–[3]; 2026 (218), Sch 1[1]–[3]; 2026 (403), Sch 1. |
+| Sch 1 | Am 2012 (198), cl 3 (1)–(3); 2012 (569), cl 3; 2013 (560), cl 3 (1); 2014 (268), cl 3; 2014 (677), cl 3 (1) (2); 2015 (591), cl 3 (1); 2016 (67), cl 3; 2016 (132), cl 3; 2017 (129), cl 3; 2018 (644), cl 3 (1); 2019 (93), cl 3; 2020 (17), cl 3(1); 2020 (107), cl 3(1) (2); 2020 (296), cl 3(1) (2); 2020 (749), cl 3; 2022 (241), sec 3(1); 2022 (470), sec 3; 2023 (442), sec 3(1) (2); 2024 (456), Sch 1; 2024 (497), Sch 1[1] [2]; 2025 (19), Sch 1[1]–[3]; 2026 (218), Sch 1[1]–[3]; 2026 (403), Sch 1; 2026 (613), Sch 1[1]. |
 | Sch 1A | Ins 2017 No 43, Sch 1 [59]. Am 2020 (17), cl 3(2); 2020 (107), cl 3(3) (4); 2023 (442), sec 3(3); 2026 (218), Sch 1[4]. |
-| Sch 2 | Am 2013 (560), cl 3 (2); 2015 (591), cl 3 (2); 2018 (644), cl 3 (2); 2020 (17), cl 3(3); 2020 (107), cl 3(5) (6); 2022 (241), sec 3(2); 2024 (497), Sch 1[3] [4]; 2025 (19), Sch 1[4]; 2026 (218), Sch 1[5]. |
+| Sch 2 | Am 2013 (560), cl 3 (2); 2015 (591), cl 3 (2); 2018 (644), cl 3 (2); 2020 (17), cl 3(3); 2020 (107), cl 3(5) (6); 2022 (241), sec 3(2); 2024 (497), Sch 1[3] [4]; 2025 (19), Sch 1[4]; 2026 (218), Sch 1[5]; 2026 (613), Sch 1[1]. |
 | Sch 3 | Am 2018 No 25, Sch 5.34. |
 | Sch 4 | Am 2011 No 27, Sch 2.43. Rep 1987 No 15, sec 30C. |
 | Sch 5 | Am 2018 No 22, Sch 5 [4]; 2022 No 41, Sch 8[4]. |

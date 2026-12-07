@@ -1,7 +1,7 @@
 ---
 title: "Crown Land Management Act 2016"
 document_id: act-2016-058
-current_from: 2024-11-21
+current_from: 2026-12-04
 ---
 
 # Crown Land Management Act 2016
@@ -217,17 +217,19 @@ The forfeiture, termination or expiry of a holding, or the cancellation or varia
 
 ### Division 12.4 State strategic plan for Crown land
 
-#### 12.17 Purpose and term of State strategic plan for Crown land
+#### 12.17 Purpose and term of plan
 
 (1) A State strategic plan for Crown land is to set the vision, priorities and overarching strategy for the management of Crown land in the State, having regard to the objects of this Act and appropriate environmental, social, cultural heritage and economic considerations.
 
-(2) A State strategic plan for Crown land has effect for the period of 10 years (or any other period as may be prescribed by the regulations) after it is approved by the Minister.
+(2) A State strategic plan for Crown land has effect for the period specified in the plan.
 
-#### 12.18 Preparation of draft State strategic plan for Crown land
+**s 12.17:** Am 2026 No 31, Sch 1[82] [83].
+
+#### 12.18 Preparation of draft plan
 
 (1) The Secretary must prepare a draft State strategic plan for Crown land that complies with this Division and submit the draft plan to the Minister for approval.
 
-(2) A draft State strategic plan for Crown land is to be prepared and submitted for approval before 1 July 2021 and, at any later times, as may be specified by the Minister.
+(2) [Repealed]
 
 (3) In preparing a draft State strategic plan for Crown land, the Secretary is to have regard to—
 
@@ -235,21 +237,25 @@ The forfeiture, termination or expiry of a holding, or the cancellation or varia
 - (b) the objects of this Act, and
 - (c) the need for engagement of the community, including the Aboriginal community.
 
-**s 12.18:** Am 2020 No 5, Sch 1.9[2].
+**s 12.18:** Am 2020 No 5, Sch 1.9[2]; 2026 No 31, Sch 1[82] [84].
 
-#### 12.19 Contents of draft State strategic plan for Crown land
+#### 12.19 Contents of plan
 
-A draft State strategic plan for Crown land must include the following—
+A State strategic plan for Crown land must include the following—
 
 - (a) the outcomes that are expected to be achieved by the implementation of the plan and the timeframes for achieving those outcomes,
 - (b) requirements for reporting on whether those outcomes and timeframes have been achieved,
 - (c) any other matters that the Minister may direct to be included in the plan.
 
-#### 12.20 Community engagement on draft State strategic plan for Crown land
+**s 12.19:** Am 2026 No 31, Sch 1[82] [85] [86].
+
+#### 12.20 Community engagement on draft plan
 
 The Secretary must undertake any community engagement on a draft State strategic plan for Crown land required by a community engagement strategy.
 
-#### 12.21 Submission of draft State strategic plan for Crown land for approval
+**s 12.20:** Am 2026 No 31, Sch 1[82].
+
+#### 12.21 Submission of draft plan for approval
 
 (1) The Secretary is to submit a copy of the draft State strategic plan for Crown land to the Minister for approval.
 
@@ -257,7 +263,9 @@ The Secretary must undertake any community engagement on a draft State strategic
 
 (3) The Minister may take into account the advice of any other person or body in assessing the draft State strategic plan.
 
-#### 12.22 Approval of draft State strategic plan for Crown land
+**s 12.21:** Am 2026 No 31, Sch 1[82].
+
+#### 12.22 Approval of draft plan
 
 (1) The Minister may—
 
@@ -268,7 +276,9 @@ The Secretary must undertake any community engagement on a draft State strategic
 
 (3) Before making any alterations to the draft State strategic plan, the Minister must consult the Secretary.
 
-#### 12.23 Publication of State strategic plan for Crown land
+**s 12.22:** Am 2026 No 31, Sch 1[82].
+
+#### 12.23 Publication of plan
 
 (1) As soon as practicable after a State strategic plan for Crown land is approved by the Minister, the Secretary—
 
@@ -277,7 +287,9 @@ The Secretary must undertake any community engagement on a draft State strategic
 
 (2) The Minister may make any other arrangements that the Minister considers necessary to ensure that a State strategic plan for Crown land is readily accessible to the public.
 
-#### 12.24 Amendment, replacement or revocation of State strategic plans for Crown land
+**s 12.23:** Am 2026 No 31, Sch 1[82].
+
+#### 12.24 Amendment, replacement or revocation of plans
 
 (1) A State strategic plan for Crown land may be amended or replaced by a subsequent plan prepared and approved in accordance with this Division.
 
@@ -285,9 +297,13 @@ The Secretary must undertake any community engagement on a draft State strategic
 
 (3) The amendment or revocation of a State strategic plan for Crown land by the Minister under this section takes effect when notice of the amendment or revocation is published by the Minister or on a later date specified in the notice.
 
-#### 12.25 Periodic review of State strategic plans for Crown land
+**s 12.24:** Am 2026 No 31, Sch 1[87].
+
+#### 12.25 Periodic review of plans
 
 The Secretary is to ensure that the State strategic plan for Crown land is kept under regular and periodic review and, in particular, is to cause the plan to be reviewed if the Minister so directs.
+
+**s 12.25:** Am 2026 No 31, Sch 1[87].
 
 ### Division 12.5 Crown Reserves Improvement Fund
 

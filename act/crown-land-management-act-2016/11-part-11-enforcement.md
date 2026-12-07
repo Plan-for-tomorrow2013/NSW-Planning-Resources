@@ -1,7 +1,7 @@
 ---
 title: "Crown Land Management Act 2016"
 document_id: act-2016-058
-current_from: 2024-11-21
+current_from: 2026-12-04
 ---
 
 # Crown Land Management Act 2016
@@ -33,9 +33,9 @@ current_from: 2024-11-21
 
 #### 11.2 Time for commencement of proceedings for offences
 
-(1) Proceedings for an offence against this Act or the regulations may be commenced within, but not later than, 2 years after the date on which the offence is alleged to have been committed.
+(1) Proceedings for an offence against this Act or the regulations may be commenced within, but not later than, 3 years after the date on which the offence is alleged to have been committed.
 
-(2) Proceedings for an offence against this Act or the regulations may also be commenced within, but not later than 2 years, after the date on which evidence of the alleged offence first came to the attention of any authorised officer.
+(2) Proceedings for an offence against this Act or the regulations may also be commenced within, but not later than 3 years, after the date on which evidence of the alleged offence first came to the attention of any authorised officer.
 
 (3) If subsection (2) is relied on for the purpose of commencing proceedings for an offence, the court attendance notice—
 
@@ -45,6 +45,8 @@ current_from: 2024-11-21
 The date on which evidence first came to the attention of any authorised officer is the date specified in the court attendance notice, unless the contrary is established.
 
 (4) This section applies despite anything in the *Criminal Procedure Act 1986* or another Act.
+
+**s 11.2:** Am 2026 No 31, Sch 1[77].
 
 #### 11.3 Penalty notices
 

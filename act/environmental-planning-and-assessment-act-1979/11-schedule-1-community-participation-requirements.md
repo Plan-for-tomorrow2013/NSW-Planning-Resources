@@ -1,7 +1,7 @@
 ---
 title: "Environmental Planning and Assessment Act 1979"
 document_id: act-1979-203
-current_from: 2026-09-01
+current_from: 2026-12-03
 ---
 
 # Environmental Planning and Assessment Act 1979
@@ -98,6 +98,11 @@ Minimum public exhibition period for an application for development consent for 
   - (ii) if a community participation plan prepared by the Planning Secretary specifies a period of public exhibition for the application—the period specified in the plan.
 
 (2) For subclause (1)(b)(ii), the period specified in the plan must be at least 14 days.
+
+(2A) Despite subclause (1), the minimum public exhibition period is 14 days for an application for development consent for State significant development that—
+
+- (a) includes development specified in *State Environmental Planning Policy (Planning Systems) 2021*, Schedule 1, section 26, and
+- (b) is made by or on behalf of Landcom.
 
 (3) In this clause—
 
@@ -252,4 +257,4 @@ The mandatory notification or advertising period for an application for the revi
 
 The regulations may require applicants for development consent or other approvals under this Act (or for the modification of any such consent or approval) to undertake community consultation in relation to their applications.
 
-**sch 1:** Ins 2017 No 60, Sch 2.1 [2]. Am 2018 (500), Sch 1 [1]; 2019 (571), Sch 1[1] [2]; 2022 (579), sec 3; 2023 (95), sec 3; 2024 No 72, Sch 1[6]; 2025 No 24, Sch 1[40] [41]; 2025 No 71, Sch 1[154]–[158]; 2026 (463), Sch 1[1] [2].
+**sch 1:** Ins 2017 No 60, Sch 2.1 [2]. Am 2018 (500), Sch 1 [1]; 2019 (571), Sch 1[1] [2]; 2022 (579), sec 3; 2023 (95), sec 3; 2024 No 72, Sch 1[6]; 2025 No 24, Sch 1[40] [41]; 2025 No 71, Sch 1[154]–[158]; 2026 (463), Sch 1[1] [2]; 2026 (688), Sch 1[1].

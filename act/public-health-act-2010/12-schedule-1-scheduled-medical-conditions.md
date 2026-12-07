@@ -1,7 +1,7 @@
 ---
 title: "Public Health Act 2010"
 document_id: act-2010-127
-current_from: 2026-10-28
+current_from: 2026-12-01
 ---
 
 # Public Health Act 2010
@@ -46,7 +46,7 @@ Phenylketonuria in a child under the age of one year
 
 Pregnancy with a child having a congenital malformation (as described in the *International Statistical Classification of Diseases and Related Health Problems*), cystic fibrosis, hypothyroidism, thalassaemia major or phenylketonuria
 
-Rheumatic heart disease in a person under the age of 35 years
+Rheumatic heart disease
 
 Sudden Infant Death Syndrome
 
@@ -268,4 +268,4 @@ Viral haemorrhagic fevers
 
 Human Immunodeficiency Virus (HIV) infection
 
-**sch 1:** Am 2012 (198), cl 3 (1)–(3); 2012 (569), cl 3; 2013 (560), cl 3 (1); 2014 (268), cl 3; 2014 (677), cl 3 (1) (2); 2015 (591), cl 3 (1); 2016 (67), cl 3; 2016 (132), cl 3; 2017 (129), cl 3; 2018 (644), cl 3 (1); 2019 (93), cl 3; 2020 (17), cl 3(1); 2020 (107), cl 3(1) (2); 2020 (296), cl 3(1) (2); 2020 (749), cl 3; 2022 (241), sec 3(1); 2022 (470), sec 3; 2023 (442), sec 3(1) (2); 2024 (456), Sch 1; 2024 (497), Sch 1[1] [2]; 2025 (19), Sch 1[1]–[3]; 2026 (218), Sch 1[1]–[3]; 2026 (403), Sch 1.
+**sch 1:** Am 2012 (198), cl 3 (1)–(3); 2012 (569), cl 3; 2013 (560), cl 3 (1); 2014 (268), cl 3; 2014 (677), cl 3 (1) (2); 2015 (591), cl 3 (1); 2016 (67), cl 3; 2016 (132), cl 3; 2017 (129), cl 3; 2018 (644), cl 3 (1); 2019 (93), cl 3; 2020 (17), cl 3(1); 2020 (107), cl 3(1) (2); 2020 (296), cl 3(1) (2); 2020 (749), cl 3; 2022 (241), sec 3(1); 2022 (470), sec 3; 2023 (442), sec 3(1) (2); 2024 (456), Sch 1; 2024 (497), Sch 1[1] [2]; 2025 (19), Sch 1[1]–[3]; 2026 (218), Sch 1[1]–[3]; 2026 (403), Sch 1; 2026 (613), Sch 1[1].
