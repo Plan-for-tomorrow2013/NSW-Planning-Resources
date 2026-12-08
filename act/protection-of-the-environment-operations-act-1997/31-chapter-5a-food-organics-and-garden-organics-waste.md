@@ -1,7 +1,7 @@
 ---
 title: "Protection of the Environment Operations Act 1997"
 document_id: act-1997-156
-current_from: 2026-07-01
+current_from: 2026-12-04
 ---
 
 # Protection of the Environment Operations Act 1997

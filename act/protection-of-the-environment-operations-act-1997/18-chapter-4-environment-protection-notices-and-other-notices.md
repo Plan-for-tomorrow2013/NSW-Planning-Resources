@@ -1,7 +1,7 @@
 ---
 title: "Protection of the Environment Operations Act 1997"
 document_id: act-1997-156
-current_from: 2026-07-01
+current_from: 2026-12-04
 ---
 
 # Protection of the Environment Operations Act 1997
@@ -52,14 +52,14 @@ In this part—
 
 #### 90B Issue of preliminary investigation notices
 
-(1) This section applies if the EPA reasonably suspects any of the following circumstances (***relevant circumstances***) may exist or have existed at premises—
+(1) This section applies if the EPA or appropriate regulatory authority reasonably suspects any of the following circumstances (***relevant circumstances***) may exist, or have existed, at or from premises—
 
 - (a) circumstances that may pose a potential risk of harm to human health or the environment from—
   - (i) a substance, or
   - (ii) the deposit of waste or substances suspected of being waste,
 - (b) a pollution incident.
 
-(2) The EPA may issue a person referred to in subsection (3) with a written notice (a ***preliminary investigation notice***) to facilitate the EPA carrying out a preliminary investigation to determine whether the relevant circumstances exist.
+(2) The EPA or appropriate regulatory authority may issue a person referred to in subsection (3) with a written notice (a ***preliminary investigation notice***) to facilitate the EPA or appropriate regulatory authority carrying out a preliminary investigation to determine whether the relevant circumstances exist.
 
 (3) A preliminary investigation notice may be issued to—
 
@@ -73,24 +73,24 @@ Maximum penalty for subsection (4)—
 - (a) for a corporation—$2,000,000 and, for a continuing offence, a further penalty of $240,000 for each day the offence continues, or
 - (b) for an individual—$500,000 and, for a continuing offence, a further penalty of $120,000 for each day the offence continues.
 
-**s 90B:** Ins 2024 No 20, Sch 9[14].
+**s 90B:** Ins 2024 No 20, Sch 9[14]. Am 2025 No 58, Sch 9[15] (am 2026 No 52, Sch 2[1]) [16] (am 2026 No 52, Sch 2[1]).
 
 #### 90C Preliminary investigation notice may be given orally
 
-(1) The EPA may give a preliminary investigation notice orally.
+(1) The EPA or appropriate regulatory authority may give a preliminary investigation notice orally.
 
-(2) A preliminary investigation notice given orally to a person ceases to have effect 72 hours after it was given to the person unless the notice is confirmed by the EPA by a written preliminary investigation notice.
+(2) A preliminary investigation notice given orally to a person ceases to have effect 72 hours after it was given to the person unless the notice is confirmed by the EPA or appropriate regulatory authority by a written preliminary investigation notice.
 
 (3) A notice given orally under subsection (1)—
 
 - (a) has the same effect as a written preliminary investigation notice, and
 - (b) is taken to be a preliminary investigation notice.
 
-**s 90C:** Ins 2024 No 20, Sch 9[14].
+**s 90C:** Ins 2024 No 20, Sch 9[14]. Am 2025 No 58, Sch 9[18] (am 2026 No 52, Sch 2[3]) [19] (am 2026 No 52, Sch 2[4]).
 
 #### 90D Content of preliminary investigation notices
 
-(1) A preliminary investigation notice may require the person to whom it is issued to assist the EPA to—
+(1) A preliminary investigation notice may require the person to whom it is issued to assist the EPA or appropriate regulatory authority to—
 
 - (a) investigate whether the relevant circumstances exist, and
 - (b) if the relevant circumstances exist—determine the nature and extent of the relevant circumstances, including the nature and extent of any harm or risk of harm to human health or the environment arising from the relevant circumstances.
@@ -98,63 +98,65 @@ Maximum penalty for subsection (4)—
 (2) Without limiting subsection (1), the preliminary investigation notice may require the person to whom it is issued to do the following—
 
 - (a) collect samples of a substance and have the samples tested and analysed,
-- (b) provide a report about the testing or analysis to the EPA,
+- (b) provide a report about the testing or analysis to the EPA or appropriate regulatory authority,
 - (c) preserve or prevent the disturbance of a specified substance or location at the premises for a period of time specified in the preliminary investigation notice, including—
   - (i) moving a substance to a more secure location on the premises or on other premises, and
   - (ii) restricting access to a substance or location, and
   - (iii) preventing a substance from being removed from the premises.
 
-**s 90D:** Ins 2024 No 20, Sch 9[14].
+**s 90D:** Ins 2024 No 20, Sch 9[14]. Am 2025 No 58, Sch 9[20] (am 2026 No 52, Sch 2[4]).
 
 #### 90E Preliminary investigation notices may be given to directors and related bodies corporate
 
 (1) This section applies if —
 
-- (a) a preliminary investigation notice (the ***previous preliminary investigation notice***) has been given to a corporation by the EPA, and
+- (a) a preliminary investigation notice (the ***previous preliminary investigation notice***) has been given to a corporation by the EPA or appropriate regulatory authority, and
 - (b) the corporation has not complied with the previous preliminary investigation notice within the period specified in the notice.
 
-(2) The EPA may, by written notice (the ***supplementary preliminary investigation notice***), direct 1 or more of the following to carry out, or ensure the carrying out of, the action specified in the preliminary investigation notice within the period specified in the notice—
+(2) The EPA or appropriate regulatory authority may, by written notice (the ***supplementary preliminary investigation notice***), direct 1 or more of the following to carry out, or ensure the carrying out of, the action specified in the preliminary investigation notice within the period specified in the notice—
 
 - (a) a current director of the corporation,
 - (b) a former director of the corporation,
 - (c) a related body corporate.
 
-(3) The supplementary preliminary investigation notice may also require the person to whom the notice is given to provide reports to the EPA about progress on the carrying out of the action specified in the notice.
+(3) The supplementary preliminary investigation notice may also require the person to whom the notice is given to provide reports to the EPA or appropriate regulatory authority about progress on the carrying out of the action specified in the notice.
 
 (4) If the person given a supplementary preliminary investigation notice complies with the notice but was not the person who caused, or solely caused, the relevant circumstances, the cost, or part of the cost, of complying with the notice may be recovered by the person who complied with the notice as a debt in a court of competent jurisdiction from another person who caused or contributed to the relevant circumstances.
 
 (5) A reference in subsection (2) to a director of a corporation extends to a person involved in the management of the affairs of the corporation.
 
-**s 90E:** Ins 2024 No 20, Sch 9[14].
+**s 90E:** Ins 2024 No 20, Sch 9[14]. Am 2025 No 58, Sch 9[21] (am 2026 No 52, Sch 2[3]) [22] (am 2026 No 52, Sch 2[4]).
 
-#### 90F Action by EPA to comply with preliminary investigation notice
+#### 90F Action by EPA or appropriate regulatory authority to comply with preliminary investigation notice
 
-If a person does not comply with a preliminary investigation notice given to the person or the EPA otherwise believes it would be appropriate, the EPA may—
+If a person does not comply with a preliminary investigation notice given to the person or the EPA or appropriate regulatory authority otherwise believes it would be appropriate, the EPA or appropriate regulatory authority may—
 
 - (a) take action to comply with the notice itself or by its employees, agents or contractors, and
 - (b) recover the relevant costs under sections 90G and 90H.
 
-**s 90F:** Ins 2024 No 20, Sch 9[14].
+**s 90F:** Ins 2024 No 20, Sch 9[14]. Am 2025 No 58, Sch 9[23] (am 2026 No 52, Sch 2[4]) [24] (am 2026 No 52, Sch 2[4]).
 
 #### 90G Preliminary investigation compliance notices
 
-(1) If the EPA gives a preliminary investigation notice to a person, the EPA may, by written notice (a ***preliminary investigation compliance notice***) given to the person, require the person to pay all or any reasonable costs and expenses incurred by the EPA in connection with—
+(1) If the EPA or appropriate regulatory authority gives a preliminary investigation notice to a person, the EPA or appropriate regulatory authority may, by written notice (a ***preliminary investigation compliance notice***) given to the person, require the person to pay all or any reasonable costs and expenses incurred by the EPA or appropriate regulatory authority in connection with—
 
 - (a) taking action or monitoring under the preliminary investigation notice, and
 - (b) ensuring the notice is complied with, and
-- (c) other associated matters.
+- (c) a matter associated with or incidental to a matter referred to in paragraph (a) or (b).
 
-(2) If the EPA takes action under section 90F because a preliminary investigation notice is not complied with or the EPA otherwise believes it would be appropriate, the EPA may, by written notice, require the person to whom the notice was given or a person who caused or contributed to the relevant circumstances to pay all or any reasonable costs and expenses incurred by the EPA in taking the action.
+(1A) Without limiting subsection (1)(c), the costs and expenses incurred by the EPA or appropriate regulatory authority in connection with a matter associated with or incidental to a matter referred to in subsection (1)(a) or (b) include costs and expenses incurred in connection with the matter before the preliminary investigation notice was given.
 
-**s 90G:** Ins 2024 No 20, Sch 9[14].
+(2) If the EPA or appropriate regulatory authority takes action under section 90F because a preliminary investigation notice is not complied with or the EPA or appropriate regulatory authority otherwise believes it would be appropriate, the EPA or appropriate regulatory authority may, by written notice, require the person to whom the notice was given or a person who caused or contributed to the relevant circumstances to pay all or any reasonable costs and expenses incurred by the EPA or appropriate regulatory authority in taking the action.
+
+**s 90G:** Ins 2024 No 20, Sch 9[14]. Am 2025 No 58, Sch 9[25] (am 2026 No 52, Sch 2[3]) [26] (am 2026 No 52, Sch 2[4]) [27] (am 2026 No 52, Sch 2[4]) [28] [29] (am 2026 No 52, Sch 2[3]) [30] (am 2026 No 52, Sch 2[4]).
 
 #### 90H Recovery of amounts
 
-(1) The EPA may recover any unpaid amounts specified in a preliminary investigation compliance notice as a debt in a court of competent jurisdiction.
+(1) The EPA or appropriate regulatory authority may recover any unpaid amounts specified in a preliminary investigation compliance notice as a debt in a court of competent jurisdiction.
 
 (2) If the person given a preliminary investigation compliance notice complies with the notice but was not the person who caused or contributed to the relevant circumstances, the cost of complying with the notice may be recovered by the person who complied with the notice as a debt in a court of competent jurisdiction from the person who caused or contributed to the relevant circumstances.
 
-**s 90H:** Ins 2024 No 20, Sch 9[14].
+**s 90H:** Ins 2024 No 20, Sch 9[14]. Am 2025 No 58, Sch 9[30A] (ins 2026 No 52, Sch 2[5]).
 
 #### 90I Recovery of other costs
 
@@ -235,20 +237,20 @@ The clean-up notice may require the person to whom the notice is given to furnis
 
 #### 91AA Ancillary directions
 
-(1) This section applies if the appropriate regulatory authority—
+(1) This section applies if the appropriate regulatory authority or EPA—
 
 - (a) has given a clean-up notice to a person, and
 - (b) reasonably believes access to premises or a substance on premises needs to be restricted—
   - (i) to allow clean-up action to be taken under the clean-up notice, or
   - (ii) because there is a risk to human health from the substance the subject of the pollution incident for which clean-up action must be taken.
 
-(2) The appropriate regulatory authority may give a direction (an ***ancillary direction***)—
+(2) The appropriate regulatory authority or EPA may give a direction (an ***ancillary direction***)—
 
 - (a) prohibiting, regulating or controlling entry or exit to the premises, or
 - (b) providing for matters to secure, or restrict or prevent access to, the substance, or
 - (c) prohibiting, regulating or controlling an activity in connection with the substance.
 
-(3) The appropriate regulatory authority may give an ancillary direction by—
+(3) The appropriate regulatory authority or EPA may give an ancillary direction by—
 
 - (a) publishing notice of the direction on a NSW Government website, or
 - (b) for an emergency—displaying a copy of the direction in a prominent place in or adjacent to the premises to which the direction applies.
@@ -257,7 +259,7 @@ The clean-up notice may require the person to whom the notice is given to furnis
 
 (5) If an ancillary direction is given under subsection (3)(b), notice of the ancillary direction must be published on a NSW Government website as soon as practicable after the ancillary direction is given.
 
-**s 91AA:** Ins 2025 No 58, Sch 9[31].
+**s 91AA:** Ins 2025 No 58, Sch 9[31]. Am 2026 No 52, Sch 6[1].
 
 #### 91B Offence
 
@@ -552,11 +554,11 @@ Maximum penalty—
 - (b) ensuring the notice is complied with, and
 - (c) a matter associated with or incidental to a matter referred to in paragraph (a) or (b).
 
-(1A) Without limiting subsection (1)(c), the costs and expenses incurred by the EPA in connection with a matter associated with or incidental to a matter referred to in subsection (1)(a) or (b) include costs and expenses incurred in connection with the matter before the recall cost notice was given.
+(1A) Without limiting subsection (1)(c), the costs and expenses incurred by the EPA in connection with a matter associated with or incidental to a matter referred to in subsection (1)(a) or (b) include costs and expenses incurred in connection with the matter before the recall notice was given.
 
 (2) If the EPA or a public authority takes action under subsection (1), the EPA or public authority may, by written notice given to the supply chain participant to whom the recall notice was given, require the participant to pay all or any reasonable costs and expenses incurred by the EPA or public authority in taking the action.
 
-**s 94M:** Ins 2024 No 20, Sch 9[18]. Am 2025 No 58, Sch 9[33]–[35].
+**s 94M:** Ins 2024 No 20, Sch 9[18]. Am 2025 No 58, Sch 9[33]–[35]; 2026 No 52, Sch 6[2].
 
 #### 94N Recovery of amounts
 
@@ -805,7 +807,7 @@ If a person does not comply with a prohibition notice given to the person, the E
 
 **(1) Clean-up notice—monitoring or compliance costs**
 
-The appropriate regulatory authority that gives a clean-up notice to a person may, by notice in writing, require the person to pay all or any reasonable costs and expenses incurred by the authority in connection with—
+The appropriate regulatory authority that gives, or the EPA if the EPA gives, a clean-up notice to a person may, by notice in writing, require the person to pay all or any reasonable costs and expenses incurred by the authority or EPA in connection with—
 
 - (a) monitoring action under the notice, and
 - (b) ensuring that the notice is complied with, and
@@ -830,11 +832,11 @@ The appropriate regulatory authority that gives a prevention notice to a person 
 
 A regulatory authority that takes action under section 98 because a prevention notice is not complied with or takes action under section 103 because a prohibition notice is not complied with may, by notice in writing, require the person to whom the notice was given to pay all or any reasonable costs and expenses incurred by it in taking the action.
 
-(5) Without limiting subsection (1)(c) or (3)(c), the costs and expenses incurred by the appropriate regulatory authority in connection with a matter associated with or incidental to a matter referred to in subsection (1)(a) or (b) or (3)(a) or (b) include costs and expenses incurred in connection with an associated matter before the clean-up notice or prevention notice was given.
+(5) Without limiting subsection (1)(c) or (3)(c), the costs and expenses incurred by the appropriate regulatory authority or EPA in connection with a matter associated with or incidental to a matter referred to in subsection (1)(a) or (b) or (3)(a) or (b) include costs and expenses incurred in connection with an associated or incidental matter before the clean-up notice or prevention notice was given.
 
 > **Note.** See also section 608 of the *Local Government Act 1993* for charges for inspection of premises by a local council in the exercise of its functions as a regulatory authority.
 
-**s 104:** Am 2009 No 56, Sch 1.32 [1]; 2022 No 3, Sch 5[36] [37]; 2025 No 58, Sch 9[36]–[38].
+**s 104:** Am 2009 No 56, Sch 1.32 [1]; 2022 No 3, Sch 5[36] [37]; 2025 No 58, Sch 9[36]–[38]; 2026 No 52, Sch 6[3]–[6].
 
 #### 105 Recovery of amounts
 

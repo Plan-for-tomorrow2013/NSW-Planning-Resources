@@ -1,7 +1,7 @@
 ---
 title: "Protection of the Environment Operations Act 1997"
 document_id: act-1997-156
-current_from: 2026-07-01
+current_from: 2026-12-04
 ---
 
 # Protection of the Environment Operations Act 1997
@@ -33,9 +33,9 @@ In this Part—
 
 (1) In any proceedings under this Act, the onus of proving that a person had a reasonable excuse or lawful excuse (as referred to in any provision of this Act or the regulations) lies with the defendant.
 
-(2) In any proceedings for an offence under Part 5.6AA or 5.6A, the onus of proving an exception under section 144AF(1)–(3), 145 (3)–(5), 146A (3), 146B (3) or 146E (4) lies with the defendant, but nothing in this subsection affects the construction or operation of any other provision of this Act.
+(2) In any proceedings for an offence under Part 5.6AA or 5.6A, the onus of proving an exception under section 144AF(1)–(3), 145 (3)–(5), 146A (3), 146B (3) or 146E(3) lies with the defendant, but nothing in this subsection affects the construction or operation of any other provision of this Act.
 
-**s 256:** Am 2000 No 20, Sch 1 [15]; 2000 No 82, Sch 1 [2]; 2024 No 20, Sch 9[62] [63].
+**s 256:** Am 2000 No 20, Sch 1 [15]; 2000 No 82, Sch 1 [2]; 2024 No 20, Sch 9[62] [63]; 2026 No 52, Sch 6[11].
 
 #### 257 Occupier of premises responsible for pollution from premises
 

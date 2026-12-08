@@ -1,7 +1,7 @@
 ---
 title: "Protection of the Environment Operations Act 1997"
 document_id: act-1997-156
-current_from: 2026-07-01
+current_from: 2026-12-04
 ---
 
 # Protection of the Environment Operations Act 1997
@@ -81,17 +81,28 @@ If an exemption is granted, any person may make a written request to the EPA for
 
 #### 286 Exemptions by regulation
 
-(1) The regulations may exempt, or provide for the exemption of—
+(1) The regulations may exempt, or provide for the exemption of, a relevant matter from a specified provision of this Act or the regulations in any circumstances and subject to any conditions as may be specified or referred to in the regulations.
 
-- (a) any person or class of persons, or
-- (b) any premises or class of premises, or
-- (c) any area or class of areas, or
-- (d) any activity or class of activities, or
-- (e) any other matter or thing or class of matters or things,
+(2) Without limiting subsection (1), the regulations may make provision for the following—
 
-from any specified provision or provisions of this Act or the regulations, in such circumstances (if any) and subject to such conditions (if any) as may be specified or referred to in the regulations.
+- (a) the grant of an exemption by the EPA, with or without conditions, whether on application or on the EPA’s own initiative,
+- (b) the variation, revocation, suspension or surrender of an exemption granted by the EPA or another kind of exemption under this Act or the regulations, with or without conditions, whether on application or on the EPA’s own initiative,
+- (c) an application for or in relation to an exemption granted by the EPA or another kind of exemption under this Act or the regulations,
+- (d) the imposition of a fee, or the waiver or refund of a fee, by the EPA for or in relation to an exemption granted by the EPA or another kind of exemption under this Act or the regulations.
 
-(2) The power to make regulations under this section is not limited by section 284.
+(3) The power to make regulations under this section is not limited by section 284.
+
+(4) In this section—
+
+***relevant matter*** means—
+
+- (a) a person or class of persons, or
+- (b) premises or a class of premises, or
+- (c) an area or class of areas, or
+- (d) an activity or class of activities, or
+- (e) another matter or thing or class of matters or things.
+
+**s 286:** Subst 2026 No 52, Sch 6[14].
 
 #### 286A Offence regarding resource recovery orders
 

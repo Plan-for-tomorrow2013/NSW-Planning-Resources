@@ -1,7 +1,7 @@
 ---
 title: "Protection of the Environment Operations Act 1997"
 document_id: act-1997-156
-current_from: 2026-07-01
+current_from: 2026-12-04
 ---
 
 # Protection of the Environment Operations Act 1997
@@ -645,7 +645,7 @@ but not including an activity that is carried out exclusively for the purposes o
 
 (2) However, this clause does not apply to—
 
-- (a) the activity of blending a fuel with ethanol or biodiesel if the activity is carried on at a petroleum fuel storage terminal and the occupier of the premises is, at the time the activity is carried on, the holder of an environment protection licence authorising the activity of petroleum products storage, or
+- (a) the activity of blending a fuel with a low carbon liquid fuel if the occupier of the premises is, at the time the activity is carried on, the holder of an environment protection licence authorising the activity of petroleum products storage, or
 - (b) the activity of blending additives with fuel to produce petroleum products if the activity is—
   - (i) carried on at a service station and the petroleum products are sold only at the service station, or
   - (ii) carried on at a petroleum fuel storage terminal and the occupier of the premises is, at the time the activity is carried on, the holder of an environment protection licence authorising the activity of petroleum products storage.
@@ -653,6 +653,13 @@ but not including an activity that is carried out exclusively for the purposes o
 (3) Each activity to which this clause applies is declared to be a scheduled activity if there is capacity to produce more than 100 tonnes of petroleum products per year.
 
 (4) In this clause—
+
+***low carbon liquid fuel***—
+
+- (a) means a liquid fuel that, over the fuel’s life cycle, produces lower greenhouse gas emissions than the fuel’s fossil fuel equivalent, and
+- (b) includes liquid fuels produced from biogenic and non-biogenic sources.
+
+> **Examples of low carbon liquid fuels—** biodiesel, ethanol, renewable diesel
 
 ***petroleum products*** include aviation fuel, petrol, kerosene, mineral turpentine, fuel oils, lubricants, wax, bitumen, liquefied gas and the precursors to petrochemicals, for example, acetylene, ethylene, toluene and xylene.
 
@@ -1386,4 +1393,4 @@ and includes excavated natural material that meets such criteria for virgin exca
 
 (2) A reference to something being done in relation to waste ***on site*** is a reference to that thing being done only on the premises on which the waste was generated.
 
-**sch 1:** Am GG No 53 of 30.4.1999, p 2899; GG No 72 of 25.6.1999, p 4226; GG No 42 of 31.3.2000, p 2682; GG No 57 of 12.5.2000, p 3837; GG No 71 of 16.6.2000, p 4998; GG No 54 of 16.3.2001, p 1245; GG No 60 of 30.3.2001, p 1600; 2001 No 58, Sch 2 [10] [11]; GG No 150 of 5.10.2001, p 8381; 2005 No 96, Sch 1 [141]–[144]. Subst 2008 (109), Sch 1. Am 2008 No 122, Sch 15.1 [1]; 2009 (210), Sch 1 [1]–[14]; 2009 No 106, Sch 1.13 [1] [2]; 2009 (593), Sch 1 [1]–[6]; 2011 (554), Sch 1 [1]–[9]; 2012 No 96, Sch 4.30; 2013 (341), Sch 1 [1]–[5]; 2014 (666), Sch 2 [1]–[35]; 2014 (852), Sch 1 [1] [2]; 2017 (118), Sch 1 [1]–[3]; 2018 No 40, Sch 3.11 [2]; 2018 (643), Sch 1 [1]–[7]; 2019 (88), Sch 1 [1] [2]; 2019 (319), Sch 1 [1]–[12]; 2022 No 3, Sch 5[75]; 2022 No 8, Sch 5.7; 2022 (449), Sch 9[1]–[16]; 2023 (51), Sch 1.1[1] [2]; 2023 (72), Sch 1[1] [2]; 2023 No 30, Sch 2.7[1]; 2024 No 10, Sch 1[15]–[17]; 2024 No 20, Sch 9[74]–[77]; 2025 No 58, Sch 9[76]–[78]; 2026 (227), Sch 1[1]–[6].
+**sch 1:** Am GG No 53 of 30.4.1999, p 2899; GG No 72 of 25.6.1999, p 4226; GG No 42 of 31.3.2000, p 2682; GG No 57 of 12.5.2000, p 3837; GG No 71 of 16.6.2000, p 4998; GG No 54 of 16.3.2001, p 1245; GG No 60 of 30.3.2001, p 1600; 2001 No 58, Sch 2 [10] [11]; GG No 150 of 5.10.2001, p 8381; 2005 No 96, Sch 1 [141]–[144]. Subst 2008 (109), Sch 1. Am 2008 No 122, Sch 15.1 [1]; 2009 (210), Sch 1 [1]–[14]; 2009 No 106, Sch 1.13 [1] [2]; 2009 (593), Sch 1 [1]–[6]; 2011 (554), Sch 1 [1]–[9]; 2012 No 96, Sch 4.30; 2013 (341), Sch 1 [1]–[5]; 2014 (666), Sch 2 [1]–[35]; 2014 (852), Sch 1 [1] [2]; 2017 (118), Sch 1 [1]–[3]; 2018 No 40, Sch 3.11 [2]; 2018 (643), Sch 1 [1]–[7]; 2019 (88), Sch 1 [1] [2]; 2019 (319), Sch 1 [1]–[12]; 2022 No 3, Sch 5[75]; 2022 No 8, Sch 5.7; 2022 (449), Sch 9[1]–[16]; 2023 (51), Sch 1.1[1] [2]; 2023 (72), Sch 1[1] [2]; 2023 No 30, Sch 2.7[1]; 2024 No 10, Sch 1[15]–[17]; 2024 No 20, Sch 9[74]–[77]; 2025 No 58, Sch 9[76]–[78]; 2026 (227), Sch 1[1]–[6]; 2026 (563), Sch 1[1]–[3].

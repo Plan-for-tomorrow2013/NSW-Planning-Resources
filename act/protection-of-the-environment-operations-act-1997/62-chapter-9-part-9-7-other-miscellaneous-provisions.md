@@ -1,7 +1,7 @@
 ---
 title: "Protection of the Environment Operations Act 1997"
 document_id: act-1997-156
-current_from: 2026-07-01
+current_from: 2026-12-04
 ---
 
 # Protection of the Environment Operations Act 1997
@@ -94,23 +94,34 @@ the Governor may, by proclamation, appoint another person to exercise such funct
 
 #### 319 Disclosure of information
 
-A person must not disclose information obtained in connection with the administration or execution of this Act or the regulations, unless the disclosure is made—
+(1) A person must not disclose information obtained in connection with the administration or execution of this Act or the regulations, unless the disclosure is made—
 
 - (a) with the consent of the person from whom the information was obtained, or
-- (b) in connection with the administration or execution of this Act or the regulations, or
+- (b) in connection with the administration or execution of environment protection legislation, or
 - (c) by a member of staff of the EPA or another regulatory authority and the disclosure is reasonably related to the prevention or amelioration of harm to—
   - (i) the public, or
   - (ii) a person or property, or
   - (iii) the environment, or
-- (d) to another government sector agency, or an agency of the Commonwealth, another State or a Territory prescribed by the regulations, or
+- (d) to another government sector agency, or
+- (d1) to an agency of the Commonwealth or another State or Territory—
+  - (i) involved in the administration or execution of a law of the Commonwealth or the other State or Territory relating to the environment, or
+  - (ii) prescribed by the regulations, or
 - (e) for the purposes of legal proceedings arising out of this Act or the regulations or a report of the proceedings, or
 - (f) in accordance with a requirement imposed under the *Ombudsman Act 1974*, or
 - (g) with the prior permission of the Minister, or
-- (h) with another lawful excuse.
+- (h) in the circumstances prescribed by the regulations, or
+- (i) with another lawful excuse.
 
 Maximum penalty—200 penalty units.
 
-**s 319:** Am 1998 No 120, Sch 1.35 [5]; 2001 No 58, Sch 2 [9]; 2005 No 96, Sch 1 [133]–[135]; 2024 No 10, Sch 1[14]. Subst 2025 No 58, Sch 9[74].
+(2) In this section—
+
+***government sector agency*** means the following—
+
+- (a) a government sector agency within the meaning of the *Government Sector Employment Act 2013*,
+- (b) a public authority prescribed by the regulations.
+
+**s 319:** Am 1998 No 120, Sch 1.35 [5]; 2001 No 58, Sch 2 [9]; 2005 No 96, Sch 1 [133]–[135]; 2024 No 10, Sch 1[14]. Subst 2025 No 58, Sch 9[74]. Am 2026 No 52, Sch 6[15]–[18].
 
 #### 319A Continuing effect of notices and conditions
 
@@ -276,11 +287,28 @@ Maximum penalty—
 
 (3) A reference in this section to a right includes, for example, a right to restrict or prevent, or obtain damages in respect of, pollution.
 
+#### 322A Testing methodology for noise from certain outdoor entertainment activities
+
+(1) This section applies if a person is required by or under the following to test for noise from an outdoor entertainment activity for which the EPA is the appropriate regulatory authority under the regulations—
+
+- (a) the environment protection legislation,
+- (b) a licence or notice under the legislation,
+- (c) a development consent within the meaning of the *Environmental Planning and Assessment Act 1979*.
+
+(2) The person must use the test methodology prescribed by the regulations for this section.
+
+(3) If a development consent in relation to premises on which an outdoor entertainment activity is conducted includes a condition specifying a test methodology to be used to conduct a test for noise to which this section applies, the condition ceases to have effect on the commencement of this section.
+
+**s 322A:** Ins 2026 No 36, Sch 4.6.
+
 #### 323 Regulations
 
 (1) The Governor may make regulations, not inconsistent with this Act, for or with respect to any matter that by this Act is required or permitted to be prescribed or that is necessary or convenient to be prescribed for carrying out or giving effect to this Act.
 
-(2) In particular, the regulations may make provision for or with respect to the matters set out in Schedule 2.
+(2) In particular, the regulations may make provision—
+
+- (a) for or in relation to the matters set out in Schedule 2, or
+- (b) for a matter set out in Schedule 2 to be, from time to time, determined, applied, regulated or otherwise dealt with by the EPA.
 
 (3) The regulations may create offences punishable by a penalty not exceeding—
 
@@ -297,7 +325,11 @@ Maximum penalty—
 
 (7) Without limiting the power to make regulations, the regulations may contain provisions of a savings or transitional nature consequent on the making of a regulation for the purposes of section 6 (3).
 
-**s 323:** Am 2000 No 20, Sch 1 [16]; 2003 No 43, Sch 1.6; 2005 No 96, Sch 1 [140]; 2024 No 20, Sch 9[72] [73].
+(8) In this section—
+
+***dealt with*** includes approved, authorised, carried out, decided, permitted, refused, required and made the subject of a direction.
+
+**s 323:** Am 2000 No 20, Sch 1 [16]; 2003 No 43, Sch 1.6; 2005 No 96, Sch 1 [140]; 2024 No 20, Sch 9[72] [73]; 2026 No 52, Sch 6[19] [20].
 
 #### 324 Repeals
 

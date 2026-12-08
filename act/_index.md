@@ -28,7 +28,7 @@ Acts as converted word for word from the NSW legislation XML (runner: `Python Sc
 | [Mining Act 1992](mining-act-1992/00-title.md) | act-1992-029 | 2026-06-10 | 37 | 2026-10-18 | [mining-act-1992/](mining-act-1992/) |
 | [National Parks and Wildlife Act 1974](national-parks-and-wildlife-act-1974/00-title.md) | act-1974-080 | 2026-06-10 | 37 | 2026-10-18 | [national-parks-and-wildlife-act-1974/](national-parks-and-wildlife-act-1974/) |
 | [Native Title Act 1993](native-title-act-1993/00-title.md) | C2004A04665 | 2024-06-12 | 23 | 2026-10-29 | [native-title-act-1993/](native-title-act-1993/) |
-| [Protection of the Environment Operations Act 1997](protection-of-the-environment-operations-act-1997/00-title.md) | act-1997-156 | 2026-07-01 | 71 | 2026-10-17 | [protection-of-the-environment-operations-act-1997/](protection-of-the-environment-operations-act-1997/) |
+| [Protection of the Environment Operations Act 1997](protection-of-the-environment-operations-act-1997/00-title.md) | act-1997-156 | 2026-12-04 | 71 | 2026-12-09 | [protection-of-the-environment-operations-act-1997/](protection-of-the-environment-operations-act-1997/) |
 | [Public Health Act 2010](public-health-act-2010/00-title.md) | act-2010-127 | 2026-12-01 | 19 | 2026-12-08 | [public-health-act-2010/](public-health-act-2010/) |
 | [Roads Act 1993](roads-act-1993/00-title.md) | act-1993-033 | 2026-10-01 | 23 | 2026-10-17 | [roads-act-1993/](roads-act-1993/) |
 | [Rural Fires Act 1997](rural-fires-act-1997/00-title.md) | act-1997-065 | 2026-11-25 | 17 | 2026-12-08 | [rural-fires-act-1997/](rural-fires-act-1997/) |

@@ -1,7 +1,7 @@
 ---
 title: "Protection of the Environment Operations Act 1997"
 document_id: act-1997-156
-current_from: 2026-07-01
+current_from: 2026-12-04
 ---
 
 # Protection of the Environment Operations Act 1997
@@ -63,7 +63,7 @@ Prohibiting or regulating the discharge of specified substances into sewers or a
 
 (2) The transportation of waste by persons (whether or not they are required to be licensed under this Act).
 
-(3) The collection, storage, creation, handling, processing, recovery, recycling, re-use and disposal of waste.
+(3) The collection, storage, creation, handling, processing, recovery, recycling, re-use, immobilisation and disposal of waste.
 
 (3A) The assessment and classification of waste and the provision and recording of information about waste.
 
@@ -72,6 +72,14 @@ Prohibiting or regulating the discharge of specified substances into sewers or a
 (5) The provision of information relating to the operation of waste facilities or the collection, storage or transportation of waste (whether or not they are required to be licensed under this Act).
 
 (6) Prohibiting or regulating the storage, processing, recovery, recycling, re-use or disposal of any waste.
+
+(6A) The approval by the EPA, whether on application or on the EPA’s own initiative, with or without conditions, for a person or class of persons in relation to matters under this clause, including the immobilisation of waste.
+
+(6B) The variation, revocation, suspension or surrender of an approval granted by the EPA, including a condition of the approval.
+
+(6C) Fees, or the waiver or refund of fees, for an approval granted by the EPA or other matters relating to the approval.
+
+(6D) The determination or estimation by the EPA of the quantity of waste in any circumstances.
 
 (7) Excluding certain substances from the definition of ***waste*** in Schedule 6, including—
 
@@ -209,7 +217,9 @@ A register to collect and share information about rejected loads of contaminated
 
 ### 10A National environment protection measures
 
-Giving effect to, and enforcing compliance with, a national environment protection measure made under the *National Environment Protection Council Act 1994* of the Commonwealth, section 14(1).
+(1) Giving effect to, and enforcing compliance with, a national environment protection measure made under the *National Environment Protection Council Act 1994* of the Commonwealth, section 14(1).
+
+(2) Fees for the administrative costs of giving effect to, and enforcing compliance with, the national environment protection measures.
 
 ### 11 Time restrictions
 
@@ -247,4 +257,4 @@ The qualifications and certification, competency and training requirements for i
 
 (3) Requirements in relation to keeping information, records and other documents about pollution, including complaints about pollution.
 
-**sch 2:** Am 1999 No 31, Sch 1.37 [14]; 2001 No 56, Sch 1.14 [16]; 2001 No 58, Sch 2 [12]; 2002 No 14, Sch 2 [36]–[38]; 2005 No 96, Sch 1 [145]–[148]; 2006 No 20, Sch 1; 2006 No 58, Sch 1.24 [7] [8]; 2008 No 122, Sch 15.1 [2]; 2022 No 3, Sch 5[76]; 2024 No 10, Sch 1[18] [19]; 2024 No 20, Sch 9[78] [79]; 2025 No 1, Sch 1[5]; 2025 No 58, Sch 9[79]–[84].
+**sch 2:** Am 1999 No 31, Sch 1.37 [14]; 2001 No 56, Sch 1.14 [16]; 2001 No 58, Sch 2 [12]; 2002 No 14, Sch 2 [36]–[38]; 2005 No 96, Sch 1 [145]–[148]; 2006 No 20, Sch 1; 2006 No 58, Sch 1.24 [7] [8]; 2008 No 122, Sch 15.1 [2]; 2022 No 3, Sch 5[76]; 2024 No 10, Sch 1[18] [19]; 2024 No 20, Sch 9[78] [79]; 2025 No 1, Sch 1[5]; 2025 No 58, Sch 9[79]–[84]; 2026 No 52, Sch 6[21]–[23].

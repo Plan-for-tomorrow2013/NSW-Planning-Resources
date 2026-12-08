@@ -1,7 +1,7 @@
 ---
 title: "Protection of the Environment Operations Act 1997"
 document_id: act-1997-156
-current_from: 2026-07-01
+current_from: 2026-12-04
 ---
 
 # Protection of the Environment Operations Act 1997
@@ -79,14 +79,14 @@ being a device that is attached to or forms part of the motor vehicle for use as
 
 **(1) Application for search warrant**
 
-An authorised officer under this Act may apply to an authorised officer within the meaning of the *Law Enforcement (Powers and Responsibilities) Act 2002* for the issue of a search warrant if the authorised officer under this Act believes on reasonable grounds that—
+An authorised officer may apply to a warrant issuing officer for the issue of a search warrant if the authorised officer believes on reasonable grounds that—
 
 - (a) a provision of this Act or the regulations is being or has been contravened at any premises, or
 - (b) there is in or on any premises matter or a thing that is connected with an offence under this Act or the regulations.
 
 **(2) Issue of search warrant**
 
-An authorised officer within the meaning of the *Law Enforcement (Powers and Responsibilities) Act 2002* to whom such an application is made may, if satisfied that there are reasonable grounds for doing so, issue a search warrant authorising an authorised officer under this Act named in the warrant—
+A warrant issuing officer to whom such an application is made may, if satisfied that there are reasonable grounds for doing so, issue a search warrant authorising an authorised officer named in the warrant—
 
 - (a) to enter the premises, and
 - (b) to exercise any function of an authorised officer under this Part.
@@ -105,9 +105,11 @@ In this section—
 
 ***offence*** includes an offence that there are reasonable grounds for believing has been, or is to be, committed.
 
+***warrant issuing officer*** has the same meaning as authorised officer in the *Law Enforcement (Powers and Responsibilities) Act 2002*.
+
 > **Note.** ***premises*** is defined in the Dictionary.
 
-**s 199:** Am 2002 No 14, Sch 2 [15] [16]; 2002 No 103, Sch 4.73 [1]–[4].
+**s 199:** Am 2002 No 14, Sch 2 [15] [16]; 2002 No 103, Sch 4.73 [1]–[4]; 2026 No 48, Sch 1.22[1]–[4].
 
 #### 199A Authorised officers may request assistance
 

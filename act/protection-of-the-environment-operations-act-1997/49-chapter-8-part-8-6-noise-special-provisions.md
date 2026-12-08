@@ -1,7 +1,7 @@
 ---
 title: "Protection of the Environment Operations Act 1997"
 document_id: act-1997-156
-current_from: 2026-07-01
+current_from: 2026-12-04
 ---
 
 # Protection of the Environment Operations Act 1997
@@ -91,13 +91,13 @@ Maximum penalty (subsection (7)): 200 penalty units.
 - (b) ensuring that the notice is complied with, and
 - (c) a matter associated with or incidental to a matter referred to in paragraph (a) or (b).
 
-(1A) Without limiting subsection (1)(c), the costs and expenses incurred by the appropriate regulatory authority in connection with a matter associated with or incidental to a matter referred to in subsection (1)(a) or (b) include costs and expenses incurred in connection with an associated matter before the compliance cost notice was given.
+(1A) Without limiting subsection (1)(c), the costs and expenses incurred by the appropriate regulatory authority in connection with a matter associated with or incidental to a matter referred to in subsection (1)(a) or (b) include costs and expenses incurred in connection with an associated or incidental matter before the noise control notice was given.
 
 (2) A regulatory authority may recover any unpaid amounts specified in a compliance cost notice as a debt in a court of competent jurisdiction.
 
 (3) If the person given a compliance cost notice complies with the notice but was not the person who caused the noise, the cost of complying with the notice may be recovered by the person who complied with the notice as a debt in a court of competent jurisdiction from the person who caused the noise.
 
-**s 267B:** Ins 2005 No 96, Sch 1 [116]. Am 2025 No 58, Sch 9[55] [56].
+**s 267B:** Ins 2005 No 96, Sch 1 [116]. Am 2025 No 58, Sch 9[55] [56]; 2026 No 52, Sch 6[12] [13].
 
 #### Division 2 Noise abatement orders—Local Court
 
@@ -236,34 +236,34 @@ A noise abatement direction may be revoked by the person who gave (or could have
 
 **(1) Complaint for and issue of warrant**
 
-On complaint being made by a police officer to an authorised officer that—
+On complaint being made by a police officer to a warrant issuing officer that—
 
 - (a) the police officer has been denied entry to any specified premises, and
 - (b) the police officer believes that—
   - (i) offensive noise is being emitted from the premises or offensive noise has, within the past 7 days, been emitted from the premises, and
   - (ii) it is necessary for a police officer to enter the premises immediately in order to give a noise abatement direction in relation to offensive noise emitted from the premises or to investigate whether a noise abatement direction has been contravened,
 
-the authorised officer may, if satisfied that there are reasonable grounds for that belief, by warrant, authorise and require the police officer to enter the premises and to give a noise abatement direction or investigate whether a noise abatement direction has been contravened.
+the warrant issuing officer may, if satisfied that there are reasonable grounds for that belief, by warrant, authorise and require the police officer to enter the premises and to give a noise abatement direction or investigate whether a noise abatement direction has been contravened.
 
 **(2) Manner of making complaint**
 
-The complaint may be made by a police officer to the authorised officer in person or by telephone and may be made directly to the authorised officer or, where in all the circumstances it is impracticable to make the complaint directly, by causing the complaint to be transmitted by another police officer by either of those means.
+The complaint may be made by a police officer to the warrant issuing officer in person or by telephone and may be made directly to the warrant issuing officer or, where in all the circumstances it is impracticable to make the complaint directly, by causing the complaint to be transmitted by another police officer by either of those means.
 
 **(3) Indirect complaint**
 
-The fact that the complaint is made to the authorised officer by a police officer who causes the complaint to be transmitted by another police officer to the authorised officer does not, if the authorised officer is of the opinion that it is in all the circumstances impracticable to communicate directly with the police officer making the complaint, prevent the authorised officer being satisfied as to the matters specified in subsection (1).
+The fact that the complaint is made to the warrant issuing officer by a police officer who causes the complaint to be transmitted by another police officer to the warrant issuing officer does not, if the warrant issuing officer is of the opinion that it is in all the circumstances impracticable to communicate directly with the police officer making the complaint, prevent the warrant issuing officer being satisfied as to the matters specified in subsection (1).
 
 **(4) How warrant granted**
 
-The authorised officer grants the warrant by stating the terms of the warrant.
+The warrant issuing officer grants the warrant by stating the terms of the warrant.
 
-**(5) Authorised officer to make record**
+**(5) Warrant issuing officer to make record**
 
-The authorised officer who grants the warrant is required to cause a record to be made in writing in the prescribed form of—
+The warrant issuing officer who grants the warrant is required to cause a record to be made in writing in the prescribed form of—
 
 - (a) the name of the police officer who was the complainant, and
 - (b) where the complaint was transmitted by a police officer on behalf of the complainant—the name of the police officer who transmitted the complaint, and
-- (c) the details of the complaint, including the name of any person who is alleged to have informed the police as to the offensive noise the subject of the warrant and the grounds relied on by the authorised officer to grant the warrant, and
+- (c) the details of the complaint, including the name of any person who is alleged to have informed the police as to the offensive noise the subject of the warrant and the grounds relied on by the warrant issuing officer to grant the warrant, and
 - (d) the terms of the warrant (which must include the address of the premises the subject of the warrant), and
 - (e) the date and time the warrant was granted.
 
@@ -288,7 +288,7 @@ The warrant is not invalidated by any defect, other than a defect that affects t
 The police officer who was the complainant is required to make a record in triplicate in the prescribed form containing the following particulars—
 
 - (a) the address of the premises the subject of the warrant,
-- (b) the name of the authorised officer who granted the warrant,
+- (b) the name of the warrant issuing officer who granted the warrant,
 - (c) the name of the police officer,
 - (d) the time at which the warrant was granted.
 
@@ -307,11 +307,11 @@ The copies of the record made under subsection (10) are to be dealt with as foll
 
 In this section—
 
-***authorised officer*** has the same meaning as in the *Law Enforcement (Powers and Responsibilities) Act 2002*.
-
 ***telephone*** includes a radio or another communication device.
 
-**s 280:** Am 2001 No 121, Sch 2.174 [9]; 2006 No 58, Sch 1.24 [6]; 2025 No 61, Sch 2.78[3]–[8].
+***warrant issuing officer*** has the same meaning as authorised officer in the *Law Enforcement (Powers and Responsibilities) Act 2002*.
+
+**s 280:** Am 2001 No 121, Sch 2.174 [9]; 2006 No 58, Sch 1.24 [6]; 2025 No 61, Sch 2.78[3]–[8]; 2026 No 48, Sch 1.22[5]–[9].
 
 ##### 281 Powers of police after entry by warrant
 

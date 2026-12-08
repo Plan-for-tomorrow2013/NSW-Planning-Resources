@@ -1,7 +1,7 @@
 ---
 title: "Protection of the Environment Operations Act 1997"
 document_id: act-1997-156
-current_from: 2026-07-01
+current_from: 2026-12-04
 ---
 
 # Protection of the Environment Operations Act 1997
@@ -628,4 +628,22 @@ Section 295ZB, as amended by the amendment Act, Schedule 9[60], extends to a ris
 
 The amendments made to Schedule 1, clause 42 and the *Protection of the Environment Operations (General) Regulation 2022*, section 133 by the amendment Act apply only to waste storage on and from the commencement of the amendments.
 
-**sch 5:** Am 1998 No 54, Sch 1.14 [4]; 1999 No 31, Sch 1.37 [16]; 1999 No 80, Sch 3.6 [11]; 2000 No 20, Sch 1 [17] [18]; 2000 No 91, Sch 1 [9] [10]; 2001 No 58, Sch 2 [13]; 2002 No 14, Sch 2 [39] [40]; 2004 No 55, Sch 1.20 [5]; 2005 No 96, Sch 1 [149]–[151]; 2006 No 120, Sch 1.22 [6]; 2011 No 63, Sch 2 [22] [23]; 2013 No 60, Sch 1 [9]; 2014 No 65, Sch 2.1 [13]; 2017 No 21, Sch 3 [16]; 2017 No 63, Sch 1.15 [2]; 2018 No 40, Sch 3.11 [3]; 2022 No 3, Sch 5[80]; 2024 No 10, Sch 1[20]; 2024 No 20, Sch 9[80]; 2025 No 1, Sch 1[6]; 2025 No 58, Sch 9[85]; 2025 No 61, Sch 3.12[3].
+### Part 24 Provisions consequent on enactment of Environmental Legislation Amendment (Plastic Reduction and Container Recycling) Act 2026
+
+#### 1 Definition
+
+In this part—
+
+***amendment Act*** means the *Environmental Legislation Amendment (Plastic Reduction and Container Recycling) Act 2026*.
+
+#### 2 Ancillary directions
+
+The amendment made by the amendment Act, Schedule 2[1] extends in relation to a clean-up notice given to a person by the EPA before the commencement of this part.
+
+#### 3 Recovery of costs
+
+(1) The amendments made by the amendment Act, Schedule 6[2]–[6], [12] and [13] extend to costs and expenses incurred by the EPA, an appropriate regulatory authority or a public authority before the commencement of this part.
+
+(2) The amendments made by the amendment Act, Schedule 2[3], in relation to Schedule 9[29], and [5] extend to costs and expenses incurred by the EPA or an appropriate regulatory authority before the commencement of the *Environmental Legislation Amendment Act 2025*, Schedule 9[29].
+
+**sch 5:** Am 1998 No 54, Sch 1.14 [4]; 1999 No 31, Sch 1.37 [16]; 1999 No 80, Sch 3.6 [11]; 2000 No 20, Sch 1 [17] [18]; 2000 No 91, Sch 1 [9] [10]; 2001 No 58, Sch 2 [13]; 2002 No 14, Sch 2 [39] [40]; 2004 No 55, Sch 1.20 [5]; 2005 No 96, Sch 1 [149]–[151]; 2006 No 120, Sch 1.22 [6]; 2011 No 63, Sch 2 [22] [23]; 2013 No 60, Sch 1 [9]; 2014 No 65, Sch 2.1 [13]; 2017 No 21, Sch 3 [16]; 2017 No 63, Sch 1.15 [2]; 2018 No 40, Sch 3.11 [3]; 2022 No 3, Sch 5[80]; 2024 No 10, Sch 1[20]; 2024 No 20, Sch 9[80]; 2025 No 1, Sch 1[6]; 2025 No 58, Sch 9[85]; 2025 No 61, Sch 3.12[3]; 2026 No 52, Sch 6[24].

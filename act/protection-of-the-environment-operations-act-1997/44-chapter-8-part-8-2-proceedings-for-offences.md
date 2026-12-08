@@ -1,7 +1,7 @@
 ---
 title: "Protection of the Environment Operations Act 1997"
 document_id: act-1997-156
-current_from: 2026-07-01
+current_from: 2026-12-04
 ---
 
 # Protection of the Environment Operations Act 1997
@@ -69,6 +69,7 @@ current_from: 2026-07-01
 - (c6) an offence arising under section 169B (Liability of directors etc for offences by corporation—accessory to the commission of the offences) that is in respect of an offence referred to in paragraphs (a)–(c3) committed by a corporation, or
 - (c7) an offence under section 296C(1), or
 - (c8) an offence under section 296E(1), or
+- (c9) an offence under the *Waste Avoidance and Resource Recovery Act 2001*, section 44 or 47, or
 - (d) an offence against this Act that is declared by the regulations to be a prescribed offence for the purposes of this section.
 
 ***relevant authorised officer*** means—
@@ -77,7 +78,7 @@ current_from: 2026-07-01
 - (b) in relation to proceedings for an offence instituted by or with the consent of a local authority or an officer or employee of such an authority—any authorised officer who is an officer or employee of that authority, or
 - (c) in relation to proceedings for an offence instituted by any other person—any authorised officer.
 
-**s 216:** Am 2001 No 121, Sch 2.174 [4] [5]; 2004 No 55, Sch 1.20 [3] [4]; 2005 No 96, Sch 1 [101]; 2013 No 60, Sch 1 [7]; 2017 No 21, Sch 3 [10]; 2017 No 63, Sch 1.15 [1]; 2018 No 80, Sch 1 [10]; 2022 No 3, Sch 5[57] [58]; 2024 No 10, Sch 1[8] [9].
+**s 216:** Am 2001 No 121, Sch 2.174 [4] [5]; 2004 No 55, Sch 1.20 [3] [4]; 2005 No 96, Sch 1 [101]; 2013 No 60, Sch 1 [7]; 2017 No 21, Sch 3 [10]; 2017 No 63, Sch 1.15 [1]; 2018 No 80, Sch 1 [10]; 2022 No 3, Sch 5[57] [58]; 2024 No 10, Sch 1[8] [9]; 2026 No 52, Sch 6[10].
 
 ##### 216A Multiple contraventions
 

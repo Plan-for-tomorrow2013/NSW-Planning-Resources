@@ -1,7 +1,7 @@
 ---
 title: "Protection of the Environment Operations Act 1997"
 document_id: act-1997-156
-current_from: 2026-07-01
+current_from: 2026-12-04
 ---
 
 # Protection of the Environment Operations Act 1997
@@ -227,7 +227,7 @@ This section does not apply to the deposit of—
 - (c) anything in a place by a person who is the custodian of the place or is acting with the express consent of the custodian of the place, or
 - (d) anything by a person who deposits it in accordance with any regulations made for the purposes of this section or in such circumstances as may be prescribed by any regulations made for the purposes of this section.
 
-**ss 146A–146C:** Ins 2000 No 20, Sch 1 [9].
+**s 146A:** Ins 2000 No 20, Sch 1 [9].
 
 #### 146B Advertising material not to be placed in or on vehicles
 
@@ -250,18 +250,23 @@ This section does not apply to the deposit of—
 
 (4) For the purposes of subsection (3) (a), a person is not the custodian of a vehicle parked at a parking station merely because the person is the custodian of the parking station. In this subsection, ***parking station*** means a place (such as a car park) provided for the parking of vehicles, and includes a place or place of a class prescribed by the regulations.
 
-**ss 146A–146C:** Ins 2000 No 20, Sch 1 [9].
+**s 146B:** Ins 2000 No 20, Sch 1 [9].
 
 #### 146C Offence to cause or ask person to commit offence
 
-A person must not cause, ask, require or induce, or attempt to cause, ask, require or induce, another person to do anything that contravenes or would contravene section 146A or 146B.
+A person must not cause, ask, require or induce, or attempt to cause, ask, require or induce, another person to do anything that contravenes or would contravene section 146A, 146B, 146E(1) or 146E(2).
 
 Maximum penalty—
 
-- in the case of a corporation—30 penalty units, or
-- in the case of an individual—7 penalty units.
+- (a) in relation to section 146A or 146B—
+  - (i) for a corporation—30 penalty units, or
+  - (ii) for an individual—7 penalty units, or
+- (b) in relation to section 146E(2)—
+  - (i) for a corporation—55 penalty units, or
+  - (ii) for an individual—33 penalty units, or
+- (c) in relation to section 146E(1)—10 penalty units.
 
-**ss 146A–146C:** Ins 2000 No 20, Sch 1 [9].
+**s 146C:** Ins 2000 No 20, Sch 1 [9]. Am 2026 No 52, Sch 6[7] [8].
 
 #### 146D
 
@@ -269,50 +274,38 @@ Maximum penalty—
 
 **s 146D:** Ins 2000 No 20, Sch 1 [9]. Am 2001 No 112, Sch 2.29; 2006 No 58, Sch 1.24 [2]; 2006 No 120, Sch 1.22 [1]. Rep 2025 No 58, Sch 9[44].
 
-#### 146E Restrictions on release of balloons
+#### 146E Restrictions on release of lighter-than-air balloons
 
-**(1) Offence of releasing balloons**
+(1) A person must not release a lighter-than-air balloon.
 
-A person who releases 20 or more balloons at or about the same time is guilty of an offence if the balloons are inflated with a gas that causes them to rise in the air.
+Maximum penalty—10 penalty units.
 
-Maximum penalty (for a corporation or an individual): 10 penalty units.
+(2) A person must not release 100 or more lighter-than-air balloons at or about the same time.
 
-**(2) Offence of causing or permitting release of balloons**
+Maximum penalty—
 
-A person who causes or permits the release (whether by one or more than one person) of 20 or more balloons at or about the same time is guilty of an offence if the balloons are inflated with a gas that causes them to rise in the air.
+- (a) for a corporation—55 penalty units, or
+- (b) for an individual—33 penalty units.
 
-Maximum penalty (for a corporation or an individual): 10 penalty units.
+(3) Subsections (1) and (2) do not apply to the release of a lighter-than-air balloon if—
 
-**(3) Aggravated offence**
+- (a) the release is unintentional and without negligence, or
+- (b) the release is inside a building or structure and the balloon does not make its way into the open air, or
+- (c) the balloon is a hot air balloon that is recovered after landing, or
+- (d) the balloon is released for a scientific, including meteorological, purpose.
 
-A person is guilty of an aggravated offence under this subsection if the person commits an offence under subsection (1) or (2) and the number of balloons released is more than 100.
+(4) If the court is satisfied that a person charged with an offence under subsection (2) is not guilty of the offence but is satisfied on the evidence that the person is guilty of an offence under subsection (1), the court may find the person guilty of the offence under subsection (1) and the person is liable to punishment accordingly.
 
-Maximum penalty (instead of any penalty under subsection (1) or (2))—
+(5) In proceedings under this section—
 
-- in the case of a corporation—55 penalty units, or
-- in the case of an individual—33 penalty units.
+- (a) it is not necessary for the prosecution to establish the exact number of lighter-than-air balloons released, and
+- (b) evidence that a balloon rose in the air after being released is, in the absence of evidence to the contrary, evidence that the balloon was a lighter-than air balloon.
 
-**(4) Exceptions**
+(6) In this section—
 
-Subsections (1)–(3) do not apply if—
+***lighter-than-air balloon*** means a balloon that is inflated with a gas that causes the balloon to rise in the air.
 
-- (a) the balloons are released unintentionally and without negligence, or
-- (b) the balloons are released inside a building or structure and do not make their way into the open air, or
-- (c) the balloons are hot air balloons that are recovered after landing, or
-- (d) the balloons are released for scientific (including meteorological) purposes.
-
-**(5) Aggravation not proved**
-
-If the court is satisfied that a person charged with an offence under subsection (3) is not guilty of that offence but is satisfied on the evidence that the person is guilty of an offence under subsection (1) or (2), the court may find the person guilty of the offence under subsection (1) or (2), and the person is liable to punishment accordingly.
-
-**(6) Evidence**
-
-In any proceedings under this section—
-
-- (a) it is not necessary for the prosecutor to establish the exact number of balloons released, and
-- (b) evidence that a balloon rose in the air after being released is, in the absence of evidence to the contrary, evidence that the balloon was inflated with a gas that caused it to rise in the air.
-
-**s 146E:** Ins 2000 No 82, Sch 1 [1].
+**s 146E:** Ins 2000 No 82, Sch 1 [1]. Subst 2026 No 52, Sch 6[9].
 
 #### 146F Application of Part to State waters
 

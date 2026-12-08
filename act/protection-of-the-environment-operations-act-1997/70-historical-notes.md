@@ -1,7 +1,7 @@
 ---
 title: "Protection of the Environment Operations Act 1997"
 document_id: act-1997-156
-current_from: 2026-07-01
+current_from: 2026-12-04
 ---
 
 # Protection of the Environment Operations Act 1997
@@ -112,11 +112,15 @@ current_from: 2026-07-01
 |  | No 20 | *Environment Protection Legislation Amendment (Stronger Regulation and Penalties) Act 2024*. Assented to 3.4.2024. Date of commencement of Sch 9[1]–[8] [10]–[79] and [81]–[84], assent, sec 2(c); date of commencement of Sch 9[9], 1.7.2024, sec 2(a); date of commencement of Sch 9[80], immediately after the commencement of *Environmental Legislation Amendment (Hazardous Chemicals) Act 2024*, Sch 1[21] (ie 25.3.2024), sec 2(b). |
 |  | No 47 | *Statute Law (Miscellaneous Provisions) Act 2024*. Assented to 9.8.2024. Date of commencement, assent, sec 2. |
 | **2025** | No 1 | *Protection of the Environment Legislation Amendment (FOGO Recycling) Act 2025*. Assented to 2.3.2025. Date of commencement, assent, sec 2. |
-|  | No 58 | *Environmental Legislation Amendment Act 2025*. Assented to 23.9.2025. Date of commencement of Sch 9[1]–[7] [14] [31]–[40] [43]–[46] [50]–[60] [65] [74]–[84] [85], except to the extent it inserts cll titled “Preliminary investigation notices” and “Exceptions”, and [86], 12.12.2025, sec 2(b) and 2025 (660) LW 12.12.2025; date of commencement of Sch 9[8]–[13] [15]–[30] [41] [42] [48] [49] [61]–[64] [66]–[73] and [85], to the extent it inserts cll titled “Preliminary investigation notices” and “Exceptions”: not in force; date of commencement of Sch 9[47], assent, sec 2(a). |
+|  | No 58 | *Environmental Legislation Amendment Act 2025*. Assented to 23.9.2025. Date of commencement of Sch 9[1]–[7] [14] [31]–[40] [43]–[46] [50]–[60] [65] [74]–[84] [85], except to the extent it inserts cll titled “Preliminary investigation notices” and “Exceptions”, and [86], 12.12.2025, sec 2(b) and 2025 (660) LW 12.12.2025; date of commencement of Sch 9[8]–[13] [41] [42] [48] [49] [61]–[64] [66]–[73] and [85], to the extent it inserts cll titled “Preliminary investigation notices” and “Exceptions”: not in force; date of commencement of Sch 9[15]–[30A], 4.12.2026, sec 2(b) and 2026 (696) LW 4.12.2026; date of commencement of Sch 9[47], assent, sec 2(a). Amended by *Environmental Legislation Amendment (Plastic Reduction and Container Recycling) Act 2026* No 52. Assented to 28.10.2026. Date of commencement of Sch 2, assent, sec 2(b). Sch 9[17] was without effect as the item was repealed by the *Environmental Legislation Amendment (Plastic Reduction and Container Recycling) Act 2026* No 52, Sch 2[2]. |
 |  | No 61 | *Local Court and Bail Legislation Amendment Act 2025*. Assented to 28.10.2025. Date of commencement of Sch 2.78, 28.3.2026, sec 2(b) and 2026 (82) LW 13.3.2026; date of commencement of Sch 3, assent, sec 2(a). |
 |  | No 71 | *Environmental Planning and Assessment Amendment (Planning System Reforms) Act 2025*. Assented to 24.11.2025. Date of commencement of Sch 3.8, 1.7.2026, sec 2 and 2026 (266) LW 19.6.2026. |
 | **2026** | (227) | *Protection of the Environment Operations Legislation Amendment (Miscellaneous) Regulation 2026*. LW 29.5.2026. Date of commencement of Sch 1, on publication on LW, sec 2(b). |
 |  | No 15 | *Statute Law (Miscellaneous Provisions) Act 2026*. Assented to 10.6.2026. Date of commencement of Sch 2.115, assent, sec 2(d). |
+|  | No 36 | *Contemporary Music Act 2026*. Assented to 1.10.2026. Date of commencement of Sch 4.6, 20.11.2026, sec 2(c) and 2026 (643) LW 20.11.2026. |
+|  | (563) | *Protection of the Environment Operations Legislation Amendment Regulation 2026*. LW 16.10.2026. Date of commencement, on publication on LW, sec 2. |
+|  | No 48 | *Justice Legislation Amendment (Miscellaneous) Act 2026*. Assented to 28.10.2026. Date of commencement of Sch 1.22, assent, sec 2(b). |
+|  | No 52 | *Environmental Legislation Amendment (Plastic Reduction and Container Recycling) Act 2026*. Assented to 28.10.2026. Date of commencement of Sch 6, assent, sec 2(b). |
 
 Amendments made to this Act prior to 1.4.2005, by regulations under secs 5 (3) and 323, are listed only in the Table of amendments.
 
@@ -165,17 +169,17 @@ Amendments made to this Act prior to 1.4.2005, by regulations under secs 5 (3) a
 | Chapter 4, heading | Am 2024 No 20, Sch 9[13]. |
 | Chapter 4, Part 4.1A | Ins 2024 No 20, Sch 9[14]. |
 | Sec 90A | Ins 2024 No 20, Sch 9[14]. |
-| Sec 90B | Ins 2024 No 20, Sch 9[14]. |
-| Sec 90C | Ins 2024 No 20, Sch 9[14]. |
-| Sec 90D | Ins 2024 No 20, Sch 9[14]. |
-| Sec 90E | Ins 2024 No 20, Sch 9[14]. |
-| Sec 90F | Ins 2024 No 20, Sch 9[14]. |
-| Sec 90G | Ins 2024 No 20, Sch 9[14]. |
-| Sec 90H | Ins 2024 No 20, Sch 9[14]. |
+| Sec 90B | Ins 2024 No 20, Sch 9[14]. Am 2025 No 58, Sch 9[15] (am 2026 No 52, Sch 2[1]) [16] (am 2026 No 52, Sch 2[1]). |
+| Sec 90C | Ins 2024 No 20, Sch 9[14]. Am 2025 No 58, Sch 9[18] (am 2026 No 52, Sch 2[3]) [19] (am 2026 No 52, Sch 2[4]). |
+| Sec 90D | Ins 2024 No 20, Sch 9[14]. Am 2025 No 58, Sch 9[20] (am 2026 No 52, Sch 2[4]). |
+| Sec 90E | Ins 2024 No 20, Sch 9[14]. Am 2025 No 58, Sch 9[21] (am 2026 No 52, Sch 2[3]) [22] (am 2026 No 52, Sch 2[4]). |
+| Sec 90F | Ins 2024 No 20, Sch 9[14]. Am 2025 No 58, Sch 9[23] (am 2026 No 52, Sch 2[4]) [24] (am 2026 No 52, Sch 2[4]). |
+| Sec 90G | Ins 2024 No 20, Sch 9[14]. Am 2025 No 58, Sch 9[25] (am 2026 No 52, Sch 2[3]) [26] (am 2026 No 52, Sch 2[4]) [27] (am 2026 No 52, Sch 2[4]) [28] [29] (am 2026 No 52, Sch 2[3]) [30] (am 2026 No 52, Sch 2[4]). |
+| Sec 90H | Ins 2024 No 20, Sch 9[14]. Am 2025 No 58, Sch 9[30A] (ins 2026 No 52, Sch 2[5]). |
 | Sec 90I | Ins 2024 No 20, Sch 9[14]. |
 | Sec 91 | Am 2005 No 96, Sch 1 [42]; 2012 No 97, Sch 1.34 [7]; 2014 No 65, Sch 2.1 [2]; 2022 No 3, Sch 5[25]–[30]; 2024 No 20, Sch 9[15] [16]. |
 | Sec 91A | Ins 2022 No 3, Sch 5[31]. Am 2023 No 30, Sch 2.5[1]. |
-| Sec 91AA | Ins 2025 No 58, Sch 9[31]. |
+| Sec 91AA | Ins 2025 No 58, Sch 9[31]. Am 2026 No 52, Sch 6[1]. |
 | Sec 91B | Ins 2022 No 3, Sch 5[31]. Am 2024 No 20, Sch 9[5]–[8]. |
 | Sec 92 | Am 2015 No 5, Sch 8.21 [2]. |
 | Sec 93 | Am 2001 No 56, Sch 1.14 [7]; 2025 No 58, Sch 9[32]. |
@@ -194,7 +198,7 @@ Amendments made to this Act prior to 1.4.2005, by regulations under secs 5 (3) a
 | Sec 94J | Ins 2024 No 20, Sch 9[18]. |
 | Sec 94K | Ins 2024 No 20, Sch 9[18]. |
 | Sec 94L | Ins 2024 No 20, Sch 9[18]. |
-| Sec 94M | Ins 2024 No 20, Sch 9[18]. Am 2025 No 58, Sch 9[33]–[35]. |
+| Sec 94M | Ins 2024 No 20, Sch 9[18]. Am 2025 No 58, Sch 9[33]–[35]; 2026 No 52, Sch 6[2]. |
 | Sec 94N | Ins 2024 No 20, Sch 9[18]. |
 | Sec 94O | Ins 2024 No 20, Sch 9[18]. |
 | Sec 95 | Am 2005 No 96, Sch 1 [45]. |
@@ -206,7 +210,7 @@ Amendments made to this Act prior to 1.4.2005, by regulations under secs 5 (3) a
 | Sec 101 | Am 2022 No 3, Sch 5[33] [34]. |
 | Sec 101A | Ins 2022 No 3, Sch 5[35]. |
 | Sec 102 | Am 2005 No 96, Sch 1 [53]; 2012 No 97, Sch 1.34 [9]; 2024 No 20, Sch 9[5]–[8]. |
-| Sec 104 | Am 2009 No 56, Sch 1.32 [1]; 2022 No 3, Sch 5[36] [37]; 2025 No 58, Sch 9[36]–[38]. |
+| Sec 104 | Am 2009 No 56, Sch 1.32 [1]; 2022 No 3, Sch 5[36] [37]; 2025 No 58, Sch 9[36]–[38]; 2026 No 52, Sch 6[3]–[6]. |
 | Sec 105 | Am 2023 No 30, Sch 2.5[2]. |
 | Sec 107 | Am 2005 No 96, Sch 1 [54]. |
 | Sec 108A | Ins 2024 No 20, Sch 9[19]. Am 2025 No 58, Sch 9[39]. |
@@ -254,9 +258,11 @@ Amendments made to this Act prior to 1.4.2005, by regulations under secs 5 (3) a
 | Sec 145 | Subst 2000 No 20, Sch 1 [7]. Am 2005 No 96, Sch 1 [71]; 2024 No 20, Sch 9[41]. |
 | Sec 145A | Ins 2000 No 20, Sch 1 [7]. Subst 2024 No 20, Sch 9[42]. |
 | Sec 146 | Am 2000 No 20, Sch 1 [8]; 2000 No 93, Sch 1.18 [1]–[5]; 2005 No 96, Sch 1 [72]; 2016 No 13, Sch 2.8 [1]–[4]. |
-| Secs 146A–146C | Ins 2000 No 20, Sch 1 [9]. |
+| Sec 146A | Ins 2000 No 20, Sch 1 [9]. |
+| Sec 146B | Ins 2000 No 20, Sch 1 [9]. |
+| Sec 146C | Ins 2000 No 20, Sch 1 [9]. Am 2026 No 52, Sch 6[7] [8]. |
 | Sec 146D | Ins 2000 No 20, Sch 1 [9]. Am 2001 No 112, Sch 2.29; 2006 No 58, Sch 1.24 [2]; 2006 No 120, Sch 1.22 [1]. Rep 2025 No 58, Sch 9[44]. |
-| Sec 146E | Ins 2000 No 82, Sch 1 [1]. |
+| Sec 146E | Ins 2000 No 82, Sch 1 [1]. Subst 2026 No 52, Sch 6[9]. |
 | Sec 146F | Ins 2012 No 5, Sch 1.5 [2]. |
 | Sec 147 | Am 2025 No 58, Sch 9[45]. |
 | Sec 148 | Am 2005 No 96, Sch 1 [73] [74]; 2011 No 63, Sch 2 [2]–[4]; 2014 No 65, Sch 2.1 [6]; 2015 No 19, Sch 15.14; 2022 No 3, Sch 5[44]; 2025 No 58, Sch 9[46] [47]. |
@@ -325,7 +331,7 @@ Amendments made to this Act prior to 1.4.2005, by regulations under secs 5 (3) a
 | Sec 196 | Am 1999 No 80, Sch 3.6 [4]; 2017 No 21, Sch 3 [8] [9]; 2024 No 10, Sch 1[5]. |
 | Sec 198 | Am 1999 No 80, Sch 3.6 [5] [6]; 2000 No 53, Sch 1.23 [1]; 2024 No 20, Sch 9[49]. |
 | Sec 198A | Ins 2005 No 96, Sch 1 [87]. |
-| Sec 199 | Am 2002 No 14, Sch 2 [15] [16]; 2002 No 103, Sch 4.73 [1]–[4]. |
+| Sec 199 | Am 2002 No 14, Sch 2 [15] [16]; 2002 No 103, Sch 4.73 [1]–[4]; 2026 No 48, Sch 1.22[1]–[4]. |
 | Sec 199A | Ins 1999 No 80, Sch 3.6 [7]. |
 | Sec 203 | Am 1997 No 156, sec 203(10); 2005 No 96, Sch 1 [88]; 2020 No 5, Sch 1.25; 2021 No 5, Sch 1.22; 2022 No 5, Sch 1.14. |
 | Sec 203A | Ins 2005 No 96, Sch 1 [89]. |
@@ -345,7 +351,7 @@ Amendments made to this Act prior to 1.4.2005, by regulations under secs 5 (3) a
 | Sec 212E | Ins 2005 No 96, Sch 1 [98]. |
 | Sec 213 | Am 2001 No 58, Sch 2 [8]; 2005 No 96, Sch 1 [99] [100]. Subst 2021 No 31, Sch 3.3[2]. Am 2022 No 3, Sch 5[56]; 2024 No 10, Sch 1[7]; 2025 No 58, Sch 9[50]. |
 | Sec 215 | Am 1999 No 85, Sch 2.50; 2001 No 121, Sch 2.174 [3]; 2007 No 94, Sch 2; 2011 No 63, Sch 2 [14]; 2024 No 20, Sch 9[52]. |
-| Sec 216 | Am 2001 No 121, Sch 2.174 [4] [5]; 2004 No 55, Sch 1.20 [3] [4]; 2005 No 96, Sch 1 [101]; 2013 No 60, Sch 1 [7]; 2017 No 21, Sch 3 [10]; 2017 No 63, Sch 1.15 [1]; 2018 No 80, Sch 1 [10]; 2022 No 3, Sch 5[57] [58]; 2024 No 10, Sch 1[8] [9]. |
+| Sec 216 | Am 2001 No 121, Sch 2.174 [4] [5]; 2004 No 55, Sch 1.20 [3] [4]; 2005 No 96, Sch 1 [101]; 2013 No 60, Sch 1 [7]; 2017 No 21, Sch 3 [10]; 2017 No 63, Sch 1.15 [1]; 2018 No 80, Sch 1 [10]; 2022 No 3, Sch 5[57] [58]; 2024 No 10, Sch 1[8] [9]; 2026 No 52, Sch 6[10]. |
 | Sec 216A | Ins 2024 No 20, Sch 9[53]. Am 2025 No 58, Sch 9[51] [52]. |
 | Sec 218 | Am 2000 No 20, Sch 1 [10] [11]; 2001 No 56, Sch 1.14 [11]; 2015 No 5, Sch 8.21 [3]; 2024 No 20, Sch 9[54] [55]. |
 | Sec 218A | Ins 2005 No 96, Sch 1 [102]. |
@@ -380,7 +386,7 @@ Amendments made to this Act prior to 1.4.2005, by regulations under secs 5 (3) a
 | Sec 253A | Ins 2005 No 96, Sch 1 [111]. Am 2014 No 65, Sch 2.1 [10]. |
 | Sec 253B | Ins 2024 No 20, Sch 9[61]. |
 | Sec 254 | Am 2011 No 63, Sch 2 [15]; 2022 No 3, Sch 5[64]. |
-| Sec 256 | Am 2000 No 20, Sch 1 [15]; 2000 No 82, Sch 1 [2]; 2024 No 20, Sch 9[62] [63]. |
+| Sec 256 | Am 2000 No 20, Sch 1 [15]; 2000 No 82, Sch 1 [2]; 2024 No 20, Sch 9[62] [63]; 2026 No 52, Sch 6[11]. |
 | Sec 257 | Am 1998 No 54, Sch 1.14 [2]. |
 | Sec 259 | Am 2011 No 63, Sch 2 [16]; 2022 No 3, Sch 5[65]. |
 | Sec 261 | Am 2002 No 14, Sch 2 [29] [30]; 2002 No 53, Sch 1.22 [2]; 2005 No 96, Sch 1 [112]; 2011 No 63, Sch 2 [17] [18]; 2022 No 3, Sch 5[66] [67]; 2024 No 10, Sch 1[10]; 2024 No 20, Sch 9[64] [65]. |
@@ -389,7 +395,7 @@ Amendments made to this Act prior to 1.4.2005, by regulations under secs 5 (3) a
 | Sec 264 | Am 2005 No 96, Sch 1 [114]. |
 | Sec 267 | Subst 2005 No 96, Sch 1 [115]. |
 | Sec 267A | Ins 2005 No 96, Sch 1 [116]. |
-| Sec 267B | Ins 2005 No 96, Sch 1 [116]. Am 2025 No 58, Sch 9[55] [56]. |
+| Sec 267B | Ins 2005 No 96, Sch 1 [116]. Am 2025 No 58, Sch 9[55] [56]; 2026 No 52, Sch 6[12] [13]. |
 | Sec 268 | Am 2001 No 121, Sch 2.174 [6]–[8]. Subst 2002 No 99, Sch 1.7. Am 2007 No 94, Schs 1.85 [1], 2. |
 | Sec 270 | Am 2015 No 5, Sch 8.21 [5]. |
 | Sec 271 | Subst 2005 No 96, Sch 1 [117]. |
@@ -399,10 +405,11 @@ Amendments made to this Act prior to 1.4.2005, by regulations under secs 5 (3) a
 | Sec 276 | Am 2025 No 58, Sch 9[57]. |
 | Sec 277 | Am 2025 No 58, Sch 9[58]. |
 | Sec 278 | Am 2005 No 96, Sch 1 [118]; 2015 No 5, Sch 8.21 [6]. |
-| Sec 280 | Am 2001 No 121, Sch 2.174 [9]; 2006 No 58, Sch 1.24 [6]; 2025 No 61, Sch 2.78[3]–[8]. |
+| Sec 280 | Am 2001 No 121, Sch 2.174 [9]; 2006 No 58, Sch 1.24 [6]; 2025 No 61, Sch 2.78[3]–[8]; 2026 No 48, Sch 1.22[5]–[9]. |
 | Sec 281 | Am 2022 No 3, Sch 5[69]. |
 | Sec 284 | Am 2024 No 20, Sch 9[67]. |
 | Sec 285 | Am 2005 No 96, Sch 1 [119]–[121]. |
+| Sec 286 | Subst 2026 No 52, Sch 6[14]. |
 | Sec 286A | Ins 2024 No 20, Sch 9[68]. Am 2025 No 58, Sch 9[59]. |
 | Sec 286B | Ins 2024 No 20, Sch 9[68]. |
 | Sec 286C | Ins 2024 No 20, Sch 9[68]. |
@@ -476,20 +483,21 @@ Amendments made to this Act prior to 1.4.2005, by regulations under secs 5 (3) a
 | Sec 307A | Ins 2022 No 3, Sch 5[73]. |
 | Sec 308 | Am 2001 No 56, Sch 1.14 [14] [15]; 2005 No 96, Sch 1 [132]; 2011 No 63, Sch 2 [20] [21]; 2017 No 21, Sch 3 [14]; 2018 No 25, Sch 2.27 [7]; 2024 No 10, Sch 1[13]. |
 | Sec 317 | Am 2017 No 65, Sch 2.25. |
-| Sec 319 | Am 1998 No 120, Sch 1.35 [5]; 2001 No 58, Sch 2 [9]; 2005 No 96, Sch 1 [133]–[135]; 2024 No 10, Sch 1[14]. Subst 2025 No 58, Sch 9[74]. |
+| Sec 319 | Am 1998 No 120, Sch 1.35 [5]; 2001 No 58, Sch 2 [9]; 2005 No 96, Sch 1 [133]–[135]; 2024 No 10, Sch 1[14]. Subst 2025 No 58, Sch 9[74]. Am 2026 No 52, Sch 6[15]–[18]. |
 | Sec 319A | Ins 2002 No 14, Sch 2 [34]. Am 2005 No 96, Sch 1 [136]–[138]. |
 | Sec 319B | Ins 2024 No 20, Sch 9[69]. |
 | Sec 320 | Am 1998 No 120, Sch 1.35 [6]; 2009 No 54, Sch 2.38. |
 | Sec 320A | Ins 2002 No 14, Sch 2 [35]. Am 2005 No 96, Sch 1 [139]; 2022 No 3, Sch 5[74]. Subst 2024 No 20, Sch 9[70]. |
 | Sec 320B | Ins 2025 No 58, Sch 9[75]. |
 | Sec 321 | Subst 2024 No 20, Sch 9[71]. |
-| Sec 323 | Am 2000 No 20, Sch 1 [16]; 2003 No 43, Sch 1.6; 2005 No 96, Sch 1 [140]; 2024 No 20, Sch 9[72] [73]. |
+| Sec 322A | Ins 2026 No 36, Sch 4.6. |
+| Sec 323 | Am 2000 No 20, Sch 1 [16]; 2003 No 43, Sch 1.6; 2005 No 96, Sch 1 [140]; 2024 No 20, Sch 9[72] [73]; 2026 No 52, Sch 6[19] [20]. |
 | Sec 325 | Rep 1999 No 85, Sch 4. |
-| Sch 1 | Am GG No 53 of 30.4.1999, p 2899; GG No 72 of 25.6.1999, p 4226; GG No 42 of 31.3.2000, p 2682; GG No 57 of 12.5.2000, p 3837; GG No 71 of 16.6.2000, p 4998; GG No 54 of 16.3.2001, p 1245; GG No 60 of 30.3.2001, p 1600; 2001 No 58, Sch 2 [10] [11]; GG No 150 of 5.10.2001, p 8381; 2005 No 96, Sch 1 [141]–[144]. Subst 2008 (109), Sch 1. Am 2008 No 122, Sch 15.1 [1]; 2009 (210), Sch 1 [1]–[14]; 2009 No 106, Sch 1.13 [1] [2]; 2009 (593), Sch 1 [1]–[6]; 2011 (554), Sch 1 [1]–[9]; 2012 No 96, Sch 4.30; 2013 (341), Sch 1 [1]–[5]; 2014 (666), Sch 2 [1]–[35]; 2014 (852), Sch 1 [1] [2]; 2017 (118), Sch 1 [1]–[3]; 2018 No 40, Sch 3.11 [2]; 2018 (643), Sch 1 [1]–[7]; 2019 (88), Sch 1 [1] [2]; 2019 (319), Sch 1 [1]–[12]; 2022 No 3, Sch 5[75]; 2022 No 8, Sch 5.7; 2022 (449), Sch 9[1]–[16]; 2023 (51), Sch 1.1[1] [2]; 2023 (72), Sch 1[1] [2]; 2023 No 30, Sch 2.7[1]; 2024 No 10, Sch 1[15]–[17]; 2024 No 20, Sch 9[74]–[77]; 2025 No 58, Sch 9[76]–[78]; 2026 (227), Sch 1[1]–[6]. |
-| Sch 2 | Am 1999 No 31, Sch 1.37 [14]; 2001 No 56, Sch 1.14 [16]; 2001 No 58, Sch 2 [12]; 2002 No 14, Sch 2 [36]–[38]; 2005 No 96, Sch 1 [145]–[148]; 2006 No 20, Sch 1; 2006 No 58, Sch 1.24 [7] [8]; 2008 No 122, Sch 15.1 [2]; 2022 No 3, Sch 5[76]; 2024 No 10, Sch 1[18] [19]; 2024 No 20, Sch 9[78] [79]; 2025 No 1, Sch 1[5]; 2025 No 58, Sch 9[79]–[84]. |
+| Sch 1 | Am GG No 53 of 30.4.1999, p 2899; GG No 72 of 25.6.1999, p 4226; GG No 42 of 31.3.2000, p 2682; GG No 57 of 12.5.2000, p 3837; GG No 71 of 16.6.2000, p 4998; GG No 54 of 16.3.2001, p 1245; GG No 60 of 30.3.2001, p 1600; 2001 No 58, Sch 2 [10] [11]; GG No 150 of 5.10.2001, p 8381; 2005 No 96, Sch 1 [141]–[144]. Subst 2008 (109), Sch 1. Am 2008 No 122, Sch 15.1 [1]; 2009 (210), Sch 1 [1]–[14]; 2009 No 106, Sch 1.13 [1] [2]; 2009 (593), Sch 1 [1]–[6]; 2011 (554), Sch 1 [1]–[9]; 2012 No 96, Sch 4.30; 2013 (341), Sch 1 [1]–[5]; 2014 (666), Sch 2 [1]–[35]; 2014 (852), Sch 1 [1] [2]; 2017 (118), Sch 1 [1]–[3]; 2018 No 40, Sch 3.11 [2]; 2018 (643), Sch 1 [1]–[7]; 2019 (88), Sch 1 [1] [2]; 2019 (319), Sch 1 [1]–[12]; 2022 No 3, Sch 5[75]; 2022 No 8, Sch 5.7; 2022 (449), Sch 9[1]–[16]; 2023 (51), Sch 1.1[1] [2]; 2023 (72), Sch 1[1] [2]; 2023 No 30, Sch 2.7[1]; 2024 No 10, Sch 1[15]–[17]; 2024 No 20, Sch 9[74]–[77]; 2025 No 58, Sch 9[76]–[78]; 2026 (227), Sch 1[1]–[6]; 2026 (563), Sch 1[1]–[3]. |
+| Sch 2 | Am 1999 No 31, Sch 1.37 [14]; 2001 No 56, Sch 1.14 [16]; 2001 No 58, Sch 2 [12]; 2002 No 14, Sch 2 [36]–[38]; 2005 No 96, Sch 1 [145]–[148]; 2006 No 20, Sch 1; 2006 No 58, Sch 1.24 [7] [8]; 2008 No 122, Sch 15.1 [2]; 2022 No 3, Sch 5[76]; 2024 No 10, Sch 1[18] [19]; 2024 No 20, Sch 9[78] [79]; 2025 No 1, Sch 1[5]; 2025 No 58, Sch 9[79]–[84]; 2026 No 52, Sch 6[21]–[23]. |
 | Sch 2A | Ins 2015 No 42, Sch 1. Am 2015 No 40, Sch 3.6; 2022 No 3, Sch 5[77]–[79]; 2026 No 15, Sch 2.115[2]. |
 | Sch 4 | Am 1998 No 54, Sch 1.14 [3]; 1999 No 31, Sch 1.37 [15]. Rep 1999 No 85, Sch 4. |
-| Sch 5 | Am 1998 No 54, Sch 1.14 [4]; 1999 No 31, Sch 1.37 [16]; 1999 No 80, Sch 3.6 [11]; 2000 No 20, Sch 1 [17] [18]; 2000 No 91, Sch 1 [9] [10]; 2001 No 58, Sch 2 [13]; 2002 No 14, Sch 2 [39] [40]; 2004 No 55, Sch 1.20 [5]; 2005 No 96, Sch 1 [149]–[151]; 2006 No 120, Sch 1.22 [6]; 2011 No 63, Sch 2 [22] [23]; 2013 No 60, Sch 1 [9]; 2014 No 65, Sch 2.1 [13]; 2017 No 21, Sch 3 [16]; 2017 No 63, Sch 1.15 [2]; 2018 No 40, Sch 3.11 [3]; 2022 No 3, Sch 5[80]; 2024 No 10, Sch 1[20]; 2024 No 20, Sch 9[80]; 2025 No 1, Sch 1[6]; 2025 No 58, Sch 9[85]; 2025 No 61, Sch 3.12[3]. |
+| Sch 5 | Am 1998 No 54, Sch 1.14 [4]; 1999 No 31, Sch 1.37 [16]; 1999 No 80, Sch 3.6 [11]; 2000 No 20, Sch 1 [17] [18]; 2000 No 91, Sch 1 [9] [10]; 2001 No 58, Sch 2 [13]; 2002 No 14, Sch 2 [39] [40]; 2004 No 55, Sch 1.20 [5]; 2005 No 96, Sch 1 [149]–[151]; 2006 No 120, Sch 1.22 [6]; 2011 No 63, Sch 2 [22] [23]; 2013 No 60, Sch 1 [9]; 2014 No 65, Sch 2.1 [13]; 2017 No 21, Sch 3 [16]; 2017 No 63, Sch 1.15 [2]; 2018 No 40, Sch 3.11 [3]; 2022 No 3, Sch 5[80]; 2024 No 10, Sch 1[20]; 2024 No 20, Sch 9[80]; 2025 No 1, Sch 1[6]; 2025 No 58, Sch 9[85]; 2025 No 61, Sch 3.12[3]; 2026 No 52, Sch 6[24]. |
 | Sch 6, heading (previously Dictionary, heading) | Subst 2024 No 20, Sch 9[81]. |
 | Sch 6 (previously Dictionary) | Am 1998 No 120, Sch 1.35 [7]; 1999 No 19, Sch 2.32 [6] [7]; 1999 No 31, Sch 1.37 [17]; 2000 No 20, Sch 1 [19]; 2000 No 53, Sch 1.23 [2]; 2002 No 14, Sch 2 [41] [42]; 2005 No 11, Sch 3.29 [1] [2]; 2005 No 96, Sch 1 [152]–[158]; 2006 No 58, Sch 1.24 [9]; 2006 No 84, Sch 2.13; 2006 No 120, Sch 1.22 [7]; 2008 No 95, Sch 2.9 [1] [2]; 2011 No 63, Sch 2 [24]; 2012 No 96, Sch 4.30; 2013 No 19, Sch 4.64 [4]; 2014 No 65, Sch 2.1 [14]; 2014 No 72, Sch 4.13 [2]; 2017 No 17, Sch 4.79; 2017 No 21, Sch 3 [17] [18]; 2017 No 22, Sch 2.35; 2018 No 80, Sch 1 [12]; 2020 No 30, Schs 1.35[8], 2.32, 4.77; 2022 No 3, Sch 5[81] [82]; 2024 No 10, Sch 1[21]. Renumbered 2024 No 20, Sch 9[81]. Am 2024 No 20, Sch 9[82]–[84]; 2025 No 58, Sch 9[86]. |
 | Dictionary, heading | Renumbered as Sch 6, heading, 2024 No 20, Sch 9[81]. |
