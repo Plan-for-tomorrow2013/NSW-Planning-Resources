@@ -1,7 +1,7 @@
 ---
 title: "Water Management (General) Regulation 2025"
 document_id: sl-2025-0438
-current_from: 2026-09-04
+current_from: 2026-12-04
 ---
 
 # Water Management (General) Regulation 2025
@@ -18,6 +18,7 @@ section 140
 | Section 60B(2) | $3,000 | $6,000 |
 | Section 60C(2) | $7,700 | $15,400 |
 | Section 60D | $3,000 | $6,000 |
+| Section 87E(2) | $1,750 | $1,750 |
 | Section 91A(1) | $3,000 | $6,000 |
 | Section 91A(2) | $3,000 | $6,000 |
 | Section 91B(1) | $3,000 | $6,000 |
@@ -65,4 +66,4 @@ section 140
 | Section 103(3) | $1,000 | — |
 | Section 104(2) | $1,000 | — |
 
-**sch 11:** Am 2025 No 70, Sch 4[4]; 2026 (244), Sch 1[2].
+**sch 11:** Am 2025 No 70, Sch 4[4]; 2026 (244), Sch 1[2]; 2026 (707), Sch 1[3].

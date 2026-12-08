@@ -1,7 +1,7 @@
 ---
 title: "Water Management (General) Regulation 2025"
 document_id: sl-2025-0438
-current_from: 2026-09-04
+current_from: 2026-12-04
 ---
 
 # Water Management (General) Regulation 2025
@@ -16,6 +16,7 @@ current_from: 2026-09-04
 
 For the Act, section 57(1)(l), the following categories of access licence are prescribed—
 
+- (a1) active environmental water connectivity access licence,
 - (a) aquifer (general security) access licence,
 - (b) aquifer (high security) access licence,
 - (c) Coleambally irrigation (conveyance) access licence,
@@ -34,7 +35,9 @@ For the Act, section 57(1)(l), the following categories of access licence are pr
 - (p) unregulated river (high flow) access licence,
 - (q) unregulated river (regulated supply) access licence,
 - (r) unregulated river (regulated supply—local water utility) access licence,
-- (s) unregulated river (special additional high flow) access licence,
+- (s) unregulated river (special additional high flow) access licence.
+
+**s 12:** Am 2026 (708), Sch 1[1] [2].
 
 ##### 13 Subcategories of access licences
 
@@ -42,10 +45,11 @@ For the Act, section 57(2), the subcategories specified in Schedule 3 are prescr
 
 > **Note—** An access licence of a subcategory of access licence is a specific purpose access licence. See the Act, Dictionary definition of ***specific purpose access licence***, paragraph (d).
 
-##### 14 Definition of “specific purpose access licences”
+##### 14 Definition of “specific purpose access licence”
 
 For the Act, Dictionary, definition of ***specific purpose access licence***, paragraph (e), the following types of access licence are declared to be specific purpose access licences—
 
+- (a1) active environmental water connectivity access licence,
 - (a) domestic and stock (conveyance) access licence,
 - (b) major utility (Barnard) access licence,
 - (c) Penrith Lakes Scheme (initial fill of the lakes that form part of the Scheme) access licence,
@@ -54,6 +58,8 @@ For the Act, Dictionary, definition of ***specific purpose access licence***, pa
 - (f) unregulated river pumped hydro-electricity generation (construction and initial storage fill) access licence,
 - (g) unregulated river (regulated supply) access licence,
 - (h) unregulated river (regulated supply—local water utility) access licence.
+
+**s 14:** Am 2026 (708), Sch 1[3] [4].
 
 ##### 15 Priorities between different categories of access licence
 
@@ -171,7 +177,11 @@ For the Act, section 87(3), a claim must be made in the approved form.
 - (h) a Riverina Water County Council PFAS Alternate Supply access licence if the application is made—
   - (i) by the Riverina Water County Council, and
   - (ii) for the purpose of town water supply, and
-  - (iii) in the event of PFAS contamination of the groundwater used for the Wagga Wagga town water supply.
+  - (iii) in the event of PFAS contamination of the groundwater used for the Wagga Wagga town water supply,
+- (i) an active environmental water connectivity access licence if the application is made—
+  - (i) by the Crown in right of the Commonwealth, and
+  - (ii) for the Lower Darling Regulated River Water Source to which the *Water Sharing Plan for the New South Wales Murray and Lower Darling Regulated Rivers Water Sources 2016* applies, and
+  - (iii) for a share component of 1 unit.
 
 (2) An application for a domestic and stock access licence, other than a domestic and stock (domestic) access licence, may be made if—
 
@@ -198,6 +208,8 @@ For the Act, section 87(3), a claim must be made in the approved form.
 | Unregulated river access licence | Newcastle Racecourse | Enable water to be taken from the Newcastle water source for use on the Newcastle Racecourse and nearby playing fields |
 | Unregulated river access licence | Snowy 2.0 project | — |
 | Unregulated river access licence | Town water supply | Supply water to communities for domestic consumption and commercial activities |
+
+**s 24:** Am 2026 (708), Sch 1[5].
 
 ##### 25 Service of notices relating to conditions after licence is granted
 
@@ -237,6 +249,26 @@ For the Act, section 400(2), the following are exempt from the requirements of t
   - (i) under the Act, section 71U for an access licence to give effect to the transfer into the State of an interstate equivalent of an access licence, and
   - (ii) under the Act, section 71P for consolidation of the licence with another licence,
 - (b) an increase in the share or extraction component of an access licence in connection with the assignment of rights under the Act, section 71Q.
+
+##### 29A Unique identifiers required for certain dealings—the Act, s 88(1)(a1)
+
+(1) The Minister must establish and use a system to uniquely identify the following information in relation to a relevant dealing—
+
+- (a) the application number,
+- (b) an access licence,
+- (c) a holder of an access licence.
+
+(2) In this section—
+
+***relevant dealing*** means a dealing under the following provisions of the Act—
+
+- (a) section 71M,
+- (b) section 71N,
+- (c) section 71Q,
+- (d) section 71QA,
+- (e) section 71T.
+
+**s 29A:** Ins 2026 (707), Sch 1[1].
 
 ##### 30 Appointment of co-holder of access licence to consent to dealings
 
@@ -578,3 +610,19 @@ Despite another provision of this division, a floodplain landholder is not eligi
 > **Note—** It is an offence under the Act, section 60A(1) and (2) to take water without an access licence.
 
 **s 45:** Am 2026 (152), Sch 1[1].
+
+#### 45A Exemption from annual reporting of foreign beneficiaries
+
+(1) For the Act, section 400(2), a person is exempt from the requirement to give a written notice under the Act, section 87E(2) if—
+
+- (a) at the time the notice is required to be given, the person, despite having taken all reasonable steps to obtain the following information, does not hold the information—
+  - (i) information about whether a beneficiary of the trust was a foreign person in the previous financial year,
+  - (ii) if the person knows the beneficiary of the trust was a foreign person in the previous financial year—the name and contact details of the foreign person, or
+- (b) the giving of the notice would result in a contravention of the law of an Australian or overseas jurisdiction, or
+- (c) at any time in the previous financial year, the share component of the access licence held or co-held by the person was not equal to, or not more than, 100 units or 100ML.
+
+(2) In this section—
+
+***previous financial year*** means the financial year before the financial year in which the notice is required to be given.
+
+**s 45A:** Ins 2026 (707), Sch 1[2].

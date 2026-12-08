@@ -1,7 +1,7 @@
 ---
 title: "Water Management (General) Regulation 2025"
 document_id: sl-2025-0438
-current_from: 2026-09-04
+current_from: 2026-12-04
 ---
 
 # Water Management (General) Regulation 2025
@@ -23,11 +23,17 @@ current_from: 2026-09-04
 |  | (244) | *Water Management (General) Amendment (Irrigation Corporations) Regulation 2026*. LW 5.6.2026. Date of commencement, 1.7.2026, sec 2. |
 |  | (480) | *Water Management (General) Amendment (Replacement Floodplain Harvesting Access Licences) Regulation 2026*. LW 28.8.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (493) | *Water Management (General) Amendment (Negotiation Guidelines) Regulation 2026*. LW 4.9.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (707) | *Water Management (General) Amendment (Foreign Beneficiary Reporting and System of Unique Identifiers) Regulation 2026*. LW 4.12.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (708) | *Water Management (General) Amendment (Specific Purpose Access Licences) Regulation 2026*. LW 4.12.2026. Date of commencement, on publication on LW, sec 2. |
 
 ### Table of amendments
 
 |  |  |
 |---|---|
+| Sec 12 | Am 2026 (708), Sch 1[1] [2]. |
+| Sec 14 | Am 2026 (708), Sch 1[3] [4]. |
+| Sec 24 | Am 2026 (708), Sch 1[5]. |
+| Sec 29A | Ins 2026 (707), Sch 1[1]. |
 | Part 3, Div 1, Subdiv 3A | Ins 2025 (488), Sch 1[1]. |
 | Sec 30A | Ins 2025 (488), Sch 1[1]. |
 | Sec 30B | Ins 2025 (488), Sch 1[1]. Subst 2025 (680), Sch 1. |
@@ -35,6 +41,7 @@ current_from: 2026-09-04
 | Sec 35 | Am 2026 (480), Sch 1[1]. |
 | Sec 38 | Am 2026 (480), Sch 1[2]. |
 | Sec 45 | Am 2026 (152), Sch 1[1]. |
+| Sec 45A | Ins 2026 (707), Sch 1[2]. |
 | Part 4, Div 2, heading | Am 2026 (152), Sch 1[2]. |
 | Sec 78 | Am 2026 (152), Sch 1[3]. |
 | Sec 97 | Am 2025 No 70, Sch 4[1]. |
@@ -52,7 +59,7 @@ current_from: 2026-09-04
 | Sch 2 | Am 2026 (229), Sch 1[1]–[5]. |
 | Sch 4 | Am 2025 (488), Sch 1[2]; 2025 No 66, Sch 2.10[1] [2]; 2025 No 70, Sch 4[3]; 2026 (152), Sch 1[7]–[10]. |
 | Sch 9 | Am 2026 (493), Sch 1. |
-| Sch 11 | Am 2025 No 70, Sch 4[4]; 2026 (244), Sch 1[2]. |
+| Sch 11 | Am 2025 No 70, Sch 4[4]; 2026 (244), Sch 1[2]; 2026 (707), Sch 1[3]. |
 | Sch 12 | Am 2025 No 70, Sch 4[5]; 2026 (480), Sch 1[3]. |
 | Sch 13 | Am 2025 (488), Sch 1[3]; 2025 No 70, Sch 4[6]; 2026 (152), Sch 1[11]. |
 
