@@ -1,7 +1,7 @@
 ---
 title: "Rural Fires Act 1997"
 document_id: act-1997-065
-current_from: 2026-06-10
+current_from: 2026-11-25
 ---
 
 # Rural Fires Act 1997
@@ -166,11 +166,11 @@ Maximum penalty—5 penalty units.
 
 Schedule 3 has effect.
 
-### 138 NSW Bushfire Inquiry—Ministerial progress reports
+### 138
 
-The Minister must cause to be laid before each House of Parliament a report on the Government’s progress in implementing all 76 recommendations of the *Final Report of the NSW Bushfire Inquiry*, dated 31 July 2020, every 3 months.
+[Repealed]
 
-**s 138:** Rep 1999 No 85, Sch 4. Ins 2020 No 37, Sch 1[27].
+**s 138:** Rep 1999 No 85, Sch 4. Ins 2020 No 37, Sch 1[27]. Rep 2026 No 69, Sch 3[2].
 
 ### 139 Review of Bushfires Legislation Amendment Act 2020
 

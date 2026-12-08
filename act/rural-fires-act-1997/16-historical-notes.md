@@ -1,7 +1,7 @@
 ---
 title: "Rural Fires Act 1997"
 document_id: act-1997-065
-current_from: 2026-06-10
+current_from: 2026-11-25
 ---
 
 # Rural Fires Act 1997
@@ -71,6 +71,7 @@ current_from: 2026-06-10
 | **2025** | No 48 | *Statute Law (Miscellaneous Provisions) Act 2025*. Assented to 15.8.2025. Date of commencement of Sch 2.13, assent, sec 2(e). |
 |  | No 66 | *Transport Legislation Amendment Act 2025*. Assented to 28.10.2025. Date of commencement of Sch 2, assent, sec 2(b). |
 | **2026** | No 15 | *Statute Law (Miscellaneous Provisions) Act 2026*. Assented to 10.6.2026. Date of commencement of Sch 2.130, assent, sec 2(d). |
+|  | No 69 | *Emergency Services Legislation Amendment Act 2026*. Assented to 25.11.2026. Date of commencement, assent, sec 2. |
 
 ### Table of amendments
 
@@ -109,7 +110,7 @@ current_from: 2026-06-10
 | Sec 44 | Am 2009 No 74, Sch 1 [4]; 2012 No 103, Sch 2 [3]; 2015 No 58, Sch 3.77 [4]; 2018 No 59, Sch 2 [6]. |
 | Sec 45 | Am 2011 No 62, Sch 3.30; 2012 No 103, Sch 2 [3]. |
 | Sec 45A | Ins 2018 No 59, Sch 2 [7]. |
-| Sec 47 | Am 2000 No 104, Sch 1 [21]; 2009 No 74, Sch 1 [5]; 2010 No 130, Sch 1 [2] [3]; 2012 No 103, Sch 2 [3] [5]; 2013 No 108, Sch 1 [9]; 2014 No 32, Sch 1 [1]–[4]; 2015 No 58, Sch 3.77 [5]; 2020 No 37, Sch 1[1]–[6]. |
+| Sec 47 | Am 2000 No 104, Sch 1 [21]; 2009 No 74, Sch 1 [5]; 2010 No 130, Sch 1 [2] [3]; 2012 No 103, Sch 2 [3] [5]; 2013 No 108, Sch 1 [9]; 2014 No 32, Sch 1 [1]–[4]; 2015 No 58, Sch 3.77 [5]; 2020 No 37, Sch 1[1]–[6]; 2026 No 69, Sch 3[1]. |
 | Sec 48 | Am 2002 No 67, Sch 2 [1]; 2009 No 96, Sch 21; 2020 No 37, Sch 1[7]. |
 | Sec 50 | Am 1998 No 19, Sch 2 [1] [2]. |
 | Sec 51 | Am 2002 No 67, Sch 2 [2]; 2016 No 41, Sch 1 [1]. |
@@ -239,7 +240,7 @@ current_from: 2026-06-10
 | Sec 132 | Ins 2012 No 103, Sch 2 [7] [8]. |
 | Sec 134 | Am 1999 No 94, Sch 4.54; 2001 No 121, Sch 2.183 [1] [2]; 2007 No 94, Sch 2; 2013 No 108, Sch 1 [25]; 2014 No 66, Sch 1 [6]. |
 | Sec 136 | Rep 2018 No 59, Sch 2 [22]. |
-| Sec 138 | Rep 1999 No 85, Sch 4. Ins 2020 No 37, Sch 1[27]. |
+| Sec 138 | Rep 1999 No 85, Sch 4. Ins 2020 No 37, Sch 1[27]. Rep 2026 No 69, Sch 3[2]. |
 | Sec 139 | Rep 2018 No 59, Sch 2 [23]. Ins 2020 No 37, Sch 1[27]. |
 | Sec 140 | Ins 2020 No 37, Sch 1[27]. |
 | Sch 1 | Am 1999 No 94, sec 7 (2) and Sch 5, Part 2; 2015 No 58, Sch 3.77 [11] [12]. |

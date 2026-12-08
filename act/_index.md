@@ -31,7 +31,7 @@ Acts as converted word for word from the NSW legislation XML (runner: `Python Sc
 | [Protection of the Environment Operations Act 1997](protection-of-the-environment-operations-act-1997/00-title.md) | act-1997-156 | 2026-07-01 | 71 | 2026-10-17 | [protection-of-the-environment-operations-act-1997/](protection-of-the-environment-operations-act-1997/) |
 | [Public Health Act 2010](public-health-act-2010/00-title.md) | act-2010-127 | 2026-12-01 | 19 | 2026-12-08 | [public-health-act-2010/](public-health-act-2010/) |
 | [Roads Act 1993](roads-act-1993/00-title.md) | act-1993-033 | 2026-10-01 | 23 | 2026-10-17 | [roads-act-1993/](roads-act-1993/) |
-| [Rural Fires Act 1997](rural-fires-act-1997/00-title.md) | act-1997-065 | 2026-06-10 | 17 | 2026-10-17 | [rural-fires-act-1997/](rural-fires-act-1997/) |
+| [Rural Fires Act 1997](rural-fires-act-1997/00-title.md) | act-1997-065 | 2026-11-25 | 17 | 2026-12-08 | [rural-fires-act-1997/](rural-fires-act-1997/) |
 | [Swimming Pools Act 1992](swimming-pools-act-1992/00-title.md) | act-1992-049 | 2026-08-14 | 10 | 2026-12-05 | [swimming-pools-act-1992/](swimming-pools-act-1992/) |
 | [Sydney Water Act 1994](sydney-water-act-1994/00-title.md) | act-1994-088 | 2026-07-01 | 17 | 2026-11-13 | [sydney-water-act-1994/](sydney-water-act-1994/) |
 | [Transport Administration Act 1988](transport-administration-act-1988/00-title.md) | act-1988-109 | 2026-08-14 | 38 | 2026-10-29 | [transport-administration-act-1988/](transport-administration-act-1988/) |

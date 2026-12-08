@@ -1,7 +1,7 @@
 ---
 title: "Rural Fires Act 1997"
 document_id: act-1997-065
-current_from: 2026-06-10
+current_from: 2026-11-25
 ---
 
 # Rural Fires Act 1997
@@ -12,11 +12,7 @@ current_from: 2026-06-10
 
 *Building (Approvals and Practitioners) Act 2026* No 26 (not commenced)
 
-**See also—**
-
-*Emergency Services Legislation Amendment Bill 2026*
-
-*Rural Fires Amendment (Fire Fighting Fleet) Bill 2026*
+*Rural Fires Amendment (Fire Fighting Fleet) Act 2026* No 45 (not commenced — to commence on 1.7.2027)
 
 **124C:** Ins 2002 No 67, Sch 4 [22].
 

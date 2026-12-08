@@ -1,7 +1,7 @@
 ---
 title: "Rural Fires Act 1997"
 document_id: act-1997-065
-current_from: 2026-06-10
+current_from: 2026-11-25
 ---
 
 # Rural Fires Act 1997
@@ -86,14 +86,14 @@ Maximum penalty—50 penalty units or imprisonment for 12 months, or both.
 - (l) a person employed in the Forestry Corporation of New South Wales nominated by the chief executive officer of that Corporation,
 - (m) a person appointed by the Minister on the recommendation of the New South Wales Aboriginal Land Council,
 - (n) a person employed in Fire and Rescue NSW nominated by the Fire Brigade Employees Union,
-- (o) a person nominated by NTSCorp Limited (ACN 098 971 209),
+- (o) an Aboriginal person, within the meaning of the *Aboriginal Land Rights Act 1983*, appointed by the Minister on the recommendation of the Minister for Aboriginal Affairs and Treaty,
 - (p) a person nominated by the Minister to promote the integrity of cultural burning,
 - (q) a volunteer rural fire fighter nominated by the NSW Rural Fire Service Association Inc,
 - (r) a fire fighter nominated by the Public Service Association.
 
 (2) Schedule 1 has effect with respect to the members and procedures of the Bush Fire Co-ordinating Committee.
 
-**s 47:** Am 2000 No 104, Sch 1 [21]; 2009 No 74, Sch 1 [5]; 2010 No 130, Sch 1 [2] [3]; 2012 No 103, Sch 2 [3] [5]; 2013 No 108, Sch 1 [9]; 2014 No 32, Sch 1 [1]–[4]; 2015 No 58, Sch 3.77 [5]; 2020 No 37, Sch 1[1]–[6].
+**s 47:** Am 2000 No 104, Sch 1 [21]; 2009 No 74, Sch 1 [5]; 2010 No 130, Sch 1 [2] [3]; 2012 No 103, Sch 2 [3] [5]; 2013 No 108, Sch 1 [9]; 2014 No 32, Sch 1 [1]–[4]; 2015 No 58, Sch 3.77 [5]; 2020 No 37, Sch 1[1]–[6]; 2026 No 69, Sch 3[1].
 
 #### 48 Functions of Bush Fire Co-ordinating Committee
 

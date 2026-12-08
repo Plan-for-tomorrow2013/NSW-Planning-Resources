@@ -1,7 +1,7 @@
 ---
 title: "Rural Fires Act 1997"
 document_id: act-1997-065
-current_from: 2026-06-10
+current_from: 2026-11-25
 ---
 
 # Rural Fires Act 1997
