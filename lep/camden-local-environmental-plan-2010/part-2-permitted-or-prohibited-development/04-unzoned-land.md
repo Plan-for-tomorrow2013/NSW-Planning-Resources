@@ -4,7 +4,7 @@ council: "Camden Council"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.4"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 ---
 
 # 2.4 Unzoned land

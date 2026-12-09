@@ -1,7 +1,7 @@
 ---
 title: "Ryde Local Environmental Plan 2014"
 document_id: epi-2014-0608
-current_from: 2026-11-27
+current_from: 2026-12-04
 council: "City of Ryde"
 ---
 
@@ -12,8 +12,8 @@ council: "City of Ryde"
 - Instrument number: [2014-608]
 - Made: 2014-09-12
 - Gazette reference: LW 12 September 2014
-- This version valid from: 2026-11-27
-- Latest amendment included: epi-2026-0681
+- This version valid from: 2026-12-04
+- Latest amendment included: epi-2026-0721
 
 ## Parts
 

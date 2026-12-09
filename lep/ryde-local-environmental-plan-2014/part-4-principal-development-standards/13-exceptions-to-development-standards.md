@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.6"
-last_verified: 2026-11-27
+last_verified: 2026-12-04
 zones: [C2]
 tags: [complying-development, dual-occupancy, subdivision]
 defined_terms: ["dual occupancy", "Ryde Town Centre Precincts Map", "the Act"]

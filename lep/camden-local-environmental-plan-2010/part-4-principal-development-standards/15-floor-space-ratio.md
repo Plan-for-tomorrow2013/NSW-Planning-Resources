@@ -4,7 +4,7 @@ council: "Camden Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.4"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [E1]
 tags: [floor-space-ratio, heritage, heritage-conservation-areas, heritage-items]
 defined_terms: ["commercial premises", "floor space ratio", "Floor Space Ratio Map", "heritage conservation area", "heritage item", "Land Zoning Map", "shop top housing"]

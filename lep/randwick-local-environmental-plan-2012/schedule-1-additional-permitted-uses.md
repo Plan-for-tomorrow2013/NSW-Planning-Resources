@@ -3,7 +3,7 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Randwick City Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [E2]
 tags: [additional-permitted-uses]
 defined_terms: ["Additional Permitted Uses Map"]

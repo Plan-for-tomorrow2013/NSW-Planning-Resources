@@ -4,7 +4,7 @@ council: "Weddin Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1A"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU1]
 tags: [community-title, existing-use, strata-title, subdivision]
 defined_terms: ["dwelling"]

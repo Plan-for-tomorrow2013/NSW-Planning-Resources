@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.30"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [C3]
 tags: [biodiversity, waterways-and-wetlands]
 defined_terms: ["environmentally sensitive land", "horticulture", "Natural Resources—Biodiversity Map", "Natural Resources—Land Map", "Riparian Lands and Watercourses Map", "Scenic and Landscape Values Map"]

@@ -2,7 +2,7 @@
 title: "Part 4 — Principal development standards"
 council: "Armidale Regional Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 ---
 
 # Part 4 — Principal development standards

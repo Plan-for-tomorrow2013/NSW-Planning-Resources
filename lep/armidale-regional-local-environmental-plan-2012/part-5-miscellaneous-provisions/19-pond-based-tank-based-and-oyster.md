@@ -4,7 +4,7 @@ council: "Armidale Regional Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.19"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU1, RU3, RU4, RU5, R1, R2, R5, E1, E2, E3, E4, MU1, C3, C4]
 tags: [aquaculture, waterways-and-wetlands]
 defined_terms: ["aquaculture", "oyster aquaculture", "pond-based aquaculture", "tank-based aquaculture", "the Act", "waterway"]

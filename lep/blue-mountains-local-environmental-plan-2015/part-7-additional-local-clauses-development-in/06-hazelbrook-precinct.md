@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "7 — Additional local clauses—development in villages"
 clause: "7.5"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [R3, E1]
 defined_terms: ["Built Character Map", "commercial premises", "dwelling", "heritage significance", "residential accommodation", "shop top housing", "storey"]
 ---

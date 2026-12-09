@@ -4,7 +4,7 @@ council: "Camden Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.5"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [lot-size, secondary-dwellings, urban-release-areas]
 defined_terms: ["secondary dwelling", "urban release area", "Urban Release Area Map"]
 ---

@@ -4,7 +4,7 @@ council: "Armidale Regional Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.7"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU5, R1, R2, RE1]
 defined_terms: ["centre-based child care facility", "community facility", "place of public worship", "school", "sex services premises"]
 ---

@@ -4,7 +4,7 @@ council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 zone_code: W1
 zone: "Natural Waterways"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [W1]
 tags: [land-use-table, waterway-zones]
 ---

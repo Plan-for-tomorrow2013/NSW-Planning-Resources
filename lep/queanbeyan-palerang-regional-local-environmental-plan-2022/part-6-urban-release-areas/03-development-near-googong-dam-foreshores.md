@@ -4,7 +4,7 @@ council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 part: "6 — Urban release areas"
 clause: "6.4"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [bush-fire, coastal]
 defined_terms: ["Local Clauses Map"]
 ---

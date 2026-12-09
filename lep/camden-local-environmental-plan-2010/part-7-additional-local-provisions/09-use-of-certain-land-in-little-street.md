@@ -4,7 +4,7 @@ council: "Camden Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.12"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 defined_terms: ["Land Zoning Map"]
 ---
 

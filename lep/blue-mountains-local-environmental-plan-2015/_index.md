@@ -1,7 +1,7 @@
 ---
 title: "Blue Mountains Local Environmental Plan 2015"
 document_id: epi-2015-0829
-current_from: 2026-07-01
+current_from: 2026-12-04
 council: "Blue Mountains City Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Blue Mountains City Council"
 - Instrument number: [2015-829]
 - Made: 2015-12-21
 - Gazette reference: LW 21 December 2015
-- This version valid from: 2026-07-01
-- Latest amendment included: epi-2026-0285
+- This version valid from: 2026-12-04
+- Latest amendment included: epi-2026-0714
 
 ## Parts
 

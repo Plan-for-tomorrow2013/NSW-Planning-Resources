@@ -4,7 +4,7 @@ council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1A"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU1, RU2, R5, C3, C4]
 tags: [complying-development, lot-size, strata-title, subdivision, tourist-accommodation]
 defined_terms: ["Lot Size Map", "residential accommodation", "tourist and visitor accommodation"]

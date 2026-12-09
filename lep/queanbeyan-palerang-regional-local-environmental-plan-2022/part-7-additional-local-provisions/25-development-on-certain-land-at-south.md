@@ -4,7 +4,7 @@ council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.26"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [R2]
 tags: [dual-occupancy, dwelling-houses, lot-size, subdivision, urban-release-areas]
 defined_terms: ["attached dwelling", "dwelling house", "Lot Size Map", "semi-detached dwelling", "Urban Release Area Map"]

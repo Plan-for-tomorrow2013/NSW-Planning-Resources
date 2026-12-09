@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.23"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU2, C2, C3]
 tags: [boarding-houses, dual-occupancy, dwelling-houses, essential-services, subdivision]
 defined_terms: ["bed and breakfast accommodation", "boarding house", "dwelling house", "multi dwelling housing", "potable water", "public reserve", "sewerage system"]

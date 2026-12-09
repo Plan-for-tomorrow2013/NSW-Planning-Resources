@@ -2,7 +2,7 @@
 title: "Part 5 — Miscellaneous provisions"
 council: "Yass Valley Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 ---
 
 # Part 5 — Miscellaneous provisions

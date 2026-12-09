@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.9A"
-last_verified: 2026-11-27
+last_verified: 2026-12-04
 tags: [biodiversity, subdivision]
 defined_terms: ["property vegetation plan", "public authority", "the Act"]
 ---

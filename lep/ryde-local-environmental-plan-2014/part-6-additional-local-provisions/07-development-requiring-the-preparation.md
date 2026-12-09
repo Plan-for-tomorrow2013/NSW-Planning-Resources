@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.8"
-last_verified: 2026-11-27
+last_verified: 2026-12-04
 tags: [acid-sulfate-soils, biodiversity, flood, heritage, waterways-and-wetlands]
 defined_terms: ["acid sulfate soils", "Centres Map", "ecologically sustainable development", "native flora", "watercourse", "wetland"]
 ---

@@ -4,7 +4,7 @@ council: "Randwick City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.19"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU4, R1, R2, R3, E1, E2, E4]
 tags: [aquaculture, waterways-and-wetlands]
 ---

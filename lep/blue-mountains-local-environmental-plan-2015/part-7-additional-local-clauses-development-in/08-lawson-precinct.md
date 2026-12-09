@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "7 — Additional local clauses—development in villages"
 clause: "7.7"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [R3, E1, E4, C2]
 tags: [bushland, height-of-buildings, heritage, heritage-conservation-areas, heritage-items]
 defined_terms: ["building height", "Built Character Map", "car park", "curtilage", "heritage conservation area", "heritage item", "heritage significance", "residential accommodation", "shop top housing", "storey"]

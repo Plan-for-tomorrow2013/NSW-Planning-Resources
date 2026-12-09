@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.9"
-last_verified: 2026-11-27
+last_verified: 2026-12-04
 tags: [flood, groundwater, waterways-and-wetlands]
 defined_terms: ["canal estate development", "dwelling", "waterbody", "waterway"]
 ---

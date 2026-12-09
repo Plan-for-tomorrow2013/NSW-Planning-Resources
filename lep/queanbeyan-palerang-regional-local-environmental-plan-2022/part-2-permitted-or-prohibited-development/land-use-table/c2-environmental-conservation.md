@@ -4,7 +4,7 @@ council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 zone_code: C2
 zone: "Environmental Conservation"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [C2]
 tags: [conservation-zones, land-use-table]
 ---

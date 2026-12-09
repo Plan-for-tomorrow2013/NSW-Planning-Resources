@@ -4,7 +4,7 @@ council: "Camden Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.3B"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [design-excellence, floor-space-ratio, height-of-buildings]
 defined_terms: ["floor space ratio", "Height of Buildings Map"]
 ---

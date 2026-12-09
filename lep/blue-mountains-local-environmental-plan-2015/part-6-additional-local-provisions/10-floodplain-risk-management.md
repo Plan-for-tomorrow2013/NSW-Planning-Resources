@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.11"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [flood, tourist-accommodation]
 defined_terms: ["caravan park", "correctional centre", "flood planning level", "group home", "hospital", "tourist and visitor accommodation"]
 ---

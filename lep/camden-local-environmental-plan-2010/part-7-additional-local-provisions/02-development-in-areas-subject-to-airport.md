@@ -4,7 +4,7 @@ council: "Camden Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.3"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [airports-and-airspace]
 defined_terms: ["airport", "business premises", "caravan park", "educational establishment", "hospital", "light industry", "residential accommodation", "retail premises"]
 ---

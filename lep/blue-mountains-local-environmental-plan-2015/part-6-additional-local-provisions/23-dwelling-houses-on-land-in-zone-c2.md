@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.25"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [C2, C3, C4]
 tags: [bush-fire, complying-development, dwelling-houses]
 defined_terms: ["asset protection zone", "dwelling house", "sewerage system", "site coverage"]

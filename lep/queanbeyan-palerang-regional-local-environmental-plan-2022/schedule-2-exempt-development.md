@@ -3,10 +3,10 @@ title: "Schedule 2 — Exempt development"
 council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU1]
 tags: [bush-fire, complying-development, exempt-development, heritage, heritage-conservation-areas, heritage-items, urban-release-areas]
-defined_terms: ["advertisement", "bush fire prone land", "heritage conservation area", "heritage item", "public authority", "signage", "the Act", "watercourse"]
+defined_terms: ["advertisement", "bush fire prone land", "heritage conservation area", "heritage item", "public authority", "signage", "the Act", "urban release area", "watercourse"]
 ---
 
 # Schedule 2 Exempt development

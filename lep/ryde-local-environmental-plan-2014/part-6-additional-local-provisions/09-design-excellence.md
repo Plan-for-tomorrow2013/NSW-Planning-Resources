@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.13"
-last_verified: 2026-11-27
+last_verified: 2026-12-04
 tags: [design-excellence]
 defined_terms: ["Accelerated Transport Oriented Development Precincts Rezoning Areas Map", "Design Excellence Map", "ecologically sustainable development", "Macquarie Park Corridor Map", "Macquarie Park Design Guide", "mixed use development", "recreation area", "residential accommodation", "storey"]
 ---

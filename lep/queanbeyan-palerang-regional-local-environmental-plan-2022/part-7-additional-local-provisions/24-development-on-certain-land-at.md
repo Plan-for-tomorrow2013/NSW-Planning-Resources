@@ -4,7 +4,7 @@ council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.25"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [R1]
 tags: [dwelling-houses, subdivision]
 defined_terms: ["attached dwelling", "dwelling house", "Local Clauses Map", "semi-detached dwelling"]

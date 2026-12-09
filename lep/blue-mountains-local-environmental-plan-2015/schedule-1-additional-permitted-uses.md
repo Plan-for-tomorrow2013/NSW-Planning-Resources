@@ -3,7 +3,7 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Blue Mountains City Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [E4, C2]
 tags: [additional-permitted-uses, dual-occupancy, dwelling-houses, mining-and-extractive, secondary-dwellings, subdivision, tourist-accommodation]
 defined_terms: ["car park", "cemetery", "commercial premises", "crematorium", "dwelling house", "eco-tourist facility", "educational establishment", "health services facility", "Land Zoning Map", "mining", "registered club", "secondary dwelling", "tourist and visitor accommodation"]

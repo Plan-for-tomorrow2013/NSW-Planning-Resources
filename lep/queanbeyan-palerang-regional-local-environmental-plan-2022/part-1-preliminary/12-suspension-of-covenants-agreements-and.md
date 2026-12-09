@@ -4,7 +4,7 @@ council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.9A"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [biodiversity]
 defined_terms: ["biodiversity", "native vegetation", "property vegetation plan", "public authority", "the Act"]
 ---

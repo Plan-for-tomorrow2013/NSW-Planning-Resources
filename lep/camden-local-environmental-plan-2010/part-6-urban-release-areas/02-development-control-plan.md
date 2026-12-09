@@ -4,7 +4,7 @@ council: "Camden Council"
 document_type: LEP
 part: "6 — Urban release areas"
 clause: "6.3"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [bush-fire, flood, subdivision, urban-release-areas]
 defined_terms: ["urban release area"]
 ---

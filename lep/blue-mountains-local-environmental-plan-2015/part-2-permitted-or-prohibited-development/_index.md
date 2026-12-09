@@ -2,7 +2,7 @@
 title: "Part 2 — Permitted or prohibited development"
 council: "Blue Mountains City Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 ---
 
 # Part 2 — Permitted or prohibited development

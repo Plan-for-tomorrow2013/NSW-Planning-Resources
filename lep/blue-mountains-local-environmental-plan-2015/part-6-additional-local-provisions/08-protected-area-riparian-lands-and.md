@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.8"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [waterways-and-wetlands]
 defined_terms: ["Riparian Lands and Watercourses Map", "watercourse", "wetland"]
 ---

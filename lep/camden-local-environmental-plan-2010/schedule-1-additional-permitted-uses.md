@@ -3,7 +3,7 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Camden Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [R1, R2, R3, R5, E1, RE1, RE2, C2]
 tags: [additional-permitted-uses, community-title, dual-occupancy, dwelling-houses, seniors-housing, strata-title, subdivision]
 defined_terms: ["Additional Permitted Uses Map", "animal boarding or training establishment", "attached dwelling", "business premises", "car park", "centre-based child care facility", "community facility", "curtilage", "dwelling", "dwelling house", "exhibition home", "exhibition village", "food and drink premises", "function centre", "horticulture", "hotel or motel accommodation", "landscaping material supplies", "medical centre", "multi dwelling housing", "office premises", "place of public worship", "registered club", "residential flat building", "restaurant or cafe", "retail premises", "roadside stall", "school", "seniors housing", "serviced apartment", "sewage treatment plant", "sex services premises", "take away food and drink premises", "vehicle repair station"]

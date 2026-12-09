@@ -4,7 +4,7 @@ council: "Randwick City Council"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.8A"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [additional-permitted-uses, complying-development, dual-occupancy, flood, savings-and-transitional]
 defined_terms: ["Additional Permitted Uses Map"]
 ---

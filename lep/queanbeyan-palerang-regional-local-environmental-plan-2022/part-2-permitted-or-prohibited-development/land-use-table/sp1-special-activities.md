@@ -4,7 +4,7 @@ council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 zone_code: SP1
 zone: "Special Activities"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [SP1]
 tags: [land-use-table, special-purpose-zones]
 ---

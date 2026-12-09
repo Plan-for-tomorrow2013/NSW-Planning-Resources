@@ -4,7 +4,7 @@ council: "Randwick City Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Local provisions"
 clause: "6.24"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 ---
 
 # 6.24 Use of certain land at Maroubra

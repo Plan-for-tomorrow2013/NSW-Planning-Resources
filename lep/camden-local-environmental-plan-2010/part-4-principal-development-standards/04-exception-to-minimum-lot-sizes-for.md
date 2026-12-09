@@ -4,7 +4,7 @@ council: "Camden Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1B"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [R1, RE2, C2]
 tags: [lot-size, subdivision, urban-release-areas]
 defined_terms: ["urban release area", "Urban Release Area Map"]

@@ -4,7 +4,7 @@ council: "Armidale Regional Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.3"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU1, RU3, RU4, RE1, C1, C2, C3, C4]
 tags: [zone-boundaries]
 defined_terms: ["coastal zone", "restricted premises", "sex services"]

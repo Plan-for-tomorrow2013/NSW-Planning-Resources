@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 zone_code: E1
 zone: "Local Centre"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [E1]
 tags: [employment-zones, land-use-table]
 ---

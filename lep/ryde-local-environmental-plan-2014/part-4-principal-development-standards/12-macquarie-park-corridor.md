@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.5B"
-last_verified: 2026-11-27
+last_verified: 2026-12-04
 zones: [E2, E3]
 defined_terms: ["dwelling", "function centre", "Macquarie Park Corridor", "neighbourhood shop", "registered club", "restaurant or cafe", "serviced apartment", "site area"]
 ---

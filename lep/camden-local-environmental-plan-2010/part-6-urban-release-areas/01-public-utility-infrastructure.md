@@ -4,7 +4,7 @@ council: "Camden Council"
 document_type: LEP
 part: "6 — Urban release areas"
 clause: "6.2"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [urban-release-areas]
 defined_terms: ["public utility infrastructure", "urban release area"]
 ---

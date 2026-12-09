@@ -1,7 +1,7 @@
 ---
 title: "Randwick Local Environmental Plan 2012"
 document_id: epi-2013-0036
-current_from: 2026-07-01
+current_from: 2026-12-04
 council: "Randwick City Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Randwick City Council"
 - Instrument number: [2013-36]
 - Made: 2013-02-01
 - Gazette reference: LW 1 February 2013
-- This version valid from: 2026-07-01
-- Latest amendment included: epi-2026-0285 epi-2026-0286
+- This version valid from: 2026-12-04
+- Latest amendment included: epi-2026-0720
 
 ## Parts
 

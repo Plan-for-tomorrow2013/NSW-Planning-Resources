@@ -4,7 +4,7 @@ council: "Randwick City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.4"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [E4]
 tags: [agritourism, home-business, secondary-dwellings]
 ---

@@ -4,7 +4,7 @@ council: "Armidale Regional Council"
 document_type: LEP
 zone_code: RU3
 zone: "Forestry"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU3]
 tags: [land-use-table, rural-zones]
 ---

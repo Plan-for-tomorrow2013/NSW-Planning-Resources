@@ -3,7 +3,7 @@ title: "Schedule 1 — Additional permitted uses"
 council: "City of Ryde"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-11-27
+last_verified: 2026-12-04
 zones: [E3, SP1, RE1]
 tags: [additional-permitted-uses, coastal, seniors-housing]
 defined_terms: ["Additional Permitted Uses Map", "advertising structure", "agriculture", "attached dwelling", "business premises", "car park", "centre-based child care facility", "commercial premises", "dwelling", "food and drink premises", "function centre", "kiosk", "marina", "medical centre", "multi dwelling housing", "office premises", "registered club", "research station", "residential accommodation", "residential flat building", "retail premises", "self-storage units", "seniors housing", "service station", "serviced apartment", "signage", "small bar"]

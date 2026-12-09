@@ -4,7 +4,7 @@ council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.4"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [floor-space-ratio]
 defined_terms: ["floor space ratio", "Floor Space Ratio Map"]
 ---

@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.7"
-last_verified: 2026-11-27
+last_verified: 2026-12-04
 zones: [E3]
 defined_terms: ["business premises", "hotel or motel accommodation", "serviced apartment", "warehouse or distribution centre"]
 ---

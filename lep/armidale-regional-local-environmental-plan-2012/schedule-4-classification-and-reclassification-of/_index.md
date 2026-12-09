@@ -2,7 +2,7 @@
 title: "Schedule 4 — Classification and reclassification of public land"
 council: "Armidale Regional Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 ---
 
 # Schedule 4 Classification and reclassification of public land

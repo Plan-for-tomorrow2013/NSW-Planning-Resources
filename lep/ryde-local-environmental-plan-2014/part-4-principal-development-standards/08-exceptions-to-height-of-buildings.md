@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.3A"
-last_verified: 2026-11-27
+last_verified: 2026-12-04
 zones: [R2]
 tags: [dual-occupancy, height-of-buildings]
 defined_terms: ["building height", "dual occupancy (attached)", "dwelling", "Height of Buildings Map", "mixed use development", "multi dwelling housing"]

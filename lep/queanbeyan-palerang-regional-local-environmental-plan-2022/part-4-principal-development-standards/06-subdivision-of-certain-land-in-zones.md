@@ -4,7 +4,7 @@ council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1D"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU1, C3]
 tags: [biodiversity, lot-size, subdivision]
 defined_terms: ["biodiversity", "Lot Averaging Map", "Lot Size Map", "public reserve", "residential accommodation"]

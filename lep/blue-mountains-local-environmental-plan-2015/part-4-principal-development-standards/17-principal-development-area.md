@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.4B"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [C3, C4]
 tags: [biodiversity, bushland, dwelling-houses, subdivision]
 defined_terms: ["asset protection zone", "dwelling house", "environmentally sensitive land", "native vegetation", "public utility services"]

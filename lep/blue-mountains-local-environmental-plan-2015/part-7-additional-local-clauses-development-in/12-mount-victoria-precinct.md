@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "7 — Additional local clauses—development in villages"
 clause: "7.10"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [R1, E1]
 tags: [heritage]
 defined_terms: ["Built Character Map"]

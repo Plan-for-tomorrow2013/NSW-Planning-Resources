@@ -4,7 +4,7 @@ council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.25"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [agritourism, bush-fire, flood]
 defined_terms: ["bush fire prone land", "farm gate premises", "residential accommodation"]
 ---

@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "7 — Macquarie Park Transport Oriented Development Precinct / Division 2 Development on key sites"
 clause: "7.9"
-last_verified: 2026-11-27
+last_verified: 2026-12-04
 tags: [floor-space-ratio, height-of-buildings]
 defined_terms: ["building height", "floor space ratio", "Floor Space Ratio Map", "Key Sites Map", "Macquarie Park Incentive Height of Buildings Map", "recreation area", "site area"]
 ---

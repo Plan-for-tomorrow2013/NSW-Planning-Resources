@@ -4,7 +4,7 @@ council: "Armidale Regional Council"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.2"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [biodiversity]
 defined_terms: ["ecologically sustainable development", "heritage significance", "the Act"]
 ---

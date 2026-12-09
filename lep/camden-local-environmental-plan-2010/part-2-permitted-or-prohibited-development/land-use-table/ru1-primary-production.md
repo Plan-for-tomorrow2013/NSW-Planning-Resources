@@ -4,7 +4,7 @@ council: "Camden Council"
 document_type: LEP
 zone_code: RU1
 zone: "Primary Production"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU1]
 tags: [land-use-table, rural-zones]
 ---

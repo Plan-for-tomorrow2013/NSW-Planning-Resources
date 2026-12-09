@@ -4,7 +4,7 @@ council: "Yass Valley Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.11"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [R1, R2, R3, R5, RE1]
 defined_terms: ["centre-based child care facility", "community facility", "place of public worship", "restricted premises", "school", "sex services premises"]
 ---

@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "7 — Additional local clauses—development in villages"
 clause: "7.12"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [R3, E1]
 tags: [height-of-buildings, heritage, heritage-items]
 defined_terms: ["building height", "Built Character Map", "car park", "heritage item", "shop top housing", "watercourse"]

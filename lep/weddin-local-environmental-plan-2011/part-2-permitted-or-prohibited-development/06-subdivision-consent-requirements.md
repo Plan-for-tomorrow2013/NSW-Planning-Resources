@@ -4,7 +4,7 @@ council: "Weddin Shire Council"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.6"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [complying-development, exempt-development, lot-size, secondary-dwellings, strata-title, subdivision]
 defined_terms: ["dwelling", "Lot Size Map", "secondary dwelling", "the Act"]
 ---

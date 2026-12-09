@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Weddin Shire Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 ---
 
 # Amendment history
 
-52 instruments have amended this LEP.
+53 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -65,6 +65,7 @@ last_verified: 2026-07-01
 |  | (608) | *Standard Instrument (Local Environmental Plans) Amendment (Flood Planning) Order 2023*. LW 10.11.2023. Date of commencement, on publication on LW, cl 2. |
 | 2025 | (511) | *Standard Instrument (Local Environmental Plans) Amendment (Group Homes) Order 2025*. LW 19.9.2025. Date of commencement, on publication on LW, cl 2. |
 | 2026 | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
+|  | (724) | *Weddin Local Environmental Plan 2011 (Amendment No 5)*. LW 4.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
@@ -86,5 +87,6 @@ last_verified: 2026-07-01
 | Cl 5.24 | Subst 2023 (458), Sch 1[4]. |
 | Cl 5.25 | Subst 2023 (458), Sch 1[4]. |
 | Cl 6.5 | Rep 2021 (225), Sch 1. |
+| Sch 4 | Am 2026 (724), Sch 1[1]. |
 | Dictionary | Am 2021 (225), Sch 1. |
 | Maps | Am 2017 (516), cl 4; 2018 (533), cl 4. Entries discontinued from July 2021 when responsibility for map updates moved to Department of Planning, Industry and Environment. |

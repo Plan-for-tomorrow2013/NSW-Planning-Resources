@@ -4,7 +4,7 @@ council: "Yass Valley Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1C"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU1, RU2, RU4]
 tags: [biodiversity, subdivision, waterways-and-wetlands]
 defined_terms: ["agriculture", "biodiversity", "clearing vegetation", "watercourse"]

@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.6"
-last_verified: 2026-11-27
+last_verified: 2026-12-04
 zones: [W4]
 defined_terms: ["gross floor area", "parking space", "potable water"]
 ---

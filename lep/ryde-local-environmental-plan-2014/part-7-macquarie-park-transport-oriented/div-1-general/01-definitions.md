@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 part: "7 — Macquarie Park Transport Oriented Development Precinct / Division 1 General"
 clause: "7.1"
-last_verified: 2026-11-27
+last_verified: 2026-12-04
 tags: [subdivision]
 defined_terms: ["Macquarie Park Transport Oriented Development Precinct", "road infrastructure facilities"]
 ---

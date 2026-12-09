@@ -3,7 +3,7 @@ title: "Dictionary — G"
 council: "City of Ryde"
 document_type: LEP
 dictionary_range: "G"
-last_verified: 2026-11-27
+last_verified: 2026-12-04
 tags: [dictionary]
 ---
 

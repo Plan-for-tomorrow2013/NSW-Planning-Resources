@@ -3,7 +3,7 @@ title: "Schedule 2 — Exempt development"
 council: "Armidale Regional Council"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU1, RU4, RU5, R1, R2, R5, MU1, RE1, RE2, C1, C3, C4]
 tags: [complying-development, essential-services, exempt-development, heritage, heritage-conservation-areas, heritage-items, tourist-accommodation]
 defined_terms: ["camping ground", "caravan park", "cemetery", "heritage conservation area", "heritage item", "restricted premises", "service station", "sex services premises", "signage", "the Act", "tourist and visitor accommodation"]

@@ -4,7 +4,7 @@ council: "Yass Valley Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.3"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [biodiversity]
 defined_terms: ["biodiversity", "native fauna", "Natural Resources Biodiversity Map"]
 ---

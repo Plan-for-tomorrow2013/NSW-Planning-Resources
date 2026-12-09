@@ -4,7 +4,7 @@ council: "Weddin Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.1"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [biodiversity]
 defined_terms: ["biodiversity", "native fauna", "Natural Resource—Biodiversity Map"]
 ---

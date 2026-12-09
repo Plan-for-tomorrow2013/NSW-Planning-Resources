@@ -4,7 +4,7 @@ council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1C"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [dual-occupancy, lot-size, secondary-dwellings]
 defined_terms: ["secondary dwelling", "Secondary Dwelling and Dual Occupancy Map"]
 ---

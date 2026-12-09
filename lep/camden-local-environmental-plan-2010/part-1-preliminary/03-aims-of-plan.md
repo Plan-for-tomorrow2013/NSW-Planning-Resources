@@ -4,7 +4,7 @@ council: "Camden Council"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.2"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [bush-fire, flood, waterways-and-wetlands]
 defined_terms: ["the Act", "waterway"]
 ---

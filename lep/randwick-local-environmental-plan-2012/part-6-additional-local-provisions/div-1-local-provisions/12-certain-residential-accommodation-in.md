@@ -4,7 +4,7 @@ council: "Randwick City Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Local provisions"
 clause: "6.14"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [E1, E2]
 tags: [dwelling-houses]
 ---

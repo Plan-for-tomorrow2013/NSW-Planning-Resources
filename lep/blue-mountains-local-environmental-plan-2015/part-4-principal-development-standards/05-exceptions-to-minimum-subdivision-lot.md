@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1C"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [R1, R3]
 tags: [dwelling-houses, lot-size, subdivision]
 defined_terms: ["attached dwelling", "dwelling house"]

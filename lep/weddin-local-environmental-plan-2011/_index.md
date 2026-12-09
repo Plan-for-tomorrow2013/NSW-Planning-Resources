@@ -1,7 +1,7 @@
 ---
 title: "Weddin Local Environmental Plan 2011"
 document_id: epi-2011-0622
-current_from: 2026-07-01
+current_from: 2026-12-04
 council: "Weddin Shire Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Weddin Shire Council"
 - Instrument number: [2011-622]
 - Made: 2011-12-05
 - Gazette reference: LW 5 December 2011
-- This version valid from: 2026-07-01
-- Latest amendment included: epi-2026-0285
+- This version valid from: 2026-12-04
+- Latest amendment included: epi-2026-0724
 
 ## Parts
 

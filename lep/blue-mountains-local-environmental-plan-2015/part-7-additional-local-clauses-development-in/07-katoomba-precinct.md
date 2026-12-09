@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "7 — Additional local clauses—development in villages"
 clause: "7.6"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [R1, R3, E1, E2, E4, SP3, RE2, C1, C2]
 tags: [bushland, height-of-buildings, heritage, heritage-items]
 defined_terms: ["building height", "Built Character Map", "curtilage", "dwelling", "heritage item", "heritage significance", "signage"]

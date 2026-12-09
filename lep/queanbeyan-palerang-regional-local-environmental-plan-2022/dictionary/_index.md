@@ -2,12 +2,12 @@
 title: "Dictionary"
 council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 ---
 
 # Dictionary
 
-319 defined terms, split one file per starting letter.
+320 defined terms, split one file per starting letter.
 
 | Letter | Terms | File |
 |---|---|---|
@@ -30,6 +30,6 @@ last_verified: 2026-07-01
 | R | 25 | [r.md](r.md) |
 | S | 28 | [s.md](s.md) |
 | T | 12 | [t.md](t.md) |
-| U | 2 | [u.md](u.md) |
+| U | 3 | [u.md](u.md) |
 | V | 5 | [v.md](v.md) |
 | W | 18 | [w.md](w.md) |

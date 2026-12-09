@@ -4,7 +4,7 @@ council: "Camden Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.3"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [height-of-buildings, heritage, heritage-conservation-areas, heritage-items]
 defined_terms: ["Height of Buildings Map", "heritage conservation area", "heritage item"]
 ---

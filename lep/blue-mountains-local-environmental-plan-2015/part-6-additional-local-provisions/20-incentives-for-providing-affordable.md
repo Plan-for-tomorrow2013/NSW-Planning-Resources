@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.22"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [affordable-housing]
 defined_terms: ["affordable housing", "dwelling", "gross floor area", "Key Sites Map", "mixed use development", "public authority", "registered community housing provider", "residential flat building", "shop top housing"]
 ---

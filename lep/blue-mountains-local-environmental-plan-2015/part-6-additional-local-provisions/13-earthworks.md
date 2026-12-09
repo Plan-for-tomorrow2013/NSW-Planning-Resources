@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.14"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [earthworks, exempt-development, groundwater, heritage, heritage-items, waterways-and-wetlands]
 defined_terms: ["Aboriginal object", "earthworks", "environmentally sensitive land", "heritage item", "relic", "watercourse", "waterway"]
 ---

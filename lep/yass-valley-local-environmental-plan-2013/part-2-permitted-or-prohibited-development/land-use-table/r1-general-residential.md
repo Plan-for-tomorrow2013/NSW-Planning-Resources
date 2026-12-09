@@ -4,7 +4,7 @@ council: "Yass Valley Council"
 document_type: LEP
 zone_code: R1
 zone: "General Residential"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [R1]
 tags: [land-use-table, residential-zones]
 ---

@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Randwick City Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 ---
 
 # Amendment history
 
-63 instruments have amended this LEP.
+64 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -76,6 +76,7 @@ last_verified: 2026-07-01
 |  | (597) | *Mosman Local Environmental Plan Amendment (Exempt and Complying Development Codes and Housing—Dual Occupancies) 2025*. LW 31.10.2025. Date of commencement, on publication on LW, cl 2. |
 | 2026 | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
 |  | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
+|  | (720) | *Randwick Local Environmental Plan 2012 (Amendment No 13)*. LW 4.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
@@ -115,6 +116,7 @@ last_verified: 2026-07-01
 | Cl 6.22 | Ins 2022 (857), Sch 1.2A[10] (ins 2023 (82), Sch 1.6[4]). |
 | Cl 6.23 | Ins 2022 (857), Sch 1.2A[10] (ins 2023 (82), Sch 1.6[4]). |
 | Cl 6.24 | Ins 2023 (461), Sch 1[21]. |
+| Cl 6.24A | Ins 2026 (720), Sch 1[1]. |
 | Part 6, Div 2 | Ins 2023 (461), Sch 1[21]. |
 | Cl 6.25 | Ins 2023 (461), Sch 1[21]. |
 | Cl 6.26 | Ins 2023 (461), Sch 1[21]. |

@@ -4,7 +4,7 @@ council: "Randwick City Council"
 document_type: LEP
 zone_code: R2
 zone: "Low Density Residential"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [R2]
 tags: [land-use-table, residential-zones]
 ---

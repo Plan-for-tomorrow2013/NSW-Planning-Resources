@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.1"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [E3, E4, C3, C4]
 tags: [biodiversity, bush-fire, groundwater, heritage, subdivision, waterways-and-wetlands]
 defined_terms: ["asset protection zone", "bush fire prone land", "environmentally sensitive land", "heritage significance", "native vegetation", "public utility services", "rare species of flora", "Riparian Lands and Watercourses Map", "site coverage", "watercourse", "wetland"]

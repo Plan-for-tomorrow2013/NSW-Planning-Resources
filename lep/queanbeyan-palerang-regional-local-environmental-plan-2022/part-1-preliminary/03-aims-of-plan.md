@@ -4,9 +4,9 @@ council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.2"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [biodiversity, heritage, urban-release-areas]
-defined_terms: ["biodiversity", "the Act", "waterway"]
+defined_terms: ["biodiversity", "the Act", "urban release area", "waterway"]
 ---
 
 # 1.2 Aims of Plan

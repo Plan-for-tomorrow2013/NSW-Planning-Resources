@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 zone_code: W4
 zone: "Working Waterfront"
-last_verified: 2026-11-27
+last_verified: 2026-12-04
 zones: [W4]
 tags: [land-use-table, waterway-zones]
 ---

@@ -4,7 +4,7 @@ council: "Randwick City Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 2 Affordable housing"
 clause: "6.27"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [affordable-housing, seniors-housing, subdivision]
 ---
 

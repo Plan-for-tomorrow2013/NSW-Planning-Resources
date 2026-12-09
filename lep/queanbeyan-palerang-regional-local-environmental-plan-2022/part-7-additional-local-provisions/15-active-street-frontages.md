@@ -4,7 +4,7 @@ council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.15"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [E2]
 defined_terms: ["Active Street Frontages Map", "business premises", "mixed use development", "retail premises"]
 ---

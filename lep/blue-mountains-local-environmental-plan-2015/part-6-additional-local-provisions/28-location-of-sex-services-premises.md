@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.31"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 defined_terms: ["centre-based child care facility", "community facility", "place of public worship", "residential accommodation", "school", "sex services premises"]
 ---
 

@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "7 — Additional local clauses—development in villages"
 clause: "7.2"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [R1, R3, E1, C2]
 tags: [bush-fire, bushland, height-of-buildings]
 defined_terms: ["building height", "Built Character Map", "car park", "dwelling", "public reserve", "residential accommodation", "shop top housing", "storey"]

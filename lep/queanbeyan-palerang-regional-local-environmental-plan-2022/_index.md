@@ -1,7 +1,7 @@
 ---
 title: "Queanbeyan-Palerang Regional Local Environmental Plan 2022"
 document_id: epi-2022-0600
-current_from: 2026-07-01
+current_from: 2026-12-04
 council: "Queanbeyan-Palerang Regional Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Queanbeyan-Palerang Regional Council"
 - Instrument number: [2022-600]
 - Made: 2022-10-07
 - Gazette reference: LW 7 October 2022
-- This version valid from: 2026-07-01
-- Latest amendment included: epi-2026-0285 epi-2026-0286
+- This version valid from: 2026-12-04
+- Latest amendment included: epi-2026-0719
 
 ## Parts
 
@@ -40,7 +40,7 @@ council: "Queanbeyan-Palerang Regional Council"
 
 ## Dictionary
 
-[`dictionary/_index.md`](dictionary/_index.md) — 319 defined terms, one file per starting letter.
+[`dictionary/_index.md`](dictionary/_index.md) — 320 defined terms, one file per starting letter.
 
 ## Amendment history
 

@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1B"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [R1, R2, R3, E1, E2, E4]
 tags: [complying-development, dual-occupancy, lot-size, subdivision]
 defined_terms: ["dual occupancy", "dwelling", "Land Zoning Map", "Lot Size Map", "multi dwelling housing"]

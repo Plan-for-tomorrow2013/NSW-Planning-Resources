@@ -4,7 +4,7 @@ council: "Randwick City Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Local provisions"
 clause: "6.12"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [acid-sulfate-soils, biodiversity, flood, heritage, subdivision, waterways-and-wetlands]
 defined_terms: ["acid sulfate soils"]
 ---

@@ -4,7 +4,7 @@ council: "Yass Valley Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1D"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU5, R1, R2, R3]
 tags: [dual-occupancy]
 defined_terms: ["dual occupancy", "dwelling", "multi dwelling housing", "sewerage system", "site area"]

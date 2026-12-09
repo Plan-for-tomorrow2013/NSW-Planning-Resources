@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.2"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [public-land-classification]
 defined_terms: ["community land", "operational land", "public land", "public reserve"]
 ---

@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "8 — Site specific provisions"
 clause: "8.1"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 defined_terms: ["landscaped area", "rainwater tank", "swimming pool"]
 ---
 

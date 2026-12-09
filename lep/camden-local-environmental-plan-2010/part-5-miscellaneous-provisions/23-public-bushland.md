@@ -4,7 +4,7 @@ council: "Camden Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.23"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU1, RU2, RU4]
 tags: [biodiversity, bush-fire, bushland, public-land-classification, waterways-and-wetlands]
 defined_terms: ["biodiversity", "classified road", "community land", "native vegetation", "public authority", "watercourse", "waterway", "wetland"]

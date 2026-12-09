@@ -1,7 +1,7 @@
 ---
 title: "Yass Valley Local Environmental Plan 2013"
 document_id: epi-2013-0391
-current_from: 2026-07-01
+current_from: 2026-12-04
 council: "Yass Valley Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Yass Valley Council"
 - Instrument number: [2013-391]
 - Made: 2013-07-19
 - Gazette reference: LW 19 July 2013
-- This version valid from: 2026-07-01
-- Latest amendment included: epi-2026-0285
+- This version valid from: 2026-12-04
+- Latest amendment included: epi-2026-0725
 
 ## Parts
 

@@ -3,7 +3,7 @@ title: "Schedule 4, Part 2 — Land classified, or reclassified, as operational 
 council: "Weddin Shire Council"
 document_type: LEP
 clause: "Schedule 4 (Clause 5.2)"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [public-land-classification]
 ---
 
@@ -13,4 +13,4 @@ tags: [public-land-classification]
 
 | Locality | Description | Any trusts etc not discharged |
 |---|---|---|
-| Nil |  |  |
+| Grenfell | Lot 133, DP 1081488, Stan McCabe Drive | Nil |

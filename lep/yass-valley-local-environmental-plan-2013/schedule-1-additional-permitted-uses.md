@@ -3,10 +3,10 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Yass Valley Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [E3]
 tags: [additional-permitted-uses, dwelling-houses]
-defined_terms: ["Additional Permitted Uses Map", "dwelling house", "highway service centre", "serviced apartment", "shop top housing"]
+defined_terms: ["Additional Permitted Uses Map", "dwelling house", "electricity generating works", "highway service centre", "serviced apartment", "shop top housing"]
 ---
 
 # Schedule 1 Additional permitted uses
@@ -44,3 +44,11 @@ This clause applies to Lot 27, DP 1301590, 34 Isabel Drive, Murrumbateman, ident
 
 **(2)**
 Development for the purposes of serviced apartments is permitted with development consent.
+
+## 5 Use of certain land at Wallaroo Road, Wallaroo
+
+**(1)**
+This clause applies to Lot 2, DP1144979, Wallaroo Road, Wallaroo, identified as "6" on the *Additional Permitted Uses Map*.
+
+**(2)**
+Development for the purposes of electricity generating works is permitted with development consent.

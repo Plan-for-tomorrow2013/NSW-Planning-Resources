@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Camden Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 ---
 
 # Amendment history
 
-106 instruments have amended this LEP.
+107 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -119,6 +119,7 @@ last_verified: 2026-07-01
 | 2025 | (511) | *Standard Instrument (Local Environmental Plans) Amendment (Group Homes) Order 2025*. LW 19.9.2025. Date of commencement, on publication on LW, cl 2. |
 | 2026 | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
 |  | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
+|  | (723) | *State Environmental Planning Policy Amendment (Menangle Road Camden) 2026*. LW 4.12.2026. Date of commencement, on publication on LW, sec 2. |
 
 ## Table of amendments
 
@@ -136,6 +137,7 @@ last_verified: 2026-07-01
 | Cl 4.1D | Ins 2019 (652), Sch 1[2]. |
 | Cl 4.1E | Ins 2019 (652), Sch 1[2]. Am 2022 (831), Sch 1.2[4]. |
 | Cl 4.2A | Am 2010 No 119, Sch 2.7; 2011 (363), Sch 5 [25]; 2022 (831), Sch 1.2[5] [6]. |
+| Cl 4.3D | Ins 2026 (723), Sch 1[1]. |
 | Cl 4.4 | Am 2013 (314), Sch 1 [1]; 2022 (831), Sch 1.2[7] [8]. |
 | Cl 4.6 | Am 2011 (363), Sch 5 [26]; 2022 (831), Sch 1.2[9]; 2023 (554), Sch 2.4[1]. |
 | Cl 5.1 | Am 2019 (109), Sch 1 [25]; 2020 No 30, Sch 4.3; 2024 (228), Sch 1. |

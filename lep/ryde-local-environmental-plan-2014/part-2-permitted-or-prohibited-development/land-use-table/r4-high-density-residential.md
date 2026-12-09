@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 zone_code: R4
 zone: "High Density Residential"
-last_verified: 2026-11-27
+last_verified: 2026-12-04
 zones: [R4]
 tags: [land-use-table, residential-zones]
 ---

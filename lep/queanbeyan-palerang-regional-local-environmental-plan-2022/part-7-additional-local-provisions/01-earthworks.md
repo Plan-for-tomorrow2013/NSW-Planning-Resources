@@ -4,7 +4,7 @@ council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.1"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [earthworks, exempt-development, heritage, heritage-items]
 defined_terms: ["Aboriginal object", "earthworks", "heritage item", "relic", "waterway"]
 ---

@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.19"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [design-excellence]
 defined_terms: ["Built Character Map", "ecologically sustainable development"]
 ---

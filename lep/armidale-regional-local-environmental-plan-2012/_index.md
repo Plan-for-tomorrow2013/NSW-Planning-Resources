@@ -1,7 +1,7 @@
 ---
 title: "Armidale Regional Local Environmental Plan 2012"
 document_id: epi-2012-0589
-current_from: 2026-07-01
+current_from: 2026-12-04
 council: "Armidale Regional Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Armidale Regional Council"
 - Instrument number: [2012-589]
 - Made: 2012-11-30
 - Gazette reference: LW 30 November 2012
-- This version valid from: 2026-07-01
-- Latest amendment included: epi-2026-0285 epi-2026-0286
+- This version valid from: 2026-12-04
+- Latest amendment included: epi-2026-0712
 
 ## Parts
 

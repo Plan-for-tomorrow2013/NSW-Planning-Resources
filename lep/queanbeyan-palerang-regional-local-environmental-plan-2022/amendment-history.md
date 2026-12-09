@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 ---
 
 # Amendment history
 
-25 instruments have amended this LEP.
+27 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -38,6 +38,8 @@ last_verified: 2026-07-01
 |  | (164) | *Queanbeyan-Palerang Regional Local Environmental Plan 2022 (Amendment No 10)*. LW 17.4.2026. Date of commencement, on publication on LW, cl 2. |
 |  | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
 |  | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
+|  | (621) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) (No 2) 2026*. LW 6.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (719) | *Queanbeyan-Palerang Regional Local Environmental Plan 2022 (Amendment No 11)*. LW 4.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
@@ -48,6 +50,7 @@ last_verified: 2026-07-01
 | Cl 1.9A | Ins 2022 (722), Sch 1. |
 | Cl 2.1 | Am 2022 (857), Sch 1.2[1]. |
 | Land Use Table | Am 2022 (727), Sch 4.6; 2022 (857), Sch 1.2[2]; 2023 (458), Sch 2.66[1]-[3]; 2025 (546), Sch 2. |
+| Cl 4.1B | Am 2026 (719), Sch 1[1] [2]. |
 | Cl 4.1E | Am 2023 (241), cl 4(1) (2). |
 | Cl 4.1F | Ins 2026 (164), Sch 1. |
 | Cl 4.2A | Am 2022 (857), Sch 1.2[3]. |
@@ -60,7 +63,8 @@ last_verified: 2026-07-01
 | Cl 7.17 | Am 2022 (857), Sch 1.2[6]. Rep 2026 (286), Sch 2.65[2]. |
 | Cl 7.23 | Am 2022 (857), Sch 1.2[7] [8]; 2025 (135), Sch 1[2]. |
 | Cl 7.27 | Ins 2025 (135), Sch 1[3]. |
-| Sch 1 | Am 2022 (675), cl 4; 2022 (857), Sch 1.2[9]-[12]; 2024 (42), Sch 1.34[1]-[4]; 2024 (493), Sch 1[1]; 2024 (516), Sch 1[1] [2]; 2025 (690), Sch 1[2]-[4]. |
+| Sch 1 | Am 2022 (675), cl 4; 2022 (857), Sch 1.2[9]-[12]; 2024 (42), Sch 1.34[1]-[4]; 2024 (493), Sch 1[1]; 2024 (516), Sch 1[1] [2]; 2025 (690), Sch 1[2]-[4]; 2026 (719), Sch 1[3]. |
 | Sch 2 | Am 2025 (690), Sch 1[5]. |
 | Sch 4 | Am 2024 (3), Sch 1; 2024 (516), Sch 1[3]; 2026 (78), Sch 1. |
 | Sch 5 | Am 2024 (493), Sch 1[2]; 2025 (135), Sch 1[4]; 2025 (195), Sch 1; 2025 (690), Sch 1[6]-[13]. |
+| Dictionary | Am 2026 (621), Sch 2.33[1]. |

@@ -3,7 +3,7 @@ title: "Schedule 6 — Significant vegetation communities"
 council: "Blue Mountains City Council"
 document_type: LEP
 clause: "Schedule 6 (Dictionary)"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [biodiversity, bush-fire, groundwater, strata-title, waterways-and-wetlands]
 defined_terms: ["agriculture", "slope", "waterbody", "watercourse", "wetland"]
 ---

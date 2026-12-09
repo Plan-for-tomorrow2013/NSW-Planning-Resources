@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [C2]
 tags: [bush-fire, bushland, community-title, dwelling-houses, lot-size, strata-title, subdivision]
 defined_terms: ["asset protection zone", "dwelling house", "Lot Size Map"]

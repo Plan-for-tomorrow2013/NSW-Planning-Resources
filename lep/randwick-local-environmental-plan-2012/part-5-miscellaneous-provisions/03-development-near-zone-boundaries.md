@@ -4,7 +4,7 @@ council: "Randwick City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.3"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU4, E1, E2, E4, SP1, SP2, RE1, RE2, C1, C2]
 tags: [zone-boundaries]
 ---

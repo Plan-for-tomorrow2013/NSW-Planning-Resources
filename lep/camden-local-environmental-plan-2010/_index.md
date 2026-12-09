@@ -1,7 +1,7 @@
 ---
 title: "Camden Local Environmental Plan 2010"
 document_id: epi-2010-0514
-current_from: 2026-07-01
+current_from: 2026-12-04
 council: "Camden Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Camden Council"
 - Instrument number: [2010-514]
 - Made: 2010-09-03
 - Gazette reference: LW 3 September 2010
-- This version valid from: 2026-07-01
-- Latest amendment included: epi-2026-0285 epi-2026-0286
+- This version valid from: 2026-12-04
+- Latest amendment included: epi-2026-0723
 
 ## Parts
 

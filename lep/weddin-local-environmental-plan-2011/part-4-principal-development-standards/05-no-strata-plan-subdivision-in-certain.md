@@ -4,7 +4,7 @@ council: "Weddin Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2A"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU1, C3]
 tags: [lot-size, strata-title, subdivision, tourist-accommodation]
 defined_terms: ["dwelling", "Lot Size Map", "residential accommodation", "tourist and visitor accommodation"]

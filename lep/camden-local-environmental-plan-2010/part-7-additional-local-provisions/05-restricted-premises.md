@@ -4,7 +4,7 @@ council: "Camden Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.7"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [R1, R2, R3, RE1]
 defined_terms: ["community facility", "place of public worship", "restricted premises", "school"]
 ---

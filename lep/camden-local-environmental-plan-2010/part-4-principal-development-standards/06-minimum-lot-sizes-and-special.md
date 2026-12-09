@@ -4,7 +4,7 @@ council: "Camden Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1D"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU1, RU2, RU4, R1, R2, R3, R5]
 tags: [dual-occupancy, lot-size]
 defined_terms: ["building line", "dual occupancy", "dwelling"]

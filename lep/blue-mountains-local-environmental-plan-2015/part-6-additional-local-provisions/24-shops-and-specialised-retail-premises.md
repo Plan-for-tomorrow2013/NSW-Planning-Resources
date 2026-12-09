@@ -4,7 +4,7 @@ council: "Blue Mountains City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.26"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [E1, E2]
 defined_terms: ["gross floor area", "Key Sites Map", "specialised retail premises"]
 ---

@@ -2,7 +2,7 @@
 title: "Part 4 — Principal development standards"
 council: "Camden Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 ---
 
 # Part 4 — Principal development standards
@@ -22,6 +22,7 @@ last_verified: 2026-07-01
 | 4.3A | Height of residential flat buildings on certain land at Narellan | [11-height-of-residential-flat-buildings-on.md](11-height-of-residential-flat-buildings-on.md) |
 | 4.3B | Height of buildings exhibiting design excellence at certain sites at Narellan and Spring Farm | [12-height-of-buildings-exhibiting-design.md](12-height-of-buildings-exhibiting-design.md) |
 | 4.3C | Height of buildings at former Anglican School site at Narellan | [13-height-of-buildings-at-former-anglican.md](13-height-of-buildings-at-former-anglican.md) |
-| 4.4 | Floor space ratio | [14-floor-space-ratio.md](14-floor-space-ratio.md) |
-| 4.5 | Calculation of floor space ratio and site area | [15-calculation-of-floor-space-ratio-and.md](15-calculation-of-floor-space-ratio-and.md) |
-| 4.6 | Exceptions to development standards | [16-exceptions-to-development-standards.md](16-exceptions-to-development-standards.md) |
+| 4.3D | Height of residential flat buildings at 72 Menangle Road, Camden | [14-height-of-residential-flat-buildings-at.md](14-height-of-residential-flat-buildings-at.md) |
+| 4.4 | Floor space ratio | [15-floor-space-ratio.md](15-floor-space-ratio.md) |
+| 4.5 | Calculation of floor space ratio and site area | [16-calculation-of-floor-space-ratio-and.md](16-calculation-of-floor-space-ratio-and.md) |
+| 4.6 | Exceptions to development standards | [17-exceptions-to-development-standards.md](17-exceptions-to-development-standards.md) |

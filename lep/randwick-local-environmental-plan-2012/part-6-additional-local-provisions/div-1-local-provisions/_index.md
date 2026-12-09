@@ -2,7 +2,7 @@
 title: "Division 1 Local provisions"
 council: "Randwick City Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 ---
 
 # Division 1 Local provisions
@@ -32,3 +32,4 @@ last_verified: 2026-07-01
 | 6.22 | Development in local centres | [19-development-in-local-centres.md](19-development-in-local-centres.md) |
 | 6.23 | Articulated vehicle limit—Perry Street, Matraville | [20-articulated-vehicle-limit-perry-street.md](20-articulated-vehicle-limit-perry-street.md) |
 | 6.24 | Use of certain land at Maroubra | [21-use-of-certain-land-at-maroubra.md](21-use-of-certain-land-at-maroubra.md) |
+| 6.24A | Development at Garden Street and Maroubra Road, Maroubra | [22-development-at-garden-street-and.md](22-development-at-garden-street-and.md) |

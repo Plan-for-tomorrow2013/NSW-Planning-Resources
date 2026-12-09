@@ -3,10 +3,10 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [R1, E1, E3, E4, C2]
 tags: [additional-permitted-uses, dual-occupancy, dwelling-houses, seniors-housing]
-defined_terms: ["Additional Permitted Uses Map", "advertising structure", "business premises", "cellar door premises", "cemetery", "commercial premises", "depot", "dual occupancy", "dwelling house", "educational establishment", "extensive agriculture", "farm building", "food and drink premises", "function centre", "garden centre", "group home", "horticulture", "hostel", "hotel or motel accommodation", "kiosk", "landscaping material supplies", "multi dwelling housing", "office premises", "residential flat building", "self-storage units", "seniors housing", "service station", "serviced apartment", "small bar", "take away food and drink premises", "viticulture", "waste or resource transfer station"]
+defined_terms: ["Additional Permitted Uses Map", "advertising structure", "business premises", "cellar door premises", "cemetery", "commercial premises", "depot", "dual occupancy", "dwelling house", "educational establishment", "extensive agriculture", "farm building", "food and drink premises", "function centre", "garden centre", "group home", "horticulture", "hostel", "hotel or motel accommodation", "kiosk", "landscaping material supplies", "multi dwelling housing", "office premises", "residential flat building", "self-storage units", "seniors housing", "service station", "serviced apartment", "small bar", "specialised retail premises", "take away food and drink premises", "viticulture", "waste or resource transfer station"]
 ---
 
 # Schedule 1 Additional permitted uses
@@ -234,7 +234,8 @@ Development for the following purposes is permitted with development consent—
 - (c) office premises,
 - (d) pubs,
 - (e) service stations,
-- (f) small bars.
+- (f) small bars,
+- (g) specialised retail premises.
 
 ## 24 Use of certain land at Environa Drive, Jerrabomberra
 

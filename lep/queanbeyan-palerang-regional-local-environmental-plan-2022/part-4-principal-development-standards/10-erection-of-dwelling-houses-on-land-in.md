@@ -4,7 +4,7 @@ council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2A"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU1, RU2, RU5, R1, R2, R5, MU1, C3, C4]
 tags: [dwelling-houses, lot-size, subdivision]
 defined_terms: ["dwelling house", "Lot Size Map", "public reserve"]

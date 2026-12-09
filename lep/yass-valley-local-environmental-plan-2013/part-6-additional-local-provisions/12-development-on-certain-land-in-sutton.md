@@ -4,7 +4,7 @@ council: "Yass Valley Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.13"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [R5]
 tags: [biodiversity, dual-occupancy, lot-size, subdivision]
 defined_terms: ["biodiversity", "dual occupancy", "Lot Size Map"]

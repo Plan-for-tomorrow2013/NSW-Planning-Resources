@@ -4,7 +4,7 @@ council: "City of Ryde"
 document_type: LEP
 zone_code: MU1
 zone: "Mixed Use"
-last_verified: 2026-11-27
+last_verified: 2026-12-04
 zones: [MU1]
 tags: [land-use-table, mixed-use-zones]
 ---

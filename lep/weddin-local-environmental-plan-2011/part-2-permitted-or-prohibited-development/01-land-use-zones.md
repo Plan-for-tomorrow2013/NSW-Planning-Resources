@@ -4,7 +4,7 @@ council: "Weddin Shire Council"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.1"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU1, RU3, RU5, R1, R5, E1, E4, SP2, RE1, RE2, C1, C3]
 ---
 

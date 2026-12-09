@@ -3,7 +3,7 @@ title: "Schedule 2 — Exempt development"
 council: "Camden Council"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [E1, E3, E4, MU1]
 tags: [bush-fire, complying-development, exempt-development, heritage, heritage-conservation-areas, heritage-items, subdivision]
 defined_terms: ["brothel", "business identification sign", "dwelling", "heritage conservation area", "heritage item", "public land", "recreation area", "signage", "the Act"]

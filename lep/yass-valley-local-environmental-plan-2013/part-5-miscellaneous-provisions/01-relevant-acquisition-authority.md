@@ -4,7 +4,7 @@ council: "Yass Valley Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.1"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [SP2, RE1, C1]
 tags: [land-acquisition]
 defined_terms: ["Land Reservation Acquisition Map", "the Act"]

@@ -3,7 +3,7 @@ title: "Dictionary — O"
 council: "Armidale Regional Council"
 document_type: LEP
 dictionary_range: "O"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [dictionary]
 ---
 

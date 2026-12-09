@@ -4,7 +4,7 @@ council: "Weddin Shire Council"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.8A"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [savings-and-transitional]
 defined_terms: ["the Act"]
 ---

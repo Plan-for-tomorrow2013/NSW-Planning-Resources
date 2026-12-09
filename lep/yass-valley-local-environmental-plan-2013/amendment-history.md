@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Yass Valley Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 ---
 
 # Amendment history
 
-65 instruments have amended this LEP.
+66 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -77,7 +77,8 @@ last_verified: 2026-07-01
 | 2024 | (42) | *State Environmental Planning Policy Amendment (Land Use Zones) (No 2) 2024*. LW 23.2.2024. Date of commencement, on publication on LW, sec 2. |
 | 2025 | (511) | *Standard Instrument (Local Environmental Plans) Amendment (Group Homes) Order 2025*. LW 19.9.2025. Date of commencement, on publication on LW, cl 2. |
 |  | (571) | *Yass Valley Local Environmental Plan 2013 (Amendment No 19)*. LW 17.10.2025. Date of commencement, on publication on LW, cl 2. |
-|  | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
+| 2026 | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
+|  | (725) | *Yass Valley Local Environmental Plan 2013 (Amendment No 20)*. LW 4.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
@@ -100,7 +101,7 @@ last_verified: 2026-07-01
 | Cl 6.11 | Am 2017 (493), Sch 1.2 [1]. |
 | Cl 6.12 | Ins 2018 (76), Sch 1 [2]. Am 2020 (656), cl 5. |
 | Cl 6.13 | Ins 2020 (196), Sch 1. Am 2021 (342), cl 4. |
-| Sch 1 | Am 2019 (154), cl 4 (1); 2021 (569), cl 5; 2022 (857), Sch 1.12[7]; 2024 (42), Sch 1.52; 2025 (571), Sch 1. |
+| Sch 1 | Am 2019 (154), cl 4 (1); 2021 (569), cl 5; 2022 (857), Sch 1.12[7]; 2024 (42), Sch 1.52; 2025 (571), Sch 1; 2026 (725), Sch 1[1]. |
 | Sch 4 | Am 2023 (121), cl 4. |
 | Sch 5 | Am 2019 (175), Sch 1 [1] [2]. |
 | Dictionary | Am 2019 (154), cl 4 (2). |

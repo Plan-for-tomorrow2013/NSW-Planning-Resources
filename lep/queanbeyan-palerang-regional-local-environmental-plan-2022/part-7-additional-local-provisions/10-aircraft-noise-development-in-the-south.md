@@ -4,7 +4,7 @@ council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.10"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 tags: [airports-and-airspace, urban-release-areas]
 defined_terms: ["Urban Release Area Map"]
 ---

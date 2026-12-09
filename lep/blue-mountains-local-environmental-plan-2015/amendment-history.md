@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Blue Mountains City Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 ---
 
 # Amendment history
 
-65 instruments have amended this LEP.
+66 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -78,6 +78,7 @@ last_verified: 2026-07-01
 |  | (511) | *Standard Instrument (Local Environmental Plans) Amendment (Group Homes) Order 2025*. LW 19.9.2025. Date of commencement, on publication on LW, cl 2. |
 |  | (575) | *Blue Mountains Local Environmental Plan 2015 (Amendment No 21)*. LW 24.10.2025. Date of commencement, on publication on LW, cl 2. |
 | 2026 | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
+|  | (714) | *Blue Mountains Local Environmental Plan 2015 (Amendment No 24)*. LW 4.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
@@ -141,6 +142,7 @@ last_verified: 2026-07-01
 | Part 8 (cl 8.1) | Ins 2018 (722), Sch 1 [8]. |
 | Sch 1 | Am 2017 (610), Sch 1 [9]; 2018 (10), cl 4; 2018 (722), Sch 1 [9]; 2019 (344), Sch 1 [9]; 2021 (121), Sch 1[5] [6]; 2022 (832), Sch 1.2[39] [40]. |
 | Sch 2 | Am 2021 (121), Sch 1[7]; 2022 (72), Sch 1.11[5]; 2022 (832), Sch 1.2[41] [42]. |
+| Sch 3 | Am 2026 (714), Sch 1[1]. |
 | Sch 4 | Am 2025 (244), Sch 1; 2025 (575), Sch 1[1] [2]. |
 | Sch 5 | Am 2017 (610), Sch 1 [10] [11]; 2019 (294), Sch 1 [2]; 2019 (352), Sch 1 [4]-[6]; 2021 (139), Sch 1; 2025 (477), Sch 1. |
 | Dictionary | Am 2020 (69), Sch 1.3[2]; 2022 (832), Sch 1.2[43] [44]; 2023 (83), Sch 1.3[1] [2]; 2025 (215), Sch 1[3]. |

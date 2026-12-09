@@ -4,7 +4,7 @@ council: "Randwick City Council"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.2"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 ---
 
 # 2.2 Zoning of land to which Plan applies

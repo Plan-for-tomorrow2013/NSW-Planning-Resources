@@ -3,7 +3,7 @@ title: "Schedule 2 — Exempt development"
 council: "Blue Mountains City Council"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [C4]
 tags: [biodiversity, bush-fire, complying-development, exempt-development, flood, heritage, heritage-conservation-areas, heritage-items]
 defined_terms: ["building line", "bush fire prone land", "ground level (existing)", "heritage conservation area", "heritage item", "the Act"]

@@ -2,7 +2,7 @@
 title: "Division 2 Affordable housing"
 council: "Randwick City Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 ---
 
 # Division 2 Affordable housing

@@ -4,7 +4,7 @@ council: "Armidale Regional Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2B"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [RU1, RU4, C3]
 tags: [dwelling-houses]
 defined_terms: ["dwelling house", "rural industry", "rural worker's dwelling"]

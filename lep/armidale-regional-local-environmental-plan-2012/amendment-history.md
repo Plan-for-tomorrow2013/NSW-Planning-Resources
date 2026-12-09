@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Armidale Regional Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 ---
 
 # Amendment history
 
-68 instruments have amended this LEP.
+69 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -81,6 +81,7 @@ last_verified: 2026-07-01
 | 2026 | (66) | *Armidale Regional Local Environmental Plan 2012 (Amendment No 23)*. LW 27.2.2026. Date of commencement, on publication on LW, cl 2. |
 |  | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
 |  | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
+|  | (712) | *Armidale Regional Local Environmental Plan 2012 (Amendment No 25)*. LW 4.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
@@ -118,7 +119,7 @@ last_verified: 2026-07-01
 | Cl 6.10 | Am 2018 (488), Sch 1.2; 2022 (716), Sch 1[43]. |
 | Sch 1 | Am 2014 (341), Sch 1 [3]; 2018 (488), Sch 1.2; 2021 (45), Sch 1; 2022 (716), Sch 1[44]-[47]; 2022 (831), Sch 1.1[5]-[7]; 2023 (28), cl 5; 2023 (534), Sch 1. |
 | Sch 2 | Am 2022 (716), Sch 1[48]-[50]; 2022 (831), Sch 1.1[8]-[10]; 2024 (42), Sch 1.2. |
-| Sch 4 | Am 2014 (420), cl 4 (1)-(4); 2020 (380), cl 4. |
+| Sch 4 | Am 2014 (420), cl 4 (1)-(4); 2020 (380), cl 4; 2026 (712), Sch 1[1]. |
 | Sch 5 | Am 2013 (503), Sch 1 [1]-[11]; 2014 (341), Sch 1 [4]; 2014 (617), Sch 1 [1]-[51]. Subst 2022 (716), Sch 1[54]. Am 2024 (266), Sch 1[1]-[22]. |
 | Dictionary | Am 2014 (341), Sch 1 [5]; 2022 (716), Sch 1[51]-[53]. |
 | Maps | Am 2013 (503), cl 4; 2014 (341), cl 4; 2014 (617), cl 4; 2016 (582), cl 4; 2017 (555), cl 4; 2018 (3), cl 4; 2018 (92), cl 4; 2019 (332), cl 4; 2021 (45), cl 4; 2021 (63), cl 4. Entries discontinued from July 2021 when responsibility for map updates moved to Department of Planning, Industry and Environment. |

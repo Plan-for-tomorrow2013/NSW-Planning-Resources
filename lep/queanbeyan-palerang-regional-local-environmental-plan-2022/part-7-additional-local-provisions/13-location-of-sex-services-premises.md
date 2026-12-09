@@ -4,7 +4,7 @@ council: "Queanbeyan-Palerang Regional Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.13"
-last_verified: 2026-07-01
+last_verified: 2026-12-04
 zones: [R1, R2, R3, RE1]
 defined_terms: ["school", "sex services premises"]
 ---
