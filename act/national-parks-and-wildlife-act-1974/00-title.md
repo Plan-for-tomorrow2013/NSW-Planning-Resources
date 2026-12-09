@@ -1,7 +1,7 @@
 ---
 title: "National Parks and Wildlife Act 1974"
 document_id: act-1974-080
-current_from: 2026-06-10
+current_from: 2026-12-04
 ---
 
 # National Parks and Wildlife Act 1974
@@ -12,7 +12,7 @@ current_from: 2026-06-10
 
 *National Parks and Wildlife Amendment (Land Boundaries and Acquisitions) Bill 2026 (No 2)* [Non-government Bill— Mr R F Butler, MP]
 
-*National Park Estate (Great Koala National Park Reservations) Bill 2026*
+*Wild Horses Bill 2026* [Non-government Bill— the Hon Mark Latham, MLC]
 
 **whole Act (except s 5, the expression “Director of the Department of Water Resources” in ss 74 (a) and (b) and 185 (4) (b) and (5), sch 3 and item 92 of Sch 15):** Am 1993 No 46, Sch 1 (“Director” omitted wherever occurring, “Director-General” inserted instead; “Director’s” omitted wherever occurring, “Director-General’s” inserted instead).
 

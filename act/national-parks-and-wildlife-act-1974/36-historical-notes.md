@@ -1,7 +1,7 @@
 ---
 title: "National Parks and Wildlife Act 1974"
 document_id: act-1974-080
-current_from: 2026-06-10
+current_from: 2026-12-04
 ---
 
 # National Parks and Wildlife Act 1974
@@ -205,6 +205,7 @@ current_from: 2026-06-10
 | **2025** | No 61 | *Local Court and Bail Legislation Amendment Act 2025*. Assented to 28.10.2025. Date of commencement of Sch 2.68, 28.3.2026, sec 2(b) and 2026 (82) LW 13.3.2026. |
 |  | No 85 | *Kosciuszko Wild Horse Heritage Repeal Act 2025*. Assented to 3.12.2025. Date of commencement, assent, sec 2. |
 | **2026** | No 15 | *Statute Law (Miscellaneous Provisions) Act 2026*. Assented to 10.6.2026. Date of commencement of Sch 2.97, assent, sec 2(d). |
+|  | No 54 | *National Park Estate (Great Koala National Park Reservations) Act 2026*. Assented to 2.11.2026. Date of commencement, 4.12.2026, sec 2(1) and 2026 (693) LW 3.12.2026. |
 
 This Act has also been amended—
 
@@ -294,7 +295,7 @@ No reference is made to certain amendments made by Schedule 3.17 (amendments rep
 | Sec 47I | Ins 1983 No 183, Sch 2 (8). Subst 1996 No 58, Sch 1 [22]. Am 2001 No 130, Sch 1 [73]; 2017 No 17, Sch 2.16 [11]. |
 | Sec 47J | Ins 1983 No 183, Sch 2 (8). Am 1992 No 29, Sch 5; 1994 No 41, Sch 3; 1996 No 137, Sch 2.8; 1998 No 5, Sch 2.2 [4]; 1999 No 42, Sch 3.12 [5]–[10]; 2000 No 92, Sch 8.18 [2] [3]; 2001 No 130, Sch 1 [73]; 2007 No 27, Sch 1.29; 2008 No 19, Sch 2.7; 2017 No 17, Sch 2.16 [12]. |
 | Sec 47K | Ins 1983 No 183, Sch 2 (8). Am 2001 No 130, Sch 1 [73]. |
-| Sec 47L | Ins 1983 No 183, Sch 2 (8). Subst 1996 No 58, Sch 1 [23]. Am 2001 No 130, Sch 1 [29] [73]. |
+| Sec 47L | Ins 1983 No 183, Sch 2 (8). Subst 1996 No 58, Sch 1 [23]. Am 2001 No 130, Sch 1 [29] [73]; 2026 No 54, Sch 8.1[1]. |
 | Sec 47M | Ins 1983 No 183, Sch 2 (8). Rep 1996 No 58, Sch 1 [24]. Ins 2001 No 130, Sch 1 [30]. Am 2002 No 112, Sch 1.16 [5]. |
 | Sec 47MA | Ins 2001 No 130, Sch 1 [30]. Am 2007 No 27, Sch 1.29; 2010 No 41, Sch 1 [7]. |
 | Sec 47N | Ins 1983 No 183, Sch 2 (8). Subst 1996 No 58, Sch 1 [25]. Am 2017 No 17, Sch 2.16 [13] [14]. |

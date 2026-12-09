@@ -1,7 +1,7 @@
 ---
 title: "National Parks and Wildlife Act 1974"
 document_id: act-1974-080
-current_from: 2026-06-10
+current_from: 2026-12-04
 ---
 
 # National Parks and Wildlife Act 1974

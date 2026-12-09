@@ -1,7 +1,7 @@
 ---
 title: "National Parks and Wildlife Act 1974"
 document_id: act-1974-080
-current_from: 2026-06-10
+current_from: 2026-12-04
 ---
 
 # National Parks and Wildlife Act 1974
@@ -666,10 +666,10 @@ The provisions of sections 42, 43 and 44 apply to and in respect of a state cons
 
 #### 47L Revocation or compulsory acquisition of state conservation areas
 
-(1) Despite anything in this or any other Act—
+(1) Despite anything in this Act or another Act, the following may only be done by an Act of Parliament—
 
-- (a) the reservation of land as, or as part of, a state conservation area is not to be revoked, or
-- (b) land within a state conservation area is not to be appropriated or resumed, except by an Act of Parliament.
+- (a) the revocation of the reservation of land as, or as part of, a state conservation area,
+- (b) the appropriation or resumption of land within a state conservation area.
 
 (2) Nothing in subsection (1) prevents—
 
@@ -677,7 +677,7 @@ The provisions of sections 42, 43 and 44 apply to and in respect of a state cons
 - (b) the withdrawal of land from, or the termination of, any lease, licence or occupancy in accordance with its terms and conditions, or
 - (c) the revocation of the reservation of land as a state conservation area in accordance with section 47MA.
 
-**s 47L:** Ins 1983 No 183, Sch 2 (8). Subst 1996 No 58, Sch 1 [23]. Am 2001 No 130, Sch 1 [29] [73].
+**s 47L:** Ins 1983 No 183, Sch 2 (8). Subst 1996 No 58, Sch 1 [23]. Am 2001 No 130, Sch 1 [29] [73]; 2026 No 54, Sch 8.1[1].
 
 #### 47M Review of classification as state conservation area
 

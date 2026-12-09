@@ -6,7 +6,7 @@ generated_by: build_indexes.py
 
 # NSW Acts - index
 
-Acts as converted word for word from the NSW legislation XML (runner: `Python Scripts\ACT_xml_to_md`). 27 titles. This file is generated; it is rewritten when a folder changes (the old copy is kept in `Python Scripts\build-indexes\old-version`). Do not edit it by hand.
+Acts as converted word for word from the NSW legislation XML (runner: `Python Scripts\ACT_xml_to_md`). 28 titles. This file is generated; it is rewritten when a folder changes (the old copy is kept in `Python Scripts\build-indexes\old-version`). Do not edit it by hand.
 
 | Title | ID | Current from | Markdown files | Last published | Folder |
 |---|---|---|---|---|---|
@@ -26,8 +26,9 @@ Acts as converted word for word from the NSW legislation XML (runner: `Python Sc
 | [Local Government Act 1993](local-government-act-1993/00-title.md) | act-1993-030 | 2026-06-10 | 34 | 2026-10-17 | [local-government-act-1993/](local-government-act-1993/) |
 | [Local Land Services Act 2013](local-land-services-act-2013/00-title.md) | act-2013-051 | 2026-06-10 | 29 | 2026-10-18 | [local-land-services-act-2013/](local-land-services-act-2013/) |
 | [Mining Act 1992](mining-act-1992/00-title.md) | act-1992-029 | 2026-06-10 | 37 | 2026-10-18 | [mining-act-1992/](mining-act-1992/) |
-| [National Parks and Wildlife Act 1974](national-parks-and-wildlife-act-1974/00-title.md) | act-1974-080 | 2026-06-10 | 37 | 2026-10-18 | [national-parks-and-wildlife-act-1974/](national-parks-and-wildlife-act-1974/) |
+| [National Parks and Wildlife Act 1974](national-parks-and-wildlife-act-1974/00-title.md) | act-1974-080 | 2026-12-04 | 37 | 2026-12-10 | [national-parks-and-wildlife-act-1974/](national-parks-and-wildlife-act-1974/) |
 | [Native Title Act 1993](native-title-act-1993/00-title.md) | C2004A04665 | 2024-06-12 | 23 | 2026-10-29 | [native-title-act-1993/](native-title-act-1993/) |
+| [Native Title (New South Wales) Act 1994](native-title-new-south-wales-act-1994/00-title.md) | act-1994-045 | 2026-12-04 | 14 | 2026-12-10 | [native-title-new-south-wales-act-1994/](native-title-new-south-wales-act-1994/) |
 | [Protection of the Environment Operations Act 1997](protection-of-the-environment-operations-act-1997/00-title.md) | act-1997-156 | 2026-12-04 | 71 | 2026-12-09 | [protection-of-the-environment-operations-act-1997/](protection-of-the-environment-operations-act-1997/) |
 | [Public Health Act 2010](public-health-act-2010/00-title.md) | act-2010-127 | 2026-12-01 | 19 | 2026-12-08 | [public-health-act-2010/](public-health-act-2010/) |
 | [Roads Act 1993](roads-act-1993/00-title.md) | act-1993-033 | 2026-10-01 | 23 | 2026-10-17 | [roads-act-1993/](roads-act-1993/) |
