@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Exempt and Complying Development Codes) 2008"
 document_id: epi-2008-0572
-current_from: 2026-10-23
+current_from: 2026-12-04
 ---
 
 # State Environmental Planning Policy (Exempt and Complying Development Codes) 2008
@@ -163,6 +163,8 @@ current_from: 2026-10-23
 |  | (345) | *Sydney Local Environmental Plan Amendment (Exempt and Complying Development Codes—Special Events) 2026*. LW 8.7.2026. Date of commencement, on publication on LW, cl 2. |
 |  | (510) | *Liverpool Local Environmental Plan Amendment (Exempt and Complying Development Codes—Pattern Book Development) 2026*. LW 11.9.2026. Date of commencement, on publication on LW, cl 2. |
 |  | (583) | *State Environmental Planning Policy Amendment (Vegetation) 2026*. LW 23.10.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (682) | *State Environmental Planning Policy Amendment (Wallerawang Power Station Precinct) 2026*. LW 27.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (722) | *State Environmental Planning Policy (Precincts—Central River City) Amendment (Marsden Park North and West Schofields Precincts) 2026*. LW 4.12.2026. Date of commencement, on publication on LW, sec 2. |
 
 ### Table of amendments
 
@@ -632,7 +634,7 @@ current_from: 2026-10-23
 | Part 3B, Div 1A (cl 3B.1A) | Ins 2018 (132), Sch 1 [18] (am 2018 (210), cl 4 (1)). |
 | Part 3B, Div 1 | Ins 2018 (132), Sch 1 [18]. |
 | Cl 3B.1 | Ins 2018 (132), Sch 1 [18]. Am 2020 (331), Sch 1[4]. |
-| Cl 3B.2 | Ins 2018 (132), Sch 1 [18]. Am 2020 (331), Sch 1[5] [6]; 2020 (531), cl 4(1); 2022 (72), Sch 1.52[14]; 2023 (79), Sch 1[6]; 2025 (468), Sch 1[1]. |
+| Cl 3B.2 | Ins 2018 (132), Sch 1 [18]. Am 2020 (331), Sch 1[5] [6]; 2020 (531), cl 4(1); 2022 (72), Sch 1.52[14]; 2023 (79), Sch 1[6]; 2025 (468), Sch 1[1]; 2026 (722), Sch 2[1]. |
 | Cl 3B.3 | Ins 2018 (132), Sch 1 [18]. Am 2024 (609), Sch 1[50]. |
 | Cl 3B.4 | Ins 2018 (132), Sch 1 [18]. Am 2020 (69), Sch 2.3[5]–[7] [9] [15] [16]. |
 | Cl 3B.5 | Ins 2018 (132), Sch 1 [18]. Am 2020 (331), Sch 1[7] [8]; 2022 (47), Sch 1[9] [10]; 2023 (609), Sch 2.17[2] [7]. |
@@ -705,7 +707,7 @@ current_from: 2026-10-23
 | Cl 3BA.3 | Ins 2025 (355), Sch 1[6]. Am 2026 (510), Sch 1[2]. |
 | Cl 3BA.4 | Ins 2025 (355), Sch 1[6]. Am 2025 (468), Sch 1[3]. |
 | Cl 3BA.5 | Ins 2025 (355), Sch 1[6]. Am 2025 (468), Sch 1[3]. |
-| Cl 3BA.6 | Ins 2025 (355), Sch 1[6]. Am 2025 (468), Sch 1[4]. |
+| Cl 3BA.6 | Ins 2025 (355), Sch 1[6]. Am 2025 (468), Sch 1[4]; 2026 (722), Sch 2[2]. |
 | Cl 3BA.7 | Ins 2025 (355), Sch 1[6]. |
 | Part 3BA, Div 3 | Ins 2025 (355), Sch 1[6]. |
 | Cl 3BA.8 | Ins 2025 (355), Sch 1[6]. |
@@ -1059,7 +1061,7 @@ current_from: 2026-10-23
 | Cl 9.14 | Ins 2022 (593), Sch 1[13]. |
 | Sch 1 | Am 2009 (74), Sch 1 [37]. Rep 2010 (656), Sch 1 [139]. |
 | Sch 2 | Subst 2010 (639), Sch 1 [3]. Am 2013 (316), Sch 2 [3]; 2013 (318), Sch 2 [1]; 2014 (51), Sch 6; 2022 (768), Sch 1[55]; 2022 (771), Sch 2; 2023 (461), Sch 2. |
-| Sch 3 | Subst 2010 (639), Sch 1 [3]; 2011 (99), Sch 1 [38]. Am 2011 (600), Sch 1 [6]; 2012 (30), Sch 2; 2013 (316), Sch 2 [4]; 2013 (318), Sch 2 [2]; 2013 (706), Sch 1 [182]; 2015 (140), cl 1.8B; 2017 (269), Sch 1 [2]; 2017 (270), Sch 1 [52]; 2017 (350), Sch 1.4 [1]–[8]; 2018 (506), Sch 2; 2018 (569), Sch 1 [14]–[20]; 2020 (331), Sch 1[1]; 2021 (366), Sch 1[4]; 2021 (777), Sch 1[22] [23]; 2022 (72), Sch 1.52[16]–[18]; 2022 (741), Sch 1[2] [3]; 2022 (768), Sch 1[56] [57]; 2022 (840), Sch 1[1]–[4]; 2023 (555), Sch 1; 2023 (696), Sch 2; 2024 (294), Sch 1; 2024 (609), Sch 1[104]; 2025 (237), Sch 2[1]. |
+| Sch 3 | Subst 2010 (639), Sch 1 [3]; 2011 (99), Sch 1 [38]. Am 2011 (600), Sch 1 [6]; 2012 (30), Sch 2; 2013 (316), Sch 2 [4]; 2013 (318), Sch 2 [2]; 2013 (706), Sch 1 [182]; 2015 (140), cl 1.8B; 2017 (269), Sch 1 [2]; 2017 (270), Sch 1 [52]; 2017 (350), Sch 1.4 [1]–[8]; 2018 (506), Sch 2; 2018 (569), Sch 1 [14]–[20]; 2020 (331), Sch 1[1]; 2021 (366), Sch 1[4]; 2021 (777), Sch 1[22] [23]; 2022 (72), Sch 1.52[16]–[18]; 2022 (741), Sch 1[2] [3]; 2022 (768), Sch 1[56] [57]; 2022 (840), Sch 1[1]–[4]; 2023 (555), Sch 1; 2023 (696), Sch 2; 2024 (294), Sch 1; 2024 (609), Sch 1[104]; 2025 (237), Sch 2[1]; 2026 (682), Sch 2[1]. |
 | Sch 4 | Ins 2010 (639), Sch 1 [3]. Am 2017 (270), Sch 1 [53]. |
 | Sch 5, heading | Am 2018 (190), Sch 1 [9]; 2018 No 68, Sch 2.33; 2020 (331), Sch 1[74]. |
 | Sch 5 | Ins 2010 (639), Sch 1 [3]. Am 2011 (99), Sch 1 [39]; 2012 (349), cl 3; 2013 (706), Sch 1 [183]; 2017 (269), Sch 1 [2]; 2017 (753), cl 5; 2020 (544), cl 5; 2021 (224), cl 4(2) (3); 2022 (439), Sch 1; 2024 (609), Sch 1[105]. |

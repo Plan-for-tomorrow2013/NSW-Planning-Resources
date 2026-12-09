@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Central River City) 2021"
 document_id: epi-2021-0725
-current_from: 2026-10-23
+current_from: 2026-12-04
 ---
 
 # State Environmental Planning Policy (Precincts—Central River City) 2021
@@ -927,10 +927,7 @@ The consent authority may require, after considering the significance of a herit
 
 **(7) Archaeological sites**
 
-The consent authority must, before granting consent under this section to the carrying out of development on an archaeological site (other than land listed on the State Heritage Register or to which an interim heritage order under the *Heritage Act 1977* applies)—
-
-- (a) notify the Heritage Council of its intention to grant consent, and
-- (b) take into consideration any response received from the Heritage Council within 28 days after the notice is sent.
+The consent authority must, before granting development consent under this section to the carrying out of development on an archaeological site, other than land listed on the State Heritage Register or to which an interim heritage order under the *Heritage Act 1977* applies, consider the impact of the development on the archaeological site.
 
 **(8) Aboriginal places of heritage significance**
 
@@ -942,12 +939,7 @@ The consent authority must, before granting development consent to development i
   - (i) the place, and
   - (ii) any Aboriginal object known to be, or reasonably likely to be, located at the place.
 
-**(9) Demolition of item of State significance**
-
-The consent authority must, before granting consent for the demolition of a heritage item identified in Schedule 5 to this Precinct Plan as being of State significance (other than an item listed on the State Heritage Register or to which an interim heritage order under the *Heritage Act 1977* applies)—
-
-- (a) notify the Heritage Council about the application, and
-- (b) take into consideration any response received from the Heritage Council within 28 days after the notice is sent.
+(9) [Repealed]
 
 **(10) Conservation incentives**
 

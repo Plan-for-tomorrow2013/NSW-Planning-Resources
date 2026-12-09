@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Exempt and Complying Development Codes) 2008"
 document_id: epi-2008-0572
-current_from: 2026-10-23
+current_from: 2026-12-04
 ---
 
 # State Environmental Planning Policy (Exempt and Complying Development Codes) 2008
@@ -86,9 +86,10 @@ The following development is not complying development under this code—
 - (i) development on unsewered land,
 - (j) development on land identified as susceptible to landslide risk in—
   - (i) an environmental planning instrument applying to the land, or
-  - (ii) for land to which *Warringah Local Environmental Plan 2011* applies—“Area C” or “Area E” on the *Landslip Risk Map* within the meaning of that Plan.
+  - (ii) for land to which *Warringah Local Environmental Plan 2011* applies—“Area C” or “Area E” on the *Landslip Risk Map* within the meaning of that plan,
+- (k) land identified as “Marsden Park North” or “West Schofields” on the *Land Application Map*, within the meaning of *State Environmental Planning Policy (Precincts—Central River City) 2021*, Chapter 3.
 
-**cl 3B.2:** Ins 2018 (132), Sch 1 [18]. Am 2020 (331), Sch 1[5] [6]; 2020 (531), cl 4(1); 2022 (72), Sch 1.52[14]; 2023 (79), Sch 1[6]; 2025 (468), Sch 1[1].
+**cl 3B.2:** Ins 2018 (132), Sch 1 [18]. Am 2020 (331), Sch 1[5] [6]; 2020 (531), cl 4(1); 2022 (72), Sch 1.52[14]; 2023 (79), Sch 1[6]; 2025 (468), Sch 1[1]; 2026 (722), Sch 2[1].
 
 #### 3B.3 Determining lot type
 

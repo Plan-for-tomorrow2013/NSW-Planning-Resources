@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Central River City) 2021"
 document_id: epi-2021-0725
-current_from: 2026-10-23
+current_from: 2026-12-04
 ---
 
 # State Environmental Planning Policy (Precincts—Central River City) 2021
@@ -615,24 +615,18 @@ After considering the heritage significance of a heritage item and the extent of
 
 **(7) Archaeological sites**
 
-The consent authority must, before granting development consent under this section to the carrying out of development on an archaeological site, other than land listed on the State Heritage Register or to which an interim heritage order under the *Heritage Act 1977* applies—
-
-- (a) notify the Heritage Council of its intention to grant consent, and
-- (b) if the Heritage Council provides a response within 28 days after the notice is sent, take the response into consideration.
+The consent authority must, before granting development consent under this section to the carrying out of development on an archaeological site, other than land listed on the State Heritage Register or to which an interim heritage order under the *Heritage Act 1977* applies, consider the impact of the development on the archaeological site.
 
 **(8) Aboriginal places of heritage significance**
 
-The consent authority must, before granting development consent under this section to the carrying out of development in an Aboriginal place of heritage significance—
+The consent authority must, before granting development consent to development in an Aboriginal place of heritage significance—
 
-- (a) consider the effect of the development on the heritage significance of the place, and any Aboriginal object known or reasonably likely to be located at the place, by an adequate investigation and assessment, which may involve consideration of a heritage impact statement, and
-- (b) notify local Aboriginal communities, in writing or another appropriate manner, about the application and, if a community provides a response within 28 days after the notice is sent, take the response into consideration.
+- (a) conduct an adequate investigation and assessment, which may involve consideration of a heritage impact statement, and
+- (b) consider the effect of the proposed development on the heritage significance of—
+  - (i) the place, and
+  - (ii) any Aboriginal object known to be, or reasonably likely to be, located at the place.
 
-**(9) Demolition of nominated State heritage items**
-
-The consent authority must, before granting development consent under this section for the demolition of a nominated State heritage item—
-
-- (a) notify the Heritage Council about the application, and
-- (b) if the Heritage Council provides a response within 28 days after the notice is sent, take the response into consideration.
+(9) [Repealed]
 
 **(10) Conservation incentives**
 

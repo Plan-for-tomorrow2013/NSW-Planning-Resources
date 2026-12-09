@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Exempt and Complying Development Codes) 2008"
 document_id: epi-2008-0572
-current_from: 2026-10-23
+current_from: 2026-12-04
 ---
 
 # State Environmental Planning Policy (Exempt and Complying Development Codes) 2008
@@ -135,11 +135,12 @@ The following development is not complying development under this code—
 - (h) development on unsewered land,
 - (i) development on land identified as susceptible to landslide risk in—
   - (i) an environmental planning instrument applying to the land, or
-  - (ii) for land to which *Warringah Local Environmental Plan 2011* applies—“Area C” or “Area E” on the *Landslip Risk Map* within the meaning of that plan.
+  - (ii) for land to which *Warringah Local Environmental Plan 2011* applies—“Area C” or “Area E” on the *Landslip Risk Map* within the meaning of that plan,
+- (j) land identified as “Marsden Park North” or “West Schofields” on the *Land Application Map*, within the meaning of *State Environmental Planning Policy (Precincts—Central River City) 2021*, Chapter 3.
 
 > **Note—** A planning certificate from a council will state whether or not a lot is a flood control lot.
 
-**cl 3BA.6:** Ins 2025 (355), Sch 1[6]. Am 2025 (468), Sch 1[4].
+**cl 3BA.6:** Ins 2025 (355), Sch 1[6]. Am 2025 (468), Sch 1[4]; 2026 (722), Sch 2[2].
 
 #### 3BA.7 Development standards for land near Siding Spring Observatory
 

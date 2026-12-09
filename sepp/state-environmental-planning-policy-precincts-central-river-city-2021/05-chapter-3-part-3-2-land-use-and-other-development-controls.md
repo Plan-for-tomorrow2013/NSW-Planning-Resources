@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Central River City) 2021"
 document_id: epi-2021-0725
-current_from: 2026-10-23
+current_from: 2026-12-04
 ---
 
 # State Environmental Planning Policy (Precincts—Central River City) 2021
@@ -27,8 +27,9 @@ The provisions applying to the carrying out of development in a growth centre pr
 | West Schofields (Townson Road) Precinct | Appendix 11, to the extent to which the *Blacktown Growth Centres Precinct Plan 2013* applies |
 | Vineyard Precinct | Appendix 12, to the extent to which the *Hawkesbury Growth Centres Precinct Plan 2017* applies |
 | Marsden Park Industrial Precinct | Appendix 13 |
+| Marsden Park North and West Schofields Precincts | Appendix 15 |
 
-**s 3.10:** Subst 2022 (835), Sch 1[12]. Am 2025 (237), Sch 1[1].
+**s 3.10:** Subst 2022 (835), Sch 1[12]. Am 2025 (237), Sch 1[1]; 2026 (722), Sch 1[2].
 
 #### 3.11 Controls applying to Colebee Precinct
 

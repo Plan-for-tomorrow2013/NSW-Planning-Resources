@@ -1,10 +1,14 @@
 ---
 title: "State Environmental Planning Policy (Exempt and Complying Development Codes) 2008"
 document_id: epi-2008-0572
-current_from: 2026-10-23
+current_from: 2026-12-04
 ---
 
 # State Environmental Planning Policy (Exempt and Complying Development Codes) 2008
+
+**Does not include amendments by—**
+
+*State Environmental Planning Policy (Exempt and Complying Development Codes) Amendment (Planning System Reforms) 2026* (691) (not commenced — to commence on 1.2.2027)
 
 **Maps:** Am 2012 (349), cl 3; 2017 (753), cl 5; 2018 (486), cl 4; 2020 (544), cl 5; 2020 (611), cl 4. Entries discontinued from July 2021 when responsibility for map updates moved to Department of Planning, Industry and Environment.
 

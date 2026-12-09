@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Central River City) 2021"
 document_id: epi-2021-0725
-current_from: 2026-10-23
+current_from: 2026-12-04
 ---
 
 # State Environmental Planning Policy (Precincts—Central River City) 2021
@@ -34,6 +34,8 @@ current_from: 2026-10-23
 |  | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
 |  | (464) | *State Environmental Planning Policy Amendment (Community Participation Plans) 2026*. LW 24.8.2026. Date of commencement, 1.9.2026, sec 2. |
 |  | (583) | *State Environmental Planning Policy Amendment (Vegetation) 2026*. LW 23.10.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (621) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) (No 2) 2026*. LW 6.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (722) | *State Environmental Planning Policy (Precincts—Central River City) Amendment (Marsden Park North and West Schofields Precincts) 2026*. LW 4.12.2026. Date of commencement, on publication on LW, sec 2. |
 
 ### Table of amendments
 
@@ -47,9 +49,9 @@ current_from: 2026-10-23
 | Sec 3.1 | Am 2022 (835), Sch 1[5]. |
 | Sec 3.2 | Am 2022 (835), Sch 1[4] [6]–[9]. |
 | Sec 3.7 | Am 2022 (835), Sch 1[10]; 2024 (584), Sch 1[1]. |
-| Sec 3.8 | Subst 2022 (835), Sch 1[11]. Am 2024 (63), Sch 1[1]. |
+| Sec 3.8 | Subst 2022 (835), Sch 1[11]. Am 2024 (63), Sch 1[1]; 2026 (722), Sch 1[1]. |
 | Sec 3.9 | Am 2023 (524), Sch 2.1[2] [3]. |
-| Sec 3.10 | Subst 2022 (835), Sch 1[12]. Am 2025 (237), Sch 1[1]. |
+| Sec 3.10 | Subst 2022 (835), Sch 1[12]. Am 2025 (237), Sch 1[1]; 2026 (722), Sch 1[2]. |
 | Sec 3.11 | Am 2022 (835), Sch 1[13] [14]. |
 | Sec 3.12 | Am 2022 (835), Sch 1[14]. |
 | Sec 3.17 | Renumbered as sec 3.18, 2023 (458), Sch 3.4[1]. |
@@ -78,16 +80,17 @@ current_from: 2026-10-23
 | Appendix 3 | Am 2023 (524), Sch 1.2[2]. |
 | Appendix 4, heading | Subst 2022 (835), Sch 1[27]. Am 2023 (698), Sch 2.2[1] [2]. |
 | Appendix 4 | Am 2022 (372), Sch 1[1]–[3]; 2023 (524), Sch 1.2[2]; 2023 (554), Sch 2.33; 2026 (133), Sch 1[2]–[18]; 2026 (286), Sch 1.5[7]; 2026 (464), Sch 1[1]; 2026 (583), Sch 5[5]. |
-| Appendix 5 | Am 2022 (166), cl 5(1) (2); 2022 (204), cl 4(1) (2); 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (63), Sch 1[6]; 2026 (286), Sch 1.5[8]; 2026 (583), Sch 5[6]–[17]. |
+| Appendix 5 | Am 2022 (166), cl 5(1) (2); 2022 (204), cl 4(1) (2); 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (63), Sch 1[6]; 2026 (286), Sch 1.5[8]; 2026 (583), Sch 5[6]–[17]; 2026 (621), Sch 1.4[1] [2]. |
 | Appendix 6 | Am 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (63), Sch 1[7]; 2026 (583), Sch 5[7]–[13] [18]. |
-| Appendix 7 | Am 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (584), Sch 1[2]; 2025 (692), Sch 4[1]; 2026 (286), Sch 1.5[9]; 2026 (583), Sch 5[7]–[15] [18]. |
+| Appendix 7 | Am 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (584), Sch 1[2]; 2025 (692), Sch 4[1]; 2026 (286), Sch 1.5[9]; 2026 (583), Sch 5[7]–[15] [18]; 2026 (621), Sch 1.4[1] [2]. |
 | Appendix 8 | Am 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2026 (583), Sch 5[7]–[14] [18]. |
-| Appendix 9 | Am 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (63), Sch 1[7]; 2025 (692), Sch 4[2]; 2026 (286), Sch 1.5[10]; 2026 (583), Sch 5[7]–[15] [18]. |
-| Appendix 10 | Am 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (63), Sch 1[7] [8]; 2026 (286), Sch 1.5[11]; 2026 (583), Sch 5[6]–[15] [18]. |
-| Appendix 11 | Am 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (63), Sch 1[7]; 2025 (237), Sch 1[2]; 2025 (692), Sch 4[3]; 2026 (286), Sch 1.5[12]; 2026 (583), Sch 5[7]–[15] [18]. |
-| Appendix 12 | Am 2022 (645), cl 5; 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (63), Sch 1[7]; 2026 (286), Sch 1.5[13]; 2026 (583), Sch 5[15]. |
+| Appendix 9 | Am 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (63), Sch 1[7]; 2025 (692), Sch 4[2]; 2026 (286), Sch 1.5[10]; 2026 (583), Sch 5[7]–[15] [18]; 2026 (621), Sch 1.4[1] [2]. |
+| Appendix 10 | Am 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (63), Sch 1[7] [8]; 2026 (286), Sch 1.5[11]; 2026 (583), Sch 5[6]–[15] [18]; 2026 (621), Sch 1.4[1] [2]. |
+| Appendix 11 | Am 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (63), Sch 1[7]; 2025 (237), Sch 1[2]; 2025 (692), Sch 4[3]; 2026 (286), Sch 1.5[12]; 2026 (583), Sch 5[7]–[15] [18]; 2026 (621), Sch 1.4[1] [2]. |
+| Appendix 12 | Am 2022 (645), cl 5; 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (63), Sch 1[7]; 2026 (286), Sch 1.5[13]; 2026 (583), Sch 5[15]; 2026 (621), Sch 1.4[1] [2]. |
 | Appendix 13 | Ins 2022 (835), Sch 4[25] (transferred and renumbered from *State Environmental Planning Policy (Precincts—Western Parkland City) 2021*, Appendix 3). Am 2022 (835), Sch 1[29]; 2023 (458), Sch 3.4[2]; 2023 (524), Sch 1.2[1]; 2024 (63), Sch 1[7]; 2025 (692), Sch 4[4]; 2026 (583), Sch 5[7]–[14] [18]. |
-| Appendix 14 | Ins 2025 (237), Sch 1[3]. Am 2026 (583), Sch 5[15] [19]. |
+| Appendix 14 | Ins 2025 (237), Sch 1[3]. Am 2026 (583), Sch 5[15] [19]; 2026 (621), Sch 1.4[1]–[3]. |
+| Appendix 15 | Ins 2026 (722), Sch 1[3]. |
 | Sch 1, heading | Am 2024 (63), Sch 1[9]. |
 | Sch 1 | Am 2024 (63), Sch 1[10]. |
 | Sch 2, heading | Am 2024 (63), Sch 1[11]. |

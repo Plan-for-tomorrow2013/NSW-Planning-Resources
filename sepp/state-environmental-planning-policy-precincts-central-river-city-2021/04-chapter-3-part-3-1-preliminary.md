@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Central River City) 2021"
 document_id: epi-2021-0725
-current_from: 2026-10-23
+current_from: 2026-12-04
 ---
 
 # State Environmental Planning Policy (Precincts—Central River City) 2021
@@ -185,6 +185,10 @@ This Chapter applies to all land in a growth centre.
 
 In this Chapter—
 
+***Acid Sulfate Soils Map*** means the *State Environmental Planning Policy (Sydney Region Growth Centres) 2006 North West Growth Centre Acid Sulfate Soils Map*.
+
+***Active Street Frontages Map*** means the *State Environmental Planning Policy (Sydney Region Growth Centres) 2006 North West Growth Centre Active Street Frontages Map*.
+
 ***Floor Space Ratio Map*** means the *State Environmental Planning Policy (Sydney Region Growth Centres) 2006 North West Growth Centre Floor Space Ratio Map*.
 
 ***Height of Buildings Map*** means the *State Environmental Planning Policy (Sydney Region Growth Centres) 2006 North West Growth Centre Height of Buildings Map*.
@@ -215,7 +219,7 @@ In this Chapter—
 
 ***Special Areas Map*** means the *State Environmental Planning Policy (Sydney Region Growth Centres) 2006 North West Growth Centres Special Areas Map*.
 
-**s 3.8:** Subst 2022 (835), Sch 1[11]. Am 2024 (63), Sch 1[1].
+**s 3.8:** Subst 2022 (835), Sch 1[11]. Am 2024 (63), Sch 1[1]; 2026 (722), Sch 1[1].
 
 #### 3.9 Savings
 
