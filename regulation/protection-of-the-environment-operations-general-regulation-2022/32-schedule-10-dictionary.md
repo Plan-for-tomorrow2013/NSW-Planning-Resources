@@ -1,7 +1,7 @@
 ---
 title: "Protection of the Environment Operations (General) Regulation 2022"
 document_id: sl-2022-0449
-current_from: 2026-08-28
+current_from: 2026-12-04
 ---
 
 # Protection of the Environment Operations (General) Regulation 2022
@@ -47,9 +47,13 @@ section 3
 
 ***assessable pollutant*** means an air pollutant or water pollutant specified in relation to an activity in Schedule 1.
 
+***Australian carbon credit unit***, for Schedule 2A—see Schedule 2A, section 1.
+
 ***Australian native tree***, for Chapter 9, Part 3—see section 138.
 
 ***Australian Statistician*** means the Australian Statistician referred to in the *Australian Bureau of Statistics Act 1975* of the Commonwealth, section 5(2).
+
+***carbon dioxide equivalence*** or ***CO<sub>2</sub>-e***, for Schedule 2A—see Schedule 2A, section 1.
 
 ***combustible accelerant fire***, for Chapter 6, Part 1A—see section 89A.
 
@@ -58,6 +62,10 @@ section 3
 ***CPI*** means the Consumer Price Index (All Groups Index) for Sydney published by the Australian Bureau of Statistics in the latest published series of the index.
 
 ***electricity generating work***, for Chapter 9, Part 3—see section 138.
+
+***eligible Renewable Energy Certificate***, for Schedule 2A—see Schedule 2A, section 1.
+
+***Emissions Reporting Guidance***, for Schedule 2A—see Schedule 2A, section 1.
 
 ***enclosed waters*** means all waters other than open coastal waters or estuarine waters.
 
@@ -68,13 +76,21 @@ section 3
 - (a) are ordinarily subject to tidal influence, and
 - (b) have a mean tidal range greater than 0.8 metres, being the average difference between the mean high water mark and the mean low water mark over the course of a year.
 
+***exempt financial year***, for Schedule 2A—see Schedule 2A, section 1.
+
 ***financial year*** means a period of 12 months commencing on 1 July.
+
+***flaring***, for Schedule 2A—see Schedule 2A, section 1.
 
 ***forestry operations***, for Chapter 9, Part 3—see section 138.
 
 ***functions of an enforcement officer***, for Chapter 9, Part 1—see section 126.
 
 ***general program costs***, for Chapter 7, Part 2—see section 105.
+
+***greenhouse gas***, for Schedule 2A—see Schedule 2A, section 1.
+
+***gross***, for Schedule 2A—see Schedule 2A, section 2.
 
 ***heads and off-cuts***, for Chapter 9, Part 3—see section 138.
 
@@ -86,6 +102,8 @@ section 3
 
 ***licence fee period***—see section 19.
 
+***licensed premises***, for Schedule 2A—see Schedule 2A, section 1.
+
 ***load***, in relation to an assessable pollutant, means the mass or quantity of the pollutant.
 
 ***load-based fee***, in relation to a licence, means the load-based fee, calculated in accordance with Chapter 3, Part 1, Division 5, payable as part of the annual fee for the licence.
@@ -96,9 +114,13 @@ section 3
 
 ***marine park***, for Chapter 2—see section 5.
 
+***Measurement Determination***, for Schedule 2A—see Schedule 2A, section 1.
+
 ***motor vehicle*** has the same meaning as in the *Road Transport Act 2013*.
 
 ***native forest bio-material***, for Chapter 9, Part 3—see section 138.
+
+***net***, for Schedule 2A—see Schedule 2A, section 2.
 
 ***Newcastle***, for Chapter 7, Part 2—see section 105.
 
@@ -139,9 +161,15 @@ section 3
 
 ***Review Panel*** means the Load-based Licensing Technical Review Panel constituted under section 56.
 
+***safeguard mechanism credit unit***, for Schedule 2A—see Schedule 2A, section 1.
+
 ***saw logs***, for Chapter 9, Part 3—see section 138.
 
 ***scheduled PFAS***, for Chapter 6, Part 1A—see section 89A.
+
+***scope 1 emission***, for Schedule 2A—see Schedule 2A, section 1.
+
+***scope 2 emission***, for Schedule 2A—see Schedule 2A, section 1.
 
 ***Step***, in relation to the calculation of a load-based fee, means a step set out in section 39.
 
@@ -155,9 +183,15 @@ section 3
 
 ***thinning***, for Chapter 9, Part 3—see section 138.
 
+***total gross greenhouse gas emissions***, for Schedule 2A—see Schedule 2A, section 1.
+
 ***total LGA emissions***, for Chapter 7, Part 2—see section 105.
 
 ***Transport for NSW*** means Transport for NSW constituted under the *Transport Administration Act 1988*.
+
+***underground coal mine***, for Schedule 2A—see Schedule 2A, section 1.
+
+***underground coal mining***, for Schedule 2A—see Schedule 2A, section 1.
 
 ***Upper Hunter coal mining licence holder***, for Chapter 7, Part 1—see section 93.
 
@@ -168,6 +202,8 @@ section 3
 ***Upper Hunter monitoring program***, for Chapter 7, Part 1—see section 93.
 
 ***use***, for Chapter 6, Part 1A—see section 89A.
+
+***ventilation air***, for Schedule 2A—see Schedule 2A, section 1.
 
 ***VOC*** or ***volatile organic compound*** means a chemical compound based on carbon chains or rings, that contains hydrogen and has a vapour pressure greater than 2mm of mercury (0.27 kPa) at 25°C and 101.3 kPa—
 
@@ -185,4 +221,4 @@ section 3
 
 ***Western Sydney Stadium***—see section 11(2).
 
-**sch 10:** Am 2025 (331), Sch 1[7].
+**sch 10:** Am 2025 (331), Sch 1[7]; 2026 (563), Sch 2[4].

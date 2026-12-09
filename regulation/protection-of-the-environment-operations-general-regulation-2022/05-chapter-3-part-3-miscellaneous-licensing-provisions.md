@@ -1,7 +1,7 @@
 ---
 title: "Protection of the Environment Operations (General) Regulation 2022"
 document_id: sl-2022-0449
-current_from: 2026-08-28
+current_from: 2026-12-04
 ---
 
 # Protection of the Environment Operations (General) Regulation 2022
@@ -82,3 +82,11 @@ Maximum penalty—
 - (b) for an individual—200 penalty units.
 
 (2) A licence holder is liable to a penalty under subsection (1) in addition to the licence fee.
+
+#### 69A Licence conditions relating to greenhouse gas emissions—the Act, Sch 2, cl 8
+
+(1) It is a condition of a licence that a licence holder must comply with Schedule 2A, Part 2.
+
+(2) It is a condition of a licence that a licence holder to whom Schedule 2A, Part 3 applies must comply with that part.
+
+**s 69A:** Ins 2026 (563), Sch 2[1].

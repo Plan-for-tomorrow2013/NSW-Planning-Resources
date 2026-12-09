@@ -1,7 +1,7 @@
 ---
 title: "Protection of the Environment Operations (General) Regulation 2022"
 document_id: sl-2022-0449
-current_from: 2026-08-28
+current_from: 2026-12-04
 ---
 
 # Protection of the Environment Operations (General) Regulation 2022
@@ -14,4 +14,6 @@ Sec 89D of this Regulation (sec 89D repeals Chapter 6, Part 1A and Sch 10, defin
 
 *Product Lifecycle Responsibility Regulation 2026* (47) (not commenced)
 
-*Contemporary Music Act 2026* No 36, Sch 4.7 (not commenced)
+**See also—**
+
+*Statute Law (Miscellaneous Provisions) Bill (No 3) 2026*

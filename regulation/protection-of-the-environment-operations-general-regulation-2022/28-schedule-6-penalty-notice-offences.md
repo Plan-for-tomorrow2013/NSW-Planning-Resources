@@ -1,7 +1,7 @@
 ---
 title: "Protection of the Environment Operations (General) Regulation 2022"
 document_id: sl-2022-0449
-current_from: 2026-08-28
+current_from: 2026-12-04
 ---
 
 # Protection of the Environment Operations (General) Regulation 2022
@@ -161,10 +161,11 @@ The classes of enforcement officer are as follows—
 | Section 145A(1) littering dangerous material | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 | $1,000 | $5,000 |
 | Section 146A | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 | $200 | $400 |
 | Section 146B | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 | $200 | $400 |
-| Section 146C | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 | $200 | $400 |
+| Section 146C in relation to section 146A or 146B— | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 | $200 | $400 |
+| Section 146C in relation to section 146E(2)— | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 | $375 | $750 |
+| Section 146C in relation to section 146E(1)— | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 | $200 | $400 |
 | Section 146E(1) | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 | $200 | $400 |
-| Section 146E(2) | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 | $200 | $400 |
-| Section 146E(3) | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 | $375 | $750 |
+| Section 146E(2) | 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 | $375 | $750 |
 | Section 152 | 1, 2 | $4,000 | $8,000 |
 | Section 153A | 2 | $4,000 | $8,000 |
 | Section 153B | 2 | $4,000 | $8,000 |
@@ -482,18 +483,21 @@ The classes of enforcement officer are as follows—
 | Section 42(1) | 2 | $500 | $1,000 |
 | Section 43(3) | 2 | $250 | $500 |
 | Section 43(5) | 2 | $250 | $500 |
-| Section 44(1) claim refund for containers not subject to Scheme— | 2 |  |  |
-| - not more than 300 containers |  | $250 | $500 |
-| - more than 300 containers but not more than 1,000 containers |  | $500 | $1,000 |
-| - more than 1,000 containers but not more than 5,000 containers |  | $1,000 | $2,000 |
-| - more than 5,000 containers |  | $2,000 | $4,000 |
+| Section 44(1) claim refund for items not eligible for refund amount— | 2 |  |  |
+| - not more than 300 items |  | $250 | $500 |
+| - more than 300 items but not more than 1,000 items |  | $500 | $1,000 |
+| - more than 1,000 items but not more than 5,000 items |  | $1,000 | $2,000 |
+| - more than 5,000 items |  | $2,000 | $4,000 |
 | Section 44(2) | 2 | $1,500 | $3,000 |
+| Section 44(3) | 2 | $1,500 | $3,000 |
 
 | *Waste Avoidance and Resource Recovery (Container Deposit Scheme) Regulation 2017* |  |  |  |
 |---|---|---|---|
 | Column 1 | Column 2 | Column 3 | Column 4 |
 | Provision of Regulation | Officer | Penalty | Penalty |
+| Clause 14A | 2 | $750 | $1,500 |
 | Clause 20(1) | 2 | $1,000 | $2,000 |
 | Clause 20(2) | 2 | $1,000 | $2,000 |
+| Clause 30(2) | 2 | $500 | $1,000 |
 
-**sch 6:** Am 2022 (811), Sch 4[2]; 2024 No 10, Sch 2.5[5] [6]; 2024 No 20, Sch 10[4]–[7]; 2024 No 67, Sch 5.4; 2025 No 1, Sch 2[3]; 2025 (331), Sch 1[6]; 2026 (475), Sch 2.
+**sch 6:** Am 2022 (811), Sch 4[2]; 2024 No 10, Sch 2.5[5] [6]; 2024 No 20, Sch 10[4]–[7]; 2024 No 67, Sch 5.4; 2025 No 1, Sch 2[3]; 2025 (331), Sch 1[6]; 2026 (475), Sch 2; 2026 (706), Sch 2[1]–[3].

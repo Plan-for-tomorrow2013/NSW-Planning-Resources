@@ -1,7 +1,7 @@
 ---
 title: "Protection of the Environment Operations (General) Regulation 2022"
 document_id: sl-2022-0449
-current_from: 2026-08-28
+current_from: 2026-12-04
 ---
 
 # Protection of the Environment Operations (General) Regulation 2022

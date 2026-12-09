@@ -1,7 +1,7 @@
 ---
 title: "Protection of the Environment Operations (General) Regulation 2022"
 document_id: sl-2022-0449
-current_from: 2026-08-28
+current_from: 2026-12-04
 ---
 
 # Protection of the Environment Operations (General) Regulation 2022
@@ -21,7 +21,25 @@ current_from: 2026-08-28
 - (a) if a methodology is specified in the requirement for testing—the methodology specified, or
 - (b) otherwise—the methodology prescribed in the Approved Methods Publication, including prescribed requirements as to sampling, measuring, analysis and the keeping of records, in relation to the matter.
 
-(3) This section does not apply to a person who is acting in the administration or execution of the environment protection legislation.
+(3) This section does not apply—
+
+- (a) to testing referred to in section 131A, or
+- (b) to a person who is acting in the administration or execution of the environment protection legislation.
+
+**s 131:** Am 2026 No 36, Sch 4.7[1].
+
+#### 131A Testing methodology for outdoor entertainment activities—the Act, s 322A
+
+(1) For the Act, section 322A(2), the test methodology is a methodology specified in the Approved Methods that—
+
+- (a) requires the measurement of the LAeq at periods of 5 minutes as a minimum, and
+- (b) uses any other noise measurement descriptor.
+
+(2) In this section—
+
+***Approved Methods*** means the *Approved Methods for the Measurement and Analysis of Environmental Noise in NSW*, prepared by the EPA and published in the Gazette, as in force from time to time.
+
+**s 131A:** Ins 2026 No 36, Sch 4.7[2].
 
 #### 132 Water pollution—emergency prohibition or regulation for drinking water safety—the Act, Sch 2, cl 13
 
