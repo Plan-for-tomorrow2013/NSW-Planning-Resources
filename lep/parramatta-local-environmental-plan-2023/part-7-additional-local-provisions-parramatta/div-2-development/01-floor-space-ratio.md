@@ -28,6 +28,7 @@ The maximum floor space ratio for a building on land for which the maximum permi
 
 **(3)**
 In the table to subclause (2), *X* is calculated according to the following formula—
+X = (site area in m<sup>2</sup> – 1000) / 800
 
 **(4)**
 Subclause (2) does not apply to a building on a site area of at least 1,000m2 but less than 1,800m2 if—

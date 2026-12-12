@@ -34,4 +34,8 @@ Despite subclause (2), if the maximum floor space ratio for a building on land i
 **(2B)**
 For the purposes of Column 3 of the Table to subclause (2A), X is to be calculated in accordance with the following formula—
 
+X = (the site area in square metres − 600) / 900
+
+where X is the value used in Column 3 of the Table to subclause (2A). Typed from the picture; not the instrument's wording.
+
 > Note: The maximum potential floor space may not be achievable on small lots unless amalgamated to create a larger site area.

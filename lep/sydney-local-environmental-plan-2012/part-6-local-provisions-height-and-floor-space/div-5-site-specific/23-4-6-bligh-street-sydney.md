@@ -37,11 +37,11 @@ Development consent must not be granted for development under subclause (3) unle
 
 **(6)**
 If a building, or part of a building, on land to which this clause applies is used for the purposes of hotel or motel accommodation, community facilities or centre-based child care facilities, an amount of heritage floor space is to be allocated to the building using the following formula—
-where— *A* is the total floor space ratio of the building, not being a ratio of more than 20:1, used for the purposes of hotel or motel accommodation, community facilities or centre-based child care facilities. *B* is the ratio of heritage floor space to be allocated to the building.
+A × 0.15:1 = Bwhere— *A* is the total floor space ratio of the building, not being a ratio of more than 20:1, used for the purposes of hotel or motel accommodation, community facilities or centre-based child care facilities. *B* is the ratio of heritage floor space to be allocated to the building.
 
 **(7)**
 If a building, or part of a building, on land to which this clause applies is used for the purposes of office premises, business premises or retail premises, an amount of heritage floor space is to be allocated to the building using the following formula—
-where— *A* is the total floor space ratio of the building, not being a ratio of more than 20:1, used for the purposes of office premises, business premises or retail premises. *B* is the ratio of heritage floor space to be allocated to the building.
+A × 0.1125:1 = Bwhere— *A* is the total floor space ratio of the building, not being a ratio of more than 20:1, used for the purposes of office premises, business premises or retail premises. *B* is the ratio of heritage floor space to be allocated to the building.
 
 **(8)**
 If subclause (3)(b) applies, an amount of heritage floor space is allocated to the building that is equal to 50% of the difference between a floor space ratio of 20:1 and the proposed floor space ratio of the building.

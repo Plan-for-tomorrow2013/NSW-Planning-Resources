@@ -29,7 +29,7 @@ An original lot may be subdivided to create other lots (the *resulting lots*) if
 - (c) 1 of the resulting lots—
   - (i) contains all of the land in Zone C2 Environmental Conservation or Zone C3 Environmental Management that was in the original lot, and
   - (ii) has an area in hectares of at least the number calculated in accordance with the following formula—
-where— *A* is the number of resulting lots containing land in Zone R5 Large Lot Residential or Zone C4 Environmental Living, but does not include a lot containing at least 2ha of land in either zone. *B* is the area of any part of the resulting lots containing land in Zone R5 Large Lot Residential or Zone C4 Environmental Living measured in hectares, but does not include any part of a lot containing at least 2ha of land in either zone.
+    (A – B / 2) × 5where— *A* is the number of resulting lots containing land in Zone R5 Large Lot Residential or Zone C4 Environmental Living, but does not include a lot containing at least 2ha of land in either zone. *B* is the area of any part of the resulting lots containing land in Zone R5 Large Lot Residential or Zone C4 Environmental Living measured in hectares, but does not include any part of a lot containing at least 2ha of land in either zone.
 
 **(4)**
 Development consent must not be granted for a subdivision under subclause (3) unless—

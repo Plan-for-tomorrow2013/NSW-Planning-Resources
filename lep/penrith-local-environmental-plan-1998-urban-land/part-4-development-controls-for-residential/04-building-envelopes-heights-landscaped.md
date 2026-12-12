@@ -57,3 +57,23 @@ Despite any other provision of this clause, the council may consent to the erect
 
 **(Diagram 1) Building Envelopes and Maximum Wall Heights for each of the Residential Zones**
 (Clause 12 (2))
+
+Diagram 1 Building Envelopes and Maximum Wall Heights for each of the Residential Zones (Clause 12 (2)). Three cross-section diagrams, each drawn above a hatched ground line, showing a sloping building envelope line rising at 45° from a starting height on each side. A dashed horizontal line near the top of each envelope shows the maximum external wall height.
+
+**1. Top diagram - "Applies to Zone No. 2( c )"**
+- Both side lines start at a vertical height of 1.8m above the ground.
+- From that point the building envelope rises inwards at 45° on each side (labelled "Building envelope" with an arrow).
+- Maximum external wall height: 3.5m (dimension shown at the right, labelled "Maximum external wall height").
+
+**2. Middle diagram - side label "BOUNDARY" - "Applies to Zones Nos. 2(a1), 2(a), 2(b) and 2(d)"**
+- Both side lines start at a vertical height of 1.8m above the ground.
+- From that point the building envelope rises inwards at 45° on each side (labelled "Building envelope" with an arrow).
+- Maximum external wall height: 6.5m (dimension shown at the right, labelled "Maximum external wall height").
+
+**3. Bottom diagram - side label "SIDE" - "Applies to Zone No. 2(e)"**
+- Both side lines start at a vertical height of 6.5m above the ground.
+- From that point the building envelope rises inwards at 45° on each side (labelled "Building envelope" with an arrow).
+- Maximum external wall height: 10.5m (dimension shown at the right, labelled "Maximum external wall height").
+
+Note: the vertical word "BOUNDARY" is written beside the middle diagram and the vertical word "SIDE" beside the bottom diagram; the picture does not say whether it applies to the top diagram. Typed from the picture; not the instrument's wording.
+

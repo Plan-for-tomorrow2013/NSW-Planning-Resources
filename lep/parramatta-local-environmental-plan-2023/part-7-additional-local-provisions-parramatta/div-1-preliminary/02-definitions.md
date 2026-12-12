@@ -38,4 +38,4 @@ In this Part—
 
 **(2)**
 In this Part, the *car parking formula* is—
-where— *M* is the maximum number of car parking spaces. *G* is the gross floor area of certain premises in the building, as specified in the provision in which the formula is used. *A* is the site area. *T* is the total gross floor area of all buildings on the site.
+M = (G × A) ÷ (50 × T)where— *M* is the maximum number of car parking spaces. *G* is the gross floor area of certain premises in the building, as specified in the provision in which the formula is used. *A* is the site area. *T* is the total gross floor area of all buildings on the site.

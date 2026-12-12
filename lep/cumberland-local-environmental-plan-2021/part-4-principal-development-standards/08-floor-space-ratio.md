@@ -51,7 +51,7 @@ The maximum floor space ratio for a building on a site area that is wholly on la
 
 **(2F)**
 If a building on a site area on land shown as "Area B" on the *Floor Space Ratio Map* is used for the purposes of residential accommodation or tourist and visitor accommodation, or both, the maximum floor space ratio for the part of the building used for the purposes is—
-where— *FSRmax* is the maximum floor space ratio in accordance with this clause.
+(FSR<sub>max</sub> – 1.7):1where— *FSRmax* is the maximum floor space ratio in accordance with this clause.
 
 **(2G)**
 The minimum floor space ratio for a building on land shown as "Area C" on the *Floor Space Ratio Map* used for non-residential purposes is 0.5:1.

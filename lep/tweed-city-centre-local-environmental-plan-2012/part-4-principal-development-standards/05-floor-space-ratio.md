@@ -28,6 +28,7 @@ Despite subclause (2), the maximum floor space ratio for a building on a site ar
 - (a) if the site area is no more than 1,000 square metres—the ratio specified opposite that ratio in Column 2 of that Table, and
 - (b) if the site area is more than 1,000 square metres, but less than 2,000 square metres—the ratio specified opposite that ratio in Column 3 of that Table,
 where—
+Z = (the area of the land in square metres − 1000) / 1000
 | Column 1 | Column 2 | Column 3 |
 |---|---|---|
 | 3.25:1 | 2.25:1 | 2.25 + Z:1 |
@@ -40,6 +41,7 @@ Despite subclause (2), the maximum floor space ratio for a building on a site ar
 - (a) if the site area is no more than 600 square metres—1:1, and
 - (b) if the site area is more than 600 square metres, but less than 2,000 square metres—the ratio specified opposite that ratio in Column 2 of that Table,
 where—
+Z = (the area of the land in square metres − 600) / 1400
 | Column 1 | Column 2 |
 |---|---|
 | 2.25:1 | (1 + (1.25 × Z)):1 |
@@ -53,7 +55,9 @@ where—
 **(2C)**
 Despite subclauses (2), (2A) and (2B), the floor space ratio for the residential component of a building that is a mixed use development that includes shop top housing or serviced apartments is to be calculated as follows—
 - (a) if the building is in Zone E2 Commercial Centre—
+  [(MaxFSR × (NR)/100) + (2 × R/100)]:1,
 - (b) if the building is in Zone MU1 Mixed Use—
+  [(MaxFSR × (NR)/100) + (2.5 × R/100)]:1,
 where—
 *MaxFSR* is the first term of the maximum floor space ratio permitted for the building under either subclause (2), (2A) or (2B).
 *NR* is the percentage of the building's floor space to be used for purposes other than shop top housing or serviced apartments.

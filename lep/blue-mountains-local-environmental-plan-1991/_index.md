@@ -19,6 +19,10 @@ council: "Blue Mountains City Council"
 
 | Part | Title | Folder |
 |---|---|---|
+| Part 1 | Objectives and implementation | [part-1-objectives-and-implementation/](part-1-objectives-and-implementation/_index.md) |
+| Part 2 | General control of development | [part-2-general-control-of-development/](part-2-general-control-of-development/_index.md) |
+| Part 3 | Development criteria | [part-3-development-criteria/](part-3-development-criteria/_index.md) |
+| Part 4 | Special provisions | [part-4-special-provisions/](part-4-special-provisions/_index.md) |
 
 ## Schedules
 

@@ -20,7 +20,7 @@ defined_terms: ["Aboriginal place", "accessible housing", "appointed day", "arch
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Springwood Precinct RP-SP01—St Columba's Elmhurst Precinct" and shown by distinctive bordering and designated RP-SP01 on Map Panel A.
-Springwood Precinct RP-SP01—St Columba's Elmhurst Precinct
+Locality plan: a small-scale street map of the Springwood area with lot boundaries and a creek line running north. The land is shown edged heavy black as one small area in open land north of the housing, labelled "RP-SP01" (the label sits outside the outline, to its left). Street names around the housing to the south are too small to read. A north arrow is at the lower right; there is also a faint "Golf Links" label at the lower left. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Springwood Precinct RP-SP01—St Columba's Elmhurst Precinct
 
 **(2)**
 Consent must not be granted to development within the Springwood Precinct RP-SP01 unless the development proposed to be carried out—
@@ -110,7 +110,7 @@ The maximum floor space ratio for development is 0.4:1.
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below, named "*Leura Precinct RP-LE01—Former Golf Clubhouse Precinct*" and shown by distinctive edging and annotated "RP-LE01" on Map Panel A (referred to in this Division as the *Former Leura Golf Clubhouse Precinct*).
-Leura Precinct RP-LE01—Former Leura Golf Clubhouse Precinct
+Locality plan: a street map with the land shown filled green with a thin dark blue outline, labelled "RP-LE01". It lies on the corner of Fitzroy St and Gladstone Rd, with the lower part running south to the east of Gladstone Rd. Street labels: Gladstone (Rd, twice), Chambers Rd, Fitzroy St, Ave (several partly cut off at the left edge, e.g. "... RTH AVE"), a partial "... TON RD" at top left. A north arrow and the text "SCALE: 1 : 3000" are at the lower right. There is no key. Typed from the picture; it is not the instrument's wording. Leura Precinct RP-LE01—Former Leura Golf Clubhouse Precinct
 
 **(2)**
 Consent must not be granted to development on land to which this Division applies unless the proposed development—

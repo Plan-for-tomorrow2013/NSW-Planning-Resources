@@ -43,6 +43,7 @@ is the amount specified opposite that height in—
 
 **(2C)**
 For the purposes of Column 2 of the Table to this clause, X is to be calculated in accordance with the following formula—
+X = (the number of square metres of the site area – 1000) / 1500
 
 | Column 1 | Column 2 | Column 3 |
 |---|---|---|

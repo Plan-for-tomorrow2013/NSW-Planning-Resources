@@ -20,7 +20,7 @@ defined_terms: ["active street frontage", "attached", "building height", "bush f
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Mount Victoria Precinct VNC-MV01—Village Neighbourhood Centre Precinct" and shown by distinctive edging and annotated "VNC-MV01" on Map Panel A.
-Mount Victoria Precinct VNC-MV01—Village Neighbourhood Centre Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one small four-sided area on the south side of the Great Western Hwy, west of Station St. Labelled "VNC-MV01". Streets and places labelled: Selsdon St, Montgomery St, Mt Victoria Park, Great Western Hwy, Station St, Harley Ave, Valley Rd, Innes Rd, Hooper St, Mathews Rd (small), Milson St, Piddington Rd. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Mount Victoria Precinct VNC-MV01—Village Neighbourhood Centre Precinct
 
 **(2)**
 Consent shall not be granted to development within the Mount Victoria Precinct VNC-MV01 unless the development proposed to be carried out—
@@ -80,7 +80,7 @@ Parking shall be provided in accordance with the relevant part of the Council's 
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Mount Victoria Precinct VT-MV01—Station Street Precinct" and shown by distinctive edging and annotated "VT-MV01" on Map Panel A.
-Mount Victoria Precinct VT-MV01—Station Street Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as two areas: a larger area west of Harley Ave and north of the Great Western Hwy, and a narrow strip along the east side of Harley Ave running down from Patrick. Labelled "VT-MV02". Streets and places labelled: Station St, Patrick, Harley Ave, Great (Western Hwy), Hooper St, Milson St, Mathews Rd, Victoria St, Piddington Rd, Cecil Rd. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Mount Victoria Precinct VT-MV01—Station Street Precinct
 
 **(2)**
 Consent shall not be granted to development within the Mount Victoria Precinct VT-MV01 unless the development proposed to be carried out—
@@ -146,7 +146,7 @@ Parking shall be provided in accordance with the relevant part of the Council's 
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Mount Victoria Precinct VT-MV02—Harley Avenue Precinct" and shown by distinctive edging and annotated "VT-MV02" on Map Panel A.
-Mount Victoria Precinct VT-MV02—Harley Avenue Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as two areas: a larger area west of Harley Ave and north of the Great Western Hwy, and a narrow strip along the east side of Harley Ave running down from Patrick. Labelled "VT-MV02". Streets and places labelled: Station St, Patrick, Harley Ave, Great (Western Hwy), Hooper St, Milson St, Mathews Rd, Victoria St, Piddington Rd, Cecil Rd. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Mount Victoria Precinct VT-MV02—Harley Avenue Precinct
 
 **(2)**
 Consent shall not be granted to development within the Mount Victoria Precinct VT-MV02 unless the development proposed to be carried out—
@@ -220,7 +220,7 @@ Parking shall be provided in accordance with the relevant part of the Council's 
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Blackheath Precinct VTC-BH01—Village Town Centre Precinct" and shown by distinctive edging and annotated "VTC-BH01" on Map Panel A.
-Blackheath Precinct VTC-BH01—Village Town Centre Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as three areas: a long narrow area along the east side of the Great Western Hwy running down to Wentworth St, a second area south of it on the Great Western Hwy side (where the label sits), and a third area east of Wentworth St along Govetts Leap Rd. Labelled "VTC-BH01". Streets and places labelled: Great Western Hwy, Station St, Wentworth St, Park Ave, Gardiner Cres, Govetts Leap Rd, Leichhardt St, Clanwilliam St. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Blackheath Precinct VTC-BH01—Village Town Centre Precinct
 
 **(2)**
 Consent shall not be granted to development within the Blackheath Precinct VTC-BH01 unless the development proposed to be carried out—
@@ -308,7 +308,7 @@ Parking shall be provided in accordance with the relevant part of the Council's 
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Blackheath Precinct VTC-BH02—Business Cottages Precinct" and shown by distinctive edging and annotated "VTC-BH02" on Map Panel A.
-Blackheath Precinct VTC-BH02—Business Cottages Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one four-sided area between Park Ave and Govetts Leap Rd, east of Wentworth St. Labelled "VTC-BH02". Streets and places labelled: Great Western Hwy, Wentworth St, Park Ave, Gardiner Cres, Govetts Leap Rd, Leichhardt St, Clanwilliam St. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Blackheath Precinct VTC-BH02—Business Cottages Precinct
 
 **(2)**
 Consent shall not be granted to development within the Blackheath Precinct VTC-BH02 unless the development proposed to be carried out—
@@ -378,7 +378,7 @@ Parking shall be provided in accordance with the relevant part of the Council's 
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Blackheath Precinct VTC-BH03—Highway Business Precinct" and shown by distinctive edging and annotated "VTC-BH03" on Map Panel A.
-Blackheath Precinct VTC-BH03—Highway Business Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as two areas: a small area at the top near Gardiner and Wentworth St, and a larger narrow area on the east side of the Great Western Hwy north of Leichhardt St. The label "VTC-BH03" appears next to each area. Labelled "VTC-BH03". Streets and places labelled: Great Western Hwy, Station St, Gardiner (Cres), Wentworth St, Park Ave, Govetts Leap Rd, Leichhardt St, Clanwilliam St. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Blackheath Precinct VTC-BH03—Highway Business Precinct
 
 **(2)**
 Consent shall not be granted to development within the Blackheath Precinct VTC-BH03 unless the development proposed to be carried out—
@@ -453,7 +453,7 @@ Parking shall be provided in accordance with the relevant part of the Council's 
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Blackheath Precinct VH-BH01—Wentworth Street Precinct" and shown by distinctive edging and annotated "VH-BH01" on Map Panel A.
-Blackheath Precinct VH-BH01—Wentworth Street Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as two narrow areas just north of Leichhardt St, one on each side of Wentworth St. The label is partly overlapped by the outline, so it reads like "VH-BH01" but is not fully clear. Labelled "VH-BH01". Streets and places labelled: Great Western Hwy, Station St, Park Ave, Gardiner Cres, Govetts Leap Rd, Sutton Ln, Leichhardt St, Wentworth St, Clanwilliam St, William St, Neate Park, Abbott St, Prince St, George St. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Blackheath Precinct VH-BH01—Wentworth Street Precinct
 
 **(2)**
 Consent shall not be granted to development within the Blackheath Precinct VH-BH01 unless the development proposed to be carried out—
@@ -523,7 +523,7 @@ In order to provide a visually distinctive backdrop to the neighbouring town cen
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Blackheath Precinct VH-BH02—Cnr Hat Hill Road and Wentworth Street Precinct" and shown by distinctive edging and annotated "VH-BH02" on Map Panel A.
-Blackheath Precinct VH-BH02—Cnr Hat Hill Road and Wentworth Street Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one small rectangle on Hat Hill Rd between Wentworth St and Inconstant St. Labelled "VH-BH02". Streets and places labelled: Sturt St, Carysfort St, Great Western Hwy, Wentworth St, Inconstant St, Hat Hill Rd, Station St, Gardiner Cres, Park Ave. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Blackheath Precinct VH-BH02—Cnr Hat Hill Road and Wentworth Street Precinct
 
 **(2)**
 Consent shall not be granted to development within the Blackheath Precinct VH-BH02—Cnr Hat Hill Road and Wentworth Street unless the development proposed to be carried out—
@@ -582,7 +582,7 @@ Garages and car parking are to be screened from public streets and located inter
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Medlow Bath Precinct VT-MB01—Great Western Highway, Medlow Bath Precinct" and shown by distinctive edging and annotated "VT-MB01" on Map Panel A.
-Medlow Bath Precinct VT-MB01—Great Western Highway, Medlow Bath Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one long narrow area along the western side of the Great Western Hwy. Labelled "VT-MB01". Streets and places labelled: Great Western Hwy, Railway Pde, Park St, Chandos Ave, Jefferson Ave, Sheila St, Medlow Park (italic). A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Medlow Bath Precinct VT-MB01—Great Western Highway, Medlow Bath Precinct
 
 **(2)**
 Consent shall not be granted to development within the Medlow Bath Precinct VT-MB01 unless the development proposed to be carried out—
@@ -646,7 +646,7 @@ The development shall be constructed of non-reflective, muted colours that do no
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Katoomba Precinct VTC-KA01—Katoomba Street and Bathurst Road Shopping Strip Precinct" and shown by distinctive edging and annotated "VTC-KA01" on Map Panel A.
-Katoomba Precinct VTC-KA01—Katoomba Street and Bathurst Road Shopping Strip Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one long north-south area along Katoomba St, from Gang Gang St at the top to Waratah St at the bottom, between Parke St and Lurline St. Labelled "VTC-KA01". Streets and places labelled: Cascade St, Parke St, Katoomba St, Lurline St, Gang Gang St, Kingsford Smith Park, Vale St, Leichhardt St, Clissold St, Waratah St, a small "Place" label. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Katoomba Precinct VTC-KA01—Katoomba Street and Bathurst Road Shopping Strip Precinct
 
 **(2)**
 Consent shall not be granted to development within the Katoomba Precinct VTC-KA01 unless the development proposed to be carried out—
@@ -727,7 +727,7 @@ Future development will maintain a streetscape that is generally two and three s
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Katoomba Precinct VTC-KA02—District Retail Precinct" and shown by distinctive edging and annotated "VTC-KA02" on Map Panel A.
-Katoomba Precinct VTC-KA02—District Retail Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one elongated area east of Parke St and north of Waratah St. Labelled "VTC-KA02". Streets and places labelled: Kundibar, Pine St, Parke St, Katoomba St, Lurline St, Waratah St, Cascade St, Edwards St. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Katoomba Precinct VTC-KA02—District Retail Precinct
 
 **(2)**
 Consent must not be granted to development within the Katoomba Precinct VTC-KA02 unless the development proposed to be carried out—
@@ -806,7 +806,7 @@ Serving as the core area for district-scale retailing facilities, this precinct 
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Katoomba Precinct VTC-KA03—Waratah Commercial Precinct" and shown by distinctive edging and annotated "VTC-KA03" on Map Panel A.
-Katoomba Precinct VTC-KA03—Waratah Commercial Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one area (a rectangle with a notch at the bottom) on Waratah St east of Parke St, west of Katoomba St. Labelled "VTC-KA03". Streets and places labelled: Parke St, Katoomba St, Waratah St, Edwards St, Harvey St, West End St, Cascade St, Lurline St, a small "Place" label. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Katoomba Precinct VTC-KA03—Waratah Commercial Precinct
 
 **(2)**
 Consent shall not be granted to development within the Katoomba Precinct VTC-KA03 unless the development proposed to be carried out—
@@ -864,7 +864,7 @@ The design of parking and heavy vehicle loading and manoeuvring areas shall mini
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Katoomba Precinct VTC-KA04—Katoomba Town Approach Precinct" and shown by distinctive edging and annotated "VTC-KA04" on Map Panel A.
-Katoomba Precinct VTC-KA04—Katoomba Town Approach Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one small elongated area on the south side of the Great Western Hwy near Katoomba (between Station St and Parke St). Labelled "VTC-KA04". Streets and places labelled: Great Western Hwy, Whitton St, Bathurst Rd, Station St, Civic Pl, Cascade St, Parke St, Gang Gang St, Katoomba St, Lurline St, Kingsford Smith Park, William St, Vale St. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Katoomba Precinct VTC-KA04—Katoomba Town Approach Precinct
 
 **(2)**
 Consent shall not be granted to development within the Katoomba Precinct VTC-KA04 unless the development proposed to be carried out—
@@ -936,7 +936,7 @@ Visible and interactive uses distributed regularly along 65 per cent of its fron
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Katoomba Precinct VTC-KA05—Katoomba Town Entry Precinct" and shown by distinctive edging and annotated "VTC-KA05" on Map Panel A.
-Katoomba Precinct VTC-KA05—Katoomba Town Entry Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one area, triangular at the top, between Bathurst Rd and Parke St near the Great Western Hwy. Labelled "VTC-KA05". Streets and places labelled: Great Western Hwy, Whitton St, Bathurst Rd, Walgett St, Murri St, Kundibar St, Cascade St, Parke St, Katoomba St, Gold Smith Pl. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Katoomba Precinct VTC-KA05—Katoomba Town Entry Precinct
 
 **(2)**
 Consent shall not be granted to development within the Katoomba Precinct VTC-KA05 unless the development proposed to be carried out—
@@ -1012,7 +1012,7 @@ Future development will provide a streetscape that is generally two storeys in s
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Katoomba Precinct VT-KA01—Lurline Street South Precinct" and shown by distinctive edging and annotated "VT-KA01" on Map Panel A.
-Katoomba Precinct VT-KA01—Lurline Street South Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one long north-south area along Lurline St, from Merriwa St at the top to Echo Point Rd at the bottom, bounded on the west by Katoomba Falls Rd. Labelled "VT-KA01". Streets and places labelled: Merriwa St, Coomonderry St, Warialda St, Cascade St, Selby St, Lurline St, Darley St, Warwick St, Kurrawan St, Katoomba Falls Rd, Goyder Ave, Echo Point Rd, Raymond Rd, Ada St, Martin St, Stephen St, Bourne St, Birdwood Ave, Lilianfels Ave, Panorama Dr; some small labels are hard to read. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Katoomba Precinct VT-KA01—Lurline Street South Precinct
 
 **(2)**
 Consent shall not be granted to development within the Katoomba Precinct VT-KA01 unless the development proposed to be carried out—
@@ -1070,7 +1070,7 @@ Parking shall be concealed or be located behind "active" or "inhabited" building
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Katoomba Precinct VT-KA02—Lurline Street North Precinct" and shown by distinctive edging and annotated "VT-KA02" on Map Panel A.
-Katoomba Precinct VT-KA02—Lurline Street North Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one irregular area along Katoomba St and Lurline St, from Clissold St at the top to Warialda St at the bottom. Labelled "VT-KA02". Streets and places labelled: Parke St, Leichhardt St, Clissold St, Waratah St, Edwards St, West End St, Little George (St), Abbotsford Rd, Katoomba St, Lurline St, Merriwa St, Warialda St, Coomonderry St. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Katoomba Precinct VT-KA02—Lurline Street North Precinct
 
 **(2)**
 Consent shall not be granted to development within the Katoomba Precinct VT-KA02 unless the development proposed to be carried out—
@@ -1137,7 +1137,7 @@ Parking shall be concealed or be located behind "active" or "inhabited" building
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Katoomba Precinct VT-KA03—Gang Gang Street East Precinct" and shown by distinctive edging and annotated "VT-KA03" on Map Panel A.
-Katoomba Precinct VT-KA03—Gang Gang Street East Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as several adjoining areas between Great Western Hwy, Lovel St and Megalong St, near Kingsford Smith Park. Labelled "VT-KA03". Streets and places labelled: Station St, Civic Pl, Great Western Hwy, Glenview St, Megalong St, Lovel St, William St, Miles Ave, Vale St, Lurline St, Lyne St, York St, Kingsford Smith Park (italic). A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Katoomba Precinct VT-KA03—Gang Gang Street East Precinct
 
 **(2)**
 Consent shall not be granted to development within the Katoomba Precinct VT-KA03 unless the development proposed to be carried out—
@@ -1206,7 +1206,7 @@ Existing landscaping within the building setback to the north of Penault Avenue 
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Katoomba Precinct VH-KA01—Cnr Orient Street and Great Western Highway Precinct" and shown by distinctive edging and annotated "VH-KA01" on Map Panel A.
-Katoomba Precinct VH-KA01—Cnr Orient Street and Great Western Highway Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one small area at the corner of Orient St and the Great Western Hwy. The label is outside the outline to the right. Labelled "VH-KA01". Streets and places labelled: Twynam St, Rupert St, Fitzgerald St, Showground Ln, Camp St, Orient St, Great Western Hwy, Woodlands Rd, Railway Pde, Show Ground (italic). A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Katoomba Precinct VH-KA01—Cnr Orient Street and Great Western Highway Precinct
 
 **(2)**
 Consent shall not be granted to development within the Katoomba Precinct VH-KA01 unless the development proposed to be carried out—
@@ -1259,7 +1259,7 @@ Garages and car parking are to be screened from public streets and located inter
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Katoomba Precinct VH-KA02—Great Western Highway Precinct" and shown by distinctive edging and annotated "VH-KA02" on Map Panel A.
-Katoomba Precinct VH-KA02—Great Western Highway Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one long narrow area on the west side of the Great Western Hwy, between Dora St and the highway. Labelled "VH-KA02". Streets and places labelled: Fitzgerald St, Barton St, Showground Ln, Orient St, Great Western Hwy, Dora St, Bowling Club, Bowling Green Ave, Glenview St. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Katoomba Precinct VH-KA02—Great Western Highway Precinct
 
 **(2)**
 Consent shall not be granted to development within the Katoomba Precinct VH-KA02 unless the development proposed to be carried out—
@@ -1309,7 +1309,7 @@ Development is to provide an active street frontage to Edwin and Bowling Green A
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Katoomba Precinct VH-KA03—Dora Street Precinct" and shown by distinctive edging and annotated "VH-KA03" on Map Panel A.
-Katoomba Precinct VH-KA03—Dora Street Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one rectangular area between Camp St and Bowling Green Ave, west of the Great Western Hwy. The label reads "VH-KA03" with "ST" overlapping nearby. Labelled "VH-KA03". Streets and places labelled: Rupert St, Fitzgerald St, Showground Ln, Barton St, Orient St, Camp St, Station St, Dora St, Bowling Club, Bowling Green Ave, Great Western Hwy. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Katoomba Precinct VH-KA03—Dora Street Precinct
 
 **(2)**
 Consent shall not be granted to development within the Katoomba Precinct VH-KA03 unless the development proposed to be carried out—
@@ -1351,7 +1351,7 @@ Development is to provide an active street frontage to Edwin Avenue and Dora Str
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Katoomba Precinct VH-KA04—GWH Between Bowling Green Avenue and Station Street Precinct" and shown by distinctive edging and annotated "VH-KA04" on Map Panel A.
-Katoomba Precinct VH-KA04—GWH Between Bowling Green Avenue and Station Street Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one area on the Great Western Hwy between Station St and Dora St, above Civic Pl. Labelled "VH-KA04". Streets and places labelled: Freelander Ave, Station St, Dora St, Bowling Club, Winnifred Ln, Civic Pl, Great Western Hwy, Glenview St, Gang Gang St, Penault Ave, Kingsford Smith Park (italic). A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Katoomba Precinct VH-KA04—GWH Between Bowling Green Avenue and Station Street Precinct
 
 **(2)**
 Consent shall not be granted to development within the Katoomba Precinct VH-KA04 unless the development proposed to be carried out—
@@ -1403,7 +1403,7 @@ The existing mature eucalypts are to be retained where possible and substantial 
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Katoomba Precinct VH-KA05—Lurline and Vale Streets Precinct" and shown by distinctive edging and annotated "VH-KA05" on Map Panel A.
-Katoomba Precinct VH-KA05—Lurline and Vale Streets Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one L-shaped area at the corner of Lurline St and William St, south of Kingsford Smith Park. Labelled "VH-KA05". Streets and places labelled: Great Western Hwy, Civic Pl, Gang Gang St, Katoomba St, Lurline St, Kingsford Smith Park (italic), William St, Miles Ave, Penault Ave, Lyne St, Leichhardt St, Clissold St. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Katoomba Precinct VH-KA05—Lurline and Vale Streets Precinct
 
 **(2)**
 Consent shall not be granted to development within the Katoomba Precinct VH-KA05 unless the development proposed to be carried out—
@@ -1457,7 +1457,7 @@ Landscaping is not to significantly obstruct views from buildings into Kingsford
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Katoomba Precinct VH-KA06—Lurline Street Housing Precinct" and shown by distinctive edging and annotated "VH-KA06" on Map Panel A.
-Katoomba Precinct VH-KA06—Lurline Street Housing Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one long narrow area on the east side of Lurline St, between Gang Gang St and Vale St. The label sits to the left of the outline, outside it. Labelled "VH-KA06". Streets and places labelled: Great Western Hwy, Gang Gang St, Parke St, Katoomba St, Lurline St, Kingsford Smith Park (italic), William St, Vale St, Leichhardt St, Clissold St, Waratah St. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Katoomba Precinct VH-KA06—Lurline Street Housing Precinct
 
 **(2)**
 Consent shall not be granted to development within the Katoomba Precinct VH-KA06 unless the development proposed to be carried out—
@@ -1511,7 +1511,7 @@ Garages may front Lurline Street where the site grade and traffic safety permits
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Katoomba Precinct VH-KA07—Cascade and Parke Street Edge Precinct" and shown by distinctive edging and annotated "VH-KA07" on Map Panel A.
-Katoomba Precinct VH-KA07—Cascade and Parke Street Edge Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one long narrow north-south area along Parke St, from Murri St at the top down to Edwards St, with a wider part at the bottom. The label sits on the east side of the outline. Labelled "VH-KA07". Streets and places labelled: Murri St, Warriga St, Kundibar St, Pine St, Gates Ave, Parke St, Katoomba St, Waratah St, Cascade St, Hindman St, Edwards St. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Katoomba Precinct VH-KA07—Cascade and Parke Street Edge Precinct
 
 **(2)**
 Consent shall not be granted to development within the Katoomba Precinct VH-KA07 unless the development proposed to be carried out—
@@ -1575,7 +1575,7 @@ Separate entrances for residential and commercial uses.
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Katoomba Precinct VHKA08—Cnr Great Western Highway and Camp Street Precinct" and shown by distinctive edging and annotated "VH-KA08" on Map Panel A.
-Katoomba Precinct VH-KA08—Cnr Great Western Highway and Camp Street Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one area between Showground Ln and Camp St, west of Orient St. Labelled "VH-KA08". Streets and places labelled: Twynam St, Rupert St, Fitzgerald St, Showground Ln, Barton St, Camp St, Dora St, Orient St, Great Western (Hwy), Railway Pde, Show Ground (italic). A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Katoomba Precinct VH-KA08—Cnr Great Western Highway and Camp Street Precinct
 
 **(2)**
 Consent shall not be granted to development within the Katoomba Precinct VH-KA08 unless the development proposed to be carried out—
@@ -1629,7 +1629,7 @@ Garages and car parking are to be screened from public streets and located inter
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Katoomba Precinct VTC-KA06—Cultural Precinct" and shown by distinctive edging and annotated "VTC-KA06" on Map Panel A.
-Katoomba Precinct VTC-KA06—Cultural Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one rectangular area on the east side of Parke St, with College Ln labelled beside it. The picture is low-resolution and pixelated. Labelled "VTC-KA06". Streets and places labelled: Parke St, Katoomba St, College Ln (small), another small lane label that is not readable. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Katoomba Precinct VTC-KA06—Cultural Precinct
 
 **(2)**
 Consent shall not be granted to development within the Katoomba Precinct VTC-KA06 unless the development proposed to be carried out—
@@ -1762,7 +1762,7 @@ The maximum floor space ratio for development is 2:1.
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Katoomba Precinct VH-KA09—Katoomba Golf Course Village Housing Precinct" and shown by distinctive edging and annotated "VH-KA09" on Map Panel A.
-Katoomba Precinct VH-KA09—Katoomba Golf Course Village Housing Precinct
+Locality plan: a street map (low-resolution, pixelated). The land is shown edged by a medium-weight black line as one irregular area running along the east side of Narrow Cliff Dr beside the Katoomba Golf Course, from Glencoe Rd at the top down to near Acacia (St). A very small label inside the outline is illegible but is presumably the precinct label ("VH-KA09" is not clearly readable). Labels: Glencoe Rd, Narrow Cliff Dr, Acacia, Dr, Rd, Katoomba Golf Course (italic). A small north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Katoomba Precinct VH-KA09—Katoomba Golf Course Village Housing Precinct
 
 **(2)**
 Development consent must not be granted to development on land to which this Division applies unless the development proposed to be carried out—
@@ -1842,7 +1842,7 @@ New building works will reflect the general pattern, scale and architectural sty
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Leura Precinct VTC-LE01—Leura Mall Precinct" and shown by distinctive edging and annotated "VTC-LE01" on Map Panel A.
-Leura Precinct VTC-LE01—Leura Mall Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as two areas, one each side of Leura Mall between Railway Pde and Megalong St. Labelled "VTC-LE01". Streets and places labelled: Great Western Hwy, Railway Pde, Leura Mall, Quinns Ave, Megalong St, Wascoe St, Grose St, Craigend St, Bloome Park (italic). A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Leura Precinct VTC-LE01—Leura Mall Precinct
 
 **(2)**
 Consent shall not be granted to development within the Leura Precinct VTC-LE01 unless the development proposed to be carried out—
@@ -1923,7 +1923,7 @@ Parking shall be provided in accordance with the relevant part of the Council's 
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Leura Precinct VT-LE01—Leura Gateway Precinct" and shown by distinctive edging and annotated "VT-LE01" on Map Panel A.
-Leura Precinct VT-LE01—Leura Gateway Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as four areas around the junction of Leura Mall and the Great Western Hwy: two north of the highway (one each side of Leura Mall) and two south of it (one each side of Leura Mall, the eastern one tapering to a point along Railway Pde). The label sits in the south-eastern area. Labelled "VT-LE01". Streets and places labelled: Leura Mall, Churchill St, Victory Ln, Britain St, Great Western Hwy, Railway Pde, Rest Park (italic). A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Leura Precinct VT-LE01—Leura Gateway Precinct
 
 **(2)**
 Consent shall not be granted to development within the Leura Precinct VT-LE01 unless the development proposed to be carried out—
@@ -1987,7 +1987,7 @@ Passive surveillance is to be promoted throughout public places by appropriate o
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Leura Precinct VT-LE02—Southern Tourist Precinct" and shown by distinctive edging and annotated "VT-LE02" on Map Panel A.
-Leura Precinct VT-LE02—Southern Tourist Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as two areas, one each side of Leura Mall, between Megalong St and Craigend St. Labelled "VT-LE02". Streets and places labelled: Railway Pde, Leura Mall, Quinns Ave, Wascoe St, Craigend St, Bloome Park (italic), Jersey Ave, Abbey St, Grose St. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Leura Precinct VT-LE02—Southern Tourist Precinct
 
 **(2)**
 Consent shall not be granted to development within the Leura Precinct VT-LE02 unless the development proposed to be carried out—
@@ -2057,7 +2057,7 @@ Existing buildings are generally used to accommodate these new land uses. Where 
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Leura Precinct VH-LE01—Grose Street North Precinct" and shown by distinctive edging and annotated "VH-LE01" on Map Panel A.
-Leura Precinct VH-LE01—Grose Street North Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one small rectangle at Rest Park, on the east side of Grose St. Labelled "VH-LE01". Streets and places labelled: Britain St, Great Western Hwy, Leura Mall, Grose St, Rest Park (italic), Esp (Hartley Esp), Megalong St, Hartley (Esp), Craigend St. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Leura Precinct VH-LE01—Grose Street North Precinct
 
 **(2)**
 Consent shall not be granted to development within the Leura Precinct VH-LE01 unless the development proposed to be carried out—
@@ -2105,7 +2105,7 @@ Landscaping shall be in character with adjoining gardens and shall be provided w
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Leura Precinct VH-LE02—Wascoe Street Precinct" and shown by distinctive edging and annotated "VH-LE02" on Map Panel A.
-Leura Precinct VH-LE02—Wascoe Street Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one irregular area between Railway Pde and Quinns Ave, west of Leura Mall. Labelled "VH-LE02". Streets and places labelled: Great Western Hwy, Railway Pde, Leura Mall, Quinns Ave, Murray St, Wascoe St, Craigend St, Bloome Park. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Leura Precinct VH-LE02—Wascoe Street Precinct
 
 **(2)**
 Consent shall not be granted to development within the Leura Precinct VH-LE02 unless the development proposed to be carried out—
@@ -2152,7 +2152,7 @@ Development shall provide active street frontages to Wascoe Street and Quinns Av
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Leura Precinct VH-LE03—Eastern Edge Precinct" and shown by distinctive edging and annotated "VH-LE03" on Map Panel A
-Leura Precinct VH-LE03—Eastern Edge Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one irregular area west of Grose St, between Railway Pde and Megalong St. Labelled "VH-LE03". Streets and places labelled: Britain St, Great Western Hwy, Railway Pde, Leura Mall, Rest Park (italic), Grose St, Megalong St, Craigend St. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Leura Precinct VH-LE03—Eastern Edge Precinct
 
 **(2)**
 Consent shall not be granted to development within the Leura Precinct VH-LE03 unless the development proposed to be carried out—
@@ -2219,7 +2219,7 @@ Buildings shall not exceed a maximum building height of 8 metres or a maximum he
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Wentworth Falls Precinct VTC-WF01—Village Town Centre Precinct" and shown by distinctive edging and annotated "VTC-WF01" on Map Panel A.
-Wentworth Falls Precinct VTC-WF01—Village Town Centre Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one long narrow triangular area between Plantation St and Station St, running down to the Great Western Hwy. The label sits to the right of the outline. Labelled "VTC-WF01". Streets and places labelled: Sinclair Cres, Blaxland Rd, Bourne St, Plantation St, Station St, First Ln (partly cut), Great Western Hwy, Railway Pde, Adele Ave, Falls Rd, Wilson Park, Page Ave, Dalrymple Ave, Taylor Ave (partly obscured by the north arrow). A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Wentworth Falls Precinct VTC-WF01—Village Town Centre Precinct
 
 **(2)**
 Consent shall not be granted to development within the Wentworth Falls Precinct VTC-WF01 unless the development proposed to be carried out—
@@ -2310,7 +2310,7 @@ Parking shall be provided in accordance with the relevant part of the Council's 
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Wentworth Falls Precinct VH-WF01—Adele Street Precinct" and shown by distinctive edging and annotated "VH-WF01" on Map Panel A.
-Wentworth Falls Precinct VH-WF01—Adele Street Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one four-sided area on the north side of the Great Western Hwy, west of Adele Ave and south of Matcham Ave. Labelled "VH-WF01". Streets and places labelled: Sinclair Cres, Matcham Ave, Adele Ave, Great Western Hwy, Cascade St, Falls Rd, Wilson Park (italic), Plantation St. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Wentworth Falls Precinct VH-WF01—Adele Street Precinct
 
 **(2)**
 Consent shall not be granted to development within the Wentworth Falls Precinct VH-WF01 unless the development proposed to be carried out—
@@ -2362,7 +2362,7 @@ Development for the purpose of multi-dwelling housing in this Precinct will resp
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Wentworth Falls Precinct VH-WF02—Great Western Highway Precinct" and shown by distinctive edging and annotated "VH-WF02" on Map Panel A.
-Wentworth Falls Precinct VH-WF02—Great Western Highway Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one area on the south side of the Great Western Hwy, east of Wilson Park. Labelled "VH-WF02". Streets and places labelled: Adele Ave, Plantation St, Station St, First Ln, Great Western Hwy, Railway Pde, Taylor Ave, Falls Rd, Wilson Park, Page Ave, William Ave, Dalrymple Ave, Hume Ave. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Wentworth Falls Precinct VH-WF02—Great Western Highway Precinct
 
 **(2)**
 Consent shall not be granted to development within the Wentworth Falls Precinct VH-WF02 unless the development proposed to be carried out—
@@ -2410,7 +2410,7 @@ Development will respect and complement the existing historical and heritage val
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Lawson Precinct VTC-LA01—Village Town Centre Precinct" and shown by distinctive edging and annotated "VTC-LA01" on Map Panel A.
-Lawson Precinct VTC-LA01—Village Town Centre Precinct
+Locality plan: a street map (low-resolution, pixelated) with lot boundaries. The land is shown edged heavy black as several separate areas near Honour Ave, the Great Western Hwy and Waratah St: a small area at the top near Bellevue Park, a larger area in the middle, an irregular area to the west along the Great Western Hwy, and two small areas just south of it. The label inside the large area reads "VTC-LA01" but is small and blurred. Labels: Great Western Hwy, Loftus St, Honour Ave, Bellevue Park, Bellevue (Ave), Waratah St, Wilson St, a small "Mid" lane label and others that are not readable. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Lawson Precinct VTC-LA01—Village Town Centre Precinct
 
 **(2)**
 Consent shall not be granted to development within the Lawson Precinct VTC-LA01 unless the development proposed to be carried out—
@@ -2465,7 +2465,7 @@ Continuous weather protection is to be provided along all public frontages in th
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Lawson Precinct VH-LA01—San Jose Avenue Precinct" and shown by distinctive edging and annotated "VH-LA01" on Map Panel A.
-Lawson Precinct VH-LA01—San Jose Avenue Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one small area on the west side of Jose San Ave, near the Great Western Hwy. Labelled "VH-LA01". Streets and places labelled: Evans St, Park Rd, Lee St, Jose San Ave, Fairview Rd, Bernards Dr, Loftus St, Great Western Hwy, Honour Ave. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Lawson Precinct VH-LA01—San Jose Avenue Precinct
 
 **(2)**
 Consent shall not be granted to development within the Lawson Precinct VH-LA01 unless the development proposed to be carried out—
@@ -2523,7 +2523,7 @@ Design elements of the sanatorium and Stratford Girls School building are to be 
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Lawson Precinct VH-LA02—Loftus Street Precinct" and shown by distinctive edging and annotated "VH-LA02" on Map Panel A.
-Lawson Precinct VH-LA02—Loftus Street Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one small area just north of Loftus St, beside Jose San Ave. Labelled "VH-LA02". Streets and places labelled: Evans St, Park Rd, Lee St, Jose San Ave, Fairview Rd, Bernards Dr, Loftus St, Great Western Hwy, Honour Ave. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Lawson Precinct VH-LA02—Loftus Street Precinct
 
 **(2)**
 Consent shall not be granted to development within the Lawson Precinct VH-LA02 unless the development proposed to be carried out—
@@ -2586,7 +2586,7 @@ Land zoned Environmental Protection—Private is to be revegetated with indigeno
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Lawson Precinct VH-LA03—Village Housing Precinct" and shown by distinctive edging and annotated "VH-LA03" on Map Panel A.
-Lawson Precinct VH-LA03—Village Housing Precinct
+Locality plan: a street map (low-resolution, pixelated) with lot boundaries. The land is shown edged heavy black as four areas: a large area north of Honour Ave along Bellevue Park (the label reads "VH-LA03" but is blurred), a second area north-east of it, and two small areas to the south-west near Waratah St. Labels: Great Western Hwy, Badgery Cres, Hughes Ave, Loftus St, Honour Ave, Bellevue Park, Vileena Ave, Waratah St, Orient (St), Bellevue (St, small). A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Lawson Precinct VH-LA03—Village Housing Precinct
 
 **(2)**
 Consent shall not be granted to development within the Lawson Precinct VH-LA03 unless the development proposed to be carried out—
@@ -2653,7 +2653,7 @@ New buildings reflect the pattern, scale and architectural style of traditional 
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Hazelbrook Precinct VTC-HB01—Village Town Centre Precinct" and shown by distinctive edging and annotated "VTC-HB01" on Map Panel A.
-Hazelbrook Precinct VTC-HB01—Village Town Centre Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as three areas: a larger area between Glendarrah St and the Great Western Hwy, and two small areas to its east near Winbourne Rd and Falcon St. Labelled "VTC-HB01". Streets and places labelled: Great Western Hwy, Railway Pde, Oaklands Rd, Glendarrah St, Winbourne Rd, Falcon St. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Hazelbrook Precinct VTC-HB01—Village Town Centre Precinct
 
 **(2)**
 Consent shall not be granted to development within the Hazelbrook Precinct VTC-HB01 unless the development proposed to be carried out—
@@ -2734,7 +2734,7 @@ Parking shall be provided in accordance with the relevant part of the Council's 
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Hazelbrook Precinct VH-HB01—Glendarrah Street Precinct" and shown by distinctive edging and annotated "VH-HB01" on Map Panel A.
-Hazelbrook Precinct VH-HB01—Glendarrah Street Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one rectangle on the north side of Glendarrah St, near Kingsway. Labelled "VH-HB01". Streets and places labelled: Alexander Ave, Kingsway, Glendarrah St, Winbourne Rd, Albert Rd, Falcon St, a "Rd" label at right. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Hazelbrook Precinct VH-HB01—Glendarrah Street Precinct
 
 **(2)**
 Consent shall not be granted to development within the Hazelbrook Precinct VH-HB01 unless the development proposed to be carried out—
@@ -2780,7 +2780,7 @@ The existing mature pine trees are to be retained and enhanced with further plan
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Hazelbrook Precinct VH-HB02—Addington Road Precinct" and shown by distinctive edging and annotated "VH-HB02" on Map Panel A.
-Hazelbrook Precinct VH-HB02—Addington Road Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one narrow area on the west side of Addington Rd, north of Landseer Rd. Labelled "VH-HB02". Streets and places labelled: Great Western Hwy, Railway Pde, Winbourne (Rd), Falls Rd, Terrace Falls Rd, Addington Rd, Landseer Rd. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Hazelbrook Precinct VH-HB02—Addington Road Precinct
 
 **(2)**
 Consent shall not be granted to development within the Hazelbrook Precinct VH-HB02 unless the development proposed to be carried out—
@@ -2852,7 +2852,7 @@ Redevelopment is encouraged to restore existing traditional cottages, and retain
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Springwood Precinct VTC-SP01—Village Town Centre Precinct" and shown by distinctive edging and annotated "VTC-SP01" on Map Panel A.
-Springwood Precinct VTC-SP01—Village Town Centre Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as several areas along the Great Western Hwy and Macquarie Rd: two small slivers at the left, a long area on the south side of the highway, a larger area on both sides of Raymond Ln / Petite Ln, and a rectangular area at the right near David Rd. Labelled "VTC-SP01". Streets and places labelled: Lomatia Ln, Lomatia Park, Stypandra, Bland (Rd), Boland Ave, Madeline, Great Western Hwy, Stuart Ave, Buckland Park (italic), Macquarie Rd, Raymond Ln, Petite Ln, Raymond Rd, David Rd, Springwood Ave, Ferguson Rd, Homedale St, Valley Rd, Scott St, Kerry Ave. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Springwood Precinct VTC-SP01—Village Town Centre Precinct
 
 **(2)**
 Consent shall not be granted to development within the Springwood Precinct VTC-SP01 unless the development proposed to be carried out—
@@ -2944,7 +2944,7 @@ Parking shall be provided in accordance with the relevant part of the Council's 
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Springwood Precinct VH-SP01—Ferguson Road Precinct" and shown by distinctive edging and annotated "VH-SP01" on Map Panel A.
-Springwood Precinct VH-SP01—Ferguson Road Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one elongated area between the Great Western Hwy and Ferguson Rd. The label sits on its upper edge. Labelled "VH-SP01". Streets and places labelled: Moorecourt Ave, Great Western Hwy, Stuart Ave, Ferguson Rd, Macquarie (Rd), Homedale St, Springwood Ave, Valley Rd. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Springwood Precinct VH-SP01—Ferguson Road Precinct
 
 **(2)**
 Consent shall not be granted to development within the Springwood Precinct VH-SP01 unless the development proposed to be carried out—
@@ -3014,7 +3014,7 @@ In order to provide a distinctive backdrop to both the town centre and the highw
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Springwood Precinct VH-SP02—Western Precinct" and shown by distinctive edging and annotated "VH-SP02" on Map Panel A.
-Springwood Precinct VH-SP02—Western Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one L-shaped area between Ferguson Rd and Springwood Ave. Labelled "VH-SP02". Streets and places labelled: Great Western Hwy, Stuart Ave, Ferguson Rd, Macquarie (Rd), Homedale St, Springwood Ave, Valley Rd. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Springwood Precinct VH-SP02—Western Precinct
 
 **(2)**
 Consent shall not be granted to development within the Springwood Precinct VH-SP02 unless the development proposed to be carried out—
@@ -3081,7 +3081,7 @@ In order to provide a visually distinctive backdrop to the town centre, redevelo
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Springwood Precinct VH-SP03—Southern Precinct" and shown by distinctive edging and annotated "VH-SP03" on Map Panel A.
-Springwood Precinct VH-SP03—Southern Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one large area south of Springwood Ave and west of Raymond Rd. Labelled "VH-SP03". Streets and places labelled: Great Western Hwy, Macquarie Rd, Springwood Ave, Raymond Ln, Petite Ln, Raymond Rd, David Rd, Scott St, Kerry Ave. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Springwood Precinct VH-SP03—Southern Precinct
 
 **(2)**
 Consent shall not be granted to development within the Springwood Precinct VH-SP03 unless the development proposed to be carried out—
@@ -3154,7 +3154,7 @@ Buildings and site works are confined to street frontages along Springwood Avenu
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Springwood Precinct VH-SP04—Eastern Precinct" and shown by distinctive edging and annotated "VH-SP04" on Map Panel A.
-Springwood Precinct VH-SP04—Eastern Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as two areas along Macquarie Rd near Buckland Park: a rounded rectangle to the west and a triangular area to the east (where the label sits). Labelled "VH-SP04". Streets and places labelled: George St, Silva Rd, Hawkesbury Rd, Eucalypt Rd, Plana Cres, Great Western Hwy, Buckland Park (italic), Macquarie Rd, Railway Pde, David Rd. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Springwood Precinct VH-SP04—Eastern Precinct
 
 **(2)**
 Consent shall not be granted to development within the Springwood Precinct VH-SP04 unless the development proposed to be carried out—
@@ -3277,7 +3277,7 @@ Garages and car parking are to be screened from public streets and located inter
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Winmalee Precinct VTC-WL01—Village Town Centre Precinct" and shown by distinctive edging and annotated "VTC-WL01" on Map Panel A.
-Winmalee Precinct VTC-WL01—Village Town Centre Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one large area bounded by Sunset Blvd, White Cross Rd and Shelton Ave. Labelled "VTC-WL01". Streets and places labelled: Stapylton St, Pinecrest St, Sunset Blvd, White Cross Rd, Pymble Ave, Ecole Ave, Leslie St, Shelton Ave, Kristine St, Hawkesbury Rd. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Winmalee Precinct VTC-WL01—Village Town Centre Precinct
 
 **(2)**
 Consent shall not be granted to development of land to which this Division applies unless the development proposed to be carried out—
@@ -3335,7 +3335,7 @@ Development shall demonstrate consistency with the following—
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Winmalee Precinct VH-WL01—Village Housing Precinct" and shown by distinctive edging and annotated "VH-WL01" on Map Panel A.
-Winmalee Precinct VH-WL01—Village Housing Precinct
+Locality plan: a street map (low-resolution, pixelated) with lot boundaries. The land is shown edged by a medium-weight black line as one small area on the east side of White Cross Rd, near Shelton Ave and Hawkesbury Rd. A tiny label inside the outline is not legible (presumably "VH-WL01"). Labels: White Cross Rd, Pymble Ave, Ecole Ave, Leslie (St), Shelton Ave, Hawkesbury (Rd), Tristania Way, Kristine St, Blvd. A small north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Winmalee Precinct VH-WL01—Village Housing Precinct
 
 **(2)**
 Consent is not to be granted to development of land to which this Division applies unless the development proposed to be carried out—
@@ -3412,7 +3412,7 @@ All vehicular access and egress to the site is to be via White Cross Road and lo
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Blaxland Precinct VTC-BX01—Village Town Centre Precinct" and shown by distinctive edging and annotated "VTC-BX01" on Map Panel A.
-Blaxland Precinct VTC-BX01—Village Town Centre Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one long triangular area between View St, Hope St and the Great Western Hwy. Labelled "VTC-BX01". Streets and places labelled: Baringa St, Great Western Hwy, Wilson Wy, Boorea St, View St, Hope St, Station St. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Blaxland Precinct VTC-BX01—Village Town Centre Precinct
 
 **(2)**
 Consent shall not be granted to development within the Blaxland Precinct VTC-BX01 unless the development proposed to be carried out—
@@ -3505,7 +3505,7 @@ Parking shall be provided in accordance with the relevant part of the Council's 
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Blaxland Precinct VH-BX01—Layton Avenue Precinct" and shown by distinctive edging and annotated "VH-BX01" on Map Panel A.
-Blaxland Precinct VH-BX01—Layton Avenue Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as two areas along Layton Ave: a curved strip on the north side of Layton Ave and a smaller irregular area to its west. Labelled "VH-BX01". Streets and places labelled: Boorea St, Great Western Hwy, Layton Ave, Wilson Wy. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Blaxland Precinct VH-BX01—Layton Avenue Precinct
 
 **(2)**
 Consent shall not be granted to development within the Blaxland Precinct VH-BX01 unless the development proposed to be carried out—
@@ -3547,7 +3547,7 @@ Development shall provide private open space in the form of landscaping with scr
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Blaxland Precinct VH-BX02—Wilson Way Precinct" and shown by distinctive edging and annotated "VH-BX02" on Map Panel A.
-Blaxland Precinct VH-BX02—Wilson Way Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one large area south of Old Bathurst Rd, between Wilson Wy and Allen St. Labelled "VH-BX02". Streets and places labelled: Old Bathurst Rd, Wilson Wy, Ferndale Ave, Allen St, The High Rd, Mitchells Pass. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Blaxland Precinct VH-BX02—Wilson Way Precinct
 
 **(2)**
 Consent shall not be granted to development within the Blaxland Precinct VH-BX02 unless the development proposed to be carried out—
@@ -3604,7 +3604,7 @@ A pedestrian link should be incorporated within the site linking Allen Street to
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Blaxland Precinct VH-BX03—Hope Street Precinct" and shown by distinctive edging and annotated "VH-BX03" on Map Panel A.
-Blaxland Precinct VH-BX03—Hope Street Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one large area on the west side of the Great Western Hwy, south of Hope St and Layton Ave. Labelled "VH-BX03". Streets and places labelled: Great Western Hwy, Hope St, Wilson Wy, Layton Ave, Nightingale Dr. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Blaxland Precinct VH-BX03—Hope Street Precinct
 
 **(2)**
 Consent shall not be granted to development within the Blaxland Precinct VH-BX03 unless the development proposed to be carried out—
@@ -3663,7 +3663,7 @@ Vehicular access to land within the precinct shall be provided from the public r
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Blaxland Precinct VH-BX04—Village Housing Precinct" and shown by distinctive edging and annotated "VH-BX04" on Map Panel A.
-Blaxland Precinct VH-BX04—Village Housing Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one long area south of Hope St. Labelled "VH-BX04". Streets and places labelled: Great Western Hwy, Wilson Wy, Boorea St, View St, Hope St, Station St. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Blaxland Precinct VH-BX04—Village Housing Precinct
 
 **(2)**
 Consent shall not be granted to development within the Blaxland Precinct VH-BX04 unless the development proposed to be carried out—
@@ -3738,7 +3738,7 @@ Buildings and site works are set close to Hope Street, protecting steeper wooded
 
 **(1)**
 This Division applies to land shown edged heavy black on the locality plan below named "Glenbrook Precinct VNC-GB01—Glenbrook Shops Precinct" and shown by distinctive bordering and designated VNC-GB01 on Map Panel A.
-Glenbrook Precinct VNC-GB01—Glenbrook Shops Precinct
+Locality plan: a street map showing lot boundaries. The land is shown edged heavy black as one area south of Ross St, between Ross St and Euroka Rd, with a notch cut out on the lower right. Labelled "VNC-GB01". Streets and places labelled: Great Western Hwy, Glenbrook Park, Green (St), Ross St, Park St, Hunt St, Raymond Rd, Commerce Ln, Euroka Rd, Cross St, Burfitt Pde, Waters Rd. A north arrow is at the lower right. There is no scale bar or key. Typed from the picture; it is not the instrument's wording. Glenbrook Precinct VNC-GB01—Glenbrook Shops Precinct
 
 **(2)**
 Consent shall not be granted to development within the Glenbrook Precinct GB01 unless the development proposed to be carried out—

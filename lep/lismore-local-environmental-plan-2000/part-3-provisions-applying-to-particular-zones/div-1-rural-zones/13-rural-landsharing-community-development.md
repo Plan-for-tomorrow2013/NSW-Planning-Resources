@@ -61,8 +61,8 @@ Consent must not be granted to development pursuant to this clause unless the co
 Consent must not be granted to development pursuant to this clause of land with an area specified in Column 1 of the Table to this subclause unless the number of proposed dwellings on the land, together with any existing dwellings on the land, does not exceed the number calculated in accordance with the formula specified in Column 2 of the Table to this subclause for land with that area.
 | Area of land | Number of dwellings where A represents the area of the land the subject of the application (measured in hectares) |
 |---|---|
-| Not less than 10 hectares but not more than 210 hectares |  |
-| More than 210 hectares but not more than 360 hectares |  |
+| Not less than 10 hectares but not more than 210 hectares | 4 + (A – 10) / 4 |
+| More than 210 hectares but not more than 360 hectares | 54 + (A – 210) / 6 |
 | More than 360 hectares | 80 |
 
 **(6)**

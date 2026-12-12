@@ -33,16 +33,19 @@ Despite clause 4.4, the maximum floor space ratio for a building on land within 
 
 **(3)**
 For land within Zone E2 Commercial Centre with a site area equal to or greater than 800 square metres and less than 2,000 square metres and a street frontage equal to or greater than 20 metres, the maximum floor space ratio for any building on that site is—
-- (a) —if the building is used only for residential purposes, or
-- (b) —if the building is used only for purposes other than residential purposes,
+- (a) (2 + 1.5X) : 1—if the building is used only for residential purposes, or
+- (b) (3.5 + 2.5X) : 1—if the building is used only for purposes other than residential purposes,
 where—
-*X* is.
+*X* is (the site in square metres – 800) / 1200.
 
 **(4)**
 The maximum floor space ratio for a building on land within Zone E1 Local Centre, Zone E2 Commercial Centre, Zone E3 Productivity Support or Zone MU1 Mixed Use, that is to be used for a mixture of residential purposes and other purposes, is—
-where— *NR* is the percentage of the floor space of the building used for purposes other than residential purposes. *NRFSR* is the maximum floor space ratio determined in accordance with this clause if the building was to be used only for purposes other than residential purposes. *R* is the percentage of the floor space of the building used for residential purposes. *RFSR* is the maximum floor space ratio determined in accordance with this clause if the building was to be used only for residential purposes.
+(NRFSR × NR / 100) + (RFSR × R / 100) : 1where— *NR* is the percentage of the floor space of the building used for purposes other than residential purposes. *NRFSR* is the maximum floor space ratio determined in accordance with this clause if the building was to be used only for purposes other than residential purposes. *R* is the percentage of the floor space of the building used for residential purposes. *RFSR* is the maximum floor space ratio determined in accordance with this clause if the building was to be used only for residential purposes.
 
 > Note: The following gives an example of how a maximum floor space ratio is to be calculated for a building on land, having a site area equal to or greater than 2,000 square metres and a street frontage equal to or greater than 20 metres, that is within Zone E2 Commercial Centre, 30 per cent of which is to be used for purposes other than residential purposes and 70 per cent of which is to be used for residential purposes—
+> - (NRFSR × NR / 100) + (RFSR × R / 100) : 1
+> - ((6 × 30 / 100) + (3.5 × 70 / 100)) : 1
+> - (1.8 + 2.45) : 1
 > - 4.25:1 is the maximum floor space ratio.
 
 **(5)**
