@@ -6,7 +6,7 @@ generated_by: build_indexes.py
 
 # Development control plans - index
 
-Council DCPs converted from the councils' PDFs, one folder per DCP (runner: `Python Scripts\DCP_pdf_to_md`). 35 titles. This file is generated; it is rewritten when a folder changes (the old copy is kept in `Python Scripts\build-indexes\old-version`). Do not edit it by hand.
+Council DCPs converted from the councils' PDFs, one folder per DCP (runner: `Python Scripts\DCP_pdf_to_md`). 36 titles. This file is generated; it is rewritten when a folder changes (the old copy is kept in `Python Scripts\build-indexes\old-version`). Do not edit it by hand.
 
 | Title | Council | ID | Current from | Markdown files | Last published | Folder |
 |---|---|---|---|---|---|---|
@@ -34,6 +34,7 @@ Council DCPs converted from the councils' PDFs, one folder per DCP (runner: `Pyt
 | [Hawkesbury Development Control Plan 2002](hawkesbury-development-control-plan-2002/_index.md) | Hawkesbury City Council | DCP-NSW-HAWKESBURY-2002 | 2015-07 | 316 | 2026-11-21 | [hawkesbury-development-control-plan-2002/](hawkesbury-development-control-plan-2002/) |
 | [Hawkesbury Development Control Plan 2023](hawkesbury-development-control-plan-2023/_index.md) | Hawkesbury City Council | DCP-NSW-HAWKESBURY-2023 | 2023-07-24 | 36 | 2026-11-21 | [hawkesbury-development-control-plan-2023/](hawkesbury-development-control-plan-2023/) |
 | [Ku-ring-gai Development Control Plan](ku-ring-gai-development-control-plan/_index.md) | Ku-ring-gai Council | DCP-NSW-KU-RING-GAI | 2026-08-21 | 717 | 2026-11-21 | [ku-ring-gai-development-control-plan/](ku-ring-gai-development-control-plan/) |
+| [Liverpool City Council Development Control Plan](liverpool-city-council-development-control-plan/_index.md) | Liverpool City Council | DCP-NSW-LIVERPOOL-CITY-COUNCIL | 2026-08 | 570 | 2026-12-14 | [liverpool-city-council-development-control-plan/](liverpool-city-council-development-control-plan/) |
 | [Maitland Development Control Plan 2026](maitland-development-control-plan-2026/_index.md) | Maitland City Council | DCP-NSW-MAITLAND-2026 | 2026-04-14 | 551 | 2026-11-21 | [maitland-development-control-plan-2026/](maitland-development-control-plan-2026/) |
 | [Newcastle Development Control Plan 2023](newcastle-development-control-plan-2023/_index.md) | City of Newcastle | DCP-NSW-NEWCASTLE-2023 | 2025-08-25 | 587 | 2026-11-21 | [newcastle-development-control-plan-2023/](newcastle-development-control-plan-2023/) |
 | [Parramatta Development Control Plan 2023](parramatta-development-control-plan-2023/_index.md) | City of Parramatta Council | DCP-NSW-PARRAMATTA-2023 | 2023-12-01 | 822 | 2026-11-21 | [parramatta-development-control-plan-2023/](parramatta-development-control-plan-2023/) |
