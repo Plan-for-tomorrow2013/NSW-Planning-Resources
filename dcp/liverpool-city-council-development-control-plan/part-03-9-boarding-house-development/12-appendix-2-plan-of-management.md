@@ -1,0 +1,10 @@
+---
+title: "Appendix 2 – Plan of Management"
+document_id: liverpool-city-council-development-control-plan/part-03-9-boarding-house-development/appendix-2-plan-of-management
+register_id: DCP-NSW-LIVERPOOL-CITY-COUNCIL
+current_from: 2026-08
+authoritative_url: "https://www.liverpool.nsw.gov.au/trim/documents?RecordNumber=068013.2019"
+---
+#### Appendix 2 – Plan of Management
+
+At a minimum all plans of management must contain the following elements: Manager duties & staffing arrangements including the location and 24/7 contact details of any on­ site manager or resident caretaker, who has overall responsibility for the operation, administration, cleanliness, maintenance and fire safety of the premises. Council consent compliance details (attached as an addendum upon commencement of operations) Procedures for maintaining an Incidents Register, and keeping Council informed of any change in management Occupancy rates for each bedroom. House rules and how they will be displayed including (but not limited to) guest behaviour, activities and noise, parking arrangements, operating hours of outdoor common areas, visitor policy, and the use of alcohol and/or drugs, and location of smoking area. Measures to minimise impacts on adjoining residents including the management of communal open spaces, visiting hours and limitations on noise generating activities between 10pm and 7am. Waste management, cleaning and property maintenance measures including schedule of regular professional cleaning, landscaping and pest control services, and details of waste management procedures (including disposal of ‘sharps’ and/or sanitary napkin receptacles). Furniture and facilities including a list of items to be provided in each room (inclusive of communal areas) of the premises. Safety and security including an emergency evacuation plan with emergency contact details, staff training, fire mitigation measures, display of annual fire safety statement, perimeter lighting, landline telephone and floor plans showing emergency egress routes.

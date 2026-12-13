@@ -1,13 +1,13 @@
 {
  "feed_version": 1,
- "generated": "2026-12-06T14:16:20+13:00",
+ "generated": "2026-12-14T11:08:28+13:00",
  "master_folder": "00 NSW-Planning-Resources/dcp",
  "match_key": "MDPath",
- "entry_count": 876,
+ "entry_count": 906,
  "counts": {
-  "DCP": 35,
+  "DCP": 36,
   "Stand-alone plan": 3,
-  "Chapter": 735,
+  "Chapter": 764,
   "Supporting guide": 80,
   "Retired (replaced)": 23
  },
@@ -1594,6 +1594,72 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/ku-ring-gai-development-control-plan, ku-ring-gai-development-control-plan"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "RowLevel": "DCP",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "DCP"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan, liverpool-city-council-development-control-plan"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "Part 1 General controls for all development → part-01-general-controls-for-all-development/\nPart 2.1 Casula and Green Valley (subdivision of land) → part-02-1-casula-and-green-valley-subdivision-of-land/\nPart 2.10 Moorebank East (Benedict Sands) → part-02-10-moorebank-east-benedict-sands/\nPart 2.11 Edmondson Park → part-02-11-edmondson-park/\nPart 2.13 Pleasure Point → part-02-13-pleasure-point/\nPart 2.14 Elizabeth Hills → part-02-14-elizabeth-hills/\nPart 2.15 New Brighton Golf Course → part-02-15-new-brighton-golf-course/\nPart 2.2 Hoxton Park, Carnes Hill and Prestons (subdivision of land) → part-02-2-hoxton-park-carnes-hill-and-prestons-subdivision-o/\nPart 2.3 Georges Fair (Moorebank) → part-02-3-georges-fair-moorebank/\nPart 2.4 Moorebank Defence Lands → part-02-4-moorebank-defence-lands/\nPart 2.5 Middleton Grange → part-02-5-middleton-grange/\nPart 2.6 Holsworthy Local Centre → part-02-6-holsworthy-local-centre/\nPart 2.7 Greenway Views → part-02-7-greenway-views/\nPart 2.8 Voyager Point → part-02-8-voyager-point/\nPart 2.9 Former Hoxton Park Airport Site → part-02-9-former-hoxton-park-airport-site/\nPart 3.1 Dwelling Houses in the R5 zone → part-03-1-dwelling-houses-in-the-r5-zone/\nPart 3.2 Dwelling Houses on land greater than 400 sqm in the R2, R3 and R4 zones → part-03-2-dwelling-houses-on-land-greater-than-400-sqm-in-th/\nPart 3.3 Dwelling Houses on Hatchet Shaped lots in the R2, R3 and R4 zones → part-03-3-dwelling-houses-on-hatchet-shaped-lots-in-the-r2-r/\nPart 3.4 Semi-Detached and Attached Dwellings in the R2 and R3 zones → part-03-4-semi-detached-and-attached-dwellings-in-the-r2-and/\nPart 3.5 Dwelling Houses on land less than 400 sqm in the R2, R3 and R4 zones → part-03-5-dwelling-houses-on-land-less-than-400-sqm-in-the-r/\nPart 3.6 Multi Dwelling Housing (Terraces, Townhouses and Villas) in the R3 and R4 zones → part-03-6-multi-dwelling-housing-terraces-townhouses-and-vil/\nPart 3.7 Residential Flat Buildings in the R4 zone → part-03-7-residential-flat-buildings-in-the-r4-zone/\nPart 3.8 Non Residential development in Residential zones → part-03-8-non-residential-development-in-residential-zones/\nPart 3.9 Boarding House Development → part-03-9-boarding-house-development/\nPart 4 Development in Liverpool City Centre → part-04-development-in-liverpool-city-centre/\nPart 5 Development in Rural and Environmental Zones → part-05-development-in-rural-and-environmental-zones/\nPart 6 Development in Business Zones (Except Liverpool City Centre) → part-06-development-in-business-zones-except-liverpool-cit/\nPart 7 Development in Industrial Zones → part-07-development-in-industrial-zones/\nPart 8 Dwelling houses & class 10 structures on lots greater than 300m2 but less than 900m2 in the R1 R2 R3 zones → part-08-dwelling-houses-class-10-structures-on-lots-greate/"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · master status: OK · current_from '2026-08' not a full date · 29 chapter(s) published."
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/development/liverpools-planning-controls/liverpool-development-control-plan"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan, liverpool-city-council-development-control-plan"
     }
    ]
   },
@@ -36480,6 +36546,2036 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/ku-ring-gai-development-control-plan/section-c-cover-and-contents, section-c-cover-and-contents"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-01-general-controls-for-all-development",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-01-GENERAL-CONTROLS-FOR-ALL-DEVELOPMENT",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 1 General controls for all development",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 1 General controls for all development"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-01-general-controls-for-all-development, part-01-general-controls-for-all-development"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-01-general-controls-for-all-development"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2008-08-29"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n1.1 The Vision of Liverpool Development Control Plan 2008 → 02-1-1-the-vision-of-liverpool-development.md\n1.2 The Objectives of Liverpool Development Control Plan 2008 → 03-1-2-the-objectives-of-liverpool-development.md\n2 Tree Preservation → 04-2-tree-preservation.md\n3 Landscaping and Incorporation of Existing Trees → 05-3-landscaping-and-incorporation-of.md\n3.1 Retention of existing on site trees (private land) and street trees (public land) → 06-3-1-retention-of-existing-on-site-trees.md\n3.2 Retention of existing street trees → 07-3-2-retention-of-existing-street-trees.md\n3.3 Protection of existing trees during construction → 08-3-3-protection-of-existing-trees-during.md\n3.4 Landscape Specifications → 09-3-4-landscape-specifications.md\n4 Bushland and Fauna Habitat Preservation → 10-4-bushland-and-fauna-habitat-preservation.md\n5 Bushfire Risk → 11-5-bushfire-risk.md\n6 Water Cycle Management → 12-6-water-cycle-management.md\n6.1 Gravity Drainage to Council's drainage system → 13-6-1-gravity-drainage-to-council-s-drainage.md\n6.2 Gravity Drainage to a creek system → 14-6-2-gravity-drainage-to-a-creek-system.md\n6.3 Gross Pollutant Traps → 15-6-3-gross-pollutant-traps.md\n6.4 Stormwater Runoff Quality → 16-6-4-stormwater-runoff-quality.md\n6.5 Stormwater Quality Management → 17-6-5-stormwater-quality-management.md\n6.6 Sewage Treatment Plant → 18-6-6-sewage-treatment-plant.md\n6.7 Environmental Flows → 19-6-7-environmental-flows.md\n6.8 Water Conservation → 20-6-8-water-conservation.md\n7 Development near a Watercourse → 21-7-development-near-a-watercourse.md\n8 Erosion and Sediment Control → 22-8-erosion-and-sediment-control.md\n8.1 Sediment Basins → 23-8-1-sediment-basins.md\n9 Flooding Risk → 24-9-flooding-risk.md\n9.1 Determining Relevant Controls → 25-9-1-determining-relevant-controls.md\n9.2 Step 1 Identify the Flood Risk Category → 26-9-2-step-1-identify-the-flood-risk-category.md\n9.3 Step 2 Identify Land Use Risk Category → 27-9-3-step-2-identify-land-use-risk-category.md\n9.4 Step 3 Identify relevant Floodplain → 28-9-4-step-3-identify-relevant-floodplain.md\n9.5 Step 4 Identify relevant Floodplain Controls → 29-9-5-step-4-identify-relevant-floodplain.md\n9.6 Controls Applicable to the Moorebank Floodway → 30-9-6-controls-applicable-to-the-moorebank.md\n10 Contaminated Land Risk → 31-10-contaminated-land-risk.md\n11 Salinity Risk → 32-11-salinity-risk.md\n12 Acid Sulfate Soils Risk → 33-12-acid-sulfate-soils-risk.md\n13 Weeds → 34-13-weeds.md\n14 Demolition of Existing Developments → 35-14-demolition-of-existing-developments.md\n15 On­Site Sewage Management Systems (OSMS) → 36-15-on-site-sewage-management-systems-osms.md\n16 Aboriginal Archaeology → 37-16-aboriginal-archaeology.md\n17 Heritage and Archaeological Sites → 38-17-heritage-and-archaeological-sites.md\n19 Used Clothing Bins → 39-19-used-clothing-bins.md\n20 Car Parking and Access → 40-20-car-parking-and-access.md\n20.1 Overall Design Considerations → 41-20-1-overall-design-considerations.md\n20.2 Vehicular Access Arrangement and Manoeuvring Areas → 42-20-2-vehicular-access-arrangement-and.md\n20.3 On­site Car Parking Provision and Service Facilities by Land Use → 43-20-3-on-site-car-parking-provision-and.md\n20.4 Car Parking Design Car Space Dimensions → 44-20-4-car-parking-design-car-space-dimensions.md\n20.5 Internal Driveways Gradient → 45-20-5-internal-driveways-gradient.md\n20.7 Driveway Crossings Location of Driveway Crossings → 46-20-7-driveway-crossings-location-of-driveway.md\n20.8 Pavement requirements → 47-20-8-pavement-requirements.md\n20.9 Transport Impact Transport Management Plan → 48-20-9-transport-impact-transport-management.md\n21 Subdivision of Land and Buildings → 49-21-subdivision-of-land-and-buildings.md\n21.1 Specifications → 50-21-1-specifications.md\n21.2 Rural Zones ­ RU1 and RU4 Minimum lot sizes → 51-21-2-rural-zones-ru1-and-ru4-minimum-lot.md\n21.3 Rural Zone ­ RU2 and Residential Zone ­ R5 → 52-21-3-rural-zone-ru2-and-residential-zone-r5.md\n21.4 Residential Zones (Except R5) Minimum lot sizes → 53-21-4-residential-zones-except-r5-minimum-lot.md\n21.5 Employment Zones Road widths → 54-21-5-employment-zones-road-widths.md\n21.6 Hatchet shaped Allotments → 55-21-6-hatchet-shaped-allotments.md\n21.7 Strata subdivision → 56-21-7-strata-subdivision.md\n22 Energy Conservation → 57-22-energy-conservation.md\n23 Reflectivity → 58-23-reflectivity.md\n24 Landfill → 59-24-landfill.md\n25 Waste Disposal and Re­use Facilities → 60-25-waste-disposal-and-re-use-facilities.md\n26 Outdoor Advertising and Signage → 61-26-outdoor-advertising-and-signage.md\n26.1 General Controls → 62-26-1-general-controls.md\n26.2 Signage Controls by Type Unsupported Signage Types → 63-26-2-signage-controls-by-type-unsupported.md\n26.3 Signage Controls in Zones Rural Zones → 64-26-3-signage-controls-in-zones-rural-zones.md\n26.4 Signage Controls for specific Developments Service Stations → 65-26-4-signage-controls-for-specific.md\n26.5 Third Party Advertising → 66-26-5-third-party-advertising.md\n27 Social Impact Assessment → 67-27-social-impact-assessment.md\n28 Shopping Trolleys → 68-28-shopping-trolleys.md\n29.1 Safety and Security → 69-29-1-safety-and-security.md\n29.2 Pedestrian Access and Mobility → 70-29-2-pedestrian-access-and-mobility.md\n30.1 Restricted Premises → 71-30-1-restricted-premises.md\n30.2 Non Business Uses → 72-30-2-non-business-uses.md\n30.3 Restaurants/Outdoor Cafes → 73-30-3-restaurants-outdoor-cafes.md\n30.4 Child Care Centres → 74-30-4-child-care-centres.md\n31 Site Services ­ Substations and fire hydrant boosters → 75-31-site-services-substations-and-fire.md\nAppendix 1 ­ Definitions → 76-appendix-1-definitions.md\nAppendix 2 ­ Recommended Plant Species List for Landscaping → 77-appendix-2-recommended-plant-species-list-for.md\nAppendix 4 ­ Flood Compatible Materials → 78-appendix-4-flood-compatible-materials.md\nAppendix 5 ­ Exempt Tree Species → 79-appendix-5-exempt-tree-species.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "centre-based child care, restaurants or cafes, shops, business premises, service stations, car parks, car parking, signage, rural land uses, subdivision, heritage items and conservation areas, demolition, landscaping, trees, waste management, stormwater, flood-prone land, bushfire-prone land, contaminated land, landfill"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/trim/documents?RecordNumber=290103.2016"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-01-general-controls-for-all-development, part-01-general-controls-for-all-development"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-02-1-casula-and-green-valley-subdivision-of-land",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-02-1-CASULA-AND-GREEN-VALLEY-SUBDIVISION-OF-LAND",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 2.1 Casula and Green Valley (subdivision of land)",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 2.1 Casula and Green Valley (subdivision of land)"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-1-casula-and-green-valley-subdivision-of-land, part-02-1-casula-and-green-valley-subdivision-of-land"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-02-1-casula-and-green-valley-subdivision-of-land"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "1985-01-09"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2 Controls for Public Domain → 02-controls-for-public-domain.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "subdivision"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/__data/assets/pdf_file/0005/111848/Part-2.1-Green-Valley-PDF-copy-linked-to-webpage-19-Feburary-2014.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-1-casula-and-green-valley-subdivision-of-land, part-02-1-casula-and-green-valley-subdivision-of-land"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-02-10-moorebank-east-benedict-sands",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-02-10-MOOREBANK-EAST-BENEDICT-SANDS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 2.10 Moorebank East (Benedict Sands)",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 2.10 Moorebank East (Benedict Sands)"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-10-moorebank-east-benedict-sands, part-02-10-moorebank-east-benedict-sands"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-02-10-moorebank-east-benedict-sands"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2 Objectives and Social, Environmental and Economic Benefits → 02-objectives-and-social-environmental-and.md\n3 Controls for Public Domain → 03-controls-for-public-domain.md\n3.1 Street Network → 04-3-1-street-network.md\n3.2 Pedestrian and Cyclist Amenity → 05-3-2-pedestrian-and-cyclist-amenity.md\n3.3 Streetscape and Street Trees → 06-3-3-streetscape-and-street-trees.md\n3.4 Open Space → 07-3-4-open-space.md\n3.5 Views and View Sharing → 08-3-5-views-and-view-sharing.md\n3.6 Foreshore Access → 09-3-6-foreshore-access.md\n3.7 Drainage → 10-3-7-drainage.md\n4 Controls and objectives for site A ­ Lot 1, 146 Newbridge Road Moorebank → 11-4-controls-and-objectives-for-site-a-lot-1.md\n4.1 Landscaping → 12-4-1-landscaping.md\n4.2 External colours and finishes → 13-4-2-external-colours-and-finishes.md\n4.3 External lighting and security → 14-4-3-external-lighting-and-security.md\n4.4 External site fencing → 15-4-4-external-site-fencing.md\n4.5 Flood management → 16-4-5-flood-management.md\n4.6 Traffic management → 17-4-6-traffic-management.md\n4.7 Waste management → 18-4-7-waste-management.md\n5 Controls and objectives for site B ­ 124 Newbridge Road Moorebank → 19-5-controls-and-objectives-for-site-b-124.md\n5.1 Removal of Fill → 20-5-1-removal-of-fill.md\n6 Controls and objectives for site C ­ Lot 2, 146 Newbridge Road Moorebank → 21-6-controls-and-objectives-for-site-c-lot-2.md\n6.1 Subdivision, Frontage and Allotment Size → 22-6-1-subdivision-frontage-and-allotment-size.md\n6.2 Site Planning → 23-6-2-site-planning.md\n6.3 Setbacks Front and Secondary Setbacks → 24-6-3-setbacks-front-and-secondary-setbacks.md\n6.4 Landscaped Area and Private Open Space → 25-6-4-landscaped-area-and-private-open-space.md\n6.5 Cut and Fill, Building Design, Streetscape and Layout Cut and Fill of Land → 26-6-5-cut-and-fill-building-design-streetscape.md\n6.6 Landscaping and Fencing → 27-6-6-landscaping-and-fencing.md\n6.7 Car Parking and Access Car Parking → 28-6-7-car-parking-and-access-car-parking.md\n6.8 Amenity and Environmental Impact Overshadowing → 29-6-8-amenity-and-environmental-impact.md\n6.9 Site Services → 30-6-9-site-services.md\n6.10 Secondary dwellings (Granny Flats) → 31-6-10-secondary-dwellings-granny-flats.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "secondary dwellings, car parks, car parking, subdivision, landscaping, trees, waste management, flood-prone land"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/trim/kapish-api/document?id=091304.2014"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-10-moorebank-east-benedict-sands, part-02-10-moorebank-east-benedict-sands"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-02-11-edmondson-park",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-02-11-EDMONDSON-PARK",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 2.11 Edmondson Park",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 2.11 Edmondson Park"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-11-edmondson-park, part-02-11-edmondson-park"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-02-11-edmondson-park"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n1.1 Indicative Layout → 02-1-1-indicative-layout.md\n1.2 Development within Sub Precincts → 03-1-2-development-within-sub-precincts.md\n1.3 Hierarchy of Centres → 04-1-3-hierarchy-of-centres.md\n1.4 Character Area Statements → 05-1-4-character-area-statements.md\n1.5 Public Transport → 06-1-5-public-transport.md\n2 Controls for Public Domain → 07-2-controls-for-public-domain.md\n2.1 Street Network and Access → 08-2-1-street-network-and-access.md\n2.2 Pedestrian and Cycleway Network → 09-2-2-pedestrian-and-cycleway-network.md\n2.3 Streetscape and Street Trees → 10-2-3-streetscape-and-street-trees.md\n2.4 Open Space → 11-2-4-open-space.md\n2.5 Environmental Management Vegetation within Riparian Corridors → 12-2-5-environmental-management-vegetation.md\n2.6 Water Cylce Management → 13-2-6-water-cylce-management.md\n2.7 Contamination → 14-2-7-contamination.md\n3.1 Preliminary → 15-3-1-preliminary.md\n3.2 Site Planning → 16-3-2-site-planning.md\n3.3 Setbacks → 17-3-3-setbacks.md\n3.4 Landscaped Area and Private Open Space → 18-3-4-landscaped-area-and-private-open-space.md\n3.5 Building Design and Streetscape Dwelling Houses and Dual Occupancies Building Envelopes → 19-3-5-building-design-and-streetscape-dwelling.md\n3.6 Car Parking and Access Residential Flat Buildings → 20-3-6-car-parking-and-access-residential-flat.md\n3.7 Amenity and Environmental Impact Overshadowing → 21-3-7-amenity-and-environmental-impact.md\n3.8 Site Services → 22-3-8-site-services.md\n3.9 Residential Choice and Mix for Apartment Buildings → 23-3-9-residential-choice-and-mix-for-apartment.md\n3.10 Studio dwellings → 24-3-10-studio-dwellings.md\n4.1 Preliminary → 25-4-1-preliminary.md\n4.2 Site Planning → 26-4-2-site-planning.md\n4.3 Setbacks → 27-4-3-setbacks.md\n4.4 Landscaped Area and Private Open Space → 28-4-4-landscaped-area-and-private-open-space.md\n4.5 Cut and Fill, Building Design and Streetscape Cut and Fill of Land → 29-4-5-cut-and-fill-building-design-and.md\n4.6 Car Parking and Access Multi Dwelling Housing → 30-4-6-car-parking-and-access-multi-dwelling.md\n4.7 Landscaping and Fencing Landscaping → 31-4-7-landscaping-and-fencing-landscaping.md\n4.8 Amenity and Environmental Impact Overshadowing → 32-4-8-amenity-and-environmental-impact.md\n4.9 Site Services → 33-4-9-site-services.md\n4.10 Studio dwellings → 34-4-10-studio-dwellings.md\n5.1 Preliminary → 35-5-1-preliminary.md\n5.2 Site Planning → 36-5-2-site-planning.md\n5.3 Setbacks Setbacks → 37-5-3-setbacks-setbacks.md\n5.4 Landscaped Area and Private Open Space → 38-5-4-landscaped-area-and-private-open-space.md\n5.5 Cut and Fill, Building Design, Streetscape and Layout Cut and Fill of Land → 39-5-5-cut-and-fill-building-design-streetscape.md\n5.6 Car Parking and Access → 40-5-6-car-parking-and-access.md\n5.7 Landscaping and Fencing Landscaping → 41-5-7-landscaping-and-fencing-landscaping.md\n5.8 Amenity and Environmental Impact Overshadowing → 42-5-8-amenity-and-environmental-impact.md\n5.9 Site Services → 43-5-9-site-services.md\n5.10 Studio Dwellings → 44-5-10-studio-dwellings.md\n6.1 Preliminary → 45-6-1-preliminary.md\n6.2 Subdivision, Frontage and Allotment Size → 46-6-2-subdivision-frontage-and-allotment-size.md\n6.3 Site Planning → 47-6-3-site-planning.md\n6.4 Setbacks → 48-6-4-setbacks.md\n6.5 Landscaped Areas and Pedestrian Areas → 49-6-5-landscaped-areas-and-pedestrian-areas.md\n6.6 Building Form, Streetscape and Layout → 50-6-6-building-form-streetscape-and-layout.md\n6.7 Landscaping and Fencing → 51-6-7-landscaping-and-fencing.md\n6.8 Car Parking and Access → 52-6-8-car-parking-and-access.md\n6.9 Amenity and Environmental Impact → 53-6-9-amenity-and-environmental-impact.md\n6.10 Site Services → 54-6-10-site-services.md\n7.1 Site Planning → 55-7-1-site-planning.md\n7.2 Setbacks → 56-7-2-setbacks.md\n7.3 Landscaped Areas and Pedestrian Areas → 57-7-3-landscaped-areas-and-pedestrian-areas.md\n7.4 Building Form, Streetscape and Layout → 58-7-4-building-form-streetscape-and-layout.md\n7.5 Landscaping and Fencing → 59-7-5-landscaping-and-fencing.md\n7.6 Car Parking and Access → 60-7-6-car-parking-and-access.md\n7.7 Amenity and Environmental Impact → 61-7-7-amenity-and-environmental-impact.md\n7.8 Site Services → 62-7-8-site-services.md\n8.1 North of Maxwell's Creek urban park → 63-8-1-north-of-maxwell-s-creek-urban-park.md\n8.2 Lots backing onto Camden Valley Way and the Rail Corridor → 64-8-2-lots-backing-onto-camden-valley-way-and.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "dwelling houses, dual occupancies, multi dwelling housing, residential flat buildings, car parks, car parking, subdivision, landscaping, trees, contaminated land"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/trim/documents?RecordNumber=091322.2014"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-11-edmondson-park, part-02-11-edmondson-park"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-02-13-pleasure-point",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-02-13-PLEASURE-POINT",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 2.13 Pleasure Point",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 2.13 Pleasure Point"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-13-pleasure-point, part-02-13-pleasure-point"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-02-13-pleasure-point"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2.1 Street Network → 02-2-1-street-network.md\n2.2 Pedestrian and Cyclist Paths → 03-2-2-pedestrian-and-cyclist-paths.md\n2.3 Streetscape and Street Trees → 04-2-3-streetscape-and-street-trees.md\n2.4 Open Space → 05-2-4-open-space.md\n2.5 Views and View Sharing → 06-2-5-views-and-view-sharing.md\n2.6 Bushfire Protection → 07-2-6-bushfire-protection.md\n2.7 Natural Environment → 08-2-7-natural-environment.md\n2.8 Stormwater Quantity and Quality Management → 09-2-8-stormwater-quantity-and-quality.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "trees, stormwater, bushfire-prone land"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/trim/documents?RecordNumber=091418.2014"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-13-pleasure-point, part-02-13-pleasure-point"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-02-14-elizabeth-hills",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-02-14-ELIZABETH-HILLS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 2.14 Elizabeth Hills",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 2.14 Elizabeth Hills"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-14-elizabeth-hills, part-02-14-elizabeth-hills"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-02-14-elizabeth-hills"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2.1 Street Network Street Network → 02-2-1-street-network-street-network.md\n2.2 Pedestrian and Cyclist Paths → 03-2-2-pedestrian-and-cyclist-paths.md\n2.3 Streetscape and Street Trees → 04-2-3-streetscape-and-street-trees.md\n2.4 Open Space → 05-2-4-open-space.md\n2.5 Stormwater and Environmental Management Water Management → 06-2-5-stormwater-and-environmental-management.md\n3.1 Frontage and Lot Size → 07-3-1-frontage-and-lot-size.md\n3.2 Site Planning → 08-3-2-site-planning.md\n3.3 Setbacks → 09-3-3-setbacks.md\n3.4 Dwelling Typology → 10-3-4-dwelling-typology.md\n3.5 Landscaped Area and Private Open Space → 11-3-5-landscaped-area-and-private-open-space.md\n3.6 Cut and Fill, Building Design, Streetscape and Layout Cut and Fill of Land → 12-3-6-cut-and-fill-building-design-streetscape.md\n3.7 Landscaping and Fencing Landscaping → 13-3-7-landscaping-and-fencing-landscaping.md\n3.8 Car Parking and Access → 14-3-8-car-parking-and-access.md\n3.9 Amenity and Environmental Impact Overshadowing → 15-3-9-amenity-and-environmental-impact.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "car parks, car parking, landscaping, trees, stormwater"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/__data/assets/pdf_file/0020/111836/Part-2.14-Elizabeth-Hills-PDF-copy-linked-to-webpage-3-September-2014.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-14-elizabeth-hills, part-02-14-elizabeth-hills"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-02-15-new-brighton-golf-course",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-02-15-NEW-BRIGHTON-GOLF-COURSE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 2.15 New Brighton Golf Course",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 2.15 New Brighton Golf Course"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-15-new-brighton-golf-course, part-02-15-new-brighton-golf-course"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-02-15-new-brighton-golf-course"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2.1 Street Network Street Network → 02-2-1-street-network-street-network.md\n2.2 Pedestrian and Cyclist Paths → 03-2-2-pedestrian-and-cyclist-paths.md\n2.3 Streetscape and Street Trees → 04-2-3-streetscape-and-street-trees.md\n2.4 Open Space → 05-2-4-open-space.md\n2.5 Stormwater and Environmental Management Water Management → 06-2-5-stormwater-and-environmental-management.md\n2.6 Aboriginal Archaeology → 07-2-6-aboriginal-archaeology.md\n3.1 Frontage and Lot Size → 08-3-1-frontage-and-lot-size.md\n3.2 Site Planning → 09-3-2-site-planning.md\n3.3 Setbacks → 10-3-3-setbacks.md\n3.4 Dwelling Typology → 11-3-4-dwelling-typology.md\n3.5 Landscaped Area and Private Open Space → 12-3-5-landscaped-area-and-private-open-space.md\n3.6 Cut and Fill, Building Design, Streetscape and Layout Cut and Fill of Land → 13-3-6-cut-and-fill-building-design-streetscape.md\n3.7 Landscaping and Fencing Landscaping → 14-3-7-landscaping-and-fencing-landscaping.md\n3.8 Car Parking and Access → 15-3-8-car-parking-and-access.md\n3.9 Amenity and Environmental Impact Overshadowing → 16-3-9-amenity-and-environmental-impact.md\n4.1 Golf Course Layout → 17-4-1-golf-course-layout.md\n4.2 Vegetation Offsetting → 18-4-2-vegetation-offsetting.md\n4.3 Safety (Golf Holes near Public / Private areas) → 19-4-3-safety-golf-holes-near-public-private.md\n4.4 Maintenance Areas → 20-4-4-maintenance-areas.md\n4.5 Clubhouse Design and Parking Areas Clubhouse Design → 21-4-5-clubhouse-design-and-parking-areas.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "car parks, car parking, landscaping, trees, stormwater"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/__data/assets/pdf_file/0019/111835/Part-2.15-New-Brighton-Golf-Course-PDF-copy-linked-to-webpage-19-February-2014.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-15-new-brighton-golf-course, part-02-15-new-brighton-golf-course"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-02-2-hoxton-park-carnes-hill-and-prestons-subdivision-o",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-02-2-HOXTON-PARK-CARNES-HILL-AND-PRESTONS-SUBDIVISION-O",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 2.2 Hoxton Park, Carnes Hill and Prestons (subdivision of land)",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 2.2 Hoxton Park, Carnes Hill and Prestons (subdivision of land)"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-2-hoxton-park-carnes-hill-and-prestons-subdivision-o, part-02-2-hoxton-park-carnes-hill-and-prestons-subdivision-o"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-02-2-hoxton-park-carnes-hill-and-prestons-subdivision-o"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "1996-03-11"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2.1 Street Network → 02-2-1-street-network.md\n2.2 Open Space → 03-2-2-open-space.md\n2.3 Street Tree Planting → 04-2-3-street-tree-planting.md\n3.1 Horningsea Park Heritage Area → 05-3-1-horningsea-park-heritage-area.md\n3.2 Carnes Hill Centre → 06-3-2-carnes-hill-centre.md\n3.3 Bushland Preservation → 07-3-3-bushland-preservation.md\n4.1 Land to which this Chapter applies → 08-4-1-land-to-which-this-chapter-applies.md\n4.2 Site Planning → 09-4-2-site-planning.md\n4.3 Setbacks → 10-4-3-setbacks.md\n4.4 Landscaped Area and Private Open Space → 11-4-4-landscaped-area-and-private-open-space.md\n4.5 Cut and Fill, Building Design, Streetscape and Layout Cut and Fill of Land → 12-4-5-cut-and-fill-building-design-streetscape.md\n4.6 Landscaping and Fencing Landscaping → 13-4-6-landscaping-and-fencing-landscaping.md\n4.7 Car Parking and Access → 14-4-7-car-parking-and-access.md\n4.8 Amenity and Environmental Impact Overshadowing → 15-4-8-amenity-and-environmental-impact.md\n4.9 Site Services Site Services → 16-4-9-site-services-site-services.md\n4.10 Secondary dwellings (Granny Flats) → 17-4-10-secondary-dwellings-granny-flats.md\nAppendix 1 Street and Landscape Design → 18-appendix-1-street-and-landscape-design.md\nAppendix 2 Drainage and Open Space Landscape Design → 19-appendix-2-drainage-and-open-space-landscape-design.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "secondary dwellings, car parks, car parking, subdivision, heritage items and conservation areas, landscaping, trees"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/trim/documents?RecordNumber=290116.2016"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-2-hoxton-park-carnes-hill-and-prestons-subdivision-o, part-02-2-hoxton-park-carnes-hill-and-prestons-subdivision-o"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-02-3-georges-fair-moorebank",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-02-3-GEORGES-FAIR-MOOREBANK",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 2.3 Georges Fair (Moorebank)",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 2.3 Georges Fair (Moorebank)"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-3-georges-fair-moorebank, part-02-3-georges-fair-moorebank"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-02-3-georges-fair-moorebank"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2003-09-22"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2.1 Street Network → 02-2-1-street-network.md\n2.2 Pedestrian and Cyclist Networks → 03-2-2-pedestrian-and-cyclist-networks.md\n2.3 Streetscape and Street Trees → 04-2-3-streetscape-and-street-trees.md\n2.4 Open Space → 05-2-4-open-space.md\n2.5 Water Cycle Management → 06-2-5-water-cycle-management.md\n3.1 Subdivision, Frontage and Allotment Size → 07-3-1-subdivision-frontage-and-allotment-size.md\n3.2 Site Planning → 08-3-2-site-planning.md\n3.3 Setbacks Front and Secondary Setbacks → 09-3-3-setbacks-front-and-secondary-setbacks.md\n3.4 Landscaped Area and Private Open Space → 10-3-4-landscaped-area-and-private-open-space.md\n3.5 Cut and Fill, Building Design, Streetscape and Layout Cut and Fill of Land → 11-3-5-cut-and-fill-building-design-streetscape.md\n3.6 Landscaping and Fencing → 12-3-6-landscaping-and-fencing.md\n3.7 Car Parking and Access Car Parking → 13-3-7-car-parking-and-access-car-parking.md\n3.8 Amenity and Environmental Impact Overshadowing → 14-3-8-amenity-and-environmental-impact.md\n3.9 Site Services → 15-3-9-site-services.md\n3.10 Secondary dwellings (Granny Flats) → 16-3-10-secondary-dwellings-granny-flats.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "secondary dwellings, car parks, car parking, subdivision, landscaping, trees"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/trim/documents?RecordNumber=290118.2016"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-3-georges-fair-moorebank, part-02-3-georges-fair-moorebank"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-02-4-moorebank-defence-lands",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-02-4-MOOREBANK-DEFENCE-LANDS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 2.4 Moorebank Defence Lands",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 2.4 Moorebank Defence Lands"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-4-moorebank-defence-lands, part-02-4-moorebank-defence-lands"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-02-4-moorebank-defence-lands"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2003-06-06"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2 Controls for Public Domain → 02-controls-for-public-domain.md\n3 Controls for Private Domain → 03-controls-for-private-domain.md\n4 Sites → 04-sites.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/__data/assets/pdf_file/0020/111845/Part-2.4-Moorebank-Defence-Lands-PDF-copy-linked-to-webpage-19-February-2014.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-4-moorebank-defence-lands, part-02-4-moorebank-defence-lands"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-02-5-middleton-grange",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-02-5-MIDDLETON-GRANGE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 2.5 Middleton Grange",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 2.5 Middleton Grange"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-5-middleton-grange, part-02-5-middleton-grange"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-02-5-middleton-grange"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2002-06-26"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2.1 Street Network Street Network → 02-2-1-street-network-street-network.md\n2.2 Pedestrian and Cyclist Paths → 03-2-2-pedestrian-and-cyclist-paths.md\n2.3 Streetscape and Street Trees → 04-2-3-streetscape-and-street-trees.md\n2.4 Open Space → 05-2-4-open-space.md\n2.5 Stormwater Management Waste Management → 06-2-5-stormwater-management-waste-management.md\n3.1 Subdivision, Frontage and Lot Size → 07-3-1-subdivision-frontage-and-lot-size.md\n3.2 Site Planning → 08-3-2-site-planning.md\n3.3 Setbacks → 09-3-3-setbacks.md\n3.4 Dwelling Typology → 10-3-4-dwelling-typology.md\n3.5 Landscaped Area and Private Open Space → 11-3-5-landscaped-area-and-private-open-space.md\n3.6 Cut and Fill, Building Design, Streetscape and Layout Cut and Fill of Land → 12-3-6-cut-and-fill-building-design-streetscape.md\n3.7 Landscaping and Fencing Landscaping → 13-3-7-landscaping-and-fencing-landscaping.md\n3.8 Car Parking and Access Arrangement → 14-3-8-car-parking-and-access-arrangement.md\n3.9 Amenity and Environmental Impact Overshadowing → 15-3-9-amenity-and-environmental-impact.md\n3.10 Site Services → 16-3-10-site-services.md\n4 Local Centre → 17-4-local-centre.md\n4.1 Subdivision, Frontage and Allotment Size → 18-4-1-subdivision-frontage-and-allotment-size.md\n4.2 Site Planning → 19-4-2-site-planning.md\n4.3 Pedestrian Areas and Through Site Links → 20-4-3-pedestrian-areas-and-through-site-links.md\n4.4 Local Centre Open Space → 21-4-4-local-centre-open-space.md\n4.5 Building Form, Streetscape and Layout → 22-4-5-building-form-streetscape-and-layout.md\n4.6 Landscaping and Fencing → 23-4-6-landscaping-and-fencing.md\n4.7 Car Parking and Access Arrangements → 24-4-7-car-parking-and-access-arrangements.md\n4.8 Amenity and Environmental Impact → 25-4-8-amenity-and-environmental-impact.md\n4.9 Site Services → 26-4-9-site-services.md\n4.10 Shop Top Housing → 27-4-10-shop-top-housing.md\n4.11 Restaurants/Outdoor Cafes → 28-4-11-restaurants-outdoor-cafes.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "shop top housing, restaurants or cafes, shops, car parks, car parking, subdivision, landscaping, trees, waste management, stormwater"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/trim/documents?RecordNumber=422983.2024"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-5-middleton-grange, part-02-5-middleton-grange"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-02-6-holsworthy-local-centre",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-02-6-HOLSWORTHY-LOCAL-CENTRE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 2.6 Holsworthy Local Centre",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 2.6 Holsworthy Local Centre"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-6-holsworthy-local-centre, part-02-6-holsworthy-local-centre"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-02-6-holsworthy-local-centre"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2002-02-27"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2 Controls for Public Domain → 02-controls-for-public-domain.md\n3 Controls for Private Domain → 03-controls-for-private-domain.md\n4 External agency consultation → 04-external-agency-consultation.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/trim/documents?RecordNumber=091267.2014"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": ".6 Holsworthy Local Centre"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-6-holsworthy-local-centre, part-02-6-holsworthy-local-centre"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-02-7-greenway-views",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-02-7-GREENWAY-VIEWS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 2.7 Greenway Views",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 2.7 Greenway Views"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-7-greenway-views, part-02-7-greenway-views"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-02-7-greenway-views"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2 Subdivision within Greenway Views → 02-subdivision-within-greenway-views.md\n3 Site Planning → 03-site-planning.md\n4 Setbacks → 04-setbacks.md\n5 Landscaped Area and Private Open Space → 05-landscaped-area-and-private-open-space.md\n6 Cut and Fill, Building Design, Streetscape and Fencing → 06-cut-and-fill-building-design-streetscape.md\n7 Landscaping → 07-landscaping.md\n8 Car Parking and Access → 08-car-parking-and-access.md\n9 Amenity and Environmental Impact → 09-amenity-and-environmental-impact.md\n10 Site Services → 10-site-services.md\n11 Secondary dwelling / Studio → 11-secondary-dwelling-studio.md\n12.1 Greenway Views Design Review Panel → 12-12-1-greenway-views-design-review-panel.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "secondary dwellings, car parks, car parking, subdivision, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/__data/assets/pdf_file/0017/111842/Part-2.7-Greenway-Views-PDF-copy-linked-to-webpage-19-February-2014.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-7-greenway-views, part-02-7-greenway-views"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-02-8-voyager-point",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-02-8-VOYAGER-POINT",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 2.8 Voyager Point",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 2.8 Voyager Point"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-8-voyager-point, part-02-8-voyager-point"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-02-8-voyager-point"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2 Controls for Public Domain → 02-controls-for-public-domain.md\n2.1 Street Network and Street Types → 03-2-1-street-network-and-street-types.md\n2.2 Pedestrian and Cyclist Networks → 04-2-2-pedestrian-and-cyclist-networks.md\n2.3 Streetscape and Street Trees → 05-2-3-streetscape-and-street-trees.md\n2.4 Open Space → 06-2-4-open-space.md\n2.5 Vegetation Management → 07-2-5-vegetation-management.md\n2.6 Bushfire Risk Management → 08-2-6-bushfire-risk-management.md\n2.7 Water Cycle Management → 09-2-7-water-cycle-management.md\n3 Controls for Private Domain → 10-3-controls-for-private-domain.md\n3.1 Dwelling Types, Lot Size and Site Coverage → 11-3-1-dwelling-types-lot-size-and-site.md\n3.2 Orientation → 12-3-2-orientation.md\n3.3 Residential Amenity Setbacks → 13-3-3-residential-amenity-setbacks.md\n3.4 Amenity and Environmental Impact → 14-3-4-amenity-and-environmental-impact.md\n3.5 Landscaped Area and Private Open Space → 15-3-5-landscaped-area-and-private-open-space.md\n3.6 Dwelling frontages, Streetscapes and Fencing → 16-3-6-dwelling-frontages-streetscapes-and.md\n3.7 Car Parking and Access → 17-3-7-car-parking-and-access.md\n3.8 Private driveways → 18-3-8-private-driveways.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "car parks, car parking, landscaping, trees, bushfire-prone land"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/__data/assets/pdf_file/0016/111841/Part-2.8-Voyager-Point-PDF-copy-linked-to-webpage-19-February-2014.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-8-voyager-point, part-02-8-voyager-point"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-02-9-former-hoxton-park-airport-site",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-02-9-FORMER-HOXTON-PARK-AIRPORT-SITE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 2.9 Former Hoxton Park Airport Site",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 2.9 Former Hoxton Park Airport Site"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-9-former-hoxton-park-airport-site, part-02-9-former-hoxton-park-airport-site"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-02-9-former-hoxton-park-airport-site"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2.1 Street Network → 02-2-1-street-network.md\n2.2 Pedestrian and Cyclist Paths → 03-2-2-pedestrian-and-cyclist-paths.md\n2.3 Streetscape and Street Trees → 04-2-3-streetscape-and-street-trees.md\n2.4 Interpretation Strategy → 05-2-4-interpretation-strategy.md\n2.5 Open Space → 06-2-5-open-space.md\n2.6 Stormwater Management Creeks → 07-2-6-stormwater-management-creeks.md\n2.7 Bushfire Protection → 08-2-7-bushfire-protection.md\n3.1 Street Network → 09-3-1-street-network.md\n3.2 Streetscape and Street Trees → 10-3-2-streetscape-and-street-trees.md\n4.1 General → 11-4-1-general.md\n4.2 Parking and Access → 12-4-2-parking-and-access.md\n4.3 Public Domain Treatment → 13-4-3-public-domain-treatment.md\n4.4 Design of the Neighbourhood Centre → 14-4-4-design-of-the-neighbourhood-centre.md\n5.1 Site Planning → 15-5-1-site-planning.md\n5.2 Setbacks → 16-5-2-setbacks.md\n5.3 Dwelling Typology → 17-5-3-dwelling-typology.md\n5.4 Landscaped Area and Private Open Space → 18-5-4-landscaped-area-and-private-open-space.md\n5.5 Cut and Fill, Building Design, Streetscape and Layout Cut and Fill of Land → 19-5-5-cut-and-fill-building-design-streetscape.md\n5.6 Landscaping and Fencing Landscaping → 20-5-6-landscaping-and-fencing-landscaping.md\n5.7 Car Parking and Access → 21-5-7-car-parking-and-access.md\n5.8 Amenity and Environmental Impact Overshadowing → 22-5-8-amenity-and-environmental-impact.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "car parks, car parking, landscaping, trees, stormwater, bushfire-prone land"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/__data/assets/pdf_file/0015/111840/Part-2.9-Former-Hoxton-Park-Airport-PDF-copy-linked-to-webpage-19-February-2014.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-02-9-former-hoxton-park-airport-site, part-02-9-former-hoxton-park-airport-site"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-03-1-dwelling-houses-in-the-r5-zone",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-03-1-DWELLING-HOUSES-IN-THE-R5-ZONE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 3.1 Dwelling Houses in the R5 zone",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 3.1 Dwelling Houses in the R5 zone"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-03-1-dwelling-houses-in-the-r5-zone, part-03-1-dwelling-houses-in-the-r5-zone"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-03-1-dwelling-houses-in-the-r5-zone"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2 Site Planning → 02-site-planning.md\n3 Setbacks → 03-setbacks.md\n4 Landscaped Area and Private Open Space → 04-landscaped-area-and-private-open-space.md\n5 Cut and Fill, Building Design, Streetscape and Layout → 05-cut-and-fill-building-design-streetscape.md\n6 Landscaping and Fencing → 06-landscaping-and-fencing.md\n7 Car Parking and Access → 07-car-parking-and-access.md\n8 Amenity and Environmental Impact → 08-amenity-and-environmental-impact.md\n9 Site Services → 09-site-services.md\n10 Additional Requirements → 10-additional-requirements.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "dwelling houses, car parks, car parking, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/__data/assets/pdf_file/0018/111834/Part-3.1-Dwelling-Houses-in-R5-Zone-PDF-copy-linked-to-webpage-3-September-2014.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-03-1-dwelling-houses-in-the-r5-zone, part-03-1-dwelling-houses-in-the-r5-zone"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-03-2-dwelling-houses-on-land-greater-than-400-sqm-in-th",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-03-2-DWELLING-HOUSES-ON-LAND-GREATER-THAN-400-SQM-IN-TH",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 3.2 Dwelling Houses on land greater than 400 sqm in the R2, R3 and R4 zones",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 3.2 Dwelling Houses on land greater than 400 sqm in the R2, R3 and R4 zones"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-03-2-dwelling-houses-on-land-greater-than-400-sqm-in-th, part-03-2-dwelling-houses-on-land-greater-than-400-sqm-in-th"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-03-2-dwelling-houses-on-land-greater-than-400-sqm-in-th"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2 Site Planning → 02-site-planning.md\n3 Setbacks → 03-setbacks.md\n4 Landscaped Area and Private Open Space → 04-landscaped-area-and-private-open-space.md\n5 Cut and Fill, Building Design, Streetscape and Layout → 05-cut-and-fill-building-design-streetscape.md\n6 Landscaping and Fencing → 06-landscaping-and-fencing.md\n7 Car Parking and Access → 07-car-parking-and-access.md\n8 Amenity and Environmental Impact → 08-amenity-and-environmental-impact.md\n9 Site Services → 09-site-services.md\n10 Secondary dwellings (Granny Flats) → 10-secondary-dwellings-granny-flats.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "dwelling houses, secondary dwellings, car parks, car parking, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/__data/assets/pdf_file/0017/111833/Part-3.2-Dwelling-Houses-on-Lots-Greater-than-400sqm-in-R2%2C-R3-and-R4-zones-PDF-copy-linked-to-webpage-19-February-2014.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-03-2-dwelling-houses-on-land-greater-than-400-sqm-in-th, part-03-2-dwelling-houses-on-land-greater-than-400-sqm-in-th"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-03-3-dwelling-houses-on-hatchet-shaped-lots-in-the-r2-r",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-03-3-DWELLING-HOUSES-ON-HATCHET-SHAPED-LOTS-IN-THE-R2-R",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 3.3 Dwelling Houses on Hatchet Shaped lots in the R2, R3 and R4 zones",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 3.3 Dwelling Houses on Hatchet Shaped lots in the R2, R3 and R4 zones"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-03-3-dwelling-houses-on-hatchet-shaped-lots-in-the-r2-r, part-03-3-dwelling-houses-on-hatchet-shaped-lots-in-the-r2-r"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-03-3-dwelling-houses-on-hatchet-shaped-lots-in-the-r2-r"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2 Site Planning → 02-site-planning.md\n3 Density and Setbacks → 03-density-and-setbacks.md\n4 Landscaped Area and Private Open Space → 04-landscaped-area-and-private-open-space.md\n5 Cut and Fill, Building Design, Streetscape and Layout → 05-cut-and-fill-building-design-streetscape.md\n6 Landscaping and Fencing → 06-landscaping-and-fencing.md\n7 Car Parking and Access → 07-car-parking-and-access.md\n8 Amenity and Environmental Impact → 08-amenity-and-environmental-impact.md\n9 Site Services → 09-site-services.md\n10 Secondary dwellings (Granny Flats) → 10-secondary-dwellings-granny-flats.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "dwelling houses, secondary dwellings, car parks, car parking, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/__data/assets/pdf_file/0016/111832/Part-3.3-Dwelling-houses-on-Hatchet-Shaped-Lots-PDF-copy-linked-to-webpage-19-February-2014.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-03-3-dwelling-houses-on-hatchet-shaped-lots-in-the-r2-r, part-03-3-dwelling-houses-on-hatchet-shaped-lots-in-the-r2-r"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-03-4-semi-detached-and-attached-dwellings-in-the-r2-and",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-03-4-SEMI-DETACHED-AND-ATTACHED-DWELLINGS-IN-THE-R2-AND",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 3.4 Semi-Detached and Attached Dwellings in the R2 and R3 zones",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 3.4 Semi-Detached and Attached Dwellings in the R2 and R3 zones"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-03-4-semi-detached-and-attached-dwellings-in-the-r2-and, part-03-4-semi-detached-and-attached-dwellings-in-the-r2-and"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-03-4-semi-detached-and-attached-dwellings-in-the-r2-and"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2 Site Planning → 02-site-planning.md\n3 Setbacks → 03-setbacks.md\n4 Landscaped Area and Private Open Space → 04-landscaped-area-and-private-open-space.md\n5 Cut and Fill, Building Design, Streetscape and Layout → 05-cut-and-fill-building-design-streetscape.md\n6 Landscaping and Fencing → 06-landscaping-and-fencing.md\n7 Car Parking and Access → 07-car-parking-and-access.md\n8 Amenity and Environmental Impact → 08-amenity-and-environmental-impact.md\n9 Site Services → 09-site-services.md\n10 Secondary dwellings (Granny Flats) → 10-secondary-dwellings-granny-flats.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "secondary dwellings, semi-detached dwellings, attached dwellings, car parks, car parking, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/__data/assets/pdf_file/0015/111831/Part-3.4-Semi-Detached-and-Attached-Dwellings-in-the-R2-and-R3-zone-PDF-copy-linked-to-webpage-19-February-2014.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-03-4-semi-detached-and-attached-dwellings-in-the-r2-and, part-03-4-semi-detached-and-attached-dwellings-in-the-r2-and"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-03-5-dwelling-houses-on-land-less-than-400-sqm-in-the-r",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-03-5-DWELLING-HOUSES-ON-LAND-LESS-THAN-400-SQM-IN-THE-R",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 3.5 Dwelling Houses on land less than 400 sqm in the R2, R3 and R4 zones",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 3.5 Dwelling Houses on land less than 400 sqm in the R2, R3 and R4 zones"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-03-5-dwelling-houses-on-land-less-than-400-sqm-in-the-r, part-03-5-dwelling-houses-on-land-less-than-400-sqm-in-the-r"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-03-5-dwelling-houses-on-land-less-than-400-sqm-in-the-r"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2 Site Planning → 02-site-planning.md\n3 Setbacks → 03-setbacks.md\n4 Landscaped Area and Private Open Space → 04-landscaped-area-and-private-open-space.md\n5 Cut and Fill, Building Design, Streetscape and Layout → 05-cut-and-fill-building-design-streetscape.md\n6 Landscaping and Fencing → 06-landscaping-and-fencing.md\n7 Car Parking and Access → 07-car-parking-and-access.md\n8 Amenity and Environmental Impact → 08-amenity-and-environmental-impact.md\n9 Site Services → 09-site-services.md\n10 Secondary dwellings (Studio apartments) → 10-secondary-dwellings-studio-apartments.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "dwelling houses, secondary dwellings, residential flat buildings, car parks, car parking, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/__data/assets/pdf_file/0014/111830/Part-3.5-Dwelling-houses-on-lots-less-than-400sqm-PDF-copy-linked-to-webpage-19-February-2014.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-03-5-dwelling-houses-on-land-less-than-400-sqm-in-the-r, part-03-5-dwelling-houses-on-land-less-than-400-sqm-in-the-r"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-03-6-multi-dwelling-housing-terraces-townhouses-and-vil",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-03-6-MULTI-DWELLING-HOUSING-TERRACES-TOWNHOUSES-AND-VIL",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 3.6 Multi Dwelling Housing (Terraces, Townhouses and Villas) in the R3 and R4 zones",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 3.6 Multi Dwelling Housing (Terraces, Townhouses and Villas) in the R3 and R4 zones"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-03-6-multi-dwelling-housing-terraces-townhouses-and-vil, part-03-6-multi-dwelling-housing-terraces-townhouses-and-vil"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-03-6-multi-dwelling-housing-terraces-townhouses-and-vil"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2 Subdivision, Frontage and Lot Size → 02-subdivision-frontage-and-lot-size.md\n3 Site Planning → 03-site-planning.md\n4 Townhouse and Villa Development on an 18m frontage block → 04-townhouse-and-villa-development-on-an.md\n5 Setbacks → 05-setbacks.md\n6 Landscaped Area and Private Open Space → 06-landscaped-area-and-private-open-space.md\n7 Cut and Fill, Building Design, Streetscape and Layout → 07-cut-and-fill-building-design-streetscape.md\n8 Car Parking and Access → 08-car-parking-and-access.md\n9 Landscaping and Fencing → 09-landscaping-and-fencing.md\n10 Amenity and Environmental Impact → 10-amenity-and-environmental-impact.md\n11 Site Services → 11-site-services.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "terraces, multi dwelling housing, car parks, car parking, subdivision, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/__data/assets/pdf_file/0004/111829/Part-3.6-Multi-Dwelling-Housing-in-the-R3-and-R4-zones-PDF-copy-linked-to-webpage-19-february-2014.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-03-6-multi-dwelling-housing-terraces-townhouses-and-vil, part-03-6-multi-dwelling-housing-terraces-townhouses-and-vil"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-03-7-residential-flat-buildings-in-the-r4-zone",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-03-7-RESIDENTIAL-FLAT-BUILDINGS-IN-THE-R4-ZONE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 3.7 Residential Flat Buildings in the R4 zone",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 3.7 Residential Flat Buildings in the R4 zone"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-03-7-residential-flat-buildings-in-the-r4-zone, part-03-7-residential-flat-buildings-in-the-r4-zone"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-03-7-residential-flat-buildings-in-the-r4-zone"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Land to which this part applies → 01-land-to-which-this-part-applies.md\n2 Frontage and Site Area → 02-frontage-and-site-area.md\n3 Amalgamation → 03-amalgamation.md\n4 Site Planning → 04-site-planning.md\n5 Setbacks → 05-setbacks.md\n6 Apartment Diversity → 06-apartment-diversity.md\n7 Amenity, Landscape, Deep Soil and Communal Open Space → 07-amenity-landscape-deep-soil-and-communal.md\n8 Car Parking and Basement Envelope → 08-car-parking-and-basement-envelope.md\n9 Boundary fencing → 09-boundary-fencing.md\n10 Site Services → 10-site-services.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "residential flat buildings, car parks, car parking, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/trim/documents?RecordNumber=091457.2014"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-03-7-residential-flat-buildings-in-the-r4-zone, part-03-7-residential-flat-buildings-in-the-r4-zone"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-03-8-non-residential-development-in-residential-zones",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-03-8-NON-RESIDENTIAL-DEVELOPMENT-IN-RESIDENTIAL-ZONES",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 3.8 Non Residential development in Residential zones",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 3.8 Non Residential development in Residential zones"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-03-8-non-residential-development-in-residential-zones, part-03-8-non-residential-development-in-residential-zones"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-03-8-non-residential-development-in-residential-zones"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2 Child Care Centres → 02-child-care-centres.md\n3 Education Establishments → 03-education-establishments.md\n4 Health Consulting Rooms → 04-health-consulting-rooms.md\n5 Neighbourhood Shops and Shop Top Housing → 05-neighbourhood-shops-and-shop-top-housing.md\n6 Places of Public Worship → 06-places-of-public-worship.md\n7 Exhibition Homes/Exhibition Villages → 07-exhibition-homes-exhibition-villages.md\n8 Home Businesses and Home Industries → 08-home-businesses-and-home-industries.md\n9 Large Vehicle, Vessel and Trailer Parking → 09-large-vehicle-vessel-and-trailer-parking.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "shop top housing, centre-based child care, home businesses, home industries, shops, business premises, vehicle sales/repair, car parking, places of public worship, health services facilities"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/__data/assets/pdf_file/0020/111827/Part-3.8-Non-Residential-Development-in-Residential-Zones-PDF-copy-linked-to-webpage-19-February-2014.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-03-8-non-residential-development-in-residential-zones, part-03-8-non-residential-development-in-residential-zones"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-03-9-boarding-house-development",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-03-9-BOARDING-HOUSE-DEVELOPMENT",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 3.9 Boarding House Development",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 3.9 Boarding House Development"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-03-9-boarding-house-development, part-03-9-boarding-house-development"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-03-9-boarding-house-development"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2 General Requirements → 02-general-requirements.md\n3 Building Character → 03-building-character.md\n4 Site Planning → 04-site-planning.md\n5 External Building Design → 05-external-building-design.md\n6 Internal Building Design → 06-internal-building-design.md\n7 Communal Open Space → 07-communal-open-space.md\n8 Parking and Access → 08-parking-and-access.md\n9 Amenity → 09-amenity.md\n10 Side and Rear Setbacks in the R2 zone → 10-side-and-rear-setbacks-in-the-r2-zone.md\nAppendix 1 – Character Statement → 11-appendix-1-character-statement.md\nAppendix 2 – Plan of Management → 12-appendix-2-plan-of-management.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "boarding houses, car parking"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/trim/documents?RecordNumber=068013.2019"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-03-9-boarding-house-development, part-03-9-boarding-house-development"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-04-development-in-liverpool-city-centre",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-04-DEVELOPMENT-IN-LIVERPOOL-CITY-CENTRE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 4 Development in Liverpool City Centre",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 4 Development in Liverpool City Centre"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-04-development-in-liverpool-city-centre, part-04-development-in-liverpool-city-centre"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-04-development-in-liverpool-city-centre"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2018-09-05"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "4.1 Preliminary → 01-4-1-preliminary.md\n4.2.1 Building Form → 02-4-2-1-building-form.md\n4.2.2 Building Envelopes → 03-4-2-2-building-envelopes.md\n4.2.3 Controls for the Fine Grain Precinct → 04-4-2-3-controls-for-the-fine-grain-precinct.md\n4.2.4 Controls for the Midrise Precinct → 05-4-2-4-controls-for-the-midrise-precinct.md\n4.2.5 Controls for sites that require the submission of a site specific DCP or concept DA → 06-4-2-5-controls-for-sites-that-require-the.md\n4.2.6 Building Floor Plates → 07-4-2-6-building-floor-plates.md\n4.2.7 Street Alignments and Street Setbacks → 08-4-2-7-street-alignments-and-street-setbacks.md\n4.2.8 Side and rear boundary setbacks → 09-4-2-8-side-and-rear-boundary-setbacks.md\n4.2.9 Minimum Floor to ceiling Heights → 10-4-2-9-minimum-floor-to-ceiling-heights.md\n4.2.10 Apartment Diversity → 11-4-2-10-apartment-diversity.md\n4.2.11 Deep Soil Zones and Site Cover → 12-4-2-11-deep-soil-zones-and-site-cover.md\n4.2.12 Public Open Space and Communal Open Space → 13-4-2-12-public-open-space-and-communal-open.md\n4.2.13 Landscape Design → 14-4-2-13-landscape-design.md\n4.2.14 Planting on Structures → 15-4-2-14-planting-on-structures.md\n4.3 Amenity → 16-4-3-amenity.md\n4.3.1 Pedestrian Permeability → 17-4-3-1-pedestrian-permeability.md\n4.3.2 Pedestrian Overpasses and Underpasses → 18-4-3-2-pedestrian-overpasses-and-underpasses.md\n4.3.3 Active Street Frontages → 19-4-3-3-active-street-frontages.md\n4.3.4 Street Address → 20-4-3-4-street-address.md\n4.3.5 Street and Building Interface → 21-4-3-5-street-and-building-interface.md\n4.3.6 Lane/Serviceways and Building Interface → 22-4-3-6-lane-serviceways-and-building-interface.md\n4.3.7 Awnings → 23-4-3-7-awnings.md\n4.3.8 Building Design and Public Domain Interface → 24-4-3-8-building-design-and-public-domain.md\n4.3.9 Street Intersections and Corner Buildings → 25-4-3-9-street-intersections-and-corner.md\n4.3.10 Public Artworks → 26-4-3-10-public-artworks.md\n4.4 Traffic and Access → 27-4-4-traffic-and-access.md\n4.4.1 Vehicular Access and Manoeuvring Areas → 28-4-4-1-vehicular-access-and-manoeuvring-areas.md\n4.4.2 On Site Parking → 29-4-4-2-on-site-parking.md\n4.5.1 Wind Mitigation → 30-4-5-1-wind-mitigation.md\n4.5.2 Noise → 31-4-5-2-noise.md\n4.6 Controls for Specific Areas → 32-4-6-controls-for-specific-areas.md\n4.6.1 Heritage Items and Conservation Areas → 33-4-6-1-heritage-items-and-conservation-areas.md\n4.6.2 Site specific DCPs → 34-4-6-2-site-specific-dcps.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "residential flat buildings, car parking, heritage items and conservation areas, landscaping, noise"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/trim/documents?RecordNumber=091460.2014"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Development in Liverpool City Centre"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-04-development-in-liverpool-city-centre, part-04-development-in-liverpool-city-centre"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-05-development-in-rural-and-environmental-zones",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-05-DEVELOPMENT-IN-RURAL-AND-ENVIRONMENTAL-ZONES",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 5 Development in Rural and Environmental Zones",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 5 Development in Rural and Environmental Zones"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-05-development-in-rural-and-environmental-zones, part-05-development-in-rural-and-environmental-zones"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-05-development-in-rural-and-environmental-zones"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "5 Development in Rural and C3 Zones → 01-5-development-in-rural-and-c3-zones.md\n1 Site Planning → 02-1-site-planning.md\n2 Setbacks → 03-2-setbacks.md\n3 Private Open Space and Landscaped Area → 04-3-private-open-space-and-landscaped-area.md\n4 Building Design, Style and Streetscape → 05-4-building-design-style-and-streetscape.md\n5 Landscaping and Fencing → 06-5-landscaping-and-fencing.md\n6 Car Parking and Access → 07-6-car-parking-and-access.md\n7 Amenity and Environmental Impact → 08-7-amenity-and-environmental-impact.md\n8 Site Services → 09-8-site-services.md\n9 Additional Requirements → 10-9-additional-requirements.md\n9.1 Dwelling Houses and Dual Occupancy → 11-9-1-dwelling-houses-and-dual-occupancy.md\n9.2 Health Consulting Rooms → 12-9-2-health-consulting-rooms.md\n9.3 Home Businesses → 13-9-3-home-businesses.md\n9.4 Intensive livestock agriculture → 14-9-4-intensive-livestock-agriculture.md\n9.5 Intensive plant agriculture → 15-9-5-intensive-plant-agriculture.md\n9.6 Rural Industries → 16-9-6-rural-industries.md\n9.7 Roadside Stalls → 17-9-7-roadside-stalls.md\n9.8 Communication Facilities → 18-9-8-communication-facilities.md\n9.9 Places of Public Worship → 19-9-9-places-of-public-worship.md\n9.10 Landfill → 20-9-10-landfill.md\n9.11 Dams → 21-9-11-dams.md\n9.12 Extractive Industries → 22-9-12-extractive-industries.md\n9.13 Cemeteries, Crematoriums and Funeral chapels → 23-9-13-cemeteries-crematoriums-and-funeral.md\n9.14 Secondary Dwellings (Granny Flats) → 24-9-14-secondary-dwellings-granny-flats.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "dwelling houses, secondary dwellings, dual occupancies, home businesses, business premises, car parks, car parking, places of public worship, health services facilities, agriculture, rural land uses, extractive industries, landscaping, landfill"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/trim/documents?RecordNumber=290130.2016"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-05-development-in-rural-and-environmental-zones, part-05-development-in-rural-and-environmental-zones"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-06-development-in-business-zones-except-liverpool-cit",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-06-DEVELOPMENT-IN-BUSINESS-ZONES-EXCEPT-LIVERPOOL-CIT",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 6 Development in Business Zones (Except Liverpool City Centre)",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 6 Development in Business Zones (Except Liverpool City Centre)"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-06-development-in-business-zones-except-liverpool-cit, part-06-development-in-business-zones-except-liverpool-cit"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-06-development-in-business-zones-except-liverpool-cit"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2 Subdivision, Frontage and Allotment Size → 02-subdivision-frontage-and-allotment-size.md\n3 Site Planning → 03-site-planning.md\n4 Setbacks → 04-setbacks.md\n5 Landscaped Areas and Pedestrian Areas → 05-landscaped-areas-and-pedestrian-areas.md\n6 Building Form, Streetscape and Layout → 06-building-form-streetscape-and-layout.md\n7 Landscaping and Fencing → 07-landscaping-and-fencing.md\n8 Car Parking and Access → 08-car-parking-and-access.md\n9 Amenity and Environmental Impact → 09-amenity-and-environmental-impact.md\n10 Site Services → 10-site-services.md\n11 Non Business Uses → 11-non-business-uses.md\n12 Shop Top Housing → 12-shop-top-housing.md\n12.1 Building Design, Streetscape and Layout Building Appearance and Streetscape → 13-12-1-building-design-streetscape-and-layout.md\n12.2 Landscaping and Fencing → 14-12-2-landscaping-and-fencing.md\n12.3 Car Parking and Access Car Parking → 15-12-3-car-parking-and-access-car-parking.md\n12.4 Amenity and Environmental Impact Privacy → 16-12-4-amenity-and-environmental-impact-privacy.md\n13 Restaurants/Outdoor Cafes → 17-13-restaurants-outdoor-cafes.md\n14 Child Care Centres → 18-14-child-care-centres.md\n15 Telecommunications Facilities → 19-15-telecommunications-facilities.md\n16 Used Clothing Bins → 20-16-used-clothing-bins.md\n17 Service Stations → 21-17-service-stations.md\n18 Restricted Premises → 22-18-restricted-premises.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "shop top housing, centre-based child care, restaurants or cafes, shops, business premises, service stations, car parks, car parking, telecommunications facilities, subdivision, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/trim/documents?RecordNumber=091461.2014"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Development in Business Zones (Except Liverpool City Centre)"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-06-development-in-business-zones-except-liverpool-cit, part-06-development-in-business-zones-except-liverpool-cit"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-07-development-in-industrial-zones",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-07-DEVELOPMENT-IN-INDUSTRIAL-ZONES",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 7 Development in Industrial Zones",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 7 Development in Industrial Zones"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-07-development-in-industrial-zones, part-07-development-in-industrial-zones"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-07-development-in-industrial-zones"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2 Site Area → 02-site-area.md\n3 Site Planning → 03-site-planning.md\n4 Setbacks → 04-setbacks.md\n5 Landscaped Area → 05-landscaped-area.md\n6 Building Design, Streetscape and Layout → 06-building-design-streetscape-and-layout.md\n7 Landscaping and Fencing → 07-landscaping-and-fencing.md\n8 Car Parking and Access → 08-car-parking-and-access.md\n9 Amenity and Environmental Impact → 09-amenity-and-environmental-impact.md\n10 Site Services → 10-site-services.md\n11 Change of use of existing buildings → 11-change-of-use-of-existing-buildings.md\n12 Non Industrial Developments → 12-non-industrial-developments.md\n12.1 Ancillary Dwellings → 13-12-1-ancillary-dwellings.md\n12.2 Sex Services Premises → 14-12-2-sex-services-premises.md\n12.3 Child Care Centres → 15-12-3-child-care-centres.md\n12.4 Telecommunications Facilities → 16-12-4-telecommunications-facilities.md\n12.5 Shops, Service Stations and Restaurants → 17-12-5-shops-service-stations-and-restaurants.md\n12.6 Places of Public Worship → 18-12-6-places-of-public-worship.md\n12.7 Crematoria → 19-12-7-crematoria.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "centre-based child care, restaurants or cafes, shops, industries, service stations, car parks, car parking, telecommunications facilities, places of public worship, sex services premises, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/trim/documents?RecordNumber=290133.2016"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-07-development-in-industrial-zones, part-07-development-in-industrial-zones"
+    }
+   ]
+  },
+  {
+   "MDPath": "liverpool-city-council-development-control-plan/part-08-dwelling-houses-class-10-structures-on-lots-greate",
+   "Title": "DCP-NSW-LIVERPOOL-CITY-COUNCIL--PART-08-DWELLING-HOUSES-CLASS-10-STRUCTURES-ON-LOTS-GREATE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "liverpool-city-council-development-control-plan",
+   "ParentDCP": "DCP-NSW-LIVERPOOL-CITY-COUNCIL",
+   "Counci": "NSW-C-LIVERPOOL",
+   "LEP": "LEP-NSW-LIVERPOOL-2008",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Liverpool City Council Development Control Plan - Part 8 Dwelling houses & class 10 structures on lots greater than 300m2 but less than 900m2 in the R1 R2 R3 zones",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Liverpool City Council Development Control Plan"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 8 Dwelling houses & class 10 structures on lots greater than 300m2 but less than 900m2 in the R1 R2 R3 zones"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-08-dwelling-houses-class-10-structures-on-lots-greate, part-08-dwelling-houses-class-10-structures-on-lots-greate"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "liverpool-city-council-development-control-plan/part-08-dwelling-houses-class-10-structures-on-lots-greate"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "8 Dwelling houses & class 10 structures on lots greater than 300m2 but less than 900m2 in the R1, R2, R3 zones → 01-8-dwelling-houses-and-class-10-structures.md\n1 Development controls → 02-1-development-controls.md\n2 Additional controls for a dwelling house → 03-2-additional-controls-for-a-dwelling-house.md\n3 Additional controls for class 10a structures → 04-3-additional-controls-for-class-10a.md\n4 Swimming Pools → 05-4-swimming-pools.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "dwelling houses, swimming pools"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-08' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.liverpool.nsw.gov.au/__data/assets/pdf_file/0015/111822/Part-8-Dwelling-houses-and-class-10-structures-on-lots-greater-than-300m2-but-less-than-900m2-in-the-R1-R2-R3-zones-PDF-copy-linked-to-webpage-23-January-2017.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/liverpool-city-council-development-control-plan/part-08-dwelling-houses-class-10-structures-on-lots-greate, part-08-dwelling-houses-class-10-structures-on-lots-greate"
     }
    ]
   },
