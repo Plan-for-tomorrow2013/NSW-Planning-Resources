@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Regional) 2021"
 document_id: epi-2021-0727
-current_from: 2026-10-23
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Precincts—Regional) 2021
@@ -41,33 +41,34 @@ This Part applies with respect to any development within the Tomago Industrial s
 
 #### 7 Land use zones
 
-(1) For the purposes of Chapter 2, land within the Tomago Industrial site is in a zone as follows if the land is shown on the *Land Zoning Map* as being within that zone—
+(1) For Chapter 2, land within the Tomago Industrial site is in a zone as follows if the land is shown on the *Land Zoning Map* as being within that zone—
 
-- (a) Zone IN1 General Industrial,
+- (a) Zone E4 General Industrial,
 - (b) Zone SP2 Infrastructure,
-- (c) Zone E2 Environmental Conservation.
+- (c) Zone C1 National Parks and Nature Reserves,
+- (d) Zone C2 Environmental Conservation.
 
 (2) The consent authority must have regard to the objectives for development in a zone when determining a development application in respect of land within the zone.
 
-#### 8 Zone IN1 General Industrial
+#### 8 Zone E4 General Industrial
 
-(1) The objectives of Zone IN1 General Industrial are as follows—
+(1) The objectives of Zone E4 General Industrial are as follows—
 
-- (a) to provide for a wide range of industrial, warehouse and related land uses,
-- (b) to provide suitable areas for those industries that need to be separated from other land uses,
-- (c) to encourage employment opportunities,
-- (d) to minimise any adverse effect of industry on other land uses and the environment,
-- (e) to enable other land uses that provide facilities or services to meet the day to day needs of workers in the area.
+- (a) to provide a range of industrial, warehouse, logistics and related land uses,
+- (b) to ensure the efficient and viable use of land for industrial uses,
+- (c) to minimise any adverse effect of industry on other land uses,
+- (d) to encourage employment opportunities,
+- (e) to enable limited non-industrial land uses that provide facilities and services to meet the needs of businesses and workers.
 
-(2) Development for any of the following purposes is permitted without consent within Zone IN1 General Industrial—
+(2) Development for any of the following purposes is permitted without consent within Zone E4 General Industrial—
 
-- environmental protection works.
+Nil.
 
-(3) Development for any of the following purposes is permitted with consent within Zone IN1 General Industrial—
+(3) Development for any of the following purposes is permitted with consent within Zone E4 General Industrial—
 
-- aquaculture; boat construction facilities; boat repair facilities; boat launching ramps; commercial port facilities; depots; drainage; earthworks; educational establishments; fill; freight transport facilities; hazardous industries; hazardous storage establishments; heavy industries; jetties; light industries; marinas; materials recycling or recovery centres; offensive industries; offensive storage establishments; office premises; signage; truck depots; vehicle body repair workshops; vehicle repair stations; warehouses or distribution centres; waste management facilities.
+Aquaculture; Boat building and repair facilities; Boat launching ramps; Crematoria; Depots; Drainage; Earthworks; Educational establishments; Environmental facilities; Environmental protection works; Fill; Flood mitigation works; Freight transport facilities; General industries; Goods repair and reuse premises; Heavy industrial storage establishments; Heavy industries; Industrial retail outlets; Industrial training facilities; Jetties; Landscaping material supplies; Light industries; Local distribution premises; Marinas; Mortuaries; Neighbourhood shops; Office premises; Port facilities; Recreation facilities (indoor); Roads; Rural supplies; Service stations; Signage; Storage premises; Take away food and drink premises; Timber yards; Transport depots; Truck depots; Vehicle body repair workshops; Vehicle repair stations; Warehouse or distribution centres; Waste or resource management facilities; Water supply systems.
 
-(4) Except as otherwise provided by Chapter 2, development is prohibited within Zone IN1 General Industrial unless it is permitted by subsection (2) or (3).
+(4) Except as otherwise provided by Chapter 2, development is prohibited within Zone E4 General Industrial unless it is permitted by subsection (2) or (3).
 
 #### 9 Zone SP2 Infrastructure
 
@@ -87,22 +88,40 @@ This Part applies with respect to any development within the Tomago Industrial s
 
 (4) Except as otherwise provided by Chapter 2, development is prohibited within Zone SP2 Infrastructure unless it is permitted by subsection (2) or (3).
 
-#### 10 Zone E2 Environmental Conservation
+#### 10 Zone C1 National Parks and Nature Reserves
 
-(1) The objectives of Zone E2 Environmental Conservation are as follows—
+(1) The objectives of Zone C1 National Parks and Nature Reserves are as follows—
+
+- (a) to enable the management and appropriate use of land that is reserved under the *National Parks and Wildlife Act 1974* or that is acquired under that Act, Part 11,
+- (b) to enable uses authorised under the *National Parks and Wildlife Act 1974*,
+- (c) to identify land that is to be reserved under the *National Parks and Wildlife Act 1974* and to protect the environmental significance of that land.
+
+(2) Development for any of the following purposes is permitted without consent within Zone C1 National Parks and Nature Reserves—
+
+Uses authorised under the *National Parks and Wildlife Act 1974*.
+
+(3) Development for any of the following purposes is permitted with consent within Zone C1 National Parks and Nature Reserves—
+
+Nil.
+
+(4) Except as otherwise provided by Chapter 2, development is prohibited within Zone C1 National Parks and Nature Reserves unless it is permitted by subsection (2) or (3).
+
+#### 10A Zone C2 Environmental Conservation
+
+(1) The objectives of Zone C2 Environmental Conservation are as follows—
 
 - (a) to protect, manage and restore areas of high ecological, scientific, cultural or aesthetic values,
 - (b) to prevent development that could destroy, damage or otherwise have an adverse effect on those values.
 
-(2) Development for any of the following purposes is permitted without consent within Zone E2 Environmental Conservation—
+(2) Development for any of the following purposes is permitted without consent within Zone C2 Environmental Conservation—
 
-- environmental protection works.
+Environmental protection works.
 
-(3) Development for any of the following purposes is permitted with consent within Zone E2 Environmental Conservation—
+(3) Development for any of the following purposes is permitted with consent within Zone C2 Environmental Conservation—
 
-- information and education facility.
+Information and education facilities.
 
-(4) Except as otherwise provided by Chapter 2, development is prohibited within Zone E2 Environmental Conservation unless it is permitted by subsection (2) or (3).
+(4) Except as otherwise provided by Chapter 2, development is prohibited within Zone C2 Environmental Conservation unless it is permitted by subsection (2) or (3).
 
 #### 11 Public utility undertakings
 
@@ -138,6 +157,19 @@ The demolition of a building or work may be carried out only with development co
 (4) Despite subsection (2), the temporary use of a dwelling as a sales office for a new release area or a new housing estate may exceed the maximum number of days specified in that subsection.
 
 (5) Subsection (3)(d) does not apply to the temporary use of a dwelling as a sales office mentioned in subsection (4).
+
+#### 12C Specialised retail premises
+
+(1) The objective of this section is to permit development for the purposes of specialised retail premises on the land to support industrial land uses in the future.
+
+(2) Development consent must not be granted for development for the purposes of specialised retail premises on the land unless the goods to be sold, hired or displayed are the following—
+
+- (a) construction and earthmoving equipment,
+- (b) industrial tools and machinery,
+- (c) safety, testing and monitoring equipment,
+- (d) site infrastructure and accommodation,
+- (e) storage and logistics equipment,
+- (f) structural support equipment.
 
 ### Part 4 Miscellaneous
 

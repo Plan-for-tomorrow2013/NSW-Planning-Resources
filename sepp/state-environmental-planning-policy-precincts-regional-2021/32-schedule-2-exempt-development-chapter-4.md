@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Regional) 2021"
 document_id: epi-2021-0727
-current_from: 2026-10-23
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Precincts—Regional) 2021
@@ -584,6 +584,6 @@ The construction or installation of a sign the purpose of which is to ensure the
 - (e) the height of the stage or platform, measured from the surface on which the stage or platform is constructed or installed to the floor of the stage or platform, must not be more than 2m,
 - (f) the height of a roof structure or cover over the stage or platform, measured from the surface on which the stage or platform is constructed or installed, must not be more than 9m.
 
-**Appendix 2:** Am 2023 (626), Sch 1[16].
+**Appendix 2:** Am 2023 (626), Sch 1[16]; 2026 (749), Sch 1[1]–[4].
 
 **sch 2:** Subst 2022 (824), Sch 1[2].

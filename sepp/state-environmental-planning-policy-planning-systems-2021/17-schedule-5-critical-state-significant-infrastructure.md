@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Planning Systems) 2021"
 document_id: epi-2021-0724
-current_from: 2026-10-23
+current_from: 2026-12-07
 ---
 
 # State Environmental Planning Policy (Planning Systems) 2021
@@ -1086,4 +1086,31 @@ Development that is ancillary to any other development in this section, includin
 - (a) borehole drilling or investigations, environmental investigations, sampling, surveys, test drilling, test excavations or other tests or investigations, or
 - (b) the construction of temporary access tracks and temporary site facilities that allow for borehole drilling or investigations.
 
-**sch 5:** Am 2022 (410), Sch 1; 2022 (541), sec 3; 2022 (616), sec 3; 2022 (617), Sch 1; 2022 (655), Sch 1[1]–[6]; 2022 (774), Sch 1; 2022 (792), sec 3; 2022 (876), Sch 1[1]–[4]; 2023 (1), Sch 1[1]–[3]; 2023 (66), sec 3(1) (2); 2023 (96), Sch 1; 2023 (498), sec 3; 2024 (176), Sch 1[1]–[3]; 2024 (237), Sch 1; 2024 (238), Sch 1; 2024 (239), Sch 1; 2024 (240), Sch 1; 2024 (241), Sch 1; 2024 (242), Sch 1; 2026 (23), Sch 1; 2026 (24), Sch 1; 2026 (234), Sch 1; 2026 (366), Sch 1; 2026 (407), Sch 1[1] [2].
+### 48 Bulloo Interlink Pipeline Project
+
+(1) Development for the purposes of the Bulloo Interlink Pipeline Project on land in the unincorporated area, including the following—
+
+- (a) the construction and operation of a gas transmission pipeline, including—
+  - (i) temporary construction facilities, including—
+    - (A) laydown and storage areas, and
+    - (B) access tracks, and
+    - (C) construction camps, and
+  - (ii) apparatus or works within the meaning of the *Pipelines Act 1967*, and
+  - (iii) utilities infrastructure, including—
+    - (A) telecommunications facilities, and
+    - (B) water supply systems, and
+    - (C) electricity generating works, and
+    - (D) electricity transmission lines,
+- (b) the decommissioning of the gas transmission pipeline,
+- (c) the rehabilitation of the development site.
+
+(2) In this section—
+
+***development*** does not include a test, survey, sampling or investigation for the purpose of assessing the project.
+
+***unincorporated area*** means the part of the State—
+
+- (a) in the Western Division within the meaning of the *Crown Land Management Act 2016*, and
+- (b) not in an area constituted under the *Local Government Act 1993*.
+
+**sch 5:** Am 2022 (410), Sch 1; 2022 (541), sec 3; 2022 (616), sec 3; 2022 (617), Sch 1; 2022 (655), Sch 1[1]–[6]; 2022 (774), Sch 1; 2022 (792), sec 3; 2022 (876), Sch 1[1]–[4]; 2023 (1), Sch 1[1]–[3]; 2023 (66), sec 3(1) (2); 2023 (96), Sch 1; 2023 (498), sec 3; 2024 (176), Sch 1[1]–[3]; 2024 (237), Sch 1; 2024 (238), Sch 1; 2024 (239), Sch 1; 2024 (240), Sch 1; 2024 (241), Sch 1; 2024 (242), Sch 1; 2026 (23), Sch 1; 2026 (24), Sch 1; 2026 (234), Sch 1; 2026 (366), Sch 1; 2026 (407), Sch 1[1] [2]; 2026 (636), Sch 1[1].

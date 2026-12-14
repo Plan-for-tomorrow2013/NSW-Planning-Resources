@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Regional) 2021"
 document_id: epi-2021-0727
-current_from: 2026-10-23
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Precincts—Regional) 2021
@@ -23,9 +23,10 @@ The aims of this chapter are as follows—
 - (c) to encourage employment opportunities in the Macquarie Coal Complex and Mt Arthur Coal Mine Land Transformation Precincts that support economic development and diversification, industry investment and innovation,
 - (d) to facilitate strategic and efficient development of land and infrastructure in the Macquarie Coal Complex and Mt Arthur Coal Mine Land Transformation Precincts that achieves desirable environmental, social and economic outcomes,
 - (e) to protect and enhance land in the Macquarie Coal Complex and Mt Arthur Coal Mine Land Transformation Precincts that has natural and cultural heritage value,
-- (f) to promote recreational and tourism opportunities in the West Lake Sub-precinct.
+- (f) to promote recreational and tourism opportunities in the West Lake Sub-precinct,
+- (g) to ensure development is compatible with the long-term growth and ongoing operational needs of the Macquarie Coal Complex and Mt Arthur Coal Mine Land Transformation Precincts.
 
-**s 7.1:** Ins 2026 (582), Sch 3[2].
+**s 7.1:** Ins 2026 (582), Sch 3[2]. Am 2026 (618), Sch 1[1].
 
 #### 7.2 Land to which chapter applies
 
@@ -93,7 +94,9 @@ The Minister is the consent authority for the purposes of this chapter.
 
 (2) Despite subsection (1), *State Environmental Planning Policy (Transport and Infrastructure) 2021*, Chapter 2 prevails to the extent of any inconsistency between this chapter and *State Environmental Planning Policy (Transport and Infrastructure) 2021*, Chapter 2.
 
-**s 7.7:** Ins 2026 (582), Sch 3[2].
+(3) *Lake Macquarie Local Environmental Plan 2014* and *Muswellbrook Local Environmental Plan 2009* do not apply to the land to which this chapter applies.
+
+**s 7.7:** Ins 2026 (582), Sch 3[2]. Am 2026 (618), Sch 1[2].
 
 #### 7.8 Savings provision relating to development applications
 
@@ -168,15 +171,15 @@ The demolition of a building or work may be carried out only with development co
 
 ### Part 7.3 Land Use Table
 
-**pt 7.3:** Ins 2026 (582), Sch 3[2].
+**pt 7.3:** Ins 2026 (582), Sch 3[2]. Am 2026 (618), Sch 1[3] [4].
 
 #### Zone SP4 Enterprise
 
 ##### 1 Objectives of zone
 
 - To provide for development and land uses that support enterprise and productivity.
-- To promote growth in industries that support a diverse range of employment uses.
-- To ensure that there are appropriate transitions between employment areas and adjacent land that is environmentally constrained land or that is unsuitable for development as a result of existing or former mining activities.
+- To promote growth in new and existing industries that support a diverse range of employment uses.
+- To ensure that there are appropriate transitions between employment areas and adjacent land that is environmentally constrained.
 - To protect and manage land with high biodiversity values.
 - To protect sensitive land uses from adverse impacts of employment uses.
 
@@ -269,9 +272,11 @@ Development consent must not be granted to development on the land to which this
 In deciding whether to grant development consent to development on land to which this chapter applies, the consent authority must consider—
 
 - (a) whether the development will have a significant adverse impact on existing and approved land uses near the development, and
-- (b) whether the development is likely to have a significant adverse impact on the current or future operation of the Macquarie Coal Complex and Mt Arthur Coal Mine Land Transformation Precincts.
+- (b) whether the development is likely to have a significant adverse impact on the current or future operation of—
+  - (i) the Macquarie Coal Complex Land Transformation Precinct, or
+  - (ii) the Mt Arthur Coal Mine Land Transformation Precinct.
 
-**s 7.19:** Ins 2026 (582), Sch 3[2].
+**s 7.19:** Ins 2026 (582), Sch 3[2]. Am 2026 (618), Sch 1[5].
 
 ### Part 7.6 Additional local provisions
 
@@ -397,12 +402,9 @@ In deciding whether to grant development consent to development on land to which
 
 (4) The consent authority must keep a record of its assessment carried out under subsection (3).
 
-(5) This section does not allow development consent to be granted for development that would contravene any of the following—
+(5) This section does not allow development consent to be granted for development that would contravene a development standard that arises, under the regulations under the Act, in connection with a commitment set out in a BASIX certificate for a building to which *State Environmental Planning Policy (Sustainable Buildings) 2022* applies or for the land on which such a building is situated.
 
-- (a) a development standard that arises, under the regulations under the Act, in connection with a commitment set out in a BASIX certificate for a building to which *State Environmental Planning Policy (Sustainable Buildings) 2022* applies or for the land on which such a building is situated,
-- (b) section 7.24.
-
-**s 7.23:** Ins 2026 (582), Sch 3[2].
+**s 7.23:** Ins 2026 (582), Sch 3[2]. Am 2026 (618), Sch 1[6].
 
 #### 7.24 Controls relating to miscellaneous permissible uses
 

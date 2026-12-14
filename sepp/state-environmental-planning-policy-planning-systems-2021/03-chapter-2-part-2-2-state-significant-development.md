@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Planning Systems) 2021"
 document_id: epi-2021-0724
-current_from: 2026-10-23
+current_from: 2026-12-07
 ---
 
 # State Environmental Planning Policy (Planning Systems) 2021
@@ -38,9 +38,9 @@ current_from: 2026-10-23
 (1) The Independent Planning Commission is declared, under section 4.5(a) of the Act, to be the consent authority for any of the following development that is State significant development unless the application to carry out the development is made by or on behalf of a public authority or unless the development is declared to be State significant infrastructure related development under subsection (2)—
 
 - (a) development in respect of which the council of the area in which the development is to be carried out has duly made a submission by way of objection under the mandatory requirements for community participation in Schedule 1 to the Act,
-- (b) development for which at least 50 submissions, other than from a council, have duly been made under the Act, Schedule 1 by way of objection,
+- (b) development for which at least 50 submissions, made in accordance with subsection (6A) and not including any submission from a council, have duly been made under the Act, Schedule 1 by way of objection,
 - (c) development the subject of a development application made by a person who has disclosed a reportable political donation under section 10.4 to the Act in connection with the development application,
-- (d) despite paragraph (b), development specified in the following provisions for which at least 100 submissions, other than from a council, have duly been made under the Act, Schedule 1 by way of objection—
+- (d) despite paragraph (b), development specified in the following provisions for which at least 100 submissions, made in accordance with subsection (6A) and not including any submission from a council, have duly been made under the Act, Schedule 1 by way of objection—
   - (i) Schedule 1, sections 5–7, 9(a) and 25,
   - (ii) Schedule 1, section 20 only if the development is for the purposes of electricity generating works or heat or their co-generation using gas, coal, solar or wind power.
 
@@ -66,6 +66,12 @@ current_from: 2026-10-23
 - (a) a petition,
 - (b) any submissions that contain the same or substantially the same text.
 
+(6A) For subsection (1)(b) and (d), a submission must be made by a person who—
+
+- (a) is residing in New South Wales, or
+- (b) owns land in New South Wales, or
+- (c) has a place of business in New South Wales.
+
 (7) Despite subsection (1), the Independent Planning Commission is not declared to be the consent authority for development specified in subsection (1)(a) or (b) if the development is also development specified in—
 
 - (a) Schedule 1, section 26A, or
@@ -89,7 +95,7 @@ current_from: 2026-10-23
 - (b) that comprises one or more electrochemical battery units, and
 - (c) that does not make or generate electricity.
 
-**s 2.7:** Am 2024 (653), Sch 1[1]; 2025 (25), Sch 1[1]; 2025 (565), Sch 1; 2026 (421), Sch 1[1]–[4]; 2026 (422), Sch 1[2] [5] [6]; 2026 (502), Sch 1[1]–[3].
+**s 2.7:** Am 2024 (653), Sch 1[1]; 2025 (25), Sch 1[1]; 2025 (565), Sch 1; 2026 (421), Sch 1[1]–[4]; 2026 (422), Sch 1[1]–[6]; 2026 (502), Sch 1[1]–[3].
 
 ##### 2.8 Exclusion of certain complying development
 

@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Regional) 2021"
 document_id: epi-2021-0727
-current_from: 2026-10-23
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Precincts—Regional) 2021
@@ -52,6 +52,10 @@ current_from: 2026-10-23
 | **2026** | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
 |  | (582) | *State Environmental Planning Policy Amendment (Land Transformation Precincts) 2026*. LW 23.10.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (583) | *State Environmental Planning Policy Amendment (Vegetation) 2026*. LW 23.10.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (618) | *Muswellbrook Local Environmental Plan Amendment (Precincts—Regional) 2026*. LW 6.11.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (621) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) (No 2) 2026*. LW 6.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (652) | *Central Coast Local Environmental Plan Amendment (Precincts—Regional) 2026*. LW 20.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (749) | *Port Stephens Local Environmental Plan Amendment (Precincts—Regional) 2026*. LW 11.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ### Table of amendments
 
@@ -132,13 +136,14 @@ current_from: 2026-10-23
 | Part 5.3 | Am 2022 (629), Sch 3.15. |
 | Sec 5.19 | Am 2026 (583), Sch 7[2]. |
 | Sec 5.28 | Am 2023 (524), Sch 1.2[1]. |
-| Sec 5.36 | Am 2026 (286), Sch 1.7[2]; 2026 (583), Sch 7[3]. |
+| Sec 5.36 | Am 2026 (286), Sch 1.7[2]; 2026 (583), Sch 7[3]; 2026 (621), Sch 1.5[1] [2]. |
 | Sec 5.38 | Am 2023 (626), Sch 1[13]. |
 | Sec 5.40 | Am 2023 (609), Sch 2.20[4]. |
 | Sec 5.41 | Am 2023 (609), Sch 2.20[4]. |
 | Sec 5.46 | Am 2023 (698), Sch 2.4[1]–[3]. |
 | Sec 5.50 | Am 2023 (664), Sch 2.4[2] [3]. |
 | Sec 5.54 | Am 2023 (523), Sch 2.5[4]; 2023 (626), Sch 1[14]. |
+| Sec 5.56 | Ins 2026 (652), Sch 1[1]. |
 | Chapter 6 | Ins 2025 (618), Sch 2[1]. |
 | Part 6.1 | Ins 2025 (618), Sch 2[1]. |
 | Sec 6.1 | Ins 2025 (618), Sch 2[1]. |
@@ -173,18 +178,18 @@ current_from: 2026-10-23
 | Sec 6.24 | Ins 2025 (618), Sch 2[1]. |
 | Sec 6.25 | Ins 2025 (618), Sch 2[1]. |
 | Sec 6.26 | Ins 2025 (618), Sch 2[1]. |
-| Sec 6.27 | Ins 2025 (618), Sch 2[1]. Am 2026 (583), Sch 7[4]. |
+| Sec 6.27 | Ins 2025 (618), Sch 2[1]. Am 2026 (583), Sch 7[4]; 2026 (621), Sch 1.5[3]. |
 | Sec 6.28 | Ins 2025 (618), Sch 2[1]. |
 | Sec 6.29 | Ins 2025 (618), Sch 2[1]. |
 | Chapter 7 | Ins 2026 (582), Sch 3[2]. |
 | Part 7.1 | Ins 2026 (582), Sch 3[2]. |
-| Sec 7.1 | Ins 2026 (582), Sch 3[2]. |
+| Sec 7.1 | Ins 2026 (582), Sch 3[2]. Am 2026 (618), Sch 1[1]. |
 | Sec 7.2 | Ins 2026 (582), Sch 3[2]. |
 | Sec 7.3 | Ins 2026 (582), Sch 3[2]. |
 | Sec 7.4 | Ins 2026 (582), Sch 3[2]. |
 | Sec 7.5 | Ins 2026 (582), Sch 3[2]. |
 | Sec 7.6 | Ins 2026 (582), Sch 3[2]. |
-| Sec 7.7 | Ins 2026 (582), Sch 3[2]. |
+| Sec 7.7 | Ins 2026 (582), Sch 3[2]. Am 2026 (618), Sch 1[2]. |
 | Sec 7.8 | Ins 2026 (582), Sch 3[2]. |
 | Sec 7.9 | Ins 2026 (582), Sch 3[2]. |
 | Part 7.2 | Ins 2026 (582), Sch 3[2]. |
@@ -193,20 +198,20 @@ current_from: 2026-10-23
 | Sec 7.12 | Ins 2026 (582), Sch 3[2]. |
 | Sec 7.13 | Ins 2026 (582), Sch 3[2]. |
 | Sec 7.14 | Ins 2026 (582), Sch 3[2]. |
-| Part 7.3 | Ins 2026 (582), Sch 3[2]. |
+| Part 7.3 | Ins 2026 (582), Sch 3[2]. Am 2026 (618), Sch 1[3] [4]. |
 | Part 7.4 | Ins 2026 (582), Sch 3[2]. |
 | Sec 7.15 | Ins 2026 (582), Sch 3[2]. |
 | Sec 7.16 | Ins 2026 (582), Sch 3[2]. |
 | Part 7.5 | Ins 2026 (582), Sch 3[2]. |
 | Sec 7.17 | Ins 2026 (582), Sch 3[2]. |
 | Sec 7.18 | Ins 2026 (582), Sch 3[2]. |
-| Sec 7.19 | Ins 2026 (582), Sch 3[2]. |
+| Sec 7.19 | Ins 2026 (582), Sch 3[2]. Am 2026 (618), Sch 1[5]. |
 | Part 7.6 | Ins 2026 (582), Sch 3[2]. |
 | Sec 7.20 | Ins 2026 (582), Sch 3[2]. |
 | Sec 7.21 | Ins 2026 (582), Sch 3[2]. |
 | Sec 7.22 | Ins 2026 (582), Sch 3[2]. |
 | Part 7.7 | Ins 2026 (582), Sch 3[2]. |
-| Sec 7.23 | Ins 2026 (582), Sch 3[2]. |
+| Sec 7.23 | Ins 2026 (582), Sch 3[2]. Am 2026 (618), Sch 1[6]. |
 | Sec 7.24 | Ins 2026 (582), Sch 3[2]. |
 | Sec 7.25 | Ins 2026 (582), Sch 3[2]. |
 | Sec 7.26 | Ins 2026 (582), Sch 3[2]. |
@@ -215,7 +220,7 @@ current_from: 2026-10-23
 | Appendix 1, heading | Subst 2022 (835), Sch 3[5]. |
 | Appendix 1 | Am 2023 (626), Sch 1[15]. |
 | Appendix 2, heading | Subst 2022 (835), Sch 3[6]. |
-| Appendix 2 | Am 2023 (626), Sch 1[16]. |
+| Appendix 2 | Am 2023 (626), Sch 1[16]; 2026 (749), Sch 1[1]–[4]. |
 | Appendix 3, heading | Subst 2022 (835), Sch 3[7]. |
 | Appendix 3 | Am 2023 (524), Sch 1.2[2]; 2023 (626), Sch 1[17]; 2026 (583), Sch 7[5]–[13]. |
 | Appendix 4, heading | Subst 2022 (835), Sch 3[8]. |
@@ -243,6 +248,6 @@ current_from: 2026-10-23
 | Sch 8, heading | Am 2022 (350), Sch 1[11]. |
 | Sch 8 | Am 2023 (454), Sch 1. |
 | Sch 9, heading | Am 2022 (350), Sch 1[12]. |
-| Sch 10 | Am 2023 (523), Sch 2.5[7]; 2023 (554), Sch 2.35[3]; 2023 (609), Sch 2.20[11]; 2023 (698), Sch 2.4[4]; 2026 (583), Sch 7[15]. |
+| Sch 10 | Am 2023 (523), Sch 2.5[7]; 2023 (554), Sch 2.35[3]; 2023 (609), Sch 2.20[11]; 2023 (698), Sch 2.4[4]; 2026 (583), Sch 7[15]; 2026 (652), Sch 1[2]. |
 | Sch 11 | Rep 2022 (727), Sch 11. Ins 2025 (618), Sch 2[2]. |
 | Sch 12 | Ins 2026 (582), Sch 3[3]. |

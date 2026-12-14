@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Regional) 2021"
 document_id: epi-2021-0727
-current_from: 2026-10-23
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Precincts—Regional) 2021
@@ -1040,6 +1040,8 @@ and any ancillary buildings, but does not include a recreation facility (indoor)
 
 ***registered club*** means a club that holds a club licence under the *Liquor Act 2007*.
 
+***registered community housing provider*** has the same meaning as in the *Community Housing Providers (Adoption of National Law) Act 2012*, section 13.
+
 ***relic*** has the same meaning as in the *Heritage Act 1977*.
 
 > **Note.** The term is defined as follows—
@@ -1441,4 +1443,4 @@ but does not include open cut mining.
 
 ***wholesale supplies*** means a building or place used for the display, sale or hire of goods or materials by wholesale only to businesses that have an Australian Business Number registered under the *A New Tax System (Australian Business Number) Act 1999* of the Commonwealth.
 
-**sch 10:** Am 2023 (523), Sch 2.5[7]; 2023 (554), Sch 2.35[3]; 2023 (609), Sch 2.20[11]; 2023 (698), Sch 2.4[4]; 2026 (583), Sch 7[15].
+**sch 10:** Am 2023 (523), Sch 2.5[7]; 2023 (554), Sch 2.35[3]; 2023 (609), Sch 2.20[11]; 2023 (698), Sch 2.4[4]; 2026 (583), Sch 7[15]; 2026 (652), Sch 1[2].

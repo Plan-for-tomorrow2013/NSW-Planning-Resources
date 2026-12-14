@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Regional) 2021"
 document_id: epi-2021-0727
-current_from: 2026-10-23
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Precincts—Regional) 2021
@@ -214,3 +214,29 @@ the maximum floor space ratio for the building is the ratio specified opposite t
 |---|---|
 | 2:1 or less | 0.75:1 |
 | > 2:1 | 1:1 |
+
+#### 5.56 Development at 26–30 Mann St, Gosford
+
+(1) This section applies to Lots 3 and 4, DP 1319239, 26–30 Mann St, Gosford.
+
+(2) Despite section 5.25, the maximum height of a building on the land is RL 153m.
+
+(3) Despite section 5.26, the maximum floor space ratio of buildings on a site on the land is 9.6:1.
+
+(4) Subsections (2) and (3) do not apply unless the consent authority is satisfied that—
+
+- (a) at least 4% of the residential floor space will be used for the purposes of affordable housing, and
+- (b) from the date of the issue of the occupation certificate—
+  - (i) the dwellings proposed to be used for affordable housing will be used for affordable housing, and
+  - (ii) all dwellings used for affordable housing will be managed by a registered community housing provider, and
+- (c) a restriction under the *Conveyancing Act 1919*, section 88E will be registered on title before the issue of the occupation certificate to ensure the requirements in paragraphs (a) and (b) are met.
+
+(5) Sections 5.44 and 5.47 do not apply to development carried out under this section.
+
+(6) This section ceases to have effect on 31 January 2027.
+
+(7) In this section—
+
+***residential floor space*** means the total floor area of the parts of the buildings on the land to which this section applies that are used for the purposes of residential accommodation.
+
+**s 5.56:** Ins 2026 (652), Sch 1[1].

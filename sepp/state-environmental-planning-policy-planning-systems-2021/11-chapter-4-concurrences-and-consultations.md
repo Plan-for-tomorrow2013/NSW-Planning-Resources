@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Planning Systems) 2021"
 document_id: epi-2021-0724
-current_from: 2026-10-23
+current_from: 2026-12-07
 ---
 
 # State Environmental Planning Policy (Planning Systems) 2021
@@ -26,15 +26,17 @@ This chapter applies to the State.
 
 ***ARTC*** means the Australian Rail Track Corporation Ltd ACN 081 455 754.
 
+***ARTC arrangement*** has the same meaning as in *State Environmental Planning Policy (Transport and Infrastructure) 2021*, Part 2.3, Division 15.
+
 ***electricity supply authority*** has the same meaning as in *State Environmental Planning Policy (Transport and Infrastructure) 2021*, Part 2.3, Division 5.
 
 ***observatory director*** means the Director of the Research School of Astronomy and Astrophysics at the Australian National University.
 
 ***World Heritage Advisory Committee*** means the Willandra Lakes Region World Heritage Advisory Committee established under the *Environment Protection and Biodiversity Conservation Act 1999* of the Commonwealth, section 511.
 
-(2) Words and expressions used in this chapter have the same meaning as in the standard instrument prescribed by the *Standard Instrument (Local Environmental Plans) Order 2006* unless otherwise defined.
+(2) Words and expressions used in this chapter have the same meaning as in the standard instrument set out in the *Standard Instrument (Local Environmental Plans) Order 2006* unless otherwise defined.
 
-**s 4.2:** Subst 2026 (286), Sch 1.4[1].
+**s 4.2:** Subst 2026 (286), Sch 1.4[1]. Am 2026 (621), Sch 1.3[1] [2].
 
 #### 4.3 Relationship with other environmental planning instruments
 
@@ -538,9 +540,11 @@ In this division—
 
 (5) In this section—
 
-***ARTC arrangement*** has the same meaning as in *State Environmental Planning Policy (Transport and Infrastructure) 2021*, Part 2.3, Division 15.
+***rail corridor*** has the same meaning as in *State Environmental Planning Policy (Transport and Infrastructure) 2021*, Part 2.3, Division 15.
 
-**s 4.22:** Ins 2026 (286), Sch 1.4[1].
+***rail infrastructure facilities*** has the same meaning as in *State Environmental Planning Policy (Transport and Infrastructure) 2021*, Part 2.3, Division 15.
+
+**s 4.22:** Ins 2026 (286), Sch 1.4[1]. Am 2026 (621), Sch 1.3[3].
 
 ##### 4.23 Development involving access via level crossings
 
@@ -550,16 +554,25 @@ In this division—
 - (b) the conversion into a public road of a private access road across a level crossing,
 - (c) a likely significant increase in the total number of vehicles or the number of trucks using a level crossing as a result of the development.
 
-(2) Development consent must not be granted to development to which this section applies unless the consent authority has obtained the concurrence of the Development Coordination Authority.
+(2) Development consent must not be granted to development to which this section applies unless the consent authority has obtained the concurrence of—
 
-(3) In deciding whether to grant concurrence, the Development Coordination Authority must consider—
+- (a) for a rail corridor owned by or vested in ARTC or the subject of an ARTC arrangement—ARTC, or
+- (b) otherwise—the Development Coordination Authority.
+
+(3) In deciding whether to grant concurrence, the ARTC or the Development Coordination Authority must consider—
 
 - (a) rail safety or operational issues associated with the development, and
 - (b) the implications of the development for traffic safety—
   - (i) including the costs of ensuring an appropriate level of safety, and
   - (ii) having regard to existing traffic characteristics and any likely change in traffic at level crossings as a result of the development.
 
-**s 4.23:** Ins 2026 (286), Sch 1.4[1].
+(4) In this section—
+
+***level crossing*** has the same meaning as in *State Environmental Planning Policy (Transport and Infrastructure) 2021*, section 2.97.
+
+***traffic*** has the same meaning as in *State Environmental Planning Policy (Transport and Infrastructure) 2021*, section 2.97.
+
+**s 4.23:** Ins 2026 (286), Sch 1.4[1]. Am 2026 (621), Sch 1.3[4]–[6].
 
 ##### 4.24 Development on land in or near infrastructure investigation areas
 
@@ -572,9 +585,9 @@ In this division—
 
 (3) In deciding whether to grant concurrence, the Development Coordination Authority must consider the following matters—
 
-- (a) the practicability and cost of carrying out transport projects on the land in the future,
-- (b) the structural integrity or safety of, or ability to operate, transport projects on the land in the future,
-- (c) the land acquisition costs and the costs of construction, operation or maintenance of transport projects on the land in the future,
+- (a) the timing of construction and delivery of future transport infrastructure on the land in the future, including any associated land acquisition costs,
+- (b) the structural integrity or safety of, or ability to operate, future transport infrastructure on the land,
+- (c) the appropriate measures to mitigate the impacts of the development on the delivery of future transport infrastructure,
 - (d) for development identified as “400m Metro Station Referral Zone” on the *Infrastructure Investigation Areas Map*—
   - (i) the appropriateness of the development in relation to the locations of proposed train stations, including the service capability of the proposed stations and the need for sustainable transport, and
   - (ii) the time by which the proposed development will be carried out, and
@@ -589,7 +602,7 @@ In this division—
 
 ***Infrastructure Investigation Areas Map*** has the same meaning as in *State Environmental Planning Policy (Transport and Infrastructure) 2021*, section 4.12.
 
-**s 4.24:** Ins 2026 (286), Sch 1.4[1].
+**s 4.24:** Ins 2026 (286), Sch 1.4[1]. Am 2026 (722), Sch 4[1]–[3].
 
 ##### 4.25 Development on land within future underground infrastructure corridors
 
@@ -638,7 +651,7 @@ In this division—
 
 ##### 4.27 Excavation in or near major road corridors
 
-(1) This section applies to development involving the penetration of ground to a depth of at least 3m below ground level (existing) on land that is, or immediately adjacent to, the railways, roads and associated projects described in *State Environmental Planning Policy (Transport and Infrastructure) 2021*, Schedule 2.
+(1) This section applies to development involving the penetration of ground to a depth of at least 3m below ground level (existing) on land that is, or immediately adjacent to, the roads and associated projects described in *State Environmental Planning Policy (Transport and Infrastructure) 2021*, Schedule 2.
 
 (2) Development consent must not be granted to development to which this section applies unless the consent authority has obtained the concurrence of the Development Coordination Authority.
 
@@ -649,7 +662,7 @@ In this division—
   - (ii) the cost of the road or project,
 - (b) the measures proposed, or that could reasonably be taken, to avoid or minimise the potential impact.
 
-**s 4.27:** Ins 2026 (286), Sch 1.4[1].
+**s 4.27:** Ins 2026 (286), Sch 1.4[1]. Am 2026 (621), Sch 1.3[7].
 
 ##### 4.28 Excavation in or near future infrastructure corridors
 
@@ -901,12 +914,12 @@ In this division—
 
 ##### 4.40 Places of public worship
 
-Development consent must not be granted to development for the purposes of places of public worship unless the consent authority has—
+Development consent must not be granted to the erection of, or change of use to, a place of public worship unless the consent authority has—
 
 - (a) given written notice of the development to the Development Coordination Authority no later than 14 days after receiving the development application, and
 - (b) taken into account comments received from the Development Coordination Authority no later than 28 days after giving the notice.
 
-**s 4.40:** Ins 2026 (286), Sch 1.4[1].
+**s 4.40:** Ins 2026 (286), Sch 1.4[1]. Am 2026 (621), Sch 1.3[8].
 
 ##### 4.41 Residential accommodation in Appin (Part) Precinct and North Appin Precinct
 
@@ -1010,6 +1023,7 @@ In this part—
 - (b) a local council in Victoria,
 - (c) a government department in Victoria equivalent to the Department of Climate Change, Energy, the Environment and Water,
 - (d) a pipeline operator,
+- (d1) a port operator,
 - (e) an airport operator,
 - (f) an electricity supply authority,
 - (g) Secretary of the Commonwealth Department of Defence,
@@ -1023,7 +1037,7 @@ In this part—
 
 ***modification application*** means an application made under the Act, section 4.55(1A) or (2) to modify a development consent.
 
-**s 4.43:** Ins 2026 (286), Sch 1.4[1].
+**s 4.43:** Ins 2026 (286), Sch 1.4[1]. Am 2026 (621), Sch 1.3[9].
 
 #### 4.44 Modifying consents—generally
 
@@ -1039,9 +1053,12 @@ In this part—
 - (a) given written notice of the modification application to the relevant authority no later than 14 days after receiving the application, and
 - (b) taken into account comments received from the relevant authority no later than 28 days after giving the notice.
 
-(3) This section does not apply to a modification application to which section 4.45 applies.
+(3) This section does not apply if—
 
-**s 4.44:** Ins 2026 (286), Sch 1.4[1].
+- (a) the matter which would give rise to the approval, concurrence or consultation requirement was considered by the relevant authority in a prior modification application relating to the development consent, or
+- (b) the modification application relates to a development application that was subject to the approval, concurrence or consultation requirement.
+
+**s 4.44:** Ins 2026 (286), Sch 1.4[1]. Am 2026 (621), Sch 1.3[10].
 
 #### 4.45 Modifying consents subject to conditions from approval, concurrence and consultation
 

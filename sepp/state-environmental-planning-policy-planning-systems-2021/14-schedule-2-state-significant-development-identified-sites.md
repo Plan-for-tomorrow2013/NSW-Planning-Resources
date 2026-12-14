@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Planning Systems) 2021"
 document_id: epi-2021-0724
-current_from: 2026-10-23
+current_from: 2026-12-07
 ---
 
 # State Environmental Planning Policy (Planning Systems) 2021
@@ -133,7 +133,7 @@ Development that has an estimated development cost of more than $60 million on l
 
 (2) A mixed use development on land identified as an “Accelerated TOD Precinct” on the *Accelerated Transport Oriented Development Precincts Rezoning Areas Map* that includes development for the purposes of residential accommodation, if the part of the development that is for the purposes of residential accommodation has an estimated development cost of more than $60 million.
 
-(3) This section does not apply in relation to a development application made on or after 30 November 2027.
+(3) [Repealed]
 
 (4) In this section—
 
@@ -210,4 +210,35 @@ Development on land identified as the following on the *State Significant Develo
 - (a) “Macquarie Coal Complex Land Transformation Precinct”,
 - (b) “Mt Arthur Coal Mine Land Transformation Precinct”.
 
-**sch 2:** Am 2022 (827), Sch 2[2]; 2023 (523), Sch 2.2[8]; 2023 (664), Sch 2.2[5]; 2024 (584), Sch 2; 2024 (594), Sch 3; 2024 (653), Sch 1[10]; 2025 (82), Sch 2[4]–[7]; 2025 (171), Sch 2; 2025 (350), Sch 2; 2025 (403), Sch 2; 2025 (423), Sch 4[2]; 2025 (617), Sch 1; 2025 (618), Sch 1[2]; 2026 (168), Sch 1; 2026 (367), Sch 1[8]; 2026 (408), Sch 5[2]; 2026 (409), Sch 3[2]; 2026 (549), Sch 2[2]; 2026 (582), Sch 2[2].
+### 30 Development in Orchard Hills Town Centre
+
+Development for the purposes of residential accommodation in the Orchard Hills Town Centre, within the meaning of*Penrith Local Environmental Plan 2010*, if the development has an estimated development cost of more than $60 million.
+
+### 31 Development at Beverly Hills Town Centre West
+
+Development that has an estimated development cost of $30 million or more on land identified as “Beverly Hills Town Centre West” on the *State Significant Development Sites Map—Beverly Hills Town Centre West*.
+
+### 32 Development at Marsden Park North and West Schofields
+
+(1) Development on land identified as “Marsden Park North” or “West Schofields” on the *Land Application Map*, within the meaning of *State Environmental Planning Policy (Precincts—Central River City) 2021*, Chapter 3, if—
+
+- (a) the development is for the purposes of residential accommodation and has an estimated development cost of $60 million or more, or
+- (b) for a mixed use development that includes development for the purposes of residential accommodation—the part of the development that is for the purposes of residential accommodation has an estimated development cost of $60 million or more.
+
+### 33 Development at Kiama Depot
+
+Development that has an estimated development cost of more than $30 million on land identified as “Kiama Depot” on the *State Significant Development Sites Map—Kiama Depot*.
+
+### 34 Development in Leppington Town Centre
+
+Development that has an estimated development cost of more than $60 million on land identified as “Leppington Town Centre” on the *State Significant Development Sites Map—Leppington Town Centre*.
+
+### 35 Development at Riverstone Sites
+
+Development that has an estimated development cost of more than $60 million on land identified as “Riverstone Sites” on the *State Significant Development Sites Map—Riverstone Sites*.
+
+### 36 Development at Tuggerah Gateway Site
+
+Development that has an estimated development cost of more than $30 million on land identified as “Tuggerah Gateway Site” on the *State Significant Development Sites Map—Tuggerah Gateway Site*.
+
+**sch 2:** Am 2022 (827), Sch 2[2]; 2023 (523), Sch 2.2[8]; 2023 (664), Sch 2.2[5]; 2024 (584), Sch 2; 2024 (594), Sch 3; 2024 (653), Sch 1[10]; 2025 (82), Sch 2[4]–[7]; 2025 (171), Sch 2; 2025 (350), Sch 2; 2025 (403), Sch 2; 2025 (423), Sch 4[2]; 2025 (617), Sch 1; 2025 (618), Sch 1[2]; 2026 (168), Sch 1; 2026 (367), Sch 1[8]; 2026 (408), Sch 5[2]; 2026 (409), Sch 3[2]; 2026 (549), Sch 2[2]; 2026 (582), Sch 2[2]; 2026 (641), Sch 2[1]; 2026 (657), Sch 2[2]; 2026 (722), Sch 4[4]; 2026 (726), Sch 3[2] [3].

@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Central River City) 2021"
 document_id: epi-2021-0725
-current_from: 2026-12-04
+current_from: 2026-12-07
 ---
 
 # State Environmental Planning Policy (Precincts—Central River City) 2021
@@ -215,7 +215,7 @@ Home occupations
 
 ##### 3 Permitted with consent
 
-Agricultural produce industries; Aquaculture; Building identification signs; Business identification signs; Community facilities; Depots; Dwelling houses; Environmental facilities; Environmental protection works; Extensive agriculture; Farm buildings; Flood mitigation works; Home businesses; Home industries; Intensive plant agriculture; Oyster aquaculture; Places of public worship; Recreation areas; Recreation facilities (outdoor); Roads; Roadside stalls; Tank-based aquaculture; Water recreation structures; Water supply systems
+Agricultural produce industries; Aquaculture; Building identification signs; Business identification signs; Community facilities; Depots; Dwelling houses; Environmental facilities; Environmental protection works; Extensive agriculture; Farm buildings; Flood mitigation works; Home businesses; Home industries; Intensive plant agriculture; Landscaping material supplies; Oyster aquaculture; Places of public worship; Plant nurseries; Recreation areas; Recreation facilities (outdoor); Roads; Roadside stalls; Tank-based aquaculture; Water recreation structures; Water supply systems
 
 ##### 4 Prohibited
 

@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Planning Systems) 2021"
 document_id: epi-2021-0724
-current_from: 2026-10-23
+current_from: 2026-12-07
 ---
 
 # State Environmental Planning Policy (Planning Systems) 2021
@@ -46,3 +46,9 @@ To avoid doubt, any part of development that is the subject of a separate develo
 ***amending policy*** means *State Environmental Planning Policy (Planning Systems) Amendment (State Significant Development) 2024*.
 
 **s 2.25:** Ins 2024 (653), Sch 1[2]. Am 2025 (25), Sch 1[2].
+
+#### 2.26 Savings provision consequent on commencement of State Environmental Planning Policy (Planning Systems) Amendment (Independent Planning Commission) 2026
+
+A development application or modification application lodged, but not finally determined, before the commencement of *State Environmental Planning Policy (Planning Systems) Amendment (Independent Planning Commission) 2026*, Schedule 1[1], [3] and [4] must be determined as if the items had not commenced.
+
+**s 2.26:** Ins 2026 (422), Sch 1[8].

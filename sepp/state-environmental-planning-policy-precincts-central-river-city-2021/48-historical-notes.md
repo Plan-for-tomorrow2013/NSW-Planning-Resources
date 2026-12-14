@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Central River City) 2021"
 document_id: epi-2021-0725
-current_from: 2026-12-04
+current_from: 2026-12-07
 ---
 
 # State Environmental Planning Policy (Precincts—Central River City) 2021
@@ -36,6 +36,7 @@ current_from: 2026-12-04
 |  | (583) | *State Environmental Planning Policy Amendment (Vegetation) 2026*. LW 23.10.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (621) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) (No 2) 2026*. LW 6.11.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (722) | *State Environmental Planning Policy (Precincts—Central River City) Amendment (Marsden Park North and West Schofields Precincts) 2026*. LW 4.12.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (726) | *Blacktown Local Environmental Plan Amendment (Housing and Planning Systems) 2026*. LW 7.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ### Table of amendments
 
@@ -90,7 +91,7 @@ current_from: 2026-12-04
 | Appendix 12 | Am 2022 (645), cl 5; 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (63), Sch 1[7]; 2026 (286), Sch 1.5[13]; 2026 (583), Sch 5[15]; 2026 (621), Sch 1.4[1] [2]. |
 | Appendix 13 | Ins 2022 (835), Sch 4[25] (transferred and renumbered from *State Environmental Planning Policy (Precincts—Western Parkland City) 2021*, Appendix 3). Am 2022 (835), Sch 1[29]; 2023 (458), Sch 3.4[2]; 2023 (524), Sch 1.2[1]; 2024 (63), Sch 1[7]; 2025 (692), Sch 4[4]; 2026 (583), Sch 5[7]–[14] [18]. |
 | Appendix 14 | Ins 2025 (237), Sch 1[3]. Am 2026 (583), Sch 5[15] [19]; 2026 (621), Sch 1.4[1]–[3]. |
-| Appendix 15 | Ins 2026 (722), Sch 1[3]. |
+| Appendix 15 | Ins 2026 (722), Sch 1[3]. Am 2026 (726), Sch 4[1]. |
 | Sch 1, heading | Am 2024 (63), Sch 1[9]. |
 | Sch 1 | Am 2024 (63), Sch 1[10]. |
 | Sch 2, heading | Am 2024 (63), Sch 1[11]. |

@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Planning Systems) 2021"
 document_id: epi-2021-0724
-current_from: 2026-10-23
+current_from: 2026-12-07
 ---
 
 # State Environmental Planning Policy (Planning Systems) 2021
@@ -83,13 +83,23 @@ The aims of this Chapter are as follows—
   - (xix) Waterloo Metro Quarter, or
 - (b) otherwise—the *State Environmental Planning Policy (Planning Systems) 2021—State Significant Development Sites Map*.
 
+***State Significant Development Sites Map—Beverly Hills Town Centre West*** means the *State Significant Development Sites Map—Beverly Hills Town Centre West*.
+
 ***State Significant Development Sites Map—Cherrybrook Station Precinct*** means the *State Environmental Planning Policy (Planning Systems) 2021—State Significant Development Sites Map—Cherrybrook Station Precinct*.
 
 ***State Significant Development Sites Map—Coffs Harbour Jetty Foreshore Precinct*** means the *State Environmental Planning Policy (Planning Systems) 2021—State Significant Development Sites Map—Coffs Harbour Jetty Foreshore Precinct*.
 
+***State Significant Development Sites Map—Kiama Depot*** means the *State Environmental Planning Policy (Planning Systems) 2021—State Significant Development Sites Map—Kiama Depot*.
+
+***State Significant Development Sites Map—Leppington Town Centre*** means the *State Environmental Planning Policy (Planning Systems) 2021—State Significant Development Sites Map—Leppington Town Centre*.
+
 ***State Significant Development Sites Map—Parramatta North Site*** means the *State Environmental Planning Policy (Planning Systems) 2021—State Significant Development Sites Map—Parramatta North Site*.
 
 ***State Significant Development Sites Map—Post Mining Land Transformation Precincts*** means the *State Environmental Planning Policy (Planning Systems) 2021—State Significant Development Sites Map—Post Mining Land Transformation Precincts*.
+
+***State Significant Development Sites Map—Riverstone Sites*** means the *State Environmental Planning Policy (Planning Systems) 2021—State Significant Development Sites Map—Riverstone Sites*.
+
+***State Significant Development Sites Map—Tuggerah Gateway Site*** means the *State Environmental Planning Policy (Planning Systems) 2021—State Significant Development Sites Map—Tuggerah Gateway Site*.
 
 ***State Significant Infrastructure Sites Map*** means the *State Environmental Planning Policy (State and Regional Development) 2011—State Significant Infrastructure Sites Map*.
 
@@ -105,7 +115,7 @@ The aims of this Chapter are as follows—
 
 (4) Notes included in this Chapter do not form part of this Chapter.
 
-**s 2.2:** Am 2022 (152), Sch 1[1]; 2022 (827), Sch 2[1]; 2023 (523), Sch 2.2[1]; 2025 (82), Sch 2[1] [2]; 2025 (423), Sch 4[1]; 2026 (367), Sch 1[1]; 2026 (408), Sch 5[1]; 2026 (409), Sch 3[1]; 2026 (549), Sch 2[1]; 2026 (582), Sch 2[1].
+**s 2.2:** Am 2022 (152), Sch 1[1]; 2022 (827), Sch 2[1]; 2023 (523), Sch 2.2[1]; 2025 (82), Sch 2[1] [2]; 2025 (423), Sch 4[1]; 2026 (367), Sch 1[1]; 2026 (408), Sch 5[1]; 2026 (409), Sch 3[1]; 2026 (549), Sch 2[1]; 2026 (582), Sch 2[1]; 2026 (657), Sch 2[1]; 2026 (726), Sch 3[1].
 
 #### 2.3 Maps
 

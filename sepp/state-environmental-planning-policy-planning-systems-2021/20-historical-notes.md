@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Planning Systems) 2021"
 document_id: epi-2021-0724
-current_from: 2026-10-23
+current_from: 2026-12-07
 ---
 
 # State Environmental Planning Policy (Planning Systems) 2021
@@ -84,20 +84,26 @@ current_from: 2026-10-23
 |  | (408) | *State Environmental Planning Policy Amendment (Cherrybrook Station Precinct) 2026*. LW 7.8.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (409) | *State Environmental Planning Policy Amendment (Parramatta North Precinct) 2026*. LW 7.8.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (421) | *State Environmental Planning Policy (Planning Systems) Amendment (Data Centres) 2026*. LW 17.8.2026. Date of commencement, on publication on LW, sec 2. |
-|  | (422) | *State Environmental Planning Policy (Planning Systems) Amendment (Independent Planning Commission) 2026*. LW 18.8.2026. Date of commencement of Sch 1[1] [3] [4] and [8]: not in force; date of commencement of Sch 1[2] and [5]–[7], on publication on LW, sec 2(b). |
+|  | (422) | *State Environmental Planning Policy (Planning Systems) Amendment (Independent Planning Commission) 2026*. LW 18.8.2026. Date of commencement of Sch 1[1] [3] [4] and [8], 1.11.2026, sec 2(a); date of commencement of Sch 1[2] and [5]–[7], on publication on LW, sec 2(b). |
 |  | (502) | *State Environmental Planning Policy (Planning Systems) Amendment (Independent Planning Commission) (No 2) 2026*. LW 9.9.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (549) | *State Environmental Planning Policy Amendment (Coffs Harbour Jetty Foreshore Precinct) 2026*. LW 2.10.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (582) | *State Environmental Planning Policy Amendment (Land Transformation Precincts) 2026*. LW 23.10.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (621) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) (No 2) 2026*. LW 6.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (636) | *State Environmental Planning Policy (Planning Systems) Amendment (Bulloo Interlink Pipeline Project) 2026*. LW 13.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (641) | *State Environmental Planning Policy Amendment (Orchard Hills Precinct) 2026*. LW 17.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (657) | *State Environmental Planning Policy Amendment (Beverly Hills Town Centre West) 2026*. LW 20.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (722) | *State Environmental Planning Policy (Precincts—Central River City) Amendment (Marsden Park North and West Schofields Precincts) 2026*. LW 4.12.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (726) | *Blacktown Local Environmental Plan Amendment (Housing and Planning Systems) 2026*. LW 7.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ### Table of amendments
 
 |  |  |
 |---|---|
-| Sec 2.2 | Am 2022 (152), Sch 1[1]; 2022 (827), Sch 2[1]; 2023 (523), Sch 2.2[1]; 2025 (82), Sch 2[1] [2]; 2025 (423), Sch 4[1]; 2026 (367), Sch 1[1]; 2026 (408), Sch 5[1]; 2026 (409), Sch 3[1]; 2026 (549), Sch 2[1]; 2026 (582), Sch 2[1]. |
+| Sec 2.2 | Am 2022 (152), Sch 1[1]; 2022 (827), Sch 2[1]; 2023 (523), Sch 2.2[1]; 2025 (82), Sch 2[1] [2]; 2025 (423), Sch 4[1]; 2026 (367), Sch 1[1]; 2026 (408), Sch 5[1]; 2026 (409), Sch 3[1]; 2026 (549), Sch 2[1]; 2026 (582), Sch 2[1]; 2026 (657), Sch 2[1]; 2026 (726), Sch 3[1]. |
 | Sec 2.3 | Am 2025 (82), Sch 2[3]. |
 | Part 2.2, Div 1, heading | Ins 2025 (616), Sch 1[1]. |
 | Sec 2.6 | Am 2025 (618), Sch 1[1]. |
-| Sec 2.7 | Am 2024 (653), Sch 1[1]; 2025 (25), Sch 1[1]; 2025 (565), Sch 1; 2026 (421), Sch 1[1]–[4]; 2026 (422), Sch 1[2] [5] [6]; 2026 (502), Sch 1[1]–[3]. |
+| Sec 2.7 | Am 2024 (653), Sch 1[1]; 2025 (25), Sch 1[1]; 2025 (565), Sch 1; 2026 (421), Sch 1[1]–[4]; 2026 (422), Sch 1[1]–[6]; 2026 (502), Sch 1[1]–[3]. |
 | Sec 2.10 | Am 2022 (742), Sch 2[1] [2]. |
 | Sec 2.11 | Am 2023 (523), Sch 2.2[2]. |
 | Sec 2.12 | Am 2026 (422), Sch 1[7]. |
@@ -115,6 +121,7 @@ current_from: 2026-10-23
 | Sec 2.18 | Am 2023 (523), Sch 2.2[2]. |
 | Sec 2.20 | Am 2023 (523), Sch 2.2[2]. |
 | Sec 2.25 | Ins 2024 (653), Sch 1[2]. Am 2025 (25), Sch 1[2]. |
+| Sec 2.26 | Ins 2026 (422), Sch 1[8]. |
 | Sec 3.1 | Am 2022 (822), Sch 1[1]. |
 | Sec 3.2 | Am 2022 (152), Sch 1[1]; 2022 (440), sec 5; 2022 (822), Sch 1[2] [3]; 2023 (523), Sch 2.2[3]. |
 | Sec 3.3 | Am 2022 (822), Sch 1[4]. |
@@ -125,7 +132,7 @@ current_from: 2026-10-23
 | Chapter 4 | Subst 2026 (286), Sch 1.4[1]. |
 | Chapter 4, Part 4.1 | Ins 2026 (286), Sch 1.4[1]. |
 | Sec 4.1 | Subst 2026 (286), Sch 1.4[1]. |
-| Sec 4.2 | Subst 2026 (286), Sch 1.4[1]. |
+| Sec 4.2 | Subst 2026 (286), Sch 1.4[1]. Am 2026 (621), Sch 1.3[1] [2]. |
 | Sec 4.3 | Am 2022 (152), Sch 1[1]; 2022 (629), Sch 3.12. Subst 2026 (286), Sch 1.4[1]. |
 | Sec 4.4 | Subst 2026 (286), Sch 1.4[1]. |
 | Chapter 4, Part 4.2 | Ins 2026 (286), Sch 1.4[1]. |
@@ -153,12 +160,12 @@ current_from: 2026-10-23
 | Sec 4.19 | Ins 2026 (286), Sch 1.4[1]. |
 | Sec 4.20 | Ins 2026 (286), Sch 1.4[1]. |
 | Sec 4.21 | Ins 2026 (286), Sch 1.4[1]. |
-| Sec 4.22 | Ins 2026 (286), Sch 1.4[1]. |
-| Sec 4.23 | Ins 2026 (286), Sch 1.4[1]. |
-| Sec 4.24 | Ins 2026 (286), Sch 1.4[1]. |
+| Sec 4.22 | Ins 2026 (286), Sch 1.4[1]. Am 2026 (621), Sch 1.3[3]. |
+| Sec 4.23 | Ins 2026 (286), Sch 1.4[1]. Am 2026 (621), Sch 1.3[4]–[6]. |
+| Sec 4.24 | Ins 2026 (286), Sch 1.4[1]. Am 2026 (722), Sch 4[1]–[3]. |
 | Sec 4.25 | Ins 2026 (286), Sch 1.4[1]. |
 | Sec 4.26 | Ins 2026 (286), Sch 1.4[1]. |
-| Sec 4.27 | Ins 2026 (286), Sch 1.4[1]. |
+| Sec 4.27 | Ins 2026 (286), Sch 1.4[1]. Am 2026 (621), Sch 1.3[7]. |
 | Sec 4.28 | Ins 2026 (286), Sch 1.4[1]. |
 | Sec 4.29 | Ins 2026 (286), Sch 1.4[1]. |
 | Sec 4.30 | Ins 2026 (286), Sch 1.4[1]. |
@@ -174,21 +181,21 @@ current_from: 2026-10-23
 | Sec 4.38 | Ins 2026 (286), Sch 1.4[1]. |
 | Chapter 4, Part 4.2, Div 10 | Ins 2026 (286), Sch 1.4[1]. |
 | Sec 4.39 | Ins 2026 (286), Sch 1.4[1]. |
-| Sec 4.40 | Ins 2026 (286), Sch 1.4[1]. |
+| Sec 4.40 | Ins 2026 (286), Sch 1.4[1]. Am 2026 (621), Sch 1.3[8]. |
 | Sec 4.41 | Ins 2026 (286), Sch 1.4[1]. |
 | Sec 4.42 | Ins 2026 (286), Sch 1.4[1]. |
 | Chapter 4, Part 4.3 | Ins 2026 (286), Sch 1.4[1]. |
-| Sec 4.43 | Ins 2026 (286), Sch 1.4[1]. |
-| Sec 4.44 | Ins 2026 (286), Sch 1.4[1]. |
+| Sec 4.43 | Ins 2026 (286), Sch 1.4[1]. Am 2026 (621), Sch 1.3[9]. |
+| Sec 4.44 | Ins 2026 (286), Sch 1.4[1]. Am 2026 (621), Sch 1.3[10]. |
 | Sec 4.45 | Ins 2026 (286), Sch 1.4[1]. |
 | Chapter 4, Part 4.4 | Ins 2026 (286), Sch 1.4[1]. |
 | Sec 4.46 | Ins 2026 (286), Sch 1.4[1]. |
 | Chapter 5 | Ins 2026 (128), Sch 1. Rep 2026 (286), Sch 1.4[2]. |
 | Sec 5.1 | Ins 2026 (128), Sch 1. Rep 2026 (286), Sch 1.4[2]. |
 | Sch 1 | Am 2022 (99), Sch 2[1]–[5]; 2022 (112), Sch 2.4; 2022 (202), sec 4; 2022 (349), Sch 2; 2022 (768), Sch 2[1] [2]; 2022 (825), Sch 2; 2023 (523), Sch 2.2[5]–[7]; 2023 (664), Sch 2.2[1]–[4]; 2024 (74), Sch 2[1]–[4]; 2024 (115), Sch 2.1; 2024 (334), Sch 2[1]–[3]; 2024 (653), Sch 1[3]–[9]; 2025 (3), Sch 1; 2026 (367), Sch 1[2]–[7]; 2026 (405), Sch 1[1]–[4]. |
-| Sch 2 | Am 2022 (827), Sch 2[2]; 2023 (523), Sch 2.2[8]; 2023 (664), Sch 2.2[5]; 2024 (584), Sch 2; 2024 (594), Sch 3; 2024 (653), Sch 1[10]; 2025 (82), Sch 2[4]–[7]; 2025 (171), Sch 2; 2025 (350), Sch 2; 2025 (403), Sch 2; 2025 (423), Sch 4[2]; 2025 (617), Sch 1; 2025 (618), Sch 1[2]; 2026 (168), Sch 1; 2026 (367), Sch 1[8]; 2026 (408), Sch 5[2]; 2026 (409), Sch 3[2]; 2026 (549), Sch 2[2]; 2026 (582), Sch 2[2]. |
+| Sch 2 | Am 2022 (827), Sch 2[2]; 2023 (523), Sch 2.2[8]; 2023 (664), Sch 2.2[5]; 2024 (584), Sch 2; 2024 (594), Sch 3; 2024 (653), Sch 1[10]; 2025 (82), Sch 2[4]–[7]; 2025 (171), Sch 2; 2025 (350), Sch 2; 2025 (403), Sch 2; 2025 (423), Sch 4[2]; 2025 (617), Sch 1; 2025 (618), Sch 1[2]; 2026 (168), Sch 1; 2026 (367), Sch 1[8]; 2026 (408), Sch 5[2]; 2026 (409), Sch 3[2]; 2026 (549), Sch 2[2]; 2026 (582), Sch 2[2]; 2026 (641), Sch 2[1]; 2026 (657), Sch 2[2]; 2026 (722), Sch 4[4]; 2026 (726), Sch 3[2] [3]. |
 | Sch 3 | Am 2022 (742), Sch 2[3]; 2023 (523), Sch 2.2[9]; 2025 (692), Sch 3; 2026 (367), Sch 1[9]–[11]. |
 | Sch 4 | Am 2023 (7), sec 3; 2023 (68), Sch 1; 2023 (97), Sch 1; 2023 (278), sec 3; 2023 (523), Sch 2.2[10]; 2025 (500), Sch 1; 2025 (652), Sch 1. |
-| Sch 5 | Am 2022 (410), Sch 1; 2022 (541), sec 3; 2022 (616), sec 3; 2022 (617), Sch 1; 2022 (655), Sch 1[1]–[6]; 2022 (774), Sch 1; 2022 (792), sec 3; 2022 (876), Sch 1[1]–[4]; 2023 (1), Sch 1[1]–[3]; 2023 (66), sec 3(1) (2); 2023 (96), Sch 1; 2023 (498), sec 3; 2024 (176), Sch 1[1]–[3]; 2024 (237), Sch 1; 2024 (238), Sch 1; 2024 (239), Sch 1; 2024 (240), Sch 1; 2024 (241), Sch 1; 2024 (242), Sch 1; 2026 (23), Sch 1; 2026 (24), Sch 1; 2026 (234), Sch 1; 2026 (366), Sch 1; 2026 (407), Sch 1[1] [2]. |
+| Sch 5 | Am 2022 (410), Sch 1; 2022 (541), sec 3; 2022 (616), sec 3; 2022 (617), Sch 1; 2022 (655), Sch 1[1]–[6]; 2022 (774), Sch 1; 2022 (792), sec 3; 2022 (876), Sch 1[1]–[4]; 2023 (1), Sch 1[1]–[3]; 2023 (66), sec 3(1) (2); 2023 (96), Sch 1; 2023 (498), sec 3; 2024 (176), Sch 1[1]–[3]; 2024 (237), Sch 1; 2024 (238), Sch 1; 2024 (239), Sch 1; 2024 (240), Sch 1; 2024 (241), Sch 1; 2024 (242), Sch 1; 2026 (23), Sch 1; 2026 (24), Sch 1; 2026 (234), Sch 1; 2026 (366), Sch 1; 2026 (407), Sch 1[1] [2]; 2026 (636), Sch 1[1]. |
 | Sch 6 | Am 2022 (152), Sch 1[3]; 2023 (523), Sch 2.2[11]; 2026 (367), Sch 1[12]. |
 | Sch 7 | Rep 2022 (724), Sch 7. Ins 2026 (286), Sch 1.4[3]. |

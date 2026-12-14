@@ -1,11 +1,11 @@
 ---
 title: "State Environmental Planning Policy (Planning Systems) 2021"
 document_id: epi-2021-0724
-current_from: 2026-10-23
+current_from: 2026-12-07
 ---
 
 # State Environmental Planning Policy (Planning Systems) 2021
 
 **Does not include amendments by—**
 
-*State Environmental Planning Policy (Planning Systems) Amendment (Independent Planning Commission) 2026* (422), Sch 1[1] [3] [4] and [8] (not commenced — to commence on 1.11.2026)
+*State Environmental Planning Policy Amendment (Planning System Reforms) 2026* (692) (not commenced — to commence on 1.2.2027)
