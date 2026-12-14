@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 part: "6 — Urban release areas"
 clause: "6.2"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 tags: [urban-release-areas]
 defined_terms: ["public utility infrastructure", "urban release area"]
 ---

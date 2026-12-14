@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.16"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 zones: [RU1, RU2, RU4, C2, C3, C4]
 tags: [existing-use, subdivision]
 defined_terms: ["dwelling"]

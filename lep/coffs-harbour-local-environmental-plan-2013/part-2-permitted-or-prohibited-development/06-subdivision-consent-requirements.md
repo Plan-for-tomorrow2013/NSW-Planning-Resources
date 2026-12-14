@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.6"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 tags: [complying-development, exempt-development, lot-size, secondary-dwellings, strata-title, subdivision]
 defined_terms: ["dwelling", "Lot Size Map", "secondary dwelling", "the Act"]
 ---

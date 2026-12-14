@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.16"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 zones: [E4]
 tags: [dwelling-houses]
 defined_terms: ["dwelling house", "gross floor area"]

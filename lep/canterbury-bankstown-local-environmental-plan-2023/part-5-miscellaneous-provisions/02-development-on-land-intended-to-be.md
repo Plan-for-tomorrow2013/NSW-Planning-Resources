@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.1A"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 zones: [SP2, RE1, C1]
 defined_terms: ["car park", "Land Reservation Acquisition Map"]
 ---

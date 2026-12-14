@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.22"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 tags: [affordable-housing]
 defined_terms: ["affordable housing", "commercial premises", "gross floor area"]
 ---

@@ -4,8 +4,8 @@ council: "City of Sydney"
 document_type: LEP
 part: "7 — Local provisions—general / Division 4 Miscellaneous"
 clause: "7.27"
-last_verified: 2026-10-09
-defined_terms: ["Active Street Frontages Map", "business premises", "mixed use development", "retail premises", "Waterloo Estate (South)—Area 1"]
+last_verified: 2026-12-09
+defined_terms: ["Active Street Frontages Map", "business premises", "educational establishment", "mixed use development", "retail premises", "Waterloo Estate (South)—Area 1"]
 ---
 
 # 7.27 Active street frontages
@@ -24,6 +24,8 @@ Development consent must not be granted to the erection or change of use of a bu
     - (A) business premises,
     - (B) centre-based child care facilities,
     - (C) community facilities,
+    - (C1) creative industries,
+    - (C2) educational establishments,
     - (D) health services facilities,
     - (E) retail premises, or
   - (ii) otherwise—either or both of the following—

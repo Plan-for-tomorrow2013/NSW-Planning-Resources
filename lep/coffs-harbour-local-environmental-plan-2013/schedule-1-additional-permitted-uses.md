@@ -3,7 +3,7 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Coffs Harbour City Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 zones: [RU2, C2]
 tags: [additional-permitted-uses, dwelling-houses, floor-space-ratio, height-of-buildings]
 defined_terms: ["Additional Permitted Uses Map", "amusement centre", "Artisan Food and Drink Industries and Rural Function Centres Map", "building height", "business premises", "car park", "caravan park", "centre-based child care facility", "Coffs Harbour Jetty Foreshore Precinct", "community facility", "dwelling house", "floor space ratio", "function centre", "gross floor area", "highway service centre", "landscaping material supplies", "office premises", "public administration building", "retail premises", "specialised retail premises", "vehicle sales or hire premises", "wharf or boating facilities"]
@@ -242,3 +242,11 @@ This clause applies to land at Lots 10-12, DP 1318662, identified as "24" on the
 
 **(2)**
 Development for the purposes of office premises is permitted with development consent.
+
+## 26 Use of certain land in Dirty Creek
+
+**(1)**
+This clause applies to land in Dirty Creek identified as "25" on the *Additional Permitted Uses Map*.
+
+**(2)**
+Development for the purposes of high technology industries is permitted with development consent.

@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.4B"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 zones: [E1, MU1]
 tags: [floor-space-ratio]
 defined_terms: ["floor space ratio", "Floor Space Ratio Map", "gross floor area", "hotel or motel accommodation", "residential accommodation", "site area"]
@@ -24,7 +24,8 @@ Development consent must not be granted for development on land in Zone E1 Local
 **(4)**
 Development consent must not be granted for development on the following land identified on the *Floor Space Ratio Map* unless the non-residential floor space ratio is—
 - (a) for land identified as "Area 3"—at least 0.5:1,
-- (b) for land identified as "Area 4"—at least 1:1.
+- (b) for land identified as "Area 4"—at least 1:1,
+- (c) for land identified as "Area 7"—at least 0.4:1.
 
 **(5)**
 Development consent must not be granted for development on land identified as "Area 5" on the *Floor Space Ratio Map* unless the non-residential floor space ratio is at least 0.7:1.

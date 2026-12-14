@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "7 — Cherrybrook Station Precinct"
 clause: "7.5"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 zones: [MU1]
 tags: [affordable-housing]
 defined_terms: ["affordable housing", "dwelling", "gross floor area", "Key Sites Map", "registered community housing provider"]

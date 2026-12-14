@@ -3,7 +3,7 @@ title: "Dictionary — S"
 council: "City of Canterbury Bankstown"
 document_type: LEP
 dictionary_range: "S"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 tags: [dictionary]
 ---
 

@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Local provisions—general"
 clause: "6.11"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 zones: [R2, R3, RE1]
 defined_terms: ["school", "sex services premises"]
 ---

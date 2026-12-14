@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 5 Site specific provisions"
 clause: "6.29"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 zones: [RE1]
 tags: [height-of-buildings]
 defined_terms: ["Height of Buildings Map", "residential accommodation", "serviced apartment", "Special Character Areas Map"]

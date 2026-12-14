@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 4 Design excellence / Subdivision 2 Design excellence requirements"
 clause: "6.21E"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [design-excellence, floor-space-ratio, height-of-buildings, heritage-items]
 defined_terms: ["building height", "Central Precinct", "City of Sydney Competitive Design Policy", "commercial premises", "educational establishment", "floor space ratio", "Floor Space Ratio Map", "function centre", "Height of Buildings Map", "heritage item", "hotel or motel accommodation", "tower cluster area"]
 ---

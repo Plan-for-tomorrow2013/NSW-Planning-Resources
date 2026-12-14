@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 zones: [RU1, RU2, RU4]
 tags: [lot-size, subdivision]
 defined_terms: ["dwelling", "Lot Size Map", "rural worker's dwelling"]

@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Local provisions—general"
 clause: "6.15"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 tags: [boarding-houses, bushland, design-excellence, heritage, seniors-housing]
 defined_terms: ["boarding house", "centre-based child care facility", "co-living housing", "commercial premises", "dwelling", "ecologically sustainable development", "educational establishment", "gross floor area", "health services facility", "multi dwelling housing", "place of public worship", "registered club", "residential flat building", "seniors housing", "shop top housing", "storey", "warehouse or distribution centre", "waterway"]
 ---

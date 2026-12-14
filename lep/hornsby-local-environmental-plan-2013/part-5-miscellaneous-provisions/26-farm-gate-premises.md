@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.25"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 tags: [agritourism, bush-fire, flood]
 defined_terms: ["bush fire prone land", "farm gate premises", "residential accommodation"]
 ---

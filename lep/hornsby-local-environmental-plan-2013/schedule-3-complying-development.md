@@ -3,7 +3,7 @@ title: "Schedule 3 — Complying development"
 council: "Hornsby Shire Council"
 document_type: LEP
 clause: "Schedule 3 (Clause 3.2)"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 zones: [C3]
 tags: [acid-sulfate-soils, biodiversity, complying-development, heritage, heritage-items]
 defined_terms: ["Acid Sulfate Soils Map", "foreshore area", "heritage item", "Terrestrial Biodiversity Map", "the Act"]

@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "8 — Hornsby Transport Oriented Development Precinct / Division 1 General"
 clause: "8.6"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 tags: [affordable-housing, boarding-houses]
 defined_terms: ["affordable housing", "Affordable Housing Map", "boarding house", "dwelling", "gross floor area", "group home", "hostel", "residential accommodation"]
 ---

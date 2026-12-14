@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.7"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [coastal]
 defined_terms: ["mean high water mark"]
 ---

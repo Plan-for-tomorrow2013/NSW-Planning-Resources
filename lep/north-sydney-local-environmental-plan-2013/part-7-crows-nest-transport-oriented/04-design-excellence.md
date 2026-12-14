@@ -4,7 +4,7 @@ council: "North Sydney Council"
 document_type: LEP
 part: "7 — Crows Nest Transport Oriented Development Precinct"
 clause: "7.4"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [design-excellence]
 defined_terms: ["ecologically sustainable development"]
 ---

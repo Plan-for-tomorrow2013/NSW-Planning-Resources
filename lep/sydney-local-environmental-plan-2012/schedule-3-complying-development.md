@@ -3,7 +3,7 @@ title: "Schedule 3 — Complying development"
 council: "City of Sydney"
 document_type: LEP
 clause: "Schedule 3 (Clause 3.2)"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [complying-development]
 defined_terms: ["the Act"]
 ---

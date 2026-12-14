@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.7"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 tags: [coastal]
 defined_terms: ["mean high water mark"]
 ---

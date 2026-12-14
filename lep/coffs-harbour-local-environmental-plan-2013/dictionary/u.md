@@ -3,7 +3,7 @@ title: "Dictionary — U"
 council: "Coffs Harbour City Council"
 document_type: LEP
 dictionary_range: "U"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 tags: [dictionary]
 ---
 
@@ -18,8 +18,8 @@ but does not include open cut mining.
 
 ### urban release area
 
-*urban release area* means an area of land identified as "Urban Release Area" on the *Urban Release Area Map*.
+*urban release area* means land identified as "Urban Release Area" on the *Urban Release Area Map*.
 
 ### Urban Release Area Map
 
-*Urban Release Area Map* means the *Coffs Harbour Local Environmental Plan 2013 Urban Release Area Map*.
+*Urban Release Area Map* has the same meaning as in *State Environmental Planning Policy (Planning Systems) 2021*, section 4.42.

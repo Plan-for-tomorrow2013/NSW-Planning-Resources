@@ -3,7 +3,7 @@ title: "Schedule 2 — Exempt development"
 council: "Fairfield City Council"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [MU1]
 tags: [complying-development, exempt-development, heritage-items, temporary-uses]
 defined_terms: ["curtilage", "food and drink premises", "ground level (existing)", "heritage item", "public land", "retail premises", "signage", "the Act", "Town Centre Precinct Map"]

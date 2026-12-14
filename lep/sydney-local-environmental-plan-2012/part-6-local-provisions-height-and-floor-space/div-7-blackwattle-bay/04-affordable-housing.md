@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 7 Blackwattle Bay Precinct"
 clause: "6.70"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [affordable-housing]
 defined_terms: ["affordable housing", "City of Sydney", "dwelling", "gross floor area"]
 ---

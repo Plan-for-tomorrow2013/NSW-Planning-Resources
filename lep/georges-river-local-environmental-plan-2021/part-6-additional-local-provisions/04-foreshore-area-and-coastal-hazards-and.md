@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.4"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 tags: [coastal, waterways-and-wetlands]
 defined_terms: ["boat shed", "building line", "coastal hazard", "Coastal Hazard and Risk Map", "Foreshore Building Line Map", "mean high water mark", "swimming pool", "water recreation structure", "waterway"]
 ---

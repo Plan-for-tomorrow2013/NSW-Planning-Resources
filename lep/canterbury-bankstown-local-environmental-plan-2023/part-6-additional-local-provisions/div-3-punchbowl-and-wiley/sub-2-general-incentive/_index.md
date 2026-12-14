@@ -2,7 +2,7 @@
 title: "Subdivision 2 General incentive provisions"
 council: "City of Canterbury Bankstown"
 document_type: LEP
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 ---
 
 # Subdivision 2 General incentive provisions

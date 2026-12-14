@@ -4,7 +4,7 @@ council: "North Sydney Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 2 General provisions"
 clause: "6.12"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [R4]
 tags: [dual-occupancy, dwelling-houses]
 defined_terms: ["dual occupancy", "dwelling house", "residential flat building", "semi-detached dwelling"]

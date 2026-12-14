@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 zone_code: E4
 zone: "General Industrial"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 zones: [E4]
 tags: [employment-zones, land-use-table]
 ---

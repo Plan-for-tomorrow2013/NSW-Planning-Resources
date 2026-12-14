@@ -3,7 +3,7 @@ title: "Schedule 5, Part 1 — Heritage Items"
 council: "City of Canterbury Bankstown"
 document_type: LEP
 clause: "Schedule 5 (Clause 5.10)"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 tags: [heritage, heritage-items]
 ---
 
@@ -145,6 +145,7 @@ tags: [heritage, heritage-items]
 | Earlwood | Inter war house | 13 Hocking Avenue | Lot 4, DP 13025 | Local | I123 |
 | Earlwood | Inter war house | 15 Hocking Avenue | Lot 5, DP 13025 | Local | I124 |
 | Earlwood | Inter war house | 17 Hocking Avenue | Lot 6, DP 13025 | Local | I125 |
+| Earlwood | Inter war house | 64 Homer Street | Lot 1, DP 706799 | Local | I248 |
 | Earlwood | Federation stone house | 116 Homer Street | Lot 68, DP 419111 | Local | I126 |
 | Earlwood | Federation stone house | 2 Jackson Place | Lot 6, DP 11103 | Local | I127 |
 | Earlwood | Federation stone house | 4 Jackson Place | Lot 5, DP 11103 | Local | I128 |

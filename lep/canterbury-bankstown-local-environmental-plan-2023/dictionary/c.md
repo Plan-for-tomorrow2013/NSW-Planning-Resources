@@ -3,7 +3,7 @@ title: "Dictionary — C"
 council: "City of Canterbury Bankstown"
 document_type: LEP
 dictionary_range: "C"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 tags: [dictionary]
 ---
 
@@ -14,6 +14,10 @@ tags: [dictionary]
 *camping ground* means an area of land, with access to communal amenities, used for the short term placement of campervans, tents, annexes or other similar portable and lightweight temporary shelters for accommodation and includes a primitive camping ground but does not include—
 - (a) a caravan park, or
 - (b) farm stay accommodation.
+
+### Campsie Town Centre
+
+*Campsie Town Centre* means land identified as "Campsie Town Centre" on the *Precinct Map*.
 
 ### canal estate development
 

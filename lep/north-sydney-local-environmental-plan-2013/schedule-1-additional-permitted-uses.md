@@ -3,7 +3,7 @@ title: "Schedule 1 — Additional permitted uses"
 council: "North Sydney Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [E1, E2, SP2]
 tags: [additional-permitted-uses, dual-occupancy, dwelling-houses]
 defined_terms: ["Additional Permitted Uses Map", "business premises", "car park", "centre-based child care facility", "community facility", "depot", "dual occupancy (detached)", "dwelling house", "educational establishment", "emergency services facility", "entertainment facility", "function centre", "gross floor area", "ground level (finished)", "health consulting rooms", "information and education facility", "kiosk", "Land Zoning Map", "office premises", "place of public worship", "public administration building", "recreation facility (indoor)", "recreation facility (outdoor)", "registered club", "residential accommodation", "residential flat building", "restaurant or cafe", "retail premises", "serviced apartment", "shop top housing", "signage", "site area", "small bar", "vehicle repair station"]

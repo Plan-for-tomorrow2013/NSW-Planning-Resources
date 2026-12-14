@@ -2,7 +2,7 @@
 title: "Part 4 — Principal development standards"
 council: "City of Canterbury Bankstown"
 document_type: LEP
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 ---
 
 # Part 4 — Principal development standards

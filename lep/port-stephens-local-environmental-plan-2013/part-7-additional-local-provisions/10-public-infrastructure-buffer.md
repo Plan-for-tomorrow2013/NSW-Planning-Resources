@@ -4,7 +4,7 @@ council: "Port Stephens Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.11"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 defined_terms: ["Waste or Resource Management Facility Map"]
 ---
 

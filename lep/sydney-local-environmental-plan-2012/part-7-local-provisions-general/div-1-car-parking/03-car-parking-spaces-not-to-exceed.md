@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "7 — Local provisions—general / Division 1 Car parking ancillary to other development"
 clause: "7.3"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 defined_terms: ["parking space"]
 ---
 

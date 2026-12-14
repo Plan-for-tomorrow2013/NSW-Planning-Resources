@@ -4,7 +4,7 @@ council: "Port Stephens Council"
 document_type: LEP
 part: "6 — Urban release areas"
 clause: "6.6"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [flood]
 defined_terms: ["precinct area", "Precinct Areas Map"]
 ---

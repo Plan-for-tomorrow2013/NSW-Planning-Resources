@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "7 — Cherrybrook Station Precinct"
 clause: "7.3"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 ---
 
 # 7.3 Design Guide

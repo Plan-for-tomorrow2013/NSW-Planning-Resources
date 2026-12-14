@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 zone_code: R4
 zone: "High Density Residential"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 zones: [R4]
 tags: [land-use-table, residential-zones]
 ---

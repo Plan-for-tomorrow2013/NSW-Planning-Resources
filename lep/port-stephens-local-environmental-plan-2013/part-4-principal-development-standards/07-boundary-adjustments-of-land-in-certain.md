@@ -4,7 +4,7 @@ council: "Port Stephens Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1E"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [RU1, RU2, RU3, R5, C2, C3, C4]
 tags: [community-title, existing-use, lot-size, strata-title, subdivision]
 defined_terms: ["agriculture", "dwelling", "Lot Size Map"]

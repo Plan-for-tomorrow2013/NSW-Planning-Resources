@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 zone_code: SP5
 zone: "Metropolitan Centre"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 zones: [SP5]
 tags: [land-use-table, special-purpose-zones]
 ---

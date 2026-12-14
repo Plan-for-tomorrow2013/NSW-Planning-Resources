@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.1"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 zones: [MU1, SP2, RE1, C1]
 tags: [land-acquisition]
 defined_terms: ["Land Reservation Acquisition Map", "the Act"]

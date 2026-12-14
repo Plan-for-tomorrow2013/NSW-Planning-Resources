@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.24"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 tags: [affordable-housing, coastal]
 defined_terms: ["affordable housing", "Coffs Harbour Jetty Foreshore Precinct", "dwelling", "gross floor area", "registered community housing provider", "residential accommodation"]
 ---

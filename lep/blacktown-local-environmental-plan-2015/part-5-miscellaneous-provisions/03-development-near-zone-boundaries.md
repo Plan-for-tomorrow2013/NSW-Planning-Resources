@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.3"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 tags: [not-adopted, zone-boundaries]
 ---
 

@@ -4,7 +4,7 @@ council: "Port Stephens Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.23"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [R3, E1]
 defined_terms: ["Precinct Areas Map"]
 ---

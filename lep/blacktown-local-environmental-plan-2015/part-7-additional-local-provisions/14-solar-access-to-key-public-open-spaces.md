@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.14"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 defined_terms: ["Key Sites Map", "Sun Access Protection Map"]
 ---
 

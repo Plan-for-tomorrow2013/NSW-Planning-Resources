@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.16"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 zones: [MU1]
 tags: [affordable-housing, boarding-houses, dwelling-houses, seniors-housing]
 defined_terms: ["boarding house", "dwelling", "dwelling house", "gross floor area", "group home", "hostel", "Key Sites Map", "residential accommodation", "seniors housing"]

@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1B"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 zones: [R2, R3, R4]
 tags: [coastal, dual-occupancy, lot-size]
 defined_terms: ["attached dwelling", "building line", "dual occupancy", "dual occupancy (attached)", "dual occupancy (detached)", "dwelling", "Foreshore Scenic Protection Area Map", "landscaped area", "Lot Size for Dual Occupancy Map", "manor house", "multi dwelling housing", "multi dwelling housing (terraces)", "private open space", "residential accommodation"]

@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 zone_code: E1
 zone: "Local Centre"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 zones: [E1]
 tags: [employment-zones, land-use-table]
 ---

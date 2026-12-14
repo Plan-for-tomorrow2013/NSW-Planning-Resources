@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.13"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 tags: [floor-space-ratio, seniors-housing]
 defined_terms: ["floor space ratio", "Floor Space Ratio Map", "Key Sites Map", "residential accommodation", "residential flat building", "seniors housing"]
 ---

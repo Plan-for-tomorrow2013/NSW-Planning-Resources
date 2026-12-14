@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Coffs Harbour City Council"
 document_type: LEP
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 ---
 
 # Amendment history
 
-85 instruments have amended this LEP.
+87 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -98,6 +98,8 @@ last_verified: 2026-10-02
 |  | (524) | *Coffs Harbour Local Environmental Plan 2013 (Amendment No 32)*. LW 18.9.2026. Date of commencement, on publication on LW, cl 2. |
 |  | (534) | *Coffs Harbour Local Environmental Plan 2013 (Amendment No 35)*. LW 25.9.2026. Date of commencement, on publication on LW, cl 2. |
 |  | (549) | *State Environmental Planning Policy Amendment (Coffs Harbour Jetty Foreshore Precinct) 2026*. LW 2.10.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (621) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) (No 2) 2026*. LW 6.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (741) | *Coffs Harbour Local Environmental Plan 2013 (Amendment No 34)*. LW 11.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
@@ -146,9 +148,10 @@ last_verified: 2026-10-02
 | Cl 7.22 | Ins 2026 (483), Sch 1[1]. |
 | Cl 7.23 | Ins 2026 (549), Sch 1[2]. |
 | Cl 7.24 | Ins 2026 (549), Sch 1[2]. |
-| Sch 1 | Am 2016 (5), Sch 1 [6] [7]; 2016 (786), cl 5; 2017 (692), cl 5; 2018 (4), cl 5; 2018 (28), cl 5; 2018 (488), Sch 1.2; 2022 (130), cl 5; 2022 (567), cl 4; 2022 (829), Sch 1.6[23] [24]; 2026 (483), Sch 1[2]; 2026 (549), Sch 1[3] [4]. |
+| Cl 7.25 | Ins 2026 (741), Sch 1[1]. |
+| Sch 1 | Am 2016 (5), Sch 1 [6] [7]; 2016 (786), cl 5; 2017 (692), cl 5; 2018 (4), cl 5; 2018 (28), cl 5; 2018 (488), Sch 1.2; 2022 (130), cl 5; 2022 (567), cl 4; 2022 (829), Sch 1.6[23] [24]; 2026 (483), Sch 1[2]; 2026 (549), Sch 1[3] [4]; 2026 (741), Sch 1[2]. |
 | Sch 2 | Am 2019 (192), Sch 1 [10]; 2022 (829), Sch 1.6[25]-[29]; 2026 (524), Sch 1[6]. |
 | Sch 4 | Am 2019 (1), cl 4. |
 | Sch 5 | Am 2016 (5), Sch 1 [8]-[10]; 2018 (27), Sch 1 [2]-[5]; 2018 (694), cl 5; 2021 (84), Sch 1[3] [4]. |
-| Dictionary | Am 2018 (398), Sch 1 [2]; 2019 (653), Sch 1[3]; 2022 (32), Sch 1[39]; 2023 (435), cl 5(2); 2026 (483), Sch 1[3]; 2026 (549), Sch 1[5]. |
+| Dictionary | Am 2018 (398), Sch 1 [2]; 2019 (653), Sch 1[3]; 2022 (32), Sch 1[39]; 2023 (435), cl 5(2); 2026 (483), Sch 1[3]; 2026 (549), Sch 1[5]; 2026 (621), Sch 2.9[1]. |
 | Maps | Am 2014 (168), cl 4; 2015 (268), cl 4; 2015 (377), cl 4; 2015 (535), cl 4; 2016 (5), cl 4; 2016 (786), cl 4; 2017 (196), cl 4; 2017 (692), cl 4; 2018 (4), cl 4; 2018 (27), cl 4; 2018 (28), cl 4; 2018 (398), cl 4; 2018 (547), cl 4; 2018 (631), cl 4; 2018 (694), cl 4; 2019 (192), cl 4; 2019 (653), cl 4; 2020 (45), cl 4; 2020 (112), cl 4; 2020 (417), cl 4; 2020 (783), cl 4; 2021 (84), cl 4; 2021 (201), cl 4. Entries discontinued from July 2021 when responsibility for map updates moved to Department of Planning, Industry and Environment. |

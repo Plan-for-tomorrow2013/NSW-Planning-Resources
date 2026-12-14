@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 part: "6 — Urban release areas"
 clause: "6.4"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 ---
 
 # 6.4 Relationship between Part and remainder of Plan

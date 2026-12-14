@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.14"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 zones: [E4]
 defined_terms: ["gross floor area", "industrial activity", "restaurant or cafe", "take away food and drink premises"]
 ---

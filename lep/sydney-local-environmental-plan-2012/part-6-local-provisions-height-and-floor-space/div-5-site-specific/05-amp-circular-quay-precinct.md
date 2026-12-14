@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 5 Site specific provisions"
 clause: "6.26"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [design-excellence, floor-space-ratio, height-of-buildings, heritage, heritage-items]
 defined_terms: ["commercial premises", "floor space ratio", "Floor Space Ratio Map", "function centre", "Height of Buildings Map", "heritage item", "registered club", "site area"]
 ---

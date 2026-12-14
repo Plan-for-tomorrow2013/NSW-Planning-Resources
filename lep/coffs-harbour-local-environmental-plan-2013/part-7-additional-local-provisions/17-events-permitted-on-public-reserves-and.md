@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.18"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 zones: [C2, C3]
 tags: [temporary-uses]
 defined_terms: ["public reserve", "temporary structure"]

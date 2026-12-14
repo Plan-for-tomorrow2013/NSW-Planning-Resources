@@ -2,7 +2,7 @@
 title: "Part 2 — Permitted or prohibited development"
 council: "Blacktown City Council"
 document_type: LEP
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 ---
 
 # Part 2 — Permitted or prohibited development

@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "7 — Cherrybrook Station Precinct"
 clause: "7.13"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 defined_terms: ["attached dwelling", "Key Sites Map", "multi dwelling housing"]
 ---
 

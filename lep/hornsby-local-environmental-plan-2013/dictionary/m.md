@@ -3,7 +3,7 @@ title: "Dictionary — M"
 council: "Hornsby Shire Council"
 document_type: LEP
 dictionary_range: "M"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 tags: [dictionary]
 ---
 

@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 zone_code: E3
 zone: "Productivity Support"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 zones: [E3]
 tags: [employment-zones, land-use-table]
 ---

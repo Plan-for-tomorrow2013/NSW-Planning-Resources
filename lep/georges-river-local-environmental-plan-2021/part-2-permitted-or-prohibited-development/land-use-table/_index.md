@@ -2,7 +2,7 @@
 title: "Land Use Table"
 council: "Georges River Council"
 document_type: LEP
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 ---
 
 # Land Use Table

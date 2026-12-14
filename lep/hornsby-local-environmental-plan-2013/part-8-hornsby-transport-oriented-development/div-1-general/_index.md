@@ -2,7 +2,7 @@
 title: "Division 1 General"
 council: "Hornsby Shire Council"
 document_type: LEP
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 ---
 
 # Division 1 General

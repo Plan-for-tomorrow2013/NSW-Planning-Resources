@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.10"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 tags: [seniors-housing]
 defined_terms: ["hotel or motel accommodation", "Key Sites Map", "landscaped area", "residential flat building", "seniors housing", "serviced apartment", "shop top housing"]
 ---

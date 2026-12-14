@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1AA"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 zones: [RU2, R5, C2, C3]
 tags: [community-title, lot-size, strata-title, subdivision]
 defined_terms: ["dwelling", "Lot Size Map"]

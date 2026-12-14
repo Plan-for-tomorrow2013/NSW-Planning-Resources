@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.4"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 ---
 
 # 2.4 Unzoned land

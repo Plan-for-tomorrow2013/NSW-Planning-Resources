@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Local provisions—general"
 clause: "6.10"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 defined_terms: ["Active Street Frontages Map", "business premises", "mixed use development", "retail premises"]
 ---
 

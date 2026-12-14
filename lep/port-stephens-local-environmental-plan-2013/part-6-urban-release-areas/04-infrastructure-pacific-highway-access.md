@@ -4,7 +4,7 @@ council: "Port Stephens Council"
 document_type: LEP
 part: "6 — Urban release areas"
 clause: "6.5"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [subdivision, urban-release-areas]
 defined_terms: ["urban release area"]
 ---

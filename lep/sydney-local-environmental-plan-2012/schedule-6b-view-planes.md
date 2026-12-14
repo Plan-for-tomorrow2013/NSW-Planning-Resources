@@ -3,7 +3,7 @@ title: "Schedule 6B — View planes"
 council: "City of Sydney"
 document_type: LEP
 clause: "Schedule 6B clause 6.19"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 ---
 
 # Schedule 6B View planes

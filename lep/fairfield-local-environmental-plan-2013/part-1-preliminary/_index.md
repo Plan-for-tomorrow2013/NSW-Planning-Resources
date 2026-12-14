@@ -2,7 +2,7 @@
 title: "Part 1 — Preliminary"
 council: "Fairfield City Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 ---
 
 # Part 1 — Preliminary

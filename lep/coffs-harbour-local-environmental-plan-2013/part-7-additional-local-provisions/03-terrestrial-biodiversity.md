@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.4"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 tags: [biodiversity, complying-development]
 defined_terms: ["biodiversity", "native fauna", "Terrestrial Biodiversity Map"]
 ---

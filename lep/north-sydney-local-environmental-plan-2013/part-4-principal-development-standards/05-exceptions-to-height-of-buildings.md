@@ -4,7 +4,7 @@ council: "North Sydney Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.3A"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [height-of-buildings]
 defined_terms: ["advertising structure", "Height of Buildings Map", "signage"]
 ---

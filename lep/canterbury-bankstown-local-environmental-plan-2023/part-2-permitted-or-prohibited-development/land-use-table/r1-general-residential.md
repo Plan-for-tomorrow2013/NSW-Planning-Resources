@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 zone_code: R1
 zone: "General Residential"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 zones: [R1]
 tags: [land-use-table, residential-zones]
 ---

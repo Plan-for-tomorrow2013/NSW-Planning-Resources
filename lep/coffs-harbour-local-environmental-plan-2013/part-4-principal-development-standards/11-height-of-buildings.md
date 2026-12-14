@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.3"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 tags: [height-of-buildings]
 defined_terms: ["building height", "Height of Buildings Map"]
 ---

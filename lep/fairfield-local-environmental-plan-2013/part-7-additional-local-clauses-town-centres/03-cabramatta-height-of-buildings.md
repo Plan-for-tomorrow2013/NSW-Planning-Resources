@@ -4,7 +4,7 @@ council: "Fairfield City Council"
 document_type: LEP
 part: "7 — Additional local clauses—Town Centres"
 clause: "7.3"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [height-of-buildings, tourist-accommodation]
 defined_terms: ["building height", "Minimum Site Area Map", "residential accommodation", "site area", "tourist and visitor accommodation", "Town Centre Precinct Map"]
 ---

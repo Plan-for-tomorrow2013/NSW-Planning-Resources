@@ -4,7 +4,7 @@ council: "Fairfield City Council"
 document_type: LEP
 part: "7 — Additional local clauses—Town Centres"
 clause: "7.11"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [height-of-buildings, heritage-items]
 defined_terms: ["building height", "Height of Buildings Map", "heritage item", "residential flat building", "shop top housing", "Town Centre Precinct Map"]
 ---

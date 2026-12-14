@@ -2,7 +2,7 @@
 title: "Schedule 5 — Environmental heritage"
 council: "Hornsby Shire Council"
 document_type: LEP
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 ---
 
 # Schedule 5 Environmental heritage

@@ -2,7 +2,7 @@
 title: "Part 6 — Additional local provisions"
 council: "Georges River Council"
 document_type: LEP
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 ---
 
 # Part 6 — Additional local provisions

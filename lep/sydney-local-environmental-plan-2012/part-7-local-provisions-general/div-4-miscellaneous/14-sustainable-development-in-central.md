@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "7 — Local provisions—general / Division 4 Miscellaneous"
 clause: "7.25A"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [height-of-buildings]
 defined_terms: ["building height", "Central Sydney", "gross floor area", "Height of Buildings Map", "office premises", "tower cluster area"]
 ---

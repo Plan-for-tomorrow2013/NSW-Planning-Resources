@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1A"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 zones: [R2]
 tags: [dual-occupancy, heritage, heritage-conservation-areas, heritage-items, lot-size, subdivision]
 defined_terms: ["Belmore and Lakemba Precinct", "Clause Application Map", "dual occupancy", "dual occupancy (attached)", "dwelling", "front building line", "heritage conservation area", "heritage item", "landscaped area", "private open space", "Punchbowl and Wiley Park Precinct"]

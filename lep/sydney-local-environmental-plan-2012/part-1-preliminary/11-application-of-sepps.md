@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.9"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 defined_terms: ["Botany Road Precinct Opportunity Land", "Central Sydney", "Green Square", "Locality and Site Identification Map", "southern employment land", "the Act", "Ultimo-Pyrmont", "Waterloo Estate (South)—Area 1", "Waterloo Estate (South)—Area 2", "Waterloo Metro Quarter"]
 ---
 

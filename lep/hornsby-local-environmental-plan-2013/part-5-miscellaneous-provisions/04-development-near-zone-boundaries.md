@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.3"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 zones: [RE1, C1, C2, C3, W1, W2]
 tags: [waterways-and-wetlands, zone-boundaries]
 defined_terms: ["coastal zone", "restricted premises", "sex services"]

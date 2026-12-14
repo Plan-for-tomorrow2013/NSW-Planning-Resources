@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 zone_code: E3
 zone: "Productivity Support"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 zones: [E3]
 tags: [employment-zones, land-use-table]
 ---

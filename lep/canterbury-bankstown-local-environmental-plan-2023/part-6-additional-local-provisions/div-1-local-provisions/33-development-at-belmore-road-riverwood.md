@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Local provisions—general"
 clause: "6.35"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 tags: [additional-permitted-uses, affordable-housing]
 defined_terms: ["Additional Permitted Uses Map", "affordable housing", "gross floor area", "landscaped area", "neighbourhood shop", "residential accommodation", "storey"]
 ---

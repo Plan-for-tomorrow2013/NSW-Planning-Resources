@@ -4,10 +4,10 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1B"
-last_verified: 2026-09-25
-zones: [R2, R3, R4, E1, E3]
+last_verified: 2026-12-11
+zones: [R2, R3, R4, E1, E3, MU1]
 tags: [boarding-houses, dwelling-houses, heritage, heritage-conservation-areas, heritage-items, lot-size]
-defined_terms: ["Belmore and Lakemba Precinct", "Canterbury Precinct", "car park", "Clause Application Map", "dwelling", "front building line", "heritage conservation area", "heritage item", "landscaped area", "private open space", "Punchbowl and Wiley Park Precinct", "residential accommodation", "shop top housing", "Special Provisions Map"]
+defined_terms: ["Belmore and Lakemba Precinct", "Campsie Town Centre", "Canterbury Precinct", "car park", "Clause Application Map", "dwelling", "front building line", "heritage conservation area", "heritage item", "landscaped area", "private open space", "Punchbowl and Wiley Park Precinct", "residential accommodation", "shop top housing", "Special Provisions Map"]
 ---
 
 # 4.1B Minimum lot sizes and special provisions for certain dwellings
@@ -45,6 +45,9 @@ Development consent must not be granted to development on land specified in Colu
 | Belmore and Lakemba Precinct | Multi dwelling housing | 1,000m2 | 20m |
 | Zone R4 in Belmore and Lakemba Precinct | Co-living housing Residential flat buildings Shop top housing | for a building not more than 17m in height—1,200 m2, or for a building greater than 17m in height—1,500m2 | for a building not more than 17m in height—30m, or for a building greater than 17m and not more than 30m in height—30m, or for a building greater than 30m in height—36m |
 | Zone E1 in Belmore and Lakemba Precinct | Residential flat buildings Shop top housing | — | for a building not more than 24m in height—30m, or for a building more than 24m in height—36m, or for shop top housing where vehicle access and services are to be located on a secondary street or laneway frontage—18m |
+| Zone R4 in Campsie Town Centre | Residential flat buildings Serviced apartments Shop top housing | for a building greater than 25m in height—1,500m2 | 30m |
+| Zone E1 in Campsie Town Centre | Serviced apartments Shop top housing | — | for shop top housing where vehicle access and services are to be located on a secondary street or laneway frontage—18m, or otherwise—30m |
+| Zone MU1 in Campsie Town Centre | Residential flat buildings Serviced apartments Shop top housing | for a building greater than 25m in height—1,500m2 | for a building greater than 25m in height—30m, or for shop top housing where vehicle access and services are to be located on a secondary street or laneway frontage—18m |
 | Zone R4 in Canterbury Precinct | Residential flat buildings Shop top housing Serviced apartments | 1,500m2 | 30m |
 | Zone E1 in Canterbury Precinct | Residential flat buildings Shop top housing Serviced apartments | — | 30m |
 | Punchbowl and Wiley Park Precinct | Multi dwelling housing | 1,000m2 | 20m |

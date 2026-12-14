@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.3"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 zones: [E4, RE1, C1, C2, W1]
 tags: [zone-boundaries]
 defined_terms: ["coastal zone", "restricted premises", "sex services"]

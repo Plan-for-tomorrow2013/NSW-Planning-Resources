@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "6 — Additional local provisions / Division 3 Punchbowl and Wiley Park Precinct / Subdivision 1 Preliminary"
 clause: "6.95"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 tags: [floor-space-ratio, height-of-buildings]
 defined_terms: ["floor space ratio", "Incentive Floor Space Ratio Map", "Incentive Height of Buildings Map"]
 ---

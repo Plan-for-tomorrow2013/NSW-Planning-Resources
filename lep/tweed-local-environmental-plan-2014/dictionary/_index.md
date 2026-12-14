@@ -2,12 +2,12 @@
 title: "Dictionary"
 council: "Tweed Shire Council"
 document_type: LEP
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 ---
 
 # Dictionary
 
-321 defined terms, split one file per starting letter.
+322 defined terms, split one file per starting letter.
 
 | Letter | Terms | File |
 |---|---|---|
@@ -22,7 +22,7 @@ last_verified: 2026-11-27
 | I | 8 | [i.md](i.md) |
 | J | 1 | [j.md](j.md) |
 | K | 2 | [k.md](k.md) |
-| L | 11 | [l.md](l.md) |
+| L | 12 | [l.md](l.md) |
 | M | 16 | [m.md](m.md) |
 | N | 8 | [n.md](n.md) |
 | O | 7 | [o.md](o.md) |

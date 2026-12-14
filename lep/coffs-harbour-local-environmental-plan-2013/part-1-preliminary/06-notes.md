@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.5"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 ---
 
 # 1.5 Notes

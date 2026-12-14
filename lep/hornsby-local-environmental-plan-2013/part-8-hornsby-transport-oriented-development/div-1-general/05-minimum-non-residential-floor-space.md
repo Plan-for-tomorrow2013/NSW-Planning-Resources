@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "8 — Hornsby Transport Oriented Development Precinct / Division 1 General"
 clause: "8.5"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 tags: [floor-space-ratio, tourist-accommodation]
 defined_terms: ["car park", "floor space ratio", "gross floor area", "Non-Residential Floor Space Ratio Map", "residential accommodation", "site area", "tourist and visitor accommodation"]
 ---

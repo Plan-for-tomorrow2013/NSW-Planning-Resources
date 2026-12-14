@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.4A"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 tags: [dual-occupancy, dwelling-houses, floor-space-ratio]
 defined_terms: ["dual occupancy", "dwelling house", "floor space ratio", "Floor Space Ratio Map", "residential accommodation", "site area"]
 ---

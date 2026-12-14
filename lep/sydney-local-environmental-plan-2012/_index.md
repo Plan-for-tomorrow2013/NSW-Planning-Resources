@@ -1,7 +1,7 @@
 ---
 title: "Sydney Local Environmental Plan 2012"
 document_id: epi-2012-0628
-current_from: 2026-10-09
+current_from: 2026-12-09
 council: "City of Sydney"
 ---
 
@@ -12,8 +12,8 @@ council: "City of Sydney"
 - Instrument number: [2012-628]
 - Made: 2012-12-14
 - Gazette reference: LW 14 December 2012
-- This version valid from: 2026-10-09
-- Latest amendment included: epi-2026-0555 epi-2026-0561
+- This version valid from: 2026-12-09
+- Latest amendment included: epi-2026-0727
 
 ## Parts
 

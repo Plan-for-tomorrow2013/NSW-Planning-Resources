@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Local provisions—general"
 clause: "6.34"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 tags: [dual-occupancy, floor-space-ratio, lot-size, subdivision]
 defined_terms: ["dwelling", "Floor Space Ratio Map", "gross floor area", "Lot Size Map", "multi dwelling housing", "residential accommodation", "Special Provisions Map"]
 ---

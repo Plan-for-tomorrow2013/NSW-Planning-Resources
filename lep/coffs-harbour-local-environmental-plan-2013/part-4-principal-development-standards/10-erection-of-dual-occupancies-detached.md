@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2E"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 zones: [RU2, R5]
 tags: [dual-occupancy, dwelling-houses]
 defined_terms: ["agriculture", "dwelling", "dwelling house", "native flora"]

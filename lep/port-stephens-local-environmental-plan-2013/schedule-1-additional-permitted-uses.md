@@ -3,7 +3,7 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Port Stephens Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [additional-permitted-uses, aquaculture, dual-occupancy, dwelling-houses, mining-and-extractive, subdivision]
 defined_terms: ["Additional Permitted Uses Map", "business premises", "caravan park", "cellar door premises", "dual occupancy", "dual occupancy (detached)", "dwelling house", "function centre", "gross floor area", "hotel or motel accommodation", "restaurant or cafe", "service station", "site area", "small bar", "take away food and drink premises"]
 ---

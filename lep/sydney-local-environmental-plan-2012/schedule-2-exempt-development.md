@@ -3,7 +3,7 @@ title: "Schedule 2 — Exempt development"
 council: "City of Sydney"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [complying-development, exempt-development, heritage, heritage-conservation-areas, heritage-items, home-business, public-land-classification, temporary-uses]
 defined_terms: ["advertisement", "advertising structure", "Central Sydney", "classified road", "commercial premises", "community land", "dwelling", "gross floor area", "heritage conservation area", "heritage item", "parking space", "public authority", "recreation area", "Redfern-North Eveleigh Paint Shop Sub-precinct", "sex services", "signage", "special character area", "the Act"]
 ---

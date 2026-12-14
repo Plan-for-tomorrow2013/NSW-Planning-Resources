@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.14"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 tags: [groundwater, waterways-and-wetlands]
 defined_terms: ["native flora", "Riparian Lands and Watercourses Map", "watercourse", "waterway"]
 ---

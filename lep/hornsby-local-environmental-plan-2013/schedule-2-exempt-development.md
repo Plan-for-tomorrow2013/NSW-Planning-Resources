@@ -3,7 +3,7 @@ title: "Schedule 2 — Exempt development"
 council: "Hornsby Shire Council"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 tags: [complying-development, exempt-development]
 defined_terms: ["the Act"]
 ---

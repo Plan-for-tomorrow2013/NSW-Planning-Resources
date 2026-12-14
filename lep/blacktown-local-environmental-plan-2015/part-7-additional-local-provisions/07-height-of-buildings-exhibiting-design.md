@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.7A"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 tags: [design-excellence, height-of-buildings]
 defined_terms: ["Height of Buildings Map", "hospital", "Incentive Height of Buildings Map", "storey"]
 ---

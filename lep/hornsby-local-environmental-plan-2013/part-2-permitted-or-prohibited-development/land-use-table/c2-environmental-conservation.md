@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 zone_code: C2
 zone: "Environmental Conservation"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 zones: [C2]
 tags: [conservation-zones, land-use-table]
 ---

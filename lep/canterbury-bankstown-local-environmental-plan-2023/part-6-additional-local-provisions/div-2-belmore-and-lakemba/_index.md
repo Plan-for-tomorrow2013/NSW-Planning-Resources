@@ -2,7 +2,7 @@
 title: "Division 2 Belmore and Lakemba Precinct"
 council: "City of Canterbury Bankstown"
 document_type: LEP
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 ---
 
 # Division 2 Belmore and Lakemba Precinct

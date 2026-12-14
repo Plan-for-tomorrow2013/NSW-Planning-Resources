@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.1"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 zones: [SP2, RE1]
 tags: [land-acquisition]
 defined_terms: ["Land Reservation Acquisition Map", "the Act"]

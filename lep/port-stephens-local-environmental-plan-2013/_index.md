@@ -1,7 +1,7 @@
 ---
 title: "Port Stephens Local Environmental Plan 2013"
 document_id: epi-2013-0755
-current_from: 2026-07-01
+current_from: 2026-12-11
 council: "Port Stephens Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Port Stephens Council"
 - Instrument number: [2013-755]
 - Made: 2013-12-23
 - Gazette reference: LW 23 December 2013
-- This version valid from: 2026-07-01
-- Latest amendment included: epi-2026-0285 epi-2026-0286
+- This version valid from: 2026-12-11
+- Latest amendment included: epi-2026-0748
 
 ## Parts
 

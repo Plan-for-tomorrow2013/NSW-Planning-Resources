@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "7 — Local provisions—general / Division 4 Miscellaneous"
 clause: "7.32"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 zones: [E3]
 defined_terms: ["City of Sydney", "gross floor area", "Locality and Site Identification Map", "specialised retail premises", "vehicle sales or hire premises"]
 ---

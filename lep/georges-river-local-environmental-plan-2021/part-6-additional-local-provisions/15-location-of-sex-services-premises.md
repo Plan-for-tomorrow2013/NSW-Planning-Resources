@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.15"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 zones: [R2, R3, R4, RE1, C2]
 defined_terms: ["centre-based child care facility", "community facility", "hospital", "place of public worship", "school", "sex services premises"]
 ---

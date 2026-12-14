@@ -4,9 +4,9 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.4"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 tags: [floor-space-ratio]
-defined_terms: ["floor space ratio", "Floor Space Ratio Map", "residential accommodation", "shop top housing"]
+defined_terms: ["floor space ratio", "Floor Space Ratio Map", "residential accommodation", "serviced apartment", "shop top housing"]
 ---
 
 # 4.4 Floor space ratio
@@ -30,9 +30,9 @@ Despite subclause (2), the floor space ratio for residential accommodation in an
 **(2C)**
 Despite subclause (2), the floor space ratio for development on land identified as "Area 5" on the *Floor Space Ratio Map* may exceed the floor space ratio shown for the land on the *Floor Space Ratio Map* if the development is for the purposes of—
 - (a) shop top housing, and
-- (b) any other land use permitted in the zone, other than residential accommodation, that comprises a floor space ratio of at least 0.5:1.
+- (b) any other land use permitted in the zone, other than residential accommodation and serviced apartments, that comprises a floor space ratio of at least 0.5:1.
 
 **(2D)**
 Despite subclause (2), the floor space ratio for development on land identified as "Area 8" on the *Floor Space Ratio Map* may exceed the floor space ratio shown for the land on the *Floor Space Ratio Map* if the development is for the purposes of—
 - (a) shop top housing, and
-- (b) any other land use permitted in the zone, other than residential accommodation, that comprises a floor space ratio of at least 1:1.
+- (b) any other land use permitted in the zone, other than residential accommodation and serviced apartments, that comprises a floor space ratio of at least 1:1.

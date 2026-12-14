@@ -4,7 +4,7 @@ council: "North Sydney Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 2 General provisions"
 clause: "6.6"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [dual-occupancy, dwelling-houses, heritage, heritage-conservation-areas, heritage-items]
 defined_terms: ["dual occupancy", "dwelling", "dwelling house", "heritage conservation area", "heritage item"]
 ---

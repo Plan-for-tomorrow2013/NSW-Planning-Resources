@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "6 — Additional local provisions / Division 3 Punchbowl and Wiley Park Precinct / Subdivision 3 Pedestrian links"
 clause: "6.108"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 defined_terms: ["pedestrian link", "Special Provisions Map"]
 ---
 

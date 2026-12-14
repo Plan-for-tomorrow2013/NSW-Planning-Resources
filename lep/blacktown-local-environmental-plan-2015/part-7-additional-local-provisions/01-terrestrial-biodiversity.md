@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.2"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 tags: [biodiversity]
 defined_terms: ["biodiversity", "native fauna", "Terrestrial Biodiversity Map"]
 ---

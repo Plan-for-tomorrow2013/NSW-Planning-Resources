@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 zone_code: W3
 zone: "Working Waterways"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 zones: [W3]
 tags: [land-use-table, waterway-zones]
 ---

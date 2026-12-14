@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.2"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 tags: [earthworks, exempt-development, heritage, heritage-items]
 defined_terms: ["Aboriginal object", "earthworks", "heritage item", "relic", "waterway"]
 ---

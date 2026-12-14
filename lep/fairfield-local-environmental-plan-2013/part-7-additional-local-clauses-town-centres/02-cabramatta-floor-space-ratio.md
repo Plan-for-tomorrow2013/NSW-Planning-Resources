@@ -4,7 +4,7 @@ council: "Fairfield City Council"
 document_type: LEP
 part: "7 — Additional local clauses—Town Centres"
 clause: "7.2"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [floor-space-ratio, tourist-accommodation]
 defined_terms: ["floor space ratio", "Minimum Site Area Map", "residential accommodation", "site area", "tourist and visitor accommodation", "Town Centre Precinct Map"]
 ---

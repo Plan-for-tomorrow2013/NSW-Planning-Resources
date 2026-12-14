@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "8 — Hornsby Transport Oriented Development Precinct / Division 1 General"
 clause: "8.3"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 defined_terms: ["Key Sites Map"]
 ---
 

@@ -4,7 +4,7 @@ council: "North Sydney Council"
 document_type: LEP
 part: "7 — Crows Nest Transport Oriented Development Precinct"
 clause: "7.2"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 ---
 
 # 7.2 Application of part

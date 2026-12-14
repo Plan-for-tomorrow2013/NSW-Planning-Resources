@@ -4,7 +4,7 @@ council: "Fairfield City Council"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.1"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [RU1, RU2, RU4, RU5, R1, R2, R3, R4, E1, E2, E3, E4, MU1, SP1, SP2, SP3, RE1, RE2, C2, C3, W2]
 tags: [waterways-and-wetlands]
 defined_terms: ["waterway"]

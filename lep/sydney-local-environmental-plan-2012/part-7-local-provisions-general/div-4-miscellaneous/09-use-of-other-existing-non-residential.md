@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "7 — Local provisions—general / Division 4 Miscellaneous"
 clause: "7.22A"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 zones: [R1]
 defined_terms: ["business premises", "light industry", "office premises", "residential accommodation"]
 ---

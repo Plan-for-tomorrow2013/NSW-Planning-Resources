@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 tags: [bush-fire, community-title, flood, heritage, heritage-conservation-areas, heritage-items, lot-size, strata-title, subdivision]
 defined_terms: ["dwelling", "front building line", "heritage conservation area", "heritage item", "landscaped area", "Lot Size Map", "private open space"]
 ---

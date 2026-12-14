@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.11"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 zones: [SP1, SP2]
 defined_terms: ["classified road", "entertainment facility", "function centre", "gross floor area", "Key Sites Map", "office premises", "plant nursery", "recreation facility (indoor)"]
 ---

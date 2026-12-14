@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.11"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 zones: [R4, E1, E2, E4, MU1]
 defined_terms: ["gross floor area", "parking space", "potable water"]
 ---

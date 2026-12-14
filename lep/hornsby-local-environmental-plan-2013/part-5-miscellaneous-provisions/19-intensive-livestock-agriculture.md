@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.18"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 zones: [RU4, RU5, R2, R3, R4, E3, MU1, C3, C4]
 tags: [complying-development, intensive-livestock]
 defined_terms: ["dairy (restricted)", "dwelling", "feedlot", "intensive livestock agriculture", "pig farm", "poultry farm", "watercourse"]

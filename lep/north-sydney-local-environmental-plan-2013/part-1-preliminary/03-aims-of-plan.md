@@ -4,7 +4,7 @@ council: "North Sydney Council"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.2"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [affordable-housing, coastal, heritage]
 defined_terms: ["affordable housing", "dwelling", "residential accommodation", "the Act", "waterway"]
 ---

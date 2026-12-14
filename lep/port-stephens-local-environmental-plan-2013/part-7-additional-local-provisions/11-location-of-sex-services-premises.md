@@ -4,7 +4,7 @@ council: "Port Stephens Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.12"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [R1, R2, R3, RE1]
 defined_terms: ["centre-based child care facility", "community facility", "place of public worship", "school", "sex services premises"]
 ---

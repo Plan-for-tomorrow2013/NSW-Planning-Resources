@@ -3,7 +3,7 @@ title: "Schedule 2 — Exempt development"
 council: "Coffs Harbour City Council"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 zones: [RU2, E1, E2, E3, E4, E5, MU1, C1, C2, C3, W4]
 tags: [acid-sulfate-soils, biodiversity, bush-fire, bushland, complying-development, exempt-development, flood, groundwater, heritage, heritage-conservation-areas, heritage-items, waterways-and-wetlands]
 defined_terms: ["Acid Sulfate Soils Map", "building identification sign", "bush fire prone land", "business identification sign", "cemetery", "extensive agriculture", "ground level (existing)", "heritage conservation area", "heritage item", "heritage significance", "intensive plant agriculture", "native vegetation", "public land", "relic", "school", "the Act", "watercourse"]

@@ -3,7 +3,7 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Blacktown City Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 zones: [R3, E3, RE1, RE2]
 tags: [additional-permitted-uses, dual-occupancy, urban-release-areas]
 defined_terms: ["business premises", "car park", "dual occupancy", "dual occupancy (attached)", "dual occupancy (detached)", "funeral home", "gross floor area", "group home", "Key Sites Map", "medical centre", "recreation area", "recreation facility (outdoor)", "registered club", "restaurant or cafe", "retail premises", "Urban Release Area Map"]

@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "6 — Urban release areas"
 clause: "6.4"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 ---
 
 # 6.4 Relationship between Part and remainder of Plan

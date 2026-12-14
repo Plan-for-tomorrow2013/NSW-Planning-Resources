@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.11"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 defined_terms: ["Land Zoning Map"]
 ---
 

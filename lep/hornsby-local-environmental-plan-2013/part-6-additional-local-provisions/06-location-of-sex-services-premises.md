@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.7"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 zones: [R2, R3, RE1]
 defined_terms: ["centre-based child care facility", "classified road", "community facility", "place of public worship", "school", "sex services premises"]
 ---

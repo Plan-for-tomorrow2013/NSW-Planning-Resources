@@ -4,9 +4,9 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Local provisions—general"
 clause: "6.38"
-last_verified: 2026-09-25
-tags: [affordable-housing, boarding-houses]
-defined_terms: ["affordable housing", "Affordable Housing Map", "boarding house", "dwelling", "gross floor area", "group home", "hostel", "residential accommodation"]
+last_verified: 2026-12-11
+tags: [affordable-housing, boarding-houses, floor-space-ratio]
+defined_terms: ["affordable housing", "Affordable Housing Map", "boarding house", "dwelling", "floor space ratio", "gross floor area", "group home", "hostel", "residential accommodation"]
 ---
 
 # 6.38 Affordable housing contributions
@@ -57,6 +57,19 @@ Despite subclause (6), the contribution for development on land identified as "A
 - (a) for development the subject of a development application made on or after 17 April 2026 and before 17 April 2027—2%,
 - (b) for development the subject of a development application made on or after 17 April 2027 and before 18 April 2028—2.5%,
 - (c) for development the subject of a development application made on or after 18 April 2028—the percentage, shown for the land on the *Affordable Housing Map*.
+
+**(6D)**
+Despite subclause (6), the contribution for development on land identified as "Area G" on the *Affordable Housing Map* which has a residential floor space ratio of at least 1.6:1 is the following percentage of the gross floor area of the residential component of the development—
+- (a) for development the subject of a development application lodged on or after 13 October 2026 and before 13 October 2027—1%,
+- (b) for development the subject of a development application lodged on or after 13 October 2027 and before 13 October 2028—2%,
+- (c) for development the subject of a development application lodged on or after 13 October 2028 and before 13 October 2029—3%.
+
+**(6E)**
+Despite subclause (6), the contribution for development on land identified as "Area H" on the *Affordable Housing Map* is the following percentage of the gross floor area of the residential component of the development—
+- (a) for development the subject of a development application lodged on or after 13 October 2026 and before 13 October 2027—1%,
+- (b) for development the subject of a development application lodged on or after 13 October 2027 and before 13 October 2028—2%,
+- (c) for development the subject of a development application lodged on or after 13 October 2028 and before 13 October 2029—3%,
+- (d) for development the subject of a development application lodged on or after 13 October 2029 and before 13 October 2030—4%.
 
 **(7)**
 A condition imposed under this clause must permit a person to satisfy the condition by—

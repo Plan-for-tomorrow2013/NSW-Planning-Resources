@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "North Sydney Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 ---
 
 # Amendment history
 
-96 instruments have amended this LEP.
+97 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -109,6 +109,7 @@ last_verified: 2026-07-01
 |  | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
 |  | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
 |  | (309) | *North Sydney Local Environmental Plan 2013 (Amendment No 45)*. LW 26.6.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (746) | *North Sydney Local Environmental Plan 2013 (Amendment No 46)*. LW 11.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
@@ -143,6 +144,7 @@ last_verified: 2026-07-01
 | Cl 6.19D | Ins 2023 (289), cl 5. Am 2026 (250), Sch 1. |
 | Cl 6.20 | Ins 2019 (293), Sch 1 [2]. Rep 2023 (554), Sch 2.22[2]. Ins 2026 (187), Sch 1. |
 | Cl 6.21 | Ins 2019 (293), Sch 1 [2]. Rep 2023 (554), Sch 2.22[2]. Ins 2026 (309), Sch 1[1]. |
+| Cl 6.22 | Ins 2026 (746), Sch 1[1]. |
 | Part 6, Div 3 | Ins 2019 (293), Sch 1 [2]. Rep 2023 (554), Sch 2.22[2]. |
 | Part 7 | Ins 2024 (593), Sch 2[2]. |
 | Cl 7.1 | Ins 2024 (593), Sch 2[2]. |

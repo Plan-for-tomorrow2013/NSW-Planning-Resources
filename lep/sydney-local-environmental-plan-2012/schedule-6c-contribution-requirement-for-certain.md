@@ -3,7 +3,7 @@ title: "Schedule 6C — Contribution requirement for certain development on Plan
 council: "City of Sydney"
 document_type: LEP
 clause: "Schedule 6C clause 7.13B"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [affordable-housing, floor-space-ratio]
 defined_terms: ["Affordable Housing Map", "floor space ratio", "gross floor area", "Planning Proposal Land", "residential accommodation"]
 ---

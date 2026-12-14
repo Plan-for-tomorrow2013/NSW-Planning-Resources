@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 zone_code: R4
 zone: "High Density Residential"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 zones: [R4]
 tags: [land-use-table, residential-zones]
 ---

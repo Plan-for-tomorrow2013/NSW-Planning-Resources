@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 5 Site specific provisions"
 clause: "6.51"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [floor-space-ratio, height-of-buildings]
 defined_terms: ["building height", "floor space ratio", "parking space", "residential accommodation", "serviced apartment"]
 ---

@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.3B"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 zones: [R3]
 tags: [dual-occupancy, height-of-buildings, secondary-dwellings]
 defined_terms: ["dual occupancy", "dwelling", "Key Sites Map", "secondary dwelling"]

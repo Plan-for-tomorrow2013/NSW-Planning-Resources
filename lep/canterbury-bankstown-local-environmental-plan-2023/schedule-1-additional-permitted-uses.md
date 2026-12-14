@@ -3,10 +3,10 @@ title: "Schedule 1 — Additional permitted uses"
 council: "City of Canterbury Bankstown"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 zones: [R2, R3, R4, E1, E3, E4, RE1]
 tags: [additional-permitted-uses, airports-and-airspace, boarding-houses, dual-occupancy, dwelling-houses, flood, floor-space-ratio, seniors-housing]
-defined_terms: ["Additional Permitted Uses Map", "advertisement", "animal boarding or training establishment", "boarding house", "boat shed", "business premises", "Clause Application Map", "commercial premises", "community facility", "depot", "dwelling", "dwelling house", "exhibition home", "floor space ratio", "food and drink premises", "function centre", "funeral home", "garden centre", "gross floor area", "hardware and building supplies", "hospital", "hostel", "industrial retail outlet", "landscaping material supplies", "mixed use development", "multi dwelling housing", "neighbourhood supermarket", "office premises", "public administration building", "Punchbowl and Wiley Park Precinct", "registered club", "research station", "residential accommodation", "residential care facility", "residential flat building", "restaurant or cafe", "retail premises", "semi-detached dwelling", "seniors housing", "service station", "serviced apartment", "sex services premises", "shop top housing", "signage", "small bar", "specialised retail premises", "storage premises", "take away food and drink premises", "timber yard", "vehicle repair station", "vehicle sales or hire premises", "veterinary hospital", "warehouse or distribution centre", "water recreation structure", "wholesale supplies"]
+defined_terms: ["Additional Permitted Uses Map", "advertisement", "animal boarding or training establishment", "boarding house", "boat shed", "business premises", "Campsie Town Centre", "Clause Application Map", "commercial premises", "community facility", "depot", "dwelling", "dwelling house", "exhibition home", "floor space ratio", "food and drink premises", "function centre", "funeral home", "garden centre", "gross floor area", "hardware and building supplies", "hospital", "hostel", "industrial retail outlet", "landscaping material supplies", "mixed use development", "multi dwelling housing", "neighbourhood supermarket", "office premises", "public administration building", "Punchbowl and Wiley Park Precinct", "registered club", "research station", "residential accommodation", "residential care facility", "residential flat building", "restaurant or cafe", "retail premises", "semi-detached dwelling", "seniors housing", "service station", "serviced apartment", "sex services premises", "shop top housing", "signage", "small bar", "specialised retail premises", "storage premises", "take away food and drink premises", "timber yard", "vehicle repair station", "vehicle sales or hire premises", "veterinary hospital", "warehouse or distribution centre", "water recreation structure", "wholesale supplies"]
 ---
 
 # Schedule 1 Additional permitted uses
@@ -565,3 +565,14 @@ This clause applies to land identified as "APU 51" on the *Additional Permitted 
 
 **(2)**
 Development for the purposes of multi dwelling housing is permitted with development consent.
+
+## 52 Use of certain land in Campsie Town Centre
+
+**(1)**
+This clause applies to mixed use development on land identified as "APU 52" on the *Additional Permitted Uses Map*.
+
+**(2)**
+Development for the following purposes is permitted with development consent—
+- (a) restaurants or cafes,
+- (b) small bars,
+- (c) take away food and drink premises.

@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.13"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 tags: [acid-sulfate-soils, biodiversity, flood, subdivision, waterways-and-wetlands]
 defined_terms: ["acid sulfate soils", "Key Sites Map", "native flora", "watercourse", "wetland"]
 ---
@@ -15,7 +15,7 @@ defined_terms: ["acid sulfate soils", "Key Sites Map", "native flora", "watercou
 The objective of this clause is to ensure that development on certain land occurs in accordance with a site-specific development control plan.
 
 **(2)**
-This clause applies to development on land identified as "DCP required" on the *Key Sites Map*.
+This clause applies to development on land identified as "Area 2" or "DCP required" on the *Key Sites Map*.
 
 **(3)**
 Development consent must not be granted for development on land to which this clause applies unless a development control plan that provides for the matters specified in subclause (4) has been prepared for the land.

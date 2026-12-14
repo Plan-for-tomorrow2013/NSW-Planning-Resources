@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Local provisions—general"
 clause: "6.24"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 tags: [floor-space-ratio]
 defined_terms: ["floor space ratio", "parking space", "Special Provisions Map"]
 ---

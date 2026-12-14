@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.3"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 zones: [SP1, SP2, RE1]
 tags: [zone-boundaries]
 defined_terms: ["coastal zone", "restricted premises", "sex services"]

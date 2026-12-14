@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.1"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 zones: [R1, R2, E1, E2, E3, E4, MU1, SP1, SP2, SP5, RE1]
 ---
 

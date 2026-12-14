@@ -4,7 +4,7 @@ council: "North Sydney Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 North Sydney Centre"
 clause: "6.3"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [R2, R3, R4, RE1]
 tags: [height-of-buildings]
 defined_terms: ["building height", "Height of Buildings Map", "North Sydney Centre", "North Sydney Centre Map", "private open space", "site area"]

@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.4"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 tags: [floor-space-ratio, heritage, heritage-conservation-areas, heritage-items]
 defined_terms: ["floor space ratio", "Floor Space Ratio Map", "heritage conservation area", "heritage item", "heritage significance"]
 ---

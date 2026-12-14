@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.2"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [affordable-housing, design-excellence]
 defined_terms: ["affordable housing", "City of Sydney", "ecologically sustainable development", "recreation area", "the Act"]
 ---

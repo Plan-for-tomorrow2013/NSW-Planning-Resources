@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.16"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 tags: [seniors-housing]
 defined_terms: ["Activity Hazard Risk Map", "educational establishment", "seniors housing"]
 ---

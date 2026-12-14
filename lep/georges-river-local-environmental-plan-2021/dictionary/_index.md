@@ -2,16 +2,16 @@
 title: "Dictionary"
 council: "Georges River Council"
 document_type: LEP
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 ---
 
 # Dictionary
 
-321 defined terms, split one file per starting letter.
+323 defined terms, split one file per starting letter.
 
 | Letter | Terms | File |
 |---|---|---|
-| A | 24 | [a.md](a.md) |
+| A | 25 | [a.md](a.md) |
 | B | 20 | [b.md](b.md) |
 | C | 28 | [c.md](c.md) |
 | D | 11 | [d.md](d.md) |
@@ -28,7 +28,7 @@ last_verified: 2026-10-09
 | O | 6 | [o.md](o.md) |
 | P | 20 | [p.md](p.md) |
 | R | 25 | [r.md](r.md) |
-| S | 26 | [s.md](s.md) |
+| S | 27 | [s.md](s.md) |
 | T | 11 | [t.md](t.md) |
 | U | 1 | [u.md](u.md) |
 | V | 5 | [v.md](v.md) |

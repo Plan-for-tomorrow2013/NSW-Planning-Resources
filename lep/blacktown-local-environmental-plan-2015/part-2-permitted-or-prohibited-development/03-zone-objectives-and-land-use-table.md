@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.3"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 tags: [additional-permitted-uses, complying-development, exempt-development, subdivision]
 defined_terms: ["the Act"]
 ---

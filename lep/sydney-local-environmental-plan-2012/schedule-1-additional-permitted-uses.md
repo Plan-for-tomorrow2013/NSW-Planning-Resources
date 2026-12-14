@@ -3,7 +3,7 @@ title: "Schedule 1 — Additional permitted uses"
 council: "City of Sydney"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 zones: [RE1]
 tags: [additional-permitted-uses, floor-space-ratio, seniors-housing, tourist-accommodation]
 defined_terms: ["business premises", "car park", "depot", "entertainment facility", "floor space ratio", "food and drink premises", "function centre", "gross floor area", "hardware and building supplies", "hotel or motel accommodation", "Locality and Site Identification Map", "office premises", "Oxford Street Cultural and Creative Precinct", "recreation area", "retail premises", "seniors housing", "shop top housing", "timber yard", "tourist and visitor accommodation", "truck depot", "warehouse or distribution centre"]

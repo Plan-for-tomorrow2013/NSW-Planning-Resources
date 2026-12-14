@@ -4,7 +4,7 @@ council: "Fairfield City Council"
 document_type: LEP
 part: "6 — Additional local provisions—generally"
 clause: "6.10"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [E1, E2, MU1]
 defined_terms: ["Active Street Frontages Map", "mixed use development"]
 ---

@@ -4,7 +4,7 @@ council: "North Sydney Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 2 General provisions"
 clause: "6.19A"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [E2, RE1]
 defined_terms: ["car park", "commercial premises", "ground level (finished)", "mixed use development", "residential accommodation"]
 ---

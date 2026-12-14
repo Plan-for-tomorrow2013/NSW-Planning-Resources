@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.8A"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [affordable-housing, complying-development, savings-and-transitional]
 defined_terms: ["Central Sydney", "Ultimo-Pyrmont"]
 ---

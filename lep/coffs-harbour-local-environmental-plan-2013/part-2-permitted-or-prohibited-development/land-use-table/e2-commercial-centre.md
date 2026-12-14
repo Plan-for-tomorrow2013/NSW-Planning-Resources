@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 zone_code: E2
 zone: "Commercial Centre"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 zones: [E2]
 tags: [employment-zones, land-use-table]
 ---

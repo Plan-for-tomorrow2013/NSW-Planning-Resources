@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.3A"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 zones: [R3, R4]
 tags: [dual-occupancy, height-of-buildings]
 defined_terms: ["building height", "dual occupancy", "ground level (existing)", "multi dwelling housing"]

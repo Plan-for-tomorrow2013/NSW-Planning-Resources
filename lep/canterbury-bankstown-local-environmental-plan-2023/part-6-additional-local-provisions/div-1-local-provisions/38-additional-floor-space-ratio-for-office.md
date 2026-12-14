@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Local provisions—general"
 clause: "6.39"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 zones: [MU1]
 tags: [floor-space-ratio]
 defined_terms: ["Bankstown City Centre", "Bankstown City Centre Map", "ecologically sustainable development", "floor space ratio", "Floor Space Ratio Map", "gross floor area", "office premises", "site area"]

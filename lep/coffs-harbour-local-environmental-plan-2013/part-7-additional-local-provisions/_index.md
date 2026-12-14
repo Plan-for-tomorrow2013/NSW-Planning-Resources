@@ -2,7 +2,7 @@
 title: "Part 7 — Additional local provisions"
 council: "Coffs Harbour City Council"
 document_type: LEP
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 ---
 
 # Part 7 — Additional local provisions
@@ -34,3 +34,4 @@ last_verified: 2026-10-02
 | 7.22 | Development on certain land in Zone RU2 | [21-development-on-certain-land-in-zone-ru2.md](21-development-on-certain-land-in-zone-ru2.md) |
 | 7.23 | Development in Coffs Harbour Jetty Foreshore Precinct | [22-development-in-coffs-harbour-jetty.md](22-development-in-coffs-harbour-jetty.md) |
 | 7.24 | Affordable housing contributions—Coffs Harbour Jetty Foreshore Precinct | [23-affordable-housing-contributions-coffs.md](23-affordable-housing-contributions-coffs.md) |
+| 7.25 | Dirty Creek site | [24-dirty-creek-site.md](24-dirty-creek-site.md) |

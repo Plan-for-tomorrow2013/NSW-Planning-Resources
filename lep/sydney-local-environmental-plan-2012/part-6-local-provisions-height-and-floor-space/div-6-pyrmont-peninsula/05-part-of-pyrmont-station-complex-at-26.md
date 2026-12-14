@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 6 Pyrmont Peninsula"
 clause: "6.66"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 ---
 
 # 6.66 Part of Pyrmont Station complex at 26-32 Pyrmont Bridge Road, Pyrmont

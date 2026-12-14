@@ -3,7 +3,7 @@ title: "Schedule 5, Part 1 — Heritage items"
 council: "Hornsby Shire Council"
 document_type: LEP
 clause: "Schedule 5"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 tags: [bushland, heritage, heritage-items, waterways-and-wetlands]
 ---
 

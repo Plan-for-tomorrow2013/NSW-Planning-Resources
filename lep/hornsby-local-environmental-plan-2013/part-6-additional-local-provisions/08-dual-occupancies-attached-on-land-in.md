@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.9"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 zones: [RU1, RU2, RU4]
 tags: [dual-occupancy, lot-size]
 defined_terms: ["dwelling", "gross floor area", "Lot Size Map"]

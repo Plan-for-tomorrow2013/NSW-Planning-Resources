@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 1 Floor space in Central Sydney / Subdivision 3 Heritage floor space"
 clause: "6.11A"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [heritage, subdivision]
 defined_terms: ["Central Sydney", "heritage conservation management plan"]
 ---

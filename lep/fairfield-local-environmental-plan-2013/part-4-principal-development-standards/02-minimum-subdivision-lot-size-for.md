@@ -4,7 +4,7 @@ council: "Fairfield City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1AA"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [W2]
 tags: [community-title, heritage-items, lot-size, strata-title, subdivision]
 defined_terms: ["classified road", "dwelling", "heritage item", "Lot Size Map"]

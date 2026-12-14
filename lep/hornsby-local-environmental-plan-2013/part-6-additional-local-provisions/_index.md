@@ -2,7 +2,7 @@
 title: "Part 6 — Additional local provisions"
 council: "Hornsby Shire Council"
 document_type: LEP
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 ---
 
 # Part 6 — Additional local provisions
@@ -23,3 +23,5 @@ last_verified: 2026-08-07
 | 6.12 | Seniors housing on land at Ashley Street and Webb Avenue, Hornsby | [11-seniors-housing-on-land-at-ashley.md](11-seniors-housing-on-land-at-ashley.md) |
 | 6.13 | Development on land at 7 City View Road, Pennant Hills | [12-development-on-land-at-7-city-view-road.md](12-development-on-land-at-7-city-view-road.md) |
 | 6.14 | Riparian land | [13-riparian-land.md](13-riparian-land.md) |
+| 6.15 | Development on land in Zone E1 | [14-development-on-land-in-zone-e1.md](14-development-on-land-in-zone-e1.md) |
+| 6.16 | Food and drink premises in Zone E4 | [15-food-and-drink-premises-in-zone-e4.md](15-food-and-drink-premises-in-zone-e4.md) |

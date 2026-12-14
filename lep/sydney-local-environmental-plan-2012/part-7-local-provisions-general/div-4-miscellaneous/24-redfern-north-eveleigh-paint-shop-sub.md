@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "7 — Local provisions—general / Division 4 Miscellaneous"
 clause: "7.34"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [affordable-housing, design-excellence, height-of-buildings, seniors-housing]
 defined_terms: ["affordable housing", "car park", "co-living housing", "commercial premises", "dwelling", "gross floor area", "Height of Buildings Map", "Locality and Site Identification Map", "parking space", "people with a disability", "Redfern-North Eveleigh Paint Shop Sub-precinct", "residential accommodation", "seniors housing"]
 ---

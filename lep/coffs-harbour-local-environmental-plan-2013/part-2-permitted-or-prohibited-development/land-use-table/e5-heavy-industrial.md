@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 zone_code: E5
 zone: "Heavy Industrial"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 zones: [E5]
 tags: [employment-zones, land-use-table]
 ---

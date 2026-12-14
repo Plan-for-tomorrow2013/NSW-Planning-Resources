@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "7 — Cherrybrook Station Precinct"
 clause: "7.4"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 tags: [floor-space-ratio, height-of-buildings]
 defined_terms: ["floor space ratio", "Incentive Floor Space Ratio Map", "Incentive Height of Buildings Map"]
 ---

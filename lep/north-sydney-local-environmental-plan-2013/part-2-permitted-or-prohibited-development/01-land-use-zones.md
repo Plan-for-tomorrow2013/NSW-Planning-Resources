@@ -4,7 +4,7 @@ council: "North Sydney Council"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.1"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [R2, R3, R4, E1, E2, E3, MU1, SP1, SP2, RE1, RE2, C2, C4, W4]
 defined_terms: ["waterway"]
 ---

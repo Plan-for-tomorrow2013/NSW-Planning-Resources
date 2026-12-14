@@ -2,7 +2,7 @@
 title: "Part 7 — Additional local provisions"
 council: "Tweed Shire Council"
 document_type: LEP
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 ---
 
 # Part 7 — Additional local provisions
@@ -31,3 +31,4 @@ last_verified: 2026-11-27
 | 7.20 | Subdivision at 225 Terranora Road, Banora Point | [19-subdivision-at-225-terranora-road.md](19-subdivision-at-225-terranora-road.md) |
 | 7.21 | Active street frontages | [20-active-street-frontages.md](20-active-street-frontages.md) |
 | 7.22 | Development at 4-8 Bells Boulevard, Kingscliff | [21-development-at-4-8-bells-boulevard.md](21-development-at-4-8-bells-boulevard.md) |
+| 7.23 | Development on certain land at Cudgen Road, Cudgen | [22-development-on-certain-land-at-cudgen.md](22-development-on-certain-land-at-cudgen.md) |

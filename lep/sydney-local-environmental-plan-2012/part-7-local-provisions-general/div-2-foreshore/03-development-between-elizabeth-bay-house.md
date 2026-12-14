@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "7 — Local provisions—general / Division 2 Foreshore development"
 clause: "7.12"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [coastal]
 ---
 

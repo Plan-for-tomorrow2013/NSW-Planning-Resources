@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Local provisions—general"
 clause: "6.12"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 defined_terms: ["Bankstown City Centre", "commercial premises", "dwelling", "shop top housing", "Special Provisions Map"]
 ---
 

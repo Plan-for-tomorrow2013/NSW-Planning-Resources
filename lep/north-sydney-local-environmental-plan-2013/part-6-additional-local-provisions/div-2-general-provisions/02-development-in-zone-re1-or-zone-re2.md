@@ -4,7 +4,7 @@ council: "North Sydney Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 2 General provisions"
 clause: "6.7"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [R2, R3, R4, E1, E2, E3, MU1, RE1, RE2, C4, W4]
 tags: [bushland, floor-space-ratio, height-of-buildings]
 defined_terms: ["floor space ratio", "recreation area"]

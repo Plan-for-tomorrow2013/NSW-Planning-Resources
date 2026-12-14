@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.2"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 tags: [biodiversity, bushland]
 defined_terms: ["biodiversity", "ecologically sustainable development", "residential accommodation", "the Act", "waterway"]
 ---

@@ -4,7 +4,7 @@ council: "Port Stephens Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.7"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [RU5, R2, C4]
 tags: [dwelling-houses]
 defined_terms: ["dwelling house", "residential accommodation", "sewage reticulation system"]

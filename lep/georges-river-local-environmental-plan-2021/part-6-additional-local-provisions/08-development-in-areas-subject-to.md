@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.8"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 tags: [airports-and-airspace, tourist-accommodation]
 defined_terms: ["airport", "business premises", "centre-based child care facility", "dwelling", "educational establishment", "entertainment facility", "health services facility", "hostel", "light industry", "office premises", "place of public worship", "public administration building", "residential accommodation", "retail premises", "tourist and visitor accommodation"]
 ---

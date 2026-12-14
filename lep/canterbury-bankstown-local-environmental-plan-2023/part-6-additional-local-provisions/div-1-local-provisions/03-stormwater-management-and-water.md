@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Local provisions—general"
 clause: "6.3"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 zones: [R2, R3, R4, E1, E3, E4, MU1, SP1, SP2, SP4, RE1, RE2]
 tags: [bushland, flood, groundwater, waterways-and-wetlands]
 defined_terms: ["waterway"]

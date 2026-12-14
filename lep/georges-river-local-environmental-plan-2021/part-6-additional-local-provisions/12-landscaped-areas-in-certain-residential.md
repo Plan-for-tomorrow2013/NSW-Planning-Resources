@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.12"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 zones: [R2, R3, R4, C2]
 tags: [biodiversity, bushland, coastal, community-title, complying-development, dual-occupancy, dwelling-houses, strata-title, subdivision]
 defined_terms: ["biodiversity", "dual occupancy", "dwelling", "dwelling house", "Foreshore Scenic Protection Area Map", "landscaped area", "native fauna", "semi-detached dwelling", "site area", "watercourse"]

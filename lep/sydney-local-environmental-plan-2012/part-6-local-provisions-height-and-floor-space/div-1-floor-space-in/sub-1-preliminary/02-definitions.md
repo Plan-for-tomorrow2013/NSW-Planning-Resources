@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 1 Floor space in Central Sydney / Subdivision 1 Preliminary"
 clause: "6.2"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [floor-space-ratio]
 defined_terms: ["Floor Space Ratio Map", "Opportunity Sites Map"]
 ---

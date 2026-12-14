@@ -3,7 +3,7 @@ title: "Dictionary — A"
 council: "Georges River Council"
 document_type: LEP
 dictionary_range: "A"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 tags: [dictionary]
 ---
 
@@ -31,6 +31,10 @@ tags: [dictionary]
 ### Acid Sulfate Soils Map
 
 *Acid Sulfate Soils Map* means the *Georges River Local Environmental Plan 2021 Acid Sulfate Soils Map*.
+
+### Active Street Frontages Map
+
+*Active Street Frontages Map* means the *Georges River Local Environmental Plan 2021 Active Street Frontages Map*.
 
 ### Activity Hazard Risk Map
 

@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.12"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 zones: [R1, R3, R4, E1, E2, E3, E4, E5, MU1, SP3, W4]
 tags: [design-excellence]
 defined_terms: ["Coffs Harbour Jetty Foreshore Precinct", "ecologically sustainable development"]

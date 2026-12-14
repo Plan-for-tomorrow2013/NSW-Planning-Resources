@@ -4,7 +4,7 @@ council: "North Sydney Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.3"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [R2, R3, C4]
 tags: [height-of-buildings, zone-boundaries]
 defined_terms: ["dwelling", "Height of Buildings Map", "public reserve", "storey"]

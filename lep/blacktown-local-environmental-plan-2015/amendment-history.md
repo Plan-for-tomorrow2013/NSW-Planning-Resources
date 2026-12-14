@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Blacktown City Council"
 document_type: LEP
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 ---
 
 # Amendment history
 
-82 instruments have amended this LEP.
+84 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -95,13 +95,15 @@ last_verified: 2026-07-31
 |  | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
 |  | (376) | *Blacktown Local Environmental Plan 2015 (Amendment No 39)*. LW 24.7.2026. Date of commencement, on publication on LW, cl 2. |
 |  | (391) | *Blacktown Local Environmental Plan 2015 (Amendment No 37)*. LW 31.7.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (722) | *State Environmental Planning Policy (Precincts—Central River City) Amendment (Marsden Park North and West Schofields Precincts) 2026*. LW 4.12.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (726) | *Blacktown Local Environmental Plan Amendment (Housing and Planning Systems) 2026*. LW 7.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
 | Clause | Amendment |
 |---|---|
 | Cl 1.8A | Am 2019 (621), Sch 5[1]; 2026 (165), Sch 1[1]. |
-| Cl 1.9 | Am 2026 (165), Sch 1[2]. |
+| Cl 1.9 | Am 2026 (165), Sch 1[2]; 2026 (726), Sch 1[1]. |
 | Cl 1.9A | Am 2019 (621), Sch 5[2]-[4]. |
 | Cl 2.1 | Am 2022 (830), Sch 1.2[1]. |
 | Land Use Table | Am 2017 (493), Sch 1.1 [1] [2]; 2017 (583), cl 4 (1); 2018 (429), Sch 1 [1]-[9]; 2018 (488), Sch 1.1 [1]; 2019 (137), Sch 6 [1]; 2019 (621), Sch 3; 2022 (314), Sch 1; 2022 (830), Sch 1.2[2]; 2023 (458), Sch 2.6. |
@@ -128,6 +130,6 @@ last_verified: 2026-07-31
 | Cl 7.17 | Ins 2026 (165), Sch 1[5]. |
 | Sch 1 | Am 2015 No 58, Sch 2.3 [1]; 2017 (218), cl 4; 2017 (583), cl 4 (2); 2019 (110), cl 4; 2022 (129), Sch 1[5] [6]; 2022 (830), Sch 1.2[7] [8]; 2023 (664), Sch 3.2[3]; 2026 (26), Sch 1; 2026 (165), Sch 1[6]. |
 | Sch 4 | Am 2019 (94), cl 4; 2020 (82), Sch 1[1] [2]; 2020 (83), cl 4; 2020 (262), cl 5; 2020 (689), cl 4; 2020 (756), Sch 1; 2021 (294), cl 5; 2025 (114), Sch 1; 2026 (165), Sch 1[7]; 2026 (376), Sch 1; 2026 (391), Sch 1. |
-| Sch 5 | Am 2015 No 58, Sch 2.3 [2]; 2018 (429), Sch 1 [14]-[22]; 2020 (252), Sch 2. |
+| Sch 5 | Am 2015 No 58, Sch 2.3 [2]; 2018 (429), Sch 1 [14]-[22]; 2020 (252), Sch 2; 2026 (722), Sch 5[1]. |
 | Dictionary | Am 2020 (82), Sch 1[3]; 2020 (197), Sch 1[3]; 2020 (481), Sch 1[4]; 2023 (554), Sch 2.2[3]; 2026 (165), Sch 1[8]. |
 | Maps | Am 2015 (430), cl 4; 2016 (290), cl 4; 2016 (728), cl 4; 2017 (321), cl 4; 2017 (556), cl 4; 2018 (429), cl 4; 2018 (481), cl 4; 2019 (138), cl 3; 2020 (82), cl 4; 2020 (197), cl 4; 2020 (252), cl 3; 2020 (262), cl 4; 2020 (395), cl 4; 2020 (429), cl 4; 2020 (439), cl 4; 2020 (440), cl 4; 2020 (481), cl 4; 2020 (756), cl 4; 2021 (294), cl 4. Entries discontinued from July 2021 when responsibility for map updates moved to Department of Planning, Industry and Environment. |

@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 1 Floor space in Central Sydney / Subdivision 3 Heritage floor space"
 clause: "6.11"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [floor-space-ratio, heritage]
 defined_terms: ["Central Sydney", "City of Sydney Competitive Design Policy", "floor space ratio", "gross floor area"]
 ---

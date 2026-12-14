@@ -2,7 +2,7 @@
 title: "Schedule 4 — Classification and reclassification of public land"
 council: "Hornsby Shire Council"
 document_type: LEP
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 ---
 
 # Schedule 4 Classification and reclassification of public land

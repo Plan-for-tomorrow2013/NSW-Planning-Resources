@@ -4,7 +4,7 @@ council: "Fairfield City Council"
 document_type: LEP
 part: "7 — Additional local clauses—Town Centres"
 clause: "7.10"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [design-excellence, height-of-buildings]
 defined_terms: ["ecologically sustainable development", "Height of Buildings Map", "Town Centre Precinct Map"]
 ---

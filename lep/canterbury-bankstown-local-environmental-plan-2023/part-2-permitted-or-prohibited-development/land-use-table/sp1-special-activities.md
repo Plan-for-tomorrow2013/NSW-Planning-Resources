@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 zone_code: SP1
 zone: "Special Activities"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 zones: [SP1]
 tags: [land-use-table, special-purpose-zones]
 ---

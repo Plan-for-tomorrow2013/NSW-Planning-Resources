@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.15"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 zones: [SP1, RE1]
 tags: [height-of-buildings]
 defined_terms: ["car park", "Height of Buildings Map", "Key Sites Map", "Land Zoning Map", "retail premises"]

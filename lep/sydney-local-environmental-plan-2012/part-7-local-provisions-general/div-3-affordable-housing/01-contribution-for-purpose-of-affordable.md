@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "7 — Local provisions—general / Division 3 Affordable housing"
 clause: "7.13"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 zones: [E4]
 tags: [affordable-housing, tourist-accommodation]
 defined_terms: ["affordable housing", "Central Sydney", "City of Sydney", "dwelling", "Green Square", "gross floor area", "Locality and Site Identification Map", "residential accommodation", "southern employment land", "tourist and visitor accommodation", "Ultimo-Pyrmont"]

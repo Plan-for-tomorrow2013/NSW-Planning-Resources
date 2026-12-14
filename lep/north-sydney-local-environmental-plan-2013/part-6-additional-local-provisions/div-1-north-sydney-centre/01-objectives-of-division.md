@@ -4,7 +4,7 @@ council: "North Sydney Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 North Sydney Centre"
 clause: "6.1"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [RE1]
 defined_terms: ["landscaped area", "North Sydney Centre", "North Sydney Centre Map"]
 ---

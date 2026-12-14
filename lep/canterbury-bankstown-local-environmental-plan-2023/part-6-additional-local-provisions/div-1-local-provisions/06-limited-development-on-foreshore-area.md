@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Local provisions—general"
 clause: "6.6"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 tags: [coastal, flood, waterways-and-wetlands]
 defined_terms: ["boat shed", "building line", "Foreshore Building Line Map", "mean high water mark", "swimming pool", "waterbody", "waterway", "wetland"]
 ---

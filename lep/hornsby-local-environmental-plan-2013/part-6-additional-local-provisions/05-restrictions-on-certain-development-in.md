@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.6"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 zones: [RU5]
 defined_terms: ["dwelling", "gross floor area", "health consulting rooms", "medical centre", "office premises", "take away food and drink premises"]
 ---

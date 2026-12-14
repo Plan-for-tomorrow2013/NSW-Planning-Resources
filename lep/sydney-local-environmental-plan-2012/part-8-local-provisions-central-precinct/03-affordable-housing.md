@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "8 — Local provisions—Central Precinct"
 clause: "8.3"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [affordable-housing]
 defined_terms: ["affordable housing", "Central Precinct", "gross floor area", "residential accommodation"]
 ---

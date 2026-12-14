@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 zone_code: R5
 zone: "Large Lot Residential"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 zones: [R5]
 tags: [land-use-table, residential-zones]
 ---

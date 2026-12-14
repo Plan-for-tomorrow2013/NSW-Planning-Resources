@@ -1,7 +1,7 @@
 ---
 title: "Georges River Local Environmental Plan 2021"
 document_id: epi-2021-0587
-current_from: 2026-10-09
+current_from: 2026-12-11
 council: "Georges River Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Georges River Council"
 - Instrument number: [2021-587]
 - Made: 2021-10-08
 - Gazette reference: LW 8 October 2021
-- This version valid from: 2026-10-09
-- Latest amendment included: epi-2026-0560
+- This version valid from: 2026-12-11
+- Latest amendment included: epi-2026-0743
 
 ## Parts
 
@@ -25,6 +25,7 @@ council: "Georges River Council"
 | Part 4 | Principal development standards | [part-4-principal-development-standards/](part-4-principal-development-standards/_index.md) |
 | Part 5 | Miscellaneous provisions | [part-5-miscellaneous-provisions/](part-5-miscellaneous-provisions/_index.md) |
 | Part 6 | Additional local provisions | [part-6-additional-local-provisions/](part-6-additional-local-provisions/_index.md) |
+| Part 7 | Additional local provisions—Beverly Hills Town Centre West | [part-7-additional-local-provisions-beverly/](part-7-additional-local-provisions-beverly/_index.md) |
 
 ## Schedules
 
@@ -39,7 +40,7 @@ council: "Georges River Council"
 
 ## Dictionary
 
-[`dictionary/_index.md`](dictionary/_index.md) — 321 defined terms, one file per starting letter.
+[`dictionary/_index.md`](dictionary/_index.md) — 323 defined terms, one file per starting letter.
 
 ## Amendment history
 

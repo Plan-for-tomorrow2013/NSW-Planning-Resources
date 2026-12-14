@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1A"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 zones: [R2, R3, R4]
 tags: [coastal, dual-occupancy, lot-size, subdivision]
 defined_terms: ["dual occupancy", "Foreshore Scenic Protection Area Map"]

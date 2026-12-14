@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Local provisions—general"
 clause: "6.41"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 tags: [affordable-housing, floor-space-ratio, height-of-buildings, seniors-housing]
 defined_terms: ["affordable housing", "building height", "floor space ratio", "gross floor area", "Incentive Floor Space Ratio Map", "Incentive Height of Buildings Map", "residential accommodation", "seniors housing"]
 ---

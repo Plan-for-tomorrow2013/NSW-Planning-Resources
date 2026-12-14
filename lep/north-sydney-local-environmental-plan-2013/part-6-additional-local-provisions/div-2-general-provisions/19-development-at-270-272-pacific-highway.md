@@ -4,7 +4,7 @@ council: "North Sydney Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 2 General provisions"
 clause: "6.19D"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [floor-space-ratio]
 defined_terms: ["floor space ratio", "Floor Space Ratio Map", "gross floor area", "ground level (finished)", "neighbourhood shop", "residential accommodation", "retail premises"]
 ---

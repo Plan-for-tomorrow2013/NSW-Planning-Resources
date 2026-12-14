@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "8 — Hornsby Transport Oriented Development Precinct / Division 1 General"
 clause: "8.2"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 tags: [affordable-housing]
 defined_terms: ["affordable housing", "Hornsby Precinct Design Guide", "Hornsby Transport Oriented Development Precinct"]
 ---

@@ -4,7 +4,7 @@ council: "Port Stephens Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.9"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [C2, C3, C4, W4]
 tags: [dwelling-houses, secondary-dwellings]
 defined_terms: ["dwelling house", "secondary dwelling"]

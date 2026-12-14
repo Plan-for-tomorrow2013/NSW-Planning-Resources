@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "6 — Additional local provisions / Division 2 Belmore and Lakemba Precinct / Subdivision 3 Access laneway extensions"
 clause: "6.83"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 tags: [floor-space-ratio, height-of-buildings]
 defined_terms: ["Belmore and Lakemba Precinct", "building height", "floor space ratio", "Incentive Floor Space Ratio Map", "Incentive Height of Buildings Map", "site area", "Special Provisions Map"]
 ---

@@ -3,7 +3,7 @@ title: "Schedule 5, Part 1 — Heritage items"
 council: "Blacktown City Council"
 document_type: LEP
 clause: "Schedule 5 (Clause 5.10)"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 tags: [heritage, heritage-items]
 ---
 
@@ -46,9 +46,6 @@ tags: [heritage, heritage-items]
 | Kellyville Ridge | Place—Battle of Vinegar Hill | 712-746 Windsor Road | Lot 1, DP 1160179 | Local | I32 |
 | Kings Park | Church—St Anthony's | 14 Bowmans Road | Lot 120, DP 1039119 | Local | I33 |
 | Marayong | Church | 116 Quakers Road | Part of Lot 101, DP 1013737 | Local | I34 |
-| Marsden Park | House | 142 Clifton Road | Part of Lot 13, DP 1358 | Local | I35 |
-| Marsden Park | School building | Garfield Road West | Lot 1, DP 911095 | Local | I36 |
-| Marsden Park | Cemetery—St Phillips | Richmond Road | Part of Lot 1, DP 584309 | Local | I37 |
 | Minchinbury | Trees—rows of Olives | Minchin Drive | Lots 9118 and 9119, DP 730969 and Lot 8078, DP 732456 | Local | I38 |
 | Minchinbury | Minchinbury Winery (former) | Minchin Drive | Lot 108, DP 1025949 | Local | I39 |
 | Mount Druitt | School building—Colyton Public School | Great Western Highway | Part of Lot 1, DP 540163 | Local | I40 |
@@ -85,15 +82,12 @@ tags: [heritage, heritage-items]
 | Riverstone | Church—St Paul's Anglican Church | 19 Elizabeth Street (also known as 40 Hunter Street) | Lot 23, Section C, DP 712 | Local | I73 |
 | Riverstone | House | 52 Elizabeth Street | Lot D, DP 413564 | Local | I74 |
 | Riverstone | House | 64 Elizabeth Street | Lot 1, DP 627842 | Local | I75 |
-| Riverstone | House—Redgate | 20 Farm Road (corner Richards Road) | Part of Lot 38, DP 2518 | Local | I76 |
 | Riverstone | Riverstone Public School (former) | Corner of Garfield Road East and Piccadilly Street | Part of Lots 22-26, DP 1444 | Local | I81 |
 | Riverstone | Former Butcher Shop | 4 Garfield Road East | Part of Lot 10, DP 736235 | Local | I78 |
 | Riverstone | Shops—Parrington Terrace | 39, 39A, 41 and 41A Garfield Road East | Lot 39, DP 864977 and Lots 4 and 5, DP 261340 | Local | I77 |
 | Riverstone | Church—St Andrew's Uniting Church | 62 Garfield Road East (Corner Oxford Street) | Lot 2, DP 615353 | Local | I79 |
 | Riverstone | House and shop | 76-78 Garfield Road East | Lots 11 and 12, DP 1444 | Local | I80 |
 | Riverstone | Bicentennial Museum—formerly public school, then Masonic Hall | 81 Garfield Road East | Part of Lot 2, DP 588227 | Local | I82 |
-| Riverstone | Cemetery—Riverstone General | Garfield Road West | Lot 7301, DP 1140673 | Local | I97 |
-| Riverstone | House and slab cottage | 180 Garfield Road West | Lots 17-18, Section 16, DP 1477 | Local | I83 |
 | Riverstone | House | 17 George Street | Lot 2, DP 873546 | Local | I84 |
 | Riverstone | House | 25 King Street | Lot 2, DP 302145 | Local | I95 |
 | Riverstone | House | 27 King Street | Lot 1, DP 302145 | Local | I96 |

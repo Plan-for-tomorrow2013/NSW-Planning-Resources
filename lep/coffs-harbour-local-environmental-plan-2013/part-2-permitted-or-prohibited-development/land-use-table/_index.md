@@ -2,7 +2,7 @@
 title: "Land Use Table"
 council: "Coffs Harbour City Council"
 document_type: LEP
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 ---
 
 # Land Use Table

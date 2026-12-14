@@ -3,10 +3,10 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Hornsby Shire Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 zones: [E1]
 tags: [additional-permitted-uses]
-defined_terms: ["Additional Permitted Uses Map", "boat launching ramp", "business premises", "camping ground", "car park", "caravan park", "marina", "residential flat building", "restaurant or cafe", "specialised retail premises", "take away food and drink premises", "water recreation structure"]
+defined_terms: ["Additional Permitted Uses Map", "boat launching ramp", "business premises", "camping ground", "car park", "caravan park", "data centre", "Land Zoning Map", "marina", "residential flat building", "restaurant or cafe", "specialised retail premises", "take away food and drink premises", "water recreation structure"]
 ---
 
 # Schedule 1 Additional permitted uses
@@ -101,3 +101,11 @@ This clause applies to land identified as "Area 10" on the *Additional Permitted
 
 **(2)**
 Development for the purposes of residential flat buildings is permitted with development consent.
+
+## 11 Use of certain land in Zone E1
+
+**(1)**
+This clause applies to land in Zone E1 Local Centre, other than land identified as "Area 1" on the *Land Zoning Map*.
+
+**(2)**
+Development for the purposes of light industries, other than data centres, is permitted with development consent.

@@ -2,18 +2,18 @@
 title: "Dictionary"
 council: "City of Canterbury Bankstown"
 document_type: LEP
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 ---
 
 # Dictionary
 
-332 defined terms, split one file per starting letter.
+333 defined terms, split one file per starting letter.
 
 | Letter | Terms | File |
 |---|---|---|
 | A | 25 | [a.md](a.md) |
 | B | 24 | [b.md](b.md) |
-| C | 30 | [c.md](c.md) |
+| C | 31 | [c.md](c.md) |
 | D | 11 | [d.md](d.md) |
 | E | 18 | [e.md](e.md) |
 | F | 18 | [f.md](f.md) |

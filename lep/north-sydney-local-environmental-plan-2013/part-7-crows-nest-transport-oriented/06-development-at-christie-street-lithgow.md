@@ -4,7 +4,7 @@ council: "North Sydney Council"
 document_type: LEP
 part: "7 — Crows Nest Transport Oriented Development Precinct"
 clause: "7.6"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [floor-space-ratio, height-of-buildings]
 defined_terms: ["building height", "floor space ratio", "Incentive Height of Buildings Map", "site area"]
 ---

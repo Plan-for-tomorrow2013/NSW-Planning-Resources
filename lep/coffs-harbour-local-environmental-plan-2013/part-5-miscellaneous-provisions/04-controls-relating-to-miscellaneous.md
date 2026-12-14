@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.4"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 zones: [E3, E4, E5, W4]
 tags: [agritourism, home-business, secondary-dwellings]
 defined_terms: ["artisan food and drink industry", "bed and breakfast accommodation", "dwelling", "farm stay accommodation", "gross floor area", "home business", "home industry", "industrial retail outlet", "kiosk", "neighbourhood shop", "neighbourhood supermarket", "roadside stall", "rural industry", "secondary dwelling"]

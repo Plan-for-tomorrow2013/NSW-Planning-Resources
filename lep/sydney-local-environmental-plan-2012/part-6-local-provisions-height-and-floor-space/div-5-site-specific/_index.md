@@ -2,7 +2,7 @@
 title: "Division 5 Site specific provisions"
 council: "City of Sydney"
 document_type: LEP
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 ---
 
 # Division 5 Site specific provisions
@@ -64,3 +64,4 @@ last_verified: 2026-10-09
 | 6.60N | Explorer Street, Eveleigh | [52-explorer-street-eveleigh.md](52-explorer-street-eveleigh.md) |
 | 6.60O | 383-395A Kent Street, Sydney | [53-383-395a-kent-street-sydney.md](53-383-395a-kent-street-sydney.md) |
 | 6.60P | 881-885 Bourke Street and 207-229 Young Street, Waterloo | [54-881-885-bourke-street-and-207-229-young.md](54-881-885-bourke-street-and-207-229-young.md) |
+| 6.60Q | 56, 58 and 60 Pitt Street and 3 Spring Street | [55-56-58-and-60-pitt-street-and-3-spring.md](55-56-58-and-60-pitt-street-and-3-spring.md) |

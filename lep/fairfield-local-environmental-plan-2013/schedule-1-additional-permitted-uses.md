@@ -3,10 +3,10 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Fairfield City Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [E1, E4]
 tags: [additional-permitted-uses, floor-space-ratio, height-of-buildings, tourist-accommodation]
-defined_terms: ["building height", "business premises", "car park", "cemetery", "commercial premises", "floor space ratio", "food and drink premises", "gross floor area", "hardware and building supplies", "health consulting rooms", "hotel or motel accommodation", "Key Sites Map", "medical centre", "mezzanine", "multi dwelling housing", "neighbourhood shop", "office premises", "plant nursery", "recreation facility (indoor)", "registered club", "residential flat building", "restaurant or cafe", "retail premises", "service station", "sex services premises", "small bar", "specialised retail premises", "storage premises", "storey", "take away food and drink premises", "timber yard", "tourist and visitor accommodation", "transport depot", "vehicle repair station", "warehouse or distribution centre"]
+defined_terms: ["building height", "business premises", "car park", "cemetery", "commercial premises", "floor space ratio", "food and drink premises", "gross floor area", "hardware and building supplies", "health consulting rooms", "hotel or motel accommodation", "Key Sites Map", "medical centre", "mezzanine", "multi dwelling housing", "office premises", "plant nursery", "registered club", "residential flat building", "restaurant or cafe", "retail premises", "service station", "sex services premises", "small bar", "specialised retail premises", "storage premises", "storey", "take away food and drink premises", "timber yard", "tourist and visitor accommodation", "transport depot", "vehicle repair station", "warehouse or distribution centre"]
 ---
 
 # Schedule 1 Additional permitted uses
@@ -210,16 +210,9 @@ Development for the following purposes is permitted with development consent if 
 **(3)**
 Adjoining premises that share a pedestrian access point or other direct internal links are taken to be a single premises.
 
-## 23 Use of certain land at 17-23 Longfield Street, Cabramatta
+## 23
 
-**(1)**
-This clause applies to land identified as "24" on the *Key Sites Map*.
-
-**(2)**
-Development for the purposes of a recreation facility (indoor) and take away food and drink premises is permitted with development consent.
-
-**(3)**
-Despite subclause (2), development for the purposes of neighbourhood shops and take away food and drink premises is permitted only if the combined gross floor area of the development does not exceed 160m2.
+(Repealed)
 
 ## 24 Use of certain land at 661 and 673-683 Smithfield Road, Edensor Park
 

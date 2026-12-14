@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1C"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 zones: [R2, R3, R4]
 tags: [dwelling-houses, lot-size]
 defined_terms: ["Clause Application Map", "dwelling house"]

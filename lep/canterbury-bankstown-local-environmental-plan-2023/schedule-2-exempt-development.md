@@ -3,10 +3,10 @@ title: "Schedule 2 — Exempt development"
 council: "City of Canterbury Bankstown"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-09-25
-zones: [MU1]
+last_verified: 2026-12-11
+zones: [E1, MU1]
 tags: [complying-development, exempt-development]
-defined_terms: ["Bankstown City Centre", "food and drink premises", "signage", "the Act"]
+defined_terms: ["Bankstown City Centre", "Campsie Town Centre", "food and drink premises", "signage", "the Act"]
 ---
 
 # Schedule 2 Exempt development
@@ -37,10 +37,11 @@ Maximum duration at a location—7 consecutive days.
 Must only operate between 6am and 11pm, Monday to Thursday, Sunday and public holidays.
 
 **(2)**
-Must be carried out on land in Zone E2 or MU1.
+Must only be carried out on the following land—
+- (a) for the Bankstown City Centre—land in Zone E2 or MU1,
+- (b) for the Campsie Town Centre—land in Zone E1 or MU1.
 
-**(3)**
-Must be carried out on land in the Bankstown City Centre.
+**(3)** (Repealed)
 
 ## Community events
 
@@ -62,10 +63,11 @@ Maximum duration at a location—2 days per year.
 Must only operate between 6am and 11pm, Fridays and Saturdays.
 
 **(2)**
-Must be carried out on land in Zone E2 or MU1.
+Must only be carried out on the following land—
+- (a) for the Bankstown City Centre—land in Zone E2 or MU1,
+- (b) for the Campsie Town Centre—land in Zone E1 or MU1.
 
-**(3)**
-Must be carried out on land in the Bankstown City Centre.
+**(3)** (Repealed)
 
 ## Mobile food and drink outlets
 
@@ -73,10 +75,11 @@ Must be carried out on land in the Bankstown City Centre.
 Must only operate between 6am and 11pm, Fridays and Saturdays.
 
 **(2)**
-Must be carried out on land in Zone E2 or MU1.
+Must only be carried out on the following land—
+- (a) for the Bankstown City Centre—land in Zone E2 or MU1,
+- (b) for the Campsie Town Centre—land in Zone E1 or MU1.
 
-**(3)**
-Must be carried out on land in the Bankstown City Centre.
+**(3)** (Repealed)
 
 ## Public domain signage
 
@@ -98,10 +101,11 @@ Must be carried out by or on behalf of the Council.
 Must only operate between 6am and 11pm, Fridays and Saturdays.
 
 **(2)**
-Must be carried out on land in Zone E2 or MU1.
+Must only be carried out on the following land—
+- (a) for the Bankstown City Centre—land in Zone E2 or MU1,
+- (b) for the Campsie Town Centre—land in Zone E1 or MU1.
 
-**(3)**
-Must be carried out on land in the Bankstown City Centre.
+**(3)** (Repealed)
 
 ## Shops
 
@@ -109,10 +113,11 @@ Must be carried out on land in the Bankstown City Centre.
 Must only operate between 6am and midnight, Fridays and Saturdays.
 
 **(2)**
-Must be carried out on land in Zone E2 or MU1.
+Must only be carried out on the following land—
+- (a) for the Bankstown City Centre—land in Zone E2 or MU1,
+- (b) for the Campsie Town Centre—land in Zone E1 or MU1.
 
-**(3)**
-Must be carried out on land in the Bankstown City Centre.
+**(3)** (Repealed)
 
 ## Take away food and drink premises
 
@@ -120,10 +125,11 @@ Must be carried out on land in the Bankstown City Centre.
 Must only operate between 6am and 11pm, Fridays and Saturdays.
 
 **(2)**
-Must be carried out on land in Zone E2 or MU1.
+Must only be carried out on the following land—
+- (a) for the Bankstown City Centre—land in Zone E2 or MU1,
+- (b) for the Campsie Town Centre—land in Zone E1 or MU1.
 
-**(3)**
-Must be carried out on land in the Bankstown City Centre.
+**(3)** (Repealed)
 
 ## Waste storage containers on private land
 

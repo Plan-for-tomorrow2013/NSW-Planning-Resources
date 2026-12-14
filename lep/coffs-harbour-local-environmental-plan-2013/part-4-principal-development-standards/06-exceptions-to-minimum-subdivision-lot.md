@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2A"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 zones: [RU2]
 tags: [dual-occupancy, dwelling-houses, lot-size, subdivision]
 defined_terms: ["agriculture", "dual occupancy", "dwelling house", "Lot Size Map"]

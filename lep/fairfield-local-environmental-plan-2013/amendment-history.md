@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Fairfield City Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 ---
 
 # Amendment history
 
-93 instruments have amended this LEP.
+94 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -106,6 +106,7 @@ last_verified: 2026-07-01
 |  | (594) | *Fairfield Local Environmental Plan 2013 (Amendment No 49)*. LW 31.10.2025. Date of commencement, on publication on LW, cl 2. |
 | 2026 | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
 |  | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
+|  | (742) | *Fairfield Local Environmental Plan 2013 (Amendment No 50)*. LW 11.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
@@ -144,7 +145,7 @@ last_verified: 2026-07-01
 | Cll 7.9, 7.10 | Ins 2020 (251), Sch 1[3]. |
 | Cl 7.11 | Ins 2020 (526), Sch 1[8]. |
 | Cl 7.12 | Ins 2024 (172), Sch 1[10]. |
-| Sch 1 | Am 2014 (131), Sch 1; 2015 (7), cl 5; 2015 (393), cl 4; 2017 (511), cl 5; 2018 (488), Sch 1.2; 2018 (605), Sch 1 [2] [3]; 2019 (104), Sch 1; 2019 (106), cl 5; 2020 (526), Sch 1[9]; 2021 (566), cl 5; 2022 (568), cl 5; 2022 (829), Sch 1.7[7] [8] (am 2023 (82), Sch 1.3[3]); 2023 (414), cl 4. |
+| Sch 1 | Am 2014 (131), Sch 1; 2015 (7), cl 5; 2015 (393), cl 4; 2017 (511), cl 5; 2018 (488), Sch 1.2; 2018 (605), Sch 1 [2] [3]; 2019 (104), Sch 1; 2019 (106), cl 5; 2020 (526), Sch 1[9]; 2021 (566), cl 5; 2022 (568), cl 5; 2022 (829), Sch 1.7[7] [8] (am 2023 (82), Sch 1.3[3]); 2023 (414), cl 4; 2026 (742), Sch 1[1]. |
 | Sch 2 | Am 2020 (690), Sch 1[6]-[8]; 2022 (72), Sch 1.17[2]; 2022 (829), Sch 1.7[9]. |
 | Sch 4 | Am 2014 (595), Sch 1 [1] [2]; 2016 (19), Sch 1. |
 | Sch 5 | Am 2018 (605), Sch 1 [4] [5]; 2020 (526), Sch 1[10]; 2020 (690), Sch 1[9]-[21]; 2024 (172), Sch 1[11]-[13]. |

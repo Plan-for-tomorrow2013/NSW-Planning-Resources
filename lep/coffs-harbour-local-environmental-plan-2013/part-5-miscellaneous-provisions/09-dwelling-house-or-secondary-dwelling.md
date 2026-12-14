@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.9"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 tags: [dwelling-houses, not-adopted, secondary-dwellings]
 ---
 

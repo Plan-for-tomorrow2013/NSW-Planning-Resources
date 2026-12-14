@@ -3,7 +3,7 @@ title: "Dictionary — L"
 council: "Tweed Shire Council"
 document_type: LEP
 dictionary_range: "L"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 tags: [dictionary]
 ---
 
@@ -56,6 +56,10 @@ tags: [dictionary]
 
 *livestock processing industry* means a building or place used for the commercial production of products derived from the slaughter of animals (including poultry) or the processing of skins or wool of animals and includes abattoirs, knackeries, tanneries, woolscours and rendering plants.
 > Note: Livestock processing industries are a type of [*rural industry*](r.md#rural-industry)—see the definition of that term in this Dictionary.
+
+### Local Clauses Map
+
+*Local Clauses Map* means the *Tweed Local Environmental Plan 2014 Local Clauses Map*.
 
 ### local distribution premises
 

@@ -1,7 +1,7 @@
 ---
 title: "Coffs Harbour Local Environmental Plan 2013"
 document_id: epi-2013-0564
-current_from: 2026-10-02
+current_from: 2026-12-11
 council: "Coffs Harbour City Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Coffs Harbour City Council"
 - Instrument number: [2013-564]
 - Made: 2013-09-27
 - Gazette reference: LW 27 September 2013
-- This version valid from: 2026-10-02
-- Latest amendment included: epi-2026-0549
+- This version valid from: 2026-12-11
+- Latest amendment included: epi-2026-0741
 
 ## Parts
 

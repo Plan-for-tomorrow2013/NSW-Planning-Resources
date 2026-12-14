@@ -3,7 +3,7 @@ title: "Schedule 2 — Exempt development"
 council: "North Sydney Council"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [R3, R4, E1, E2, E3, MU1, W4]
 tags: [coastal, complying-development, dual-occupancy, dwelling-houses, exempt-development, heritage, heritage-conservation-areas, heritage-items, temporary-uses]
 defined_terms: ["attached dwelling", "business premises", "dual occupancy", "dwelling house", "ground level (existing)", "heritage conservation area", "heritage item", "multi dwelling housing", "neighbourhood shop", "office premises", "residential flat building", "retail premises", "semi-detached dwelling", "signage", "temporary structure", "the Act"]

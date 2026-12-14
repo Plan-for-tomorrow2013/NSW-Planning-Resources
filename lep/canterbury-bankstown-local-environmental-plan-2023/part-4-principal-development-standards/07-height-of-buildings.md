@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.3"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 zones: [R2, R4, E3]
 tags: [dual-occupancy, dwelling-houses, height-of-buildings, heritage, heritage-conservation-areas, heritage-items, secondary-dwellings, zone-boundaries]
 defined_terms: ["building height", "Clause Application Map", "dual occupancy", "dwelling", "dwelling house", "ground level (existing)", "Height of Buildings Map", "heritage conservation area", "heritage item", "secondary dwelling", "storey"]

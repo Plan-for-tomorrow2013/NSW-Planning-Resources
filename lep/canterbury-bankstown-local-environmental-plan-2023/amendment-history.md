@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "City of Canterbury Bankstown"
 document_type: LEP
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 ---
 
 # Amendment history
 
-25 instruments have amended this LEP.
+27 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -38,18 +38,20 @@ last_verified: 2026-09-25
 |  | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
 |  | (361) | *Canterbury-Bankstown Local Environmental Plan 2023 (Amendment No 12)*. LW 17.7.2026. Date of commencement, on publication on LW, cl 2. |
 |  | (533) | *Canterbury-Bankstown Local Environmental Plan 2023 (Amendment No 16)*. LW 25.9.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (601) | *Canterbury-Bankstown Local Environmental Plan 2023 (Amendment No 14)*. LW 30.10.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (739) | *Canterbury-Bankstown Local Environmental Plan 2023 (Amendment No 21)*. LW 11.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
 | Clause | Amendment |
 |---|---|
-| Cl 1.8A | Am 2024 (591), Sch 1[1]; 2025 (174), Sch 1[1]; 2026 (177), Sch 1[1]; 2026 (216), Sch 1. |
+| Cl 1.8A | Am 2024 (591), Sch 1[1]; 2025 (174), Sch 1[1]; 2026 (177), Sch 1[1]; 2026 (216), Sch 1; 2026 (601), Sch 1[1]. |
 | Cl 2.1 | Am 2024 (208), Sch 1[1] [2]; 2024 (591), Sch 1[2]; 2025 (174), Sch 1[2]-[4]. |
 | Land Use Table | Am 2024 (208), Sch 1[3]; 2024 (591), Sch 1[3]; 2025 (174), Sch 1[5] [6]; 2025 (357), Sch 1[1]; 2025 (686), Sch 1[1] [2]. |
 | Cl 4.1 | Am 2025 (174), Sch 1[7]-[9]. |
 | Cl 4.1AA | Am 2024 (208), Sch 1[4]. |
 | Cl 4.1A | Am 2024 (209), Sch 1[1] [2]; 2025 (522), Sch 1[1]; 2026 (32), Sch 1[1]; 2026 (177), Sch 1[2]. |
-| Cl 4.1B | Am 2024 (208), Sch 1[5] [6]; 2024 (209), Sch 1[3]; 2025 (174), Sch 1[10]; 2025 (253), Sch 1[1] [2]; 2025 (397), Sch 1[1]-[6]; 2026 (32), Sch 1[2]-[6]; 2026 (177), Sch 1[3]. |
+| Cl 4.1B | Am 2024 (208), Sch 1[5] [6]; 2024 (209), Sch 1[3]; 2025 (174), Sch 1[10]; 2025 (253), Sch 1[1] [2]; 2025 (397), Sch 1[1]-[6]; 2026 (32), Sch 1[2]-[6]; 2026 (177), Sch 1[3]; 2026 (601), Sch 1[2]. |
 | Cl 4.1C | Am 2024 (209), Sch 1[4]. |
 | Cl 4.3 | Am 2024 (209), Sch 1[5] [6]; 2025 (174), Sch 1[11]. |
 | Cl 4.4 | Am 2024 (209), Sch 1[7]-[9]; 2025 (522), Sch 1[2]; 2026 (32), Sch 1[7]; 2026 (177), Sch 1[4]. |
@@ -73,14 +75,14 @@ last_verified: 2026-09-25
 | Cl 6.36 | Ins 2024 (591), Sch 1[13]. |
 | Cl 6.37 | Ins 2024 (591), Sch 1[13]. Am 2025 (253), Sch 1[3]; 2025 (397), Sch 1[7]; 2026 (32), Sch 1[9]. |
 | Cl 6.37A | Ins 2025 (253), Sch 1[4]. Am 2025 (397), Sch 1[8]; 2026 (32), Sch 1[10] [11]; 2026 (177), Sch 1[5] [6]. |
-| Cl 6.38 | Ins 2024 (591), Sch 1[13]. Am 2025 (253), Sch 1[5]; 2026 (32), Sch 1[12]; 2026 (177), Sch 1[7]. |
+| Cl 6.38 | Ins 2024 (591), Sch 1[13]. Am 2025 (253), Sch 1[5]; 2026 (32), Sch 1[12]; 2026 (177), Sch 1[7]; 2026 (601), Sch 1[3]. |
 | Cl 6.39 | Ins 2024 (591), Sch 1[13]. Am 2025 (174), Sch 1[20]. |
 | Cl 6.40 | Ins 2024 (591), Sch 1[13]. |
 | Cl 6.41 | Ins 2024 (591), Sch 1[13]. Am 2025 (288), Sch 1. |
 | Cl 6.42 | Ins 2024 (591), Sch 1[13]. |
 | Cl 6.43 | Ins 2024 (591), Sch 1[13]. |
 | Cl 6.44 | Ins 2025 (174), Sch 1[21]. |
-| Cl 6.45 | Ins 2025 (253), Sch 1[6]. Am 2026 (32), Sch 1[13]-[15]; 2026 (177), Sch 1[8] [9]. |
+| Cl 6.45 | Ins 2025 (253), Sch 1[6]. Am 2026 (32), Sch 1[13]-[15]; 2026 (177), Sch 1[8] [9]; 2026 (601), Sch 1[4] [5]. |
 | Cl 6.46 | Ins 2025 (253), Sch 1[6]. |
 | Cl 6.47 | Ins 2025 (253), Sch 1[6]. |
 | Cl 6.48 | Ins 2025 (253), Sch 1[6]. Am 2026 (32), Sch 1[16]. |
@@ -90,6 +92,8 @@ last_verified: 2026-09-25
 | Cl 6.52 | Ins 2025 (253), Sch 1[6]. |
 | Cl 6.52A | Ins 2026 (361), Sch 1[1]. |
 | Cl 6.52B | Ins 2026 (533), Sch 1[1]. |
+| Cl 6.52C | Ins 2026 (601), Sch 1[6]. |
+| Cl 6.52D | Ins 2026 (601), Sch 1[6]. |
 | Part 6, Div 2 | Ins 2026 (32), Sch 1[19]. |
 | Part 6, Div 2, Subdiv 1 | Ins 2026 (32), Sch 1[19]. |
 | Cl 6.53 | Ins 2026 (32), Sch 1[19]. |
@@ -160,8 +164,25 @@ last_verified: 2026-09-25
 | Cl 6.111 | Ins 2026 (177), Sch 1[10]. |
 | Cl 6.112 | Ins 2026 (177), Sch 1[10]. |
 | Cl 6.113 | Ins 2026 (177), Sch 1[10]. |
-| Sch 1 | Am 2024 (209), Sch 1[14]-[22]; 2024 (335), Sch 1[2]; 2025 (174), Sch 1[22]-[32]; 2025 (253), Sch 1[7]; 2025 (357), Sch 1[2] [3]; 2025 (560), Sch 1; 2026 (32), Sch 1[20]; 2026 (177), Sch 1[11]; 2026 (286), Sch 2.21; 2026 (361), Sch 1[2]. |
-| Sch 2 | Am 2024 (591), Sch 1[14]; 2025 (174), Sch 1[33]. |
-| Sch 4 | Am 2025 (686), Sch 1[3]. |
-| Sch 5 | Am 2024 (209), Sch 1[23] [24]; 2024 (591), Sch 1[15]; 2025 (522), Sch 1[3]. |
-| Dictionary | Am 2024 (209), Sch 1[25]; 2024 (591), Sch 1[16]; 2025 (253), Sch 1[8]; 2025 (686), Sch 1[4]; 2026 (32), Sch 1[21]; 2026 (177), Sch 1[12]. |
+| Part 6, Div 4 | Ins 2026 (601), Sch 1[7]. |
+| Part 6, Div 4, Subdiv 1 | Ins 2026 (601), Sch 1[7]. |
+| Cl 6.114 | Ins 2026 (601), Sch 1[7]. |
+| Cl 6.115 | Ins 2026 (601), Sch 1[7]. |
+| Part 6, Div 4, Subdiv 2 | Ins 2026 (601), Sch 1[7]. |
+| Cl 6.116 | Ins 2026 (601), Sch 1[7]. |
+| Cl 6.117 | Ins 2026 (601), Sch 1[7]. |
+| Cl 6.118 | Ins 2026 (601), Sch 1[7]. |
+| Cl 6.119 | Ins 2026 (601), Sch 1[7]. |
+| Cl 6.120 | Ins 2026 (601), Sch 1[7]. |
+| Cl 6.121 | Ins 2026 (601), Sch 1[7]. |
+| Cl 6.122 | Ins 2026 (601), Sch 1[7]. |
+| Part 6, Div 4, Subdiv 3 | Ins 2026 (601), Sch 1[7]. |
+| Cl 6.123 | Ins 2026 (601), Sch 1[7]. |
+| Part 6, Div 4, Subdiv 4 | Ins 2026 (601), Sch 1[7]. |
+| Cl 6.124 | Ins 2026 (601), Sch 1[7]. |
+| Cl 6.125 | Ins 2026 (601), Sch 1[7]. |
+| Sch 1 | Am 2024 (209), Sch 1[14]-[22]; 2024 (335), Sch 1[2]; 2025 (174), Sch 1[22]-[32]; 2025 (253), Sch 1[7]; 2025 (357), Sch 1[2] [3]; 2025 (560), Sch 1; 2026 (32), Sch 1[20]; 2026 (177), Sch 1[11]; 2026 (286), Sch 2.21; 2026 (361), Sch 1[2]; 2026 (601), Sch 1[8]. |
+| Sch 2 | Am 2024 (591), Sch 1[14]; 2025 (174), Sch 1[33]; 2026 (601), Sch 1[9]-[14]. |
+| Sch 4 | Am 2025 (686), Sch 1[3]; 2026 (601), Sch 1[15] [16]. |
+| Sch 5 | Am 2024 (209), Sch 1[23] [24]; 2024 (591), Sch 1[15]; 2025 (522), Sch 1[3]; 2026 (739), Sch 1[1]. |
+| Dictionary | Am 2024 (209), Sch 1[25]; 2024 (591), Sch 1[16]; 2025 (253), Sch 1[8]; 2025 (686), Sch 1[4]; 2026 (32), Sch 1[21]; 2026 (177), Sch 1[12]; 2026 (601), Sch 1[17]. |

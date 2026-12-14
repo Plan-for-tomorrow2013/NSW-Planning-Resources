@@ -4,7 +4,7 @@ council: "Port Stephens Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2B"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [RU1, RU2, C2, C3]
 tags: [dual-occupancy, dwelling-houses, lot-size, subdivision]
 defined_terms: ["dual occupancy", "dwelling", "dwelling house", "Lot Size Map", "public reserve"]

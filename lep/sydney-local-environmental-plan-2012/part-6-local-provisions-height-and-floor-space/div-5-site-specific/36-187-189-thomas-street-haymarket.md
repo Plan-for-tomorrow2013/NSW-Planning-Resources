@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 5 Site specific provisions"
 clause: "6.58"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [design-excellence, floor-space-ratio, height-of-buildings]
 defined_terms: ["building height", "business premises", "floor space ratio", "Floor Space Ratio Map", "ground level (existing)", "Height of Buildings Map", "hotel or motel accommodation", "residential accommodation", "retail premises", "serviced apartment"]
 ---

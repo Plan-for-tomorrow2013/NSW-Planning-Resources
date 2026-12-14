@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.1"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 zones: [R2, R3, R4, E1, E2, E4, MU1, SP2, RE1, RE2, C1, C2, W2]
 tags: [waterways-and-wetlands]
 defined_terms: ["waterway"]

@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.6"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 zones: [RE1]
 tags: [complying-development, height-of-buildings, heritage, subdivision]
 defined_terms: ["Central Sydney", "Height of Buildings Map", "Oxford Street Cultural and Creative Precinct", "residential flat building", "the Act"]

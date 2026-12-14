@@ -3,7 +3,7 @@ title: "Dictionary — S"
 council: "Georges River Council"
 document_type: LEP
 dictionary_range: "S"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 tags: [dictionary]
 ---
 
@@ -145,6 +145,10 @@ but does not include a traffic sign or traffic control facilities.
 
 *spa pool* has the same meaning as in the *Swimming Pools Act 1992*.
 > Note: The term is defined to include any excavation, structure or vessel in the nature of a spa pool, flotation tank, tub or the like.
+
+### Special Provisions Map
+
+*Special Provisions Map* means the *Georges River Local Environmental Plan 2021 Special Provisions Map*.
 
 ### specialised retail premises
 

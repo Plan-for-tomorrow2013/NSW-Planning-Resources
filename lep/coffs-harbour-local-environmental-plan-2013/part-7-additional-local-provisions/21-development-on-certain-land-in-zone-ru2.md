@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.22"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 zones: [RU2]
 tags: [biodiversity]
 defined_terms: ["Artisan Food and Drink Industries and Rural Function Centres Map", "biodiversity", "function centre", "gross floor area", "mixed use development", "restaurant or cafe"]

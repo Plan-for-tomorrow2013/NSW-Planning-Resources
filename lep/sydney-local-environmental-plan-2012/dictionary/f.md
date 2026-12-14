@@ -3,7 +3,7 @@ title: "Dictionary — F"
 council: "City of Sydney"
 document_type: LEP
 dictionary_range: "F"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [dictionary]
 ---
 

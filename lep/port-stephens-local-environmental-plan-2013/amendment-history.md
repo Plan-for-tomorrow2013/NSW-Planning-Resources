@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Port Stephens Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 ---
 
 # Amendment history
 
-96 instruments have amended this LEP.
+97 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -109,6 +109,7 @@ last_verified: 2026-07-01
 |  | (211) | *Port Stephens Local Environmental Plan 2013 (Amendment No 48)*. LW 15.5.2026. Date of commencement, on publication on LW, cl 2. |
 |  | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
 |  | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
+|  | (748) | *Port Stephens Local Environmental Plan 2013 (Amendment No 49)*. LW 11.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
@@ -152,7 +153,7 @@ last_verified: 2026-07-01
 | Cl 7.25 | Ins 2025 (578), Sch 1[1]. |
 | Sch 1 | Am 2015 (726), Sch 1; 2016 (10), cl 4; 2016 (673), Sch 1; 2018 (198), cl 5; 2020 (47), cl 5; 2022 (200), cl 5; 2024 (85), Sch 1; 2026 (92), Sch 1; 2026 (211), Sch 1. |
 | Sch 2 | Am 2022 (83), Sch 1[11] [12]. |
-| Sch 4 | Am 2014 (827), cl 4 (1) (2); 2016 (329), Sch 1 [1] [2]; 2018 (18), cl 4; 2023 (521), Sch 1. |
+| Sch 4 | Am 2014 (827), cl 4 (1) (2); 2016 (329), Sch 1 [1] [2]; 2018 (18), cl 4; 2023 (521), Sch 1; 2026 (748), Sch 1[1]. |
 | Sch 5 | Am 2019 (594), Sch 1[4]-[31]; 2024 (455), Sch 1[2]. |
 | Dictionary | Am 2016 (329), Sch 1 [3]; 2017 (136), cl 4 (2); 2020 (788), Sch 1[3] [4]; 2023 (554), Sch 2.25[3]; 2025 (578), Sch 1[2]. |
 | Maps | Am 2014 (279), cl 4; 2014 (304), cl 4; 2014 (364), cl 4; 2014 (391), cl 4; 2015 (272), cl 4; 2015 (726), cl 4; 2016 (138), cl 4; 2016 (329), cl 4; 2016 (505), cl 4; 2016 (673), cl 4; 2017 (35), cl 4; 2017 (136), cl 4 (2); 2017 (177), cl 4; 2017 (502), cl 4; 2017 (656), cl 4; 2018 (118), cl 4; 2018 (179), cl 2; 2018 (198), cl 4; 2018 (270), cl 4; 2018 (515), cl 4; 2018 (635), cl 4; 2019 (38), cl 4; 2019 (594), cl 4; 2019 (619), cl 4; 2020 (47), cl 4; 2020 (462), cl 4; 2020 (761), cl 4; 2020 (788), cl 4; 2021 (110), cl 4. Entries discontinued from July 2021 when responsibility for map updates moved to Department of Planning, Industry and Environment. |

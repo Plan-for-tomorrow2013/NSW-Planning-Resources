@@ -4,7 +4,7 @@ council: "Port Stephens Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.5"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [secondary-dwellings]
 defined_terms: ["dwelling", "secondary dwelling"]
 ---

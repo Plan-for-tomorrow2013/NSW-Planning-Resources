@@ -2,7 +2,7 @@
 title: "Division 6 Pyrmont Peninsula"
 council: "City of Sydney"
 document_type: LEP
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 ---
 
 # Division 6 Pyrmont Peninsula

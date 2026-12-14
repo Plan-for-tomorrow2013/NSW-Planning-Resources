@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.2"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 zones: [E1, E2, E3, MU1]
 tags: [affordable-housing, biodiversity, design-excellence, existing-use]
 defined_terms: ["affordable housing", "biodiversity", "Coffs Harbour City Centre", "ecologically sustainable development", "the Act"]

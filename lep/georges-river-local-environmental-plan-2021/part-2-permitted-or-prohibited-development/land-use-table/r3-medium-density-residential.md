@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 zone_code: R3
 zone: "Medium Density Residential"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 zones: [R3]
 tags: [land-use-table, residential-zones]
 ---

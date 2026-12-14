@@ -3,7 +3,7 @@ title: "Schedule 6A — Sun access planes"
 council: "City of Sydney"
 document_type: LEP
 clause: "Schedule 6A clause 6.17"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 ---
 
 # Schedule 6A Sun access planes

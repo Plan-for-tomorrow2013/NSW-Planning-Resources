@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 4 Design excellence / Subdivision 2 Design excellence requirements"
 clause: "6.21D"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [affordable-housing, design-excellence, floor-space-ratio, height-of-buildings]
 defined_terms: ["Alternative Floor Space Ratio Map—Affordable Housing Sites", "Alternative Floor Space Ratio Map—Employment Sites", "building height", "Central Precinct", "Central Sydney", "floor space ratio", "Floor Space Ratio Map", "gross floor area", "ground level (existing)", "Height of Buildings Map"]
 ---

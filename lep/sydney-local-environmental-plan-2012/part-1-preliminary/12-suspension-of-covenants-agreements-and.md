@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.9A"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [biodiversity, subdivision]
 defined_terms: ["Central Sydney", "property vegetation plan", "public authority", "the Act"]
 ---

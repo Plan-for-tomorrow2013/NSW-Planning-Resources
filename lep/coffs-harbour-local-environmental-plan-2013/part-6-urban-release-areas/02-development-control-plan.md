@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "6 — Urban release areas"
 clause: "6.3"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 tags: [bush-fire, flood, subdivision, urban-release-areas]
 defined_terms: ["recreation area", "urban release area"]
 ---

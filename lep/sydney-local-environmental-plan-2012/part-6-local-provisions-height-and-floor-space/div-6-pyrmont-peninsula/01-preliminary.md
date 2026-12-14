@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 6 Pyrmont Peninsula"
 clause: "6.61"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 ---
 
 # 6.61 Preliminary

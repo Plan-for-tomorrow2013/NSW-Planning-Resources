@@ -4,7 +4,7 @@ council: "Port Stephens Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1B"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [R1, R2, R3, MU1]
 tags: [dual-occupancy, lot-size]
 defined_terms: ["dual occupancy (attached)", "dual occupancy (detached)", "dwelling", "multi dwelling housing", "residential flat building"]

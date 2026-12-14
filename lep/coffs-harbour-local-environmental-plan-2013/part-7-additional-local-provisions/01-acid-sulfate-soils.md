@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.1"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 tags: [acid-sulfate-soils]
 defined_terms: ["acid sulfate soils", "Acid Sulfate Soils Manual", "Acid Sulfate Soils Map", "public authority"]
 ---

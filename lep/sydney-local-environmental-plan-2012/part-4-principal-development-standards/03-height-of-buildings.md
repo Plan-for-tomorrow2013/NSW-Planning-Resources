@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.3"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [height-of-buildings, heritage, heritage-conservation-areas, heritage-items]
 defined_terms: ["Central Sydney", "Green Square", "Height of Buildings Map", "heritage conservation area", "heritage item", "special character area"]
 ---

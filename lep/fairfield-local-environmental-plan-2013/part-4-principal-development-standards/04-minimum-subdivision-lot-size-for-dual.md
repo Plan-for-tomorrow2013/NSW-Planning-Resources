@@ -4,7 +4,7 @@ council: "Fairfield City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1B"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [R2]
 tags: [dual-occupancy, lot-size, subdivision]
 defined_terms: ["dual occupancy", "dwelling", "Lot Size Map"]

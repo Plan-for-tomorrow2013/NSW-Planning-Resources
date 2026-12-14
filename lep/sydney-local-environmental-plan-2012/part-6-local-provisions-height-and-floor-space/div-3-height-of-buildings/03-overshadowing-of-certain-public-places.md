@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 3 Height of buildings and overshadowing"
 clause: "6.18"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 defined_terms: ["Central Sydney", "Sun Access Protection Map", "Sydney Fish Market"]
 ---
 

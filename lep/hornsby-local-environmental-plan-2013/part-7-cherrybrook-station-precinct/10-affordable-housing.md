@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "7 — Cherrybrook Station Precinct"
 clause: "7.10"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 tags: [affordable-housing, boarding-houses, dual-occupancy, dwelling-houses]
 defined_terms: ["affordable housing", "boarding house", "dwelling", "dwelling house", "gross floor area", "group home", "hostel", "Key Sites Map", "residential accommodation"]
 ---

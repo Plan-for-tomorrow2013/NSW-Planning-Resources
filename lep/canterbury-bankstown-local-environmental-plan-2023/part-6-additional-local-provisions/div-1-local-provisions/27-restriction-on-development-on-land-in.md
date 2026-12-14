@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Local provisions—general"
 clause: "6.28"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 tags: [dual-occupancy]
 defined_terms: ["health consulting rooms", "respite day care centre", "Special Provisions Map"]
 ---

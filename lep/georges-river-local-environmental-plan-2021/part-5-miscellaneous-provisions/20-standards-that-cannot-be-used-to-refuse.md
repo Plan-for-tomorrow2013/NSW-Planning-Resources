@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.20"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 ---
 
 # 5.20 Standards that cannot be used to refuse consent—playing and performing music

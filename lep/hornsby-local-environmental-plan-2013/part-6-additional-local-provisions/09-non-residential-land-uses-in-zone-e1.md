@@ -4,9 +4,9 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.10"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 zones: [E1]
-defined_terms: ["gross floor area", "residential accommodation"]
+defined_terms: ["gross floor area", "residential accommodation", "serviced apartment"]
 ---
 
 # 6.10 Non-residential land uses in Zone E1
@@ -19,4 +19,4 @@ Development consent must not be granted to development for the purposes of resid
 
 **(3)**
 In this clause—
-*non-residential purposes* means purposes, other than residential accommodation, that are permissible in Zone E1 Local Centre.
+*non-residential purposes* means purposes, other than residential accommodation and serviced apartments, that are permissible in Zone E1 Local Centre.

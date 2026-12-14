@@ -3,7 +3,7 @@ title: "Schedule 4, Part 2 — Land classified, or reclassified, as operational 
 council: "Port Stephens Council"
 document_type: LEP
 clause: "Schedule 4 (Clause 5.2)"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [public-land-classification]
 ---
 
@@ -13,12 +13,20 @@ tags: [public-land-classification]
 
 | Locality | Description | Any trusts etc not discharged |
 |---|---|---|
+| 27 Campbell Ave, Anna Bay | Lot 4, DP 787398 | Nil |
 | 2 Jessie Road, Anna Bay | Lot 10, DP 729986 | Nil |
 | 8 Garuwa Street, Fingal Bay | Lot 22, Section 15, DP 241918 | Nil |
+| 154 Rocky Point Road, Fingal Bay | Lot 17, DP 805074 | Nil |
 | 44B Squire Street, Fingal Bay | Lot 25, Section 5, DP 247555 | Nil |
 | 1 Coachwood Drive, Medowie | Lot 38, DP 807956 | Covenant (Y752695) as noted on Certificate of Title Folio Identifier 38/807956 |
 | 2 Coachwood Drive, Medowie | Lot 39, DP 807956 | Covenant (Y752695) as noted on Certificate of Title Folio Identifier 39/807956 |
+| 101 Kindlebark Drive, Medowie | Lot 721, DP 1033896 | Restrictions on the use of the land (DP 1033896) as noted on Certificate of Title Folio Identifier 721/1033896 |
+| 20 Benjamin Lee Drive, Raymond Terrace | Lot 1063, DP 826758 | Nil |
+| 124 Benjamin Lee Drive, Raymond Terrace | Part of Lot 2082, DP 786401, identified as "Operational Land" on the *Land Reclassification (Part Lots) Map* | Nil |
 | 27 Garden Avenue, Raymond Terrace | Lot 279, DP 740009 | Restrictions on the use of land (DP 245459) and two easements to drain water (DP 263710) as noted on Certificate of Title Folio Identifier 279/740009 |
+| 1B Jessica Close, Raymond Terrace | Lot 4, DP 807214 | Nil |
+| A-1 Mount Hall Road, Raymond Terrace | Lot 18, DP 238628 | Nil |
+| 4 Payton Street, Raymond Terrace | Lot 68, DP 248229 | Nil |
 | 9 Rosemount Drive, Raymond Terrace | Lot 5, DP 261238 | Covenant (Book 2723 No 12), easement to drain water (DP 261238) and restriction as to user (DP 261238) as noted on Certificate of Title Folio Identifier 5/261238 |
 | Part of 1 Sketchley Street, Raymond Terrace | Part of Lot 1, DP 1093118, identified as "Operational Land" on the Land Reclassification (Part Lots) Map | Easement to drain sewage (Z755783) and easement for sewer main (DP 1093118) as noted on Certificate of Title Folio Identifier 1/1093118 |
 | 9B Diemars Road, Salamander Bay | Lot 644, DP 658258 | Nil |

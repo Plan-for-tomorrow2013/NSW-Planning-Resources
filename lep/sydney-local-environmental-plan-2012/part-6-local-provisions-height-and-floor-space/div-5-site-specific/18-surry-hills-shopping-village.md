@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 5 Site specific provisions"
 clause: "6.39"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [design-excellence, height-of-buildings]
 defined_terms: ["BASIX commitment", "building height", "Height of Buildings Map"]
 ---

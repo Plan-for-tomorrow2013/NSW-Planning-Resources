@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.4"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 zones: [R2, R3, R4]
 tags: [dual-occupancy, dwelling-houses, floor-space-ratio]
 defined_terms: ["Belmore and Lakemba Precinct", "Clause Application Map", "co-living housing", "dwelling house", "floor space ratio", "Floor Space Ratio Map", "front building line", "residential flat building", "semi-detached dwelling", "shop top housing", "site area"]

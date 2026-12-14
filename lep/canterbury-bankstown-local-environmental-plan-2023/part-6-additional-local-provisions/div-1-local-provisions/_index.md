@@ -2,7 +2,7 @@
 title: "Division 1 Local provisions—general"
 council: "City of Canterbury Bankstown"
 document_type: LEP
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 ---
 
 # Division 1 Local provisions—general
@@ -54,7 +54,7 @@ last_verified: 2026-09-25
 | 6.42 | Development at East Terrace, Bankstown | [41-development-at-east-terrace-bankstown.md](41-development-at-east-terrace-bankstown.md) |
 | 6.43 | Development at Bankstown Shopping Centre, 1 and 1A North Terrace, Bankstown | [42-development-at-bankstown-shopping.md](42-development-at-bankstown-shopping.md) |
 | 6.44 | Development in local centres | [43-development-in-local-centres.md](43-development-in-local-centres.md) |
-| 6.45 | Building height in Belmore and Lakemba Precinct, Canterbury Precinct and Punchbowl and Wiley Park Precinct | [44-building-height-in-belmore-and-lakemba.md](44-building-height-in-belmore-and-lakemba.md) |
+| 6.45 | Building height in Belmore and Lakemba Precinct, Canterbury Precinct, Punchbowl and Wiley Park Precinct and Campsie Town Centre | [44-building-height-in-belmore-and-lakemba.md](44-building-height-in-belmore-and-lakemba.md) |
 | 6.46 | Development at 9-15 Robert Street, Canterbury | [45-development-at-9-15-robert-street.md](45-development-at-9-15-robert-street.md) |
 | 6.47 | Development at 18-24 John Street, Canterbury | [46-development-at-18-24-john-street.md](46-development-at-18-24-john-street.md) |
 | 6.48 | Development at 214 Canterbury Road, Canterbury | [47-development-at-214-canterbury-road.md](47-development-at-214-canterbury-road.md) |
@@ -64,3 +64,5 @@ last_verified: 2026-09-25
 | 6.52 | Development at 73-87 Jeffrey Street, Canterbury | [51-development-at-73-87-jeffrey-street.md](51-development-at-73-87-jeffrey-street.md) |
 | 6.52A | Development at 1 Leicester Street, Chester Hill | [52-development-at-1-leicester-street.md](52-development-at-1-leicester-street.md) |
 | 6.52B | Development at 10 London Street and 43 North Parade, Campsie | [53-development-at-10-london-street-and-43.md](53-development-at-10-london-street-and-43.md) |
+| 6.52C | Development on foreshore must ensure access | [54-development-on-foreshore-must-ensure.md](54-development-on-foreshore-must-ensure.md) |
+| 6.52D | Development on certain land in Campsie Town Centre | [55-development-on-certain-land-in-campsie.md](55-development-on-certain-land-in-campsie.md) |

@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 zone_code: W1
 zone: "Natural Waterways"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 zones: [W1]
 tags: [land-use-table, waterway-zones]
 ---

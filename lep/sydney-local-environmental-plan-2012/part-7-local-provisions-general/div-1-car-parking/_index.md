@@ -2,7 +2,7 @@
 title: "Division 1 Car parking ancillary to other development"
 council: "City of Sydney"
 document_type: LEP
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 ---
 
 # Division 1 Car parking ancillary to other development

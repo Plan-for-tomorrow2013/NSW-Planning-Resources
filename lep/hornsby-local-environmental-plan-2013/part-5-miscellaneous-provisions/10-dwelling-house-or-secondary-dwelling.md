@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.9"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 zones: [RU1, RU2, RU4, RU5, R2, R3, R4, SP3, C3, C4]
 tags: [dwelling-houses, secondary-dwellings]
 defined_terms: ["dwelling house", "secondary dwelling"]

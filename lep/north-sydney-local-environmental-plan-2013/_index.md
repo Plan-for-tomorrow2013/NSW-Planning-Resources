@@ -1,7 +1,7 @@
 ---
 title: "North Sydney Local Environmental Plan 2013"
 document_id: epi-2013-0411
-current_from: 2026-07-01
+current_from: 2026-12-11
 council: "North Sydney Council"
 ---
 
@@ -12,8 +12,8 @@ council: "North Sydney Council"
 - Instrument number: [2013-411]
 - Made: 2013-08-02
 - Gazette reference: LW 2 August 2013
-- This version valid from: 2026-07-01
-- Latest amendment included: epi-2026-0285 epi-2026-0286
+- This version valid from: 2026-12-11
+- Latest amendment included: epi-2026-0746
 
 ## Parts
 

@@ -4,7 +4,7 @@ council: "Fairfield City Council"
 document_type: LEP
 part: "6 — Additional local provisions—generally"
 clause: "6.6"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [waterways-and-wetlands]
 defined_terms: ["Riparian Lands and Watercourses Map", "watercourse"]
 ---

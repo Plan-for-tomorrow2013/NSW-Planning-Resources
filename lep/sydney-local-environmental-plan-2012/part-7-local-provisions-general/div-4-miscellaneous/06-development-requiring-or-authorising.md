@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "7 — Local provisions—general / Division 4 Miscellaneous"
 clause: "7.20"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 zones: [E4]
 tags: [affordable-housing]
 defined_terms: ["affordable housing", "Central Precinct", "Central Sydney", "commercial premises", "ecologically sustainable development", "gross floor area", "ground level (existing)", "Locality and Site Identification Map", "mixed use development", "residential flat building", "shop top housing", "site area", "special character area"]

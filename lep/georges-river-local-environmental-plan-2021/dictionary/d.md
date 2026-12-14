@@ -3,7 +3,7 @@ title: "Dictionary — D"
 council: "Georges River Council"
 document_type: LEP
 dictionary_range: "D"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 tags: [dictionary]
 ---
 

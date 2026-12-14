@@ -4,7 +4,7 @@ council: "Fairfield City Council"
 document_type: LEP
 part: "6 — Additional local provisions—generally"
 clause: "6.8"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [exempt-development, heritage, heritage-conservation-areas, heritage-items]
 defined_terms: ["car park", "heritage conservation area", "heritage conservation management plan", "heritage item"]
 ---

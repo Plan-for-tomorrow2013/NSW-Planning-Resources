@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.10"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [archaeological-sites, exempt-development, heritage, heritage-conservation-areas, heritage-items, subdivision]
 defined_terms: ["Aboriginal object", "Aboriginal place of heritage significance", "archaeological site", "cemetery", "City of Sydney", "heritage conservation area", "heritage conservation management plan", "heritage impact statement", "heritage item", "heritage management document", "Heritage Map", "heritage significance", "relic"]
 ---

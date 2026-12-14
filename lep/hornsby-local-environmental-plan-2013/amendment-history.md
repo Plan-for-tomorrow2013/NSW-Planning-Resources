@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Hornsby Shire Council"
 document_type: LEP
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 ---
 
 # Amendment history
 
-73 instruments have amended this LEP.
+74 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -86,6 +86,7 @@ last_verified: 2026-08-07
 |  | (597) | *Mosman Local Environmental Plan Amendment (Exempt and Complying Development Codes and Housing—Dual Occupancies) 2025*. LW 31.10.2025. Date of commencement, on publication on LW, cl 2. |
 | 2026 | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
 |  | (408) | *State Environmental Planning Policy Amendment (Cherrybrook Station Precinct) 2026*. LW 7.8.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (744) | *Hornsby Local Environmental Plan 2013 (Amendment No 18)*. LW 11.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
@@ -102,7 +103,7 @@ last_verified: 2026-08-07
 | Cl 4.1B | Am 2016 (633), Sch 1 [4]; 2022 (832), Sch 1.12[5] [6]; 2024 (42), Sch 1.23[1] [2]. |
 | Cl 4.1C | Ins 2025 (597), Sch 3[2]. |
 | Cl 4.1D | Ins 2025 (597), Sch 3[2]. |
-| Cl 4.4 | Am 2014 (112), Sch 1 [1]; 2014 (804), cl 5; 2024 (596), Sch 1[2]. |
+| Cl 4.4 | Am 2014 (112), Sch 1 [1]; 2014 (804), cl 5; 2024 (596), Sch 1[2]; 2026 (744), Sch 1[1] [2]. |
 | Cl 4.6 | Am 2013 (569), cl 4.6(8B); 2021 (470), Sch 2[3]; 2022 (832), Sch 1.12[7]. |
 | Cl 5.1 | Am 2022 (832), Sch 1.12[8]. |
 | Cl 5.1A | Am 2022 (832), Sch 1.12[8]. |
@@ -117,11 +118,13 @@ last_verified: 2026-08-07
 | Cl 6.7 | Am 2017 (493), Sch 1.2 [1]. |
 | Cl 6.8 | Am 2015 (575), Sch 1; 2020 (707), Sch 1[2]. |
 | Cl 6.9 | Ins 2016 (633), Sch 1 [7]. Am 2024 (148), Sch 1[6]. |
-| Cl 6.10 | Ins 2022 (832), Sch 1.12[9]. |
+| Cl 6.10 | Ins 2022 (832), Sch 1.12[9]. Am 2026 (744), Sch 1[3]. |
 | Cl 6.11 | Ins 2022 (832), Sch 1.12[9]. Am 2024 (42), Sch 1.23[3]. |
 | Cl 6.12 | Ins 2023 (254), cl 5. |
 | Cl 6.13 | Ins 2024 (123), Sch 1. |
 | Cl 6.14 | Ins 2025 (192), Sch 1[2]. |
+| Cl 6.15 | Ins 2026 (744), Sch 1[4]. |
+| Cl 6.16 | Ins 2026 (744), Sch 1[4]. |
 | Part 7 | Ins 2022 (827), Sch 1[1]. Subst 2026 (408), Sch 1[2]. |
 | Cl 7.1 | Ins 2022 (827), Sch 1[1]. Am 2023 (554), Sch 2.13[1]. Subst 2026 (408), Sch 1[2]. |
 | Cl 7.2 | Ins 2022 (827), Sch 1[1]. Subst 2026 (408), Sch 1[2]. |
@@ -150,7 +153,7 @@ last_verified: 2026-08-07
 | Cl 8.9 | Ins 2024 (596), Sch 1[3]. |
 | Cl 8.10 | Ins 2024 (596), Sch 1[3]. |
 | Cl 8.11 | Ins 2024 (596), Sch 1[3]. |
-| Sch 1 | Am 2016 (327), cl 5; 2018 (488), Sch 1.2; 2020 (707), Sch 1[3]; 2022 (832), Sch 1.12[10]; 2025 (270), Sch 1[1]. |
+| Sch 1 | Am 2016 (327), cl 5; 2018 (488), Sch 1.2; 2020 (707), Sch 1[3]; 2022 (832), Sch 1.12[10]; 2025 (270), Sch 1[1]; 2026 (744), Sch 1[5]. |
 | Sch 2 | Am 2017 (560), Sch 1 [5]. |
 | Sch 3 | Am 2017 (560), Sch 1 [6]; 2022 (832), Sch 1.12[5]. |
 | Sch 4 | Am 2014 (153), cl 4 (1) (2); 2017 (560), Sch 1 [7]. |

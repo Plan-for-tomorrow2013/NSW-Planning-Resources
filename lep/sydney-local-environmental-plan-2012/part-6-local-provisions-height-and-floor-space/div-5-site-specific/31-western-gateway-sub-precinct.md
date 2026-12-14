@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 5 Site specific provisions"
 clause: "6.53"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [floor-space-ratio, height-of-buildings, subdivision, temporary-uses]
 defined_terms: ["floor space ratio", "Floor Space Ratio Map", "gross floor area", "Height of Buildings Map", "Locality and Site Identification Map", "residential accommodation", "Sun Access Protection Map"]
 ---

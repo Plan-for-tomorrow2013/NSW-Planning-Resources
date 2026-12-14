@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.4"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 tags: [floor-space-ratio, height-of-buildings]
 defined_terms: ["building height", "floor space ratio", "Floor Space Ratio Map"]
 ---

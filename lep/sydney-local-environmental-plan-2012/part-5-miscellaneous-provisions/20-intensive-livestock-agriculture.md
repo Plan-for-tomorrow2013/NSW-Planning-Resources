@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.18"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 zones: [R1, R2, E3, MU1]
 tags: [complying-development, intensive-livestock]
 defined_terms: ["dairy (restricted)", "dwelling", "feedlot", "intensive livestock agriculture", "pig farm", "poultry farm", "watercourse"]

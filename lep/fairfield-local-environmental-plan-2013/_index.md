@@ -1,7 +1,7 @@
 ---
 title: "Fairfield Local Environmental Plan 2013"
 document_id: epi-2013-0213
-current_from: 2026-07-01
+current_from: 2026-12-11
 council: "Fairfield City Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Fairfield City Council"
 - Instrument number: [2013-213]
 - Made: 2013-05-17
 - Gazette reference: LW 17 May 2013
-- This version valid from: 2026-07-01
-- Latest amendment included: epi-2026-0285 epi-2026-0286
+- This version valid from: 2026-12-11
+- Latest amendment included: epi-2026-0742
 
 ## Parts
 

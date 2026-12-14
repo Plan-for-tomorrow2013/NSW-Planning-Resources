@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1B"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 zones: [R2, R3]
 tags: [dual-occupancy, lot-size]
 defined_terms: ["attached dwelling", "dual occupancy (attached)", "dual occupancy (detached)", "dwelling", "multi dwelling housing"]

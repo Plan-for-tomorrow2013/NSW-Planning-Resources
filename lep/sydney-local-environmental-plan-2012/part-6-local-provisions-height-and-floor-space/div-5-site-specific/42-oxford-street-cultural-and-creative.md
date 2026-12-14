@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 5 Site specific provisions"
 clause: "6.60D"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [floor-space-ratio, height-of-buildings]
 defined_terms: ["Alternative Floor Space Ratio Map", "Alternative Height of Buildings Map", "commercial premises", "floor space ratio", "Floor Space Ratio Map", "gross floor area", "Height of Buildings Map", "hotel or motel accommodation", "Oxford Street Cultural and Creative Precinct", "site area"]
 ---

@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "7 — Local provisions—general / Division 4 Miscellaneous"
 clause: "7.35"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [floor-space-ratio]
 defined_terms: ["commercial premises", "floor space ratio", "Floor Space Ratio Map", "gross floor area", "ground level (existing)"]
 ---

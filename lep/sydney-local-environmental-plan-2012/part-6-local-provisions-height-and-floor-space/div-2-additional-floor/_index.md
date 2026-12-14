@@ -2,7 +2,7 @@
 title: "Division 2 Additional floor space outside Central Sydney"
 council: "City of Sydney"
 document_type: LEP
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 ---
 
 # Division 2 Additional floor space outside Central Sydney

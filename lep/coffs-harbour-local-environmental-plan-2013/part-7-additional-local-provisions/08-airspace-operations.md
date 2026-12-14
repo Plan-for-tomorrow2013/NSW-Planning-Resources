@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.9"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 tags: [airports-and-airspace]
 defined_terms: ["airport"]
 ---

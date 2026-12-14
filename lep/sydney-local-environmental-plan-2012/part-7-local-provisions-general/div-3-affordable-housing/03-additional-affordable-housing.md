@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "7 — Local provisions—general / Division 3 Affordable housing"
 clause: "7.13B"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [affordable-housing]
 defined_terms: ["affordable housing", "City of Sydney", "dwelling", "gross floor area", "Planning Proposal Land", "residential accommodation"]
 ---

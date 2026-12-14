@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.17"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 tags: [boarding-houses, dwelling-houses, flood, seniors-housing]
 defined_terms: ["boarding house", "commercial premises", "dwelling house", "hotel or motel accommodation", "Lot Amalgamation Map", "mixed use development", "multi dwelling housing", "residential accommodation", "residential flat building", "seniors housing", "serviced apartment"]
 ---

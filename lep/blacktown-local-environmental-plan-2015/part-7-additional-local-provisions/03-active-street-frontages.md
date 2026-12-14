@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.4"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 zones: [E1, E2, MU1]
 defined_terms: ["Active Street Frontages Map", "business premises", "mixed use development", "retail premises"]
 ---

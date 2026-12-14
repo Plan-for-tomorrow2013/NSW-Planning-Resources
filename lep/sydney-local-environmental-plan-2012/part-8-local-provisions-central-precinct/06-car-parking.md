@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "8 — Local provisions—Central Precinct"
 clause: "8.6"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 defined_terms: ["co-living housing", "commercial premises", "educational establishment", "gross floor area", "hotel or motel accommodation", "parking space"]
 ---
 

@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.3"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 defined_terms: ["Land Application Map"]
 ---
 

@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.4"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 zones: [E3, E4]
 tags: [agritourism, home-business, secondary-dwellings]
 defined_terms: ["artisan food and drink industry", "bed and breakfast accommodation", "dwelling", "farm stay accommodation", "gross floor area", "home business", "home industry", "industrial retail outlet", "kiosk", "neighbourhood shop", "neighbourhood supermarket", "roadside stall", "rural industry", "secondary dwelling"]

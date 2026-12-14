@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Georges River Council"
 document_type: LEP
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 ---
 
 # Amendment history
 
-30 instruments have amended this LEP.
+32 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -43,15 +43,18 @@ last_verified: 2026-10-09
 |  | (453) | *Georges River Local Environmental Plan 2021 (Amendment No 13)*. LW 21.8.2026. Date of commencement, on publication on LW, cl 2. |
 |  | (454) | *Georges River Local Environmental Plan 2021 (Amendment No 14)*. LW 21.8.2026. Date of commencement, on publication on LW, cl 2. |
 |  | (560) | *Georges River Local Environmental Plan 2021 (Amendment No 15)*. LW 9.10.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (657) | *State Environmental Planning Policy Amendment (Beverly Hills Town Centre West) 2026*. LW 20.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (743) | *Georges River Local Environmental Plan 2021 (Amendment No 17)*. LW 11.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
 | Clause | Amendment |
 |---|---|
+| Cl 1.8A | Am 2026 (657), Sch 1[1]. |
 | Cl 2.1 | Am 2022 (829), Sch 1.8[1]. |
 | Land Use Table | Am 2022 (314), Sch 1; 2022 (829), Sch 1.8[2] (am 2023 (82), Sch 1.3[4] [5]); 2024 (394), Sch 1. |
 | Cl 4.4A | Am 2022 (95), cl 4(1) (2); 2024 (564), Sch 1[1] [2]. |
-| Cl 4.4B | Am 2022 (829), Sch 1.8[3] [4]. |
+| Cl 4.4B | Am 2022 (829), Sch 1.8[3] [4]; 2026 (657), Sch 1[2]; 2026 (743), Sch 1[1]. |
 | Cl 5.1 | Am 2022 (829), Sch 1.8[5]. |
 | Cl 5.4 | Am 2023 (458), Sch 1[1]. |
 | Cl 5.22 | Subst 2024 (564), Sch 1[3]. |
@@ -68,7 +71,13 @@ last_verified: 2026-10-09
 | Cl 6.17 | Ins 2022 (599), Sch 1[1]. |
 | Cl 6.18 | Ins 2023 (589), Sch 1[2]. |
 | Cl 6.19 | Ins 2026 (454), Sch 1. |
+| Part 7 | Ins 2026 (657), Sch 1[3]. |
+| Cl 7.1 | Ins 2026 (657), Sch 1[3]. |
+| Cl 7.2 | Ins 2026 (657), Sch 1[3]. |
+| Cl 7.3 | Ins 2026 (657), Sch 1[3]. |
+| Cl 7.4 | Ins 2026 (657), Sch 1[3]. |
+| Cl 7.5 | Ins 2026 (657), Sch 1[3]. |
 | Sch 1 | Am 2022 (717), cl 4(2); 2022 (829), Sch 1.8[15]; 2023 (589), Sch 1[3]; 2024 (564), Sch 1[16]-[19]; 2025 (116), Sch 1; 2025 (191), Sch 1; 2025 (360), Sch 1[1] [2]; 2026 (560), Sch 1. |
 | Sch 4 | Am 2023 (589), Sch 1[4]; 2026 (453), Sch 1[1]. |
 | Sch 5 | Am 2022 (569), cl 5; 2023 (589), Sch 1[5]; 2024 (90), Sch 1; 2024 (564), Sch 1[20]-[41]. |
-| Dictionary | Am 2022 (599), Sch 1[2]; 2022 (717), cl 4(3); 2023 (589), Sch 1[6]; 2026 (453), Sch 1[2]. |
+| Dictionary | Am 2022 (599), Sch 1[2]; 2022 (717), cl 4(3); 2023 (589), Sch 1[6]; 2026 (453), Sch 1[2]; 2026 (657), Sch 1[4]. |

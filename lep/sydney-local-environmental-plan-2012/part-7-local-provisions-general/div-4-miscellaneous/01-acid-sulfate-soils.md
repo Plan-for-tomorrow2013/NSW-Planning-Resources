@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "7 — Local provisions—general / Division 4 Miscellaneous"
 clause: "7.14"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [acid-sulfate-soils]
 defined_terms: ["acid sulfate soils", "Acid Sulfate Soils Manual", "Acid Sulfate Soils Map", "public authority"]
 ---

@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.8"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 tags: [design-excellence]
 defined_terms: ["attached dwelling", "ecologically sustainable development", "multi dwelling housing", "recreation area", "residential flat building", "shop top housing"]
 ---

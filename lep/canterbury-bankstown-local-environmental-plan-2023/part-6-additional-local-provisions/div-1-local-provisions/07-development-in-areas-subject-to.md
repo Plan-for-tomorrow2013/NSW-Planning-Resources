@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Local provisions—general"
 clause: "6.7"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 tags: [airports-and-airspace, boarding-houses, dual-occupancy, dwelling-houses, seniors-housing]
 defined_terms: ["airport", "attached dwelling", "boarding house", "dwelling", "dwelling house", "hotel or motel accommodation", "multi dwelling housing", "office premises", "public administration building", "seniors housing"]
 ---

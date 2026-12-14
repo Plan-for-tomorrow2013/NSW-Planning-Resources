@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.11"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [bush-fire]
 defined_terms: ["bush fire hazard reduction work", "bush fire prone land"]
 ---

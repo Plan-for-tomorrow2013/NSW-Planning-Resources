@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 2 Additional floor space outside Central Sydney"
 clause: "6.14"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [flood, floor-space-ratio]
 defined_terms: ["flood mitigation work", "floor space ratio", "Floor Space Ratio Map", "Green Square", "recreation area"]
 ---

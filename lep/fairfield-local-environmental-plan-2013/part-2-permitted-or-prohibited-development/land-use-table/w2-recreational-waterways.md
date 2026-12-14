@@ -4,7 +4,7 @@ council: "Fairfield City Council"
 document_type: LEP
 zone_code: W2
 zone: "Recreational Waterways"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [W2]
 tags: [land-use-table, waterway-zones]
 ---

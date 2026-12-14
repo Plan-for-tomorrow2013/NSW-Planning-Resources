@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 5 Site specific provisions"
 clause: "6.60B"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 zones: [SP2]
 tags: [affordable-housing, floor-space-ratio, height-of-buildings]
 defined_terms: ["affordable housing", "Alternative Floor Space Ratio Map—Affordable Housing Sites", "Alternative Floor Space Ratio Map—Employment Sites", "Alternative Height of Buildings Map", "BASIX affected development", "BASIX commitment", "Botany Road Precinct Opportunity Land", "City of Sydney", "floor space ratio", "Floor Space Ratio Map", "Height of Buildings Map", "Land Reservation Acquisition Map", "registered community housing provider", "residential accommodation", "serviced apartment", "site area"]

@@ -3,7 +3,7 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Georges River Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 zones: [E1]
 tags: [additional-permitted-uses, dual-occupancy, floor-space-ratio]
 defined_terms: ["Additional Permitted Uses Map", "business premises", "classified road", "entertainment facility", "floor space ratio", "function centre", "medical centre", "multi dwelling housing", "office premises", "place of public worship", "registered club", "residential flat building", "restaurant or cafe", "retail premises", "service station", "shop top housing", "site coverage", "storage premises", "vehicle repair station", "warehouse or distribution centre", "wholesale supplies"]

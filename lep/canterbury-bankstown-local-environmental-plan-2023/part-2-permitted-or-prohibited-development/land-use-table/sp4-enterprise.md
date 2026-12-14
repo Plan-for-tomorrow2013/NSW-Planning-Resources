@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 zone_code: SP4
 zone: "Enterprise"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 zones: [SP4]
 tags: [land-use-table, special-purpose-zones]
 ---

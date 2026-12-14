@@ -4,7 +4,7 @@ council: "Fairfield City Council"
 document_type: LEP
 part: "6 — Additional local provisions—generally"
 clause: "6.3"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [E1]
 tags: [floor-space-ratio]
 defined_terms: ["amusement centre", "Floor Space Ratio Map", "function centre", "garden centre", "gross floor area", "hardware and building supplies", "medical centre", "specialised retail premises", "vehicle repair station", "vehicle sales or hire premises"]

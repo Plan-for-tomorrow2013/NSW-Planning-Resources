@@ -4,7 +4,7 @@ council: "Port Stephens Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.18"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [RU5, R1, R2, R3, R5, E3, MU1, C3, C4]
 tags: [complying-development, intensive-livestock]
 defined_terms: ["dairy (restricted)", "dwelling", "feedlot", "intensive livestock agriculture", "pig farm", "poultry farm", "watercourse"]

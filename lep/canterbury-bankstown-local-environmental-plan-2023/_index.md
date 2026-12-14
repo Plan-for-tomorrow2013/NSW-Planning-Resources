@@ -1,7 +1,7 @@
 ---
 title: "Canterbury-Bankstown Local Environmental Plan 2023"
 document_id: epi-2023-0336
-current_from: 2026-09-25
+current_from: 2026-12-11
 council: "City of Canterbury Bankstown"
 ---
 
@@ -12,8 +12,8 @@ council: "City of Canterbury Bankstown"
 - Instrument number: [2023-336]
 - Made: 2023-06-23
 - Gazette reference: LW 23 June 2023
-- This version valid from: 2026-09-25
-- Latest amendment included: epi-2026-0533
+- This version valid from: 2026-12-11
+- Latest amendment included: epi-2026-0739
 
 ## Parts
 
@@ -39,7 +39,7 @@ council: "City of Canterbury Bankstown"
 
 ## Dictionary
 
-[`dictionary/_index.md`](dictionary/_index.md) — 332 defined terms, one file per starting letter.
+[`dictionary/_index.md`](dictionary/_index.md) — 333 defined terms, one file per starting letter.
 
 ## Amendment history
 

@@ -4,7 +4,7 @@ council: "North Sydney Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 2 General provisions"
 clause: "6.9"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [coastal, flood, waterways-and-wetlands]
 defined_terms: ["boat shed", "building line", "Foreshore Building Line Map", "mean high water mark", "swimming pool", "waterbody", "waterway", "wetland"]
 ---

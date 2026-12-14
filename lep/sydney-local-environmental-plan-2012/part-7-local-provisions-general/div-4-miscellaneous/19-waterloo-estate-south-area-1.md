@@ -4,9 +4,9 @@ council: "City of Sydney"
 document_type: LEP
 part: "7 — Local provisions—general / Division 4 Miscellaneous"
 clause: "7.29"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [affordable-housing]
-defined_terms: ["affordable housing", "gross floor area", "registered community housing provider", "residential accommodation", "Waterloo Estate (South)—Area 1"]
+defined_terms: ["affordable housing", "educational establishment", "gross floor area", "registered community housing provider", "residential accommodation", "Waterloo Estate (South)—Area 1"]
 ---
 
 # 7.29 Waterloo Estate (South)—Area 1
@@ -23,19 +23,19 @@ This clause applies to Waterloo Estate (South)—Area 1.
 
 **(3)**
 Development consent must not be granted to development on land to which this clause applies unless the consent authority is satisfied of the following—
-- (a) at least 17,000m2 of the gross floor area of all buildings on the land will be used for purposes other than residential accommodation,
+- (a) at least 15,000m2 of the gross floor area of all buildings on the land will be used for purposes other than residential accommodation,
 - (b) at least 5,000m2 of the gross floor area of all buildings on the land will be used for the purposes of one or more of the following—
   - (i) centre-based child care facilities,
   - (ii) community facilities,
+  - (iia) educational establishments,
   - (iii) health services facilities,
 - (c) at least 26.5% of residential floor space will be used for the purposes of social housing premises,
 - (d) at least 7% of residential floor space will be used for the purposes of affordable housing that is owned and managed by a registered community housing provider.
 
-**(4)**
-In calculating gross floor area under subclause (3)(c) and (d), an amount of additional floor space permitted under clause 6.21D(3)(b) must be included.
+**(4)** (Repealed)
 
 **(5)**
-Development consent must not be granted to development on land to which this clause applies unless the consent authority has considered the *Design Guide—Waterloo Estate (South)* published by the Department in November 2022.
+Development consent must not be granted to development on land to which this clause applies unless the consent authority has considered the *Waterloo Estate (South) Design Guide* published by the Department in November 2026.
 
 **(6)**
 In determining the height of a building on land to which this clause applies, solar panels and associated structures must be excluded if the consent authority is satisfied the solar panels and associated structures will not—
@@ -43,7 +43,7 @@ In determining the height of a building on land to which this clause applies, so
 - (b) adversely impact the amenity of neighbouring properties.
 
 **(7)**
-Clause 6.21D(3)(a) does not apply to a building on land to which this clause applies.
+Clause 6.21D(3) does not apply to a building on land to which this clause applies.
 
 **(8)**
 In this clause—

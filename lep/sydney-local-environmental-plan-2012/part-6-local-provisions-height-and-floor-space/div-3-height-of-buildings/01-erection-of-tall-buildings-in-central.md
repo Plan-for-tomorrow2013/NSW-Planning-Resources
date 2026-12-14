@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 3 Height of buildings and overshadowing"
 clause: "6.16"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [floor-space-ratio, heritage, heritage-items]
 defined_terms: ["Central Sydney", "curtilage", "floor space ratio", "Floor Space Ratio Map", "ground level (existing)", "heritage item", "site area", "special character area"]
 ---

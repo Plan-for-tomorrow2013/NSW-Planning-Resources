@@ -3,7 +3,7 @@ title: "Schedule 3 — Complying development"
 council: "Fairfield City Council"
 document_type: LEP
 clause: "Schedule 3 (Clause 3.2)"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [complying-development]
 defined_terms: ["the Act"]
 ---

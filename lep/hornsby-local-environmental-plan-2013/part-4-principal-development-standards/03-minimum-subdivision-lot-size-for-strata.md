@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1A"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 zones: [RU1, RU2, RU4, RU5, R2, SP3, C2, C3, C4]
 tags: [complying-development, lot-size, strata-title, subdivision, tourist-accommodation]
 defined_terms: ["dwelling", "Lot Size Map", "residential accommodation", "tourist and visitor accommodation"]

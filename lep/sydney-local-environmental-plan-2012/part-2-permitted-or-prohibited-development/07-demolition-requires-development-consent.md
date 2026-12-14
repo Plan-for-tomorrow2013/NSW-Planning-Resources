@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.7"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [complying-development, exempt-development]
 defined_terms: ["the Act"]
 ---

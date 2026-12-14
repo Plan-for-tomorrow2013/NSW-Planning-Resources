@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Local provisions—general"
 clause: "6.17"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 tags: [acid-sulfate-soils, biodiversity, bush-fire, flood, heritage, waterways-and-wetlands]
 defined_terms: ["acid sulfate soils", "biodiversity", "native vegetation", "waterway", "wetland"]
 ---

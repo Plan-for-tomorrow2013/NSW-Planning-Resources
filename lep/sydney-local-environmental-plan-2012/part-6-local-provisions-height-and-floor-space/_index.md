@@ -2,7 +2,7 @@
 title: "Part 6 — Local provisions—height and floor space"
 council: "City of Sydney"
 document_type: LEP
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 ---
 
 # Part 6 — Local provisions—height and floor space

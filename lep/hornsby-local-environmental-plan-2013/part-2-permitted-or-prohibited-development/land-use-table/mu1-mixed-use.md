@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 zone_code: MU1
 zone: "Mixed Use"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 zones: [MU1]
 tags: [land-use-table, mixed-use-zones]
 ---

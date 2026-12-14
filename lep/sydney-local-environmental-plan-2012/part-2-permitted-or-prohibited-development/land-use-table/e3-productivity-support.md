@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 zone_code: E3
 zone: "Productivity Support"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 zones: [E3]
 tags: [employment-zones, land-use-table]
 ---

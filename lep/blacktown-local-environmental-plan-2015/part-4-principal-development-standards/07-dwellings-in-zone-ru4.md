@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2A"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 zones: [RU4]
 tags: [dwelling-houses]
 defined_terms: ["dwelling house", "Key Sites Map"]

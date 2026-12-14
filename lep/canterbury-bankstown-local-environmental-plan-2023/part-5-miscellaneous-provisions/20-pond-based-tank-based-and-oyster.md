@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.19"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 zones: [RU4, R1, R2, R3, R4, E1, E3, E4, MU1, W1]
 tags: [aquaculture, waterways-and-wetlands]
 defined_terms: ["aquaculture", "oyster aquaculture", "pond-based aquaculture", "tank-based aquaculture", "the Act", "waterway"]

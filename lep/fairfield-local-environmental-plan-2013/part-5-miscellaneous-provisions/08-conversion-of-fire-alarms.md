@@ -4,7 +4,7 @@ council: "Fairfield City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.8"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [complying-development]
 ---
 

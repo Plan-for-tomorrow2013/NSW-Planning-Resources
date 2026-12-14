@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "City of Sydney"
 document_type: LEP
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 ---
 
 # Amendment history
 
-181 instruments have amended this LEP.
+183 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -194,6 +194,8 @@ last_verified: 2026-10-09
 |  | (457) | *Sydney Local Environmental Plan 2012 (Amendment No 119)*. LW 21.8.2026. Date of commencement, on publication on LW, cl 2. |
 |  | (555) | *Sydney Local Environmental Plan 2012 (Amendment No 120)*. LW 9.10.2026. Date of commencement, on publication on LW, cl 2. |
 |  | (561) | *Sydney Local Environmental Plan 2012 (Amendment No 118)*. LW 9.10.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (622) | *Sydney Local Environmental Plan 2012 (Amendment No 111)*. LW 6.11.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (727) | *Sydney Local Environmental Plan Amendment (Waterloo Estate (South)—Area 1) 2026*. LW 9.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
@@ -296,6 +298,7 @@ last_verified: 2026-10-09
 | Cl 6.60N | Ins 2025 (566), Sch 1[2]. |
 | Cl 6.60O | Ins 2025 (694), Sch 1. |
 | Cl 6.60P | Ins 2026 (457), Sch 1[1]. |
+| Cl 6.60Q | Ins 2026 (622), Sch 1[1]. |
 | Part 6, Div 6 | Ins 2022 (426), Sch 1[1]. |
 | Cl 6.61 | Ins 2022 (426), Sch 1[1]. Am 2023 (554), Sch 2.39[3]. |
 | Cl 6.62 | Ins 2022 (426), Sch 1[1]. Am 2023 (554), Sch 2.39[4]. Rep 2026 (286), Sch 2.75[1]. |
@@ -326,11 +329,11 @@ last_verified: 2026-10-09
 | Cl 7.25 | Ins 2015 (294), Sch 1 [25]. |
 | Cl 7.25A | Ins 2021 (717), Sch 1[38]. |
 | Cl 7.26 | Ins 2017 (239), Sch 1 [11]. |
-| Cl 7.27 | Ins 2019 (146), Sch 1 [3]. Am 2022 (679), Sch 1[4] |
+| Cl 7.27 | Ins 2019 (146), Sch 1 [3]. Am 2022 (679), Sch 1[4]; 2026 (727), Sch 1[1]. |
 | Cl 7.27A | Ins 2024 (657), Sch 1[5]. |
 | Cl 7.28 | Ins 2019 (661), Sch 1.2[2]. Am 2023 (664), Sch 3.16. |
-| Cl 7.29 | Ins 2020 (776), Sch 2. Rep 2012 (628), cl 7.29(9). Ins 2022 (679), Sch 1[5]. |
-| Cl 7.30 | Ins 2022 (679), Sch 1[5]. |
+| Cl 7.29 | Ins 2020 (776), Sch 2. Rep 2012 (628), cl 7.29(9). Ins 2022 (679), Sch 1[5]; 2026 (727), Sch 1[2]-[6]. |
+| Cl 7.30 | Ins 2022 (679), Sch 1[5]. Am 2026 (727), Sch 1[5]. |
 | Cl 7.31 | Ins 2022 (857), Sch 1.7[16]. |
 | Cl 7.32 | Ins 2022 (857), Sch 1.7[16] (am 2023 (82), Sch 1.6[15]). |
 | Cl 7.33 | Ins 2023 (421), Sch 2. |

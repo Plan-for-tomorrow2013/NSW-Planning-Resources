@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 5 Site specific provisions"
 clause: "6.44"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [design-excellence, floor-space-ratio, heritage]
 defined_terms: ["business premises", "City of Sydney Competitive Design Policy", "floor space ratio", "gross floor area", "hotel or motel accommodation", "office premises", "residential accommodation", "retail premises", "serviced apartment"]
 ---

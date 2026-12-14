@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 zone_code: C1
 zone: "National Parks and Nature Reserves"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 zones: [C1]
 tags: [conservation-zones, land-use-table]
 ---

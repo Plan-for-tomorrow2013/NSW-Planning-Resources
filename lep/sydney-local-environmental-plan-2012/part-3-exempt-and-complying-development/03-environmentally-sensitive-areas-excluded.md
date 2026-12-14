@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "3 — Exempt and complying development"
 clause: "3.3"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [biodiversity, coastal, complying-development, heritage, waterways-and-wetlands]
 defined_terms: ["biodiversity", "coastal lake", "coastal waters of the State", "wetland"]
 ---

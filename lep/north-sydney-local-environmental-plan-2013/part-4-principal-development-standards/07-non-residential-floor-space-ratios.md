@@ -4,7 +4,7 @@ council: "North Sydney Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.4A"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [E1, MU1, SP2]
 tags: [floor-space-ratio]
 defined_terms: ["car park", "floor space ratio", "gross floor area", "mixed use development", "Non-Residential Floor Space Ratio Map", "residential accommodation", "serviced apartment", "site area", "telecommunications facility"]

@@ -2,7 +2,7 @@
 title: "Division 2 General provisions"
 council: "North Sydney Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 ---
 
 # Division 2 General provisions
@@ -30,3 +30,4 @@ last_verified: 2026-07-01
 | 6.19D | Development at 270-272 Pacific Highway, Crows Nest | [19-development-at-270-272-pacific-highway.md](19-development-at-270-272-pacific-highway.md) |
 | 6.20 | Development at 1-7 Rangers Road and 50 Yeo Street, Neutral Bay | [20-development-at-1-7-rangers-road-and-50.md](20-development-at-1-7-rangers-road-and-50.md) |
 | 6.21 | Development at 153 and 157 Walker Street, North Sydney | [21-development-at-153-and-157-walker.md](21-development-at-153-and-157-walker.md) |
+| 6.22 | Affordable housing at 183 and 185 Military Road, Neutral Bay | [22-affordable-housing-at-183-and-185.md](22-affordable-housing-at-183-and-185.md) |

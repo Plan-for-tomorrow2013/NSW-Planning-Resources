@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "7 — Local provisions—general / Division 4 Miscellaneous"
 clause: "7.26"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 zones: [SP2, RE1]
 tags: [complying-development, exempt-development, heritage, heritage-conservation-areas, heritage-items, subdivision]
 defined_terms: ["advertisement", "gross floor area", "heritage conservation area", "heritage item", "heritage significance"]

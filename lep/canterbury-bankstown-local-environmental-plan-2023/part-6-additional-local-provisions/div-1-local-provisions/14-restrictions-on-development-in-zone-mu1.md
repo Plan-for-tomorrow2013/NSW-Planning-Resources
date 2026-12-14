@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Local provisions—general"
 clause: "6.14"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 zones: [MU1]
 tags: [floor-space-ratio]
 defined_terms: ["Bankstown City Centre", "commercial premises", "floor space ratio", "gross floor area", "Special Provisions Map"]

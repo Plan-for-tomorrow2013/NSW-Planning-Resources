@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.10"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 zones: [R4, E1, E2, E4, MU1]
 tags: [design-excellence, secondary-dwellings]
 defined_terms: ["bed and breakfast accommodation", "Foreshore Scenic Protection Area Map", "ground level (existing)", "marina", "residential accommodation", "secondary dwelling", "storey"]

@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "3 — Exempt and complying development"
 clause: "3.2"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 tags: [complying-development]
 ---
 

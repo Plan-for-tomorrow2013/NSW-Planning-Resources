@@ -4,7 +4,7 @@ council: "Fairfield City Council"
 document_type: LEP
 zone_code: RU4
 zone: "Primary Production Small Lots"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [RU4]
 tags: [land-use-table, rural-zones]
 ---

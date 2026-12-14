@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 2 Additional floor space outside Central Sydney"
 clause: "6.13"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [floor-space-ratio]
 defined_terms: ["Central Sydney", "commercial premises", "floor space ratio"]
 ---

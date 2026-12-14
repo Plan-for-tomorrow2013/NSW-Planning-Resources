@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "6 — Local provisions—height and floor space / Division 1 Floor space in Central Sydney / Subdivision 2 Types of additional floor space"
 clause: "6.4"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 tags: [floor-space-ratio]
 defined_terms: ["build-to-rent housing", "business premises", "co-living housing", "educational establishment", "floor space ratio", "function centre", "hotel or motel accommodation", "office premises", "residential accommodation", "retail premises", "serviced apartment"]
 ---

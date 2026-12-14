@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 zone_code: RE2
 zone: "Private Recreation"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 zones: [RE2]
 tags: [land-use-table, recreation-zones]
 ---

@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "3 — Exempt and complying development"
 clause: "3.3"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 tags: [biodiversity, coastal, complying-development, heritage, mining-and-extractive, waterways-and-wetlands]
 defined_terms: ["agriculture", "biodiversity", "coastal lake", "coastal waters of the State", "hospital", "mining", "service station", "wetland"]
 ---

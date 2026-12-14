@@ -3,7 +3,7 @@ title: "Dictionary — M"
 council: "Coffs Harbour City Council"
 document_type: LEP
 dictionary_range: "M"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 tags: [dictionary]
 ---
 

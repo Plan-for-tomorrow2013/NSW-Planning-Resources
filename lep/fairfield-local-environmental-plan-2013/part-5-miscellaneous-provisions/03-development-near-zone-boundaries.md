@@ -4,7 +4,7 @@ council: "Fairfield City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.3"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [SP2, RE1, C2, C3]
 tags: [zone-boundaries]
 defined_terms: ["coastal zone", "restricted premises", "sex services"]

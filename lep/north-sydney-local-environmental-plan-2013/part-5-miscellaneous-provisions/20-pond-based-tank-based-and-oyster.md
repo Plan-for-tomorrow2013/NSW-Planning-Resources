@@ -4,7 +4,7 @@ council: "North Sydney Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.19"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [R2, R3, R4, E1, E2, E3, MU1, C4]
 tags: [aquaculture, waterways-and-wetlands]
 defined_terms: ["aquaculture", "oyster aquaculture", "pond-based aquaculture", "tank-based aquaculture", "the Act", "waterway"]

@@ -4,7 +4,7 @@ council: "Hornsby Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.4"
-last_verified: 2026-08-07
+last_verified: 2026-12-11
 tags: [biodiversity]
 defined_terms: ["biodiversity", "native fauna", "Terrestrial Biodiversity Map"]
 ---

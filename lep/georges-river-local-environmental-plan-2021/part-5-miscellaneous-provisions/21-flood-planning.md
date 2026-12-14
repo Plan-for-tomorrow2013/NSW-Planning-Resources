@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.21"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 tags: [flood, waterways-and-wetlands]
 defined_terms: ["watercourse"]
 ---

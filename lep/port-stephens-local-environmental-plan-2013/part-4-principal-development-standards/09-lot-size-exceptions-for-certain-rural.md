@@ -4,7 +4,7 @@ council: "Port Stephens Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2A"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [RU1, RU2, RU5, C2, C3, C4]
 tags: [additional-permitted-uses, lot-size, subdivision, tourist-accommodation]
 defined_terms: ["Lot Size Map", "residential accommodation", "tourist and visitor accommodation"]

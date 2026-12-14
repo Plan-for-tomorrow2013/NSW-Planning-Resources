@@ -4,7 +4,7 @@ council: "City of Sydney"
 document_type: LEP
 part: "7 — Local provisions—general / Division 4 Miscellaneous"
 clause: "7.23A"
-last_verified: 2026-10-09
+last_verified: 2026-12-09
 defined_terms: ["food and drink premises", "Green Square", "retail premises", "Retail Premises Map"]
 ---
 

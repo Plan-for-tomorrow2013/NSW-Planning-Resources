@@ -4,7 +4,7 @@ council: "Tweed Shire Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.21"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 defined_terms: ["Active Street Frontages Map", "commercial premises", "mixed use development"]
 ---
 

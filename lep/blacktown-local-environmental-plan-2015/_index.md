@@ -1,7 +1,7 @@
 ---
 title: "Blacktown Local Environmental Plan 2015"
 document_id: epi-2015-0239
-current_from: 2026-07-31
+current_from: 2026-12-07
 council: "Blacktown City Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Blacktown City Council"
 - Instrument number: [2015-239]
 - Made: 2015-05-26
 - Gazette reference: LW 26 May 2015
-- This version valid from: 2026-07-31
-- Latest amendment included: epi-2026-0391
+- This version valid from: 2026-12-07
+- Latest amendment included: epi-2026-0726
 
 ## Parts
 

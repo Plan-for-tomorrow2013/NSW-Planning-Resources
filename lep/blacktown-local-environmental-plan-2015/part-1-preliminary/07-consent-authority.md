@@ -4,7 +4,7 @@ council: "Blacktown City Council"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.6"
-last_verified: 2026-07-31
+last_verified: 2026-12-07
 defined_terms: ["the Act"]
 ---
 

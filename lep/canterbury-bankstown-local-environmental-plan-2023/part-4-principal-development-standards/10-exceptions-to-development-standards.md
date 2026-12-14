@@ -4,7 +4,7 @@ council: "City of Canterbury Bankstown"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.6"
-last_verified: 2026-09-25
+last_verified: 2026-12-11
 zones: [RU4, MU1, C2]
 tags: [complying-development, floor-space-ratio, subdivision]
 defined_terms: ["floor space ratio", "the Act"]

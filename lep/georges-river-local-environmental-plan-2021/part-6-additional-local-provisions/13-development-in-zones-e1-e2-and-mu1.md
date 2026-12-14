@@ -4,7 +4,7 @@ council: "Georges River Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.13"
-last_verified: 2026-10-09
+last_verified: 2026-12-11
 zones: [E1, E2, MU1]
 tags: [additional-permitted-uses, essential-services, tourist-accommodation]
 defined_terms: ["Additional Permitted Uses Map", "gross floor area", "Land Zoning Map", "mixed use development", "residential accommodation", "tourist and visitor accommodation"]

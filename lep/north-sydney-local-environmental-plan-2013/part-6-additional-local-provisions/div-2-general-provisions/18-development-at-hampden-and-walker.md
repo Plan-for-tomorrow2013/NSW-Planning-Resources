@@ -4,7 +4,7 @@ council: "North Sydney Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 2 General provisions"
 clause: "6.19C"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 defined_terms: ["North Sydney Centre Map", "Special Provisions Area Map"]
 ---
 

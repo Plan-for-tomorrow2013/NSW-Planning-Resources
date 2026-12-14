@@ -4,7 +4,7 @@ council: "Coffs Harbour City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.3"
-last_verified: 2026-10-02
+last_verified: 2026-12-11
 zones: [R2, R4, E5, RE1, C1, C2, C3, W1, W2, W3, W4]
 tags: [waterways-and-wetlands, zone-boundaries]
 defined_terms: ["coastal zone", "restricted premises", "sex services"]
