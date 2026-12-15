@@ -38,10 +38,10 @@ The following is taken to be excluded from the site of proposed development for 
 The maximum gross floor area of all buildings on a site in Zone 1—Environmental Housing (Environmentally Sensitive Land) and Zone 2—Environmental Housing (Scenic Quality) is to be as indicated in the following table—
 | Area of site (m2) | Maximum gross floor area (m2) |
 |---|---|
-| Less than 850 |  |
-| 850-less than 1,200 |  |
-| 1,200-less than 1,800 |  |
-| 1,800 or more |  |
+| Less than 850 | AS × 0.4 |
+| 850-less than 1,200 | (AS – 850) × 0.3 + 340 |
+| 1,200-less than 1,800 | (AS – 1,200) × 0.25 + 445 |
+| 1,800 or more | (AS – 1,800) × 0.2 + 595 |
 where *AS* is the area of the site in square metres.
 
 **(5A)**
@@ -69,7 +69,7 @@ The maximum floor space ratio applying to development for the purpose of a build
 - (b) in the case of a residential flat building—
   - (i) if the area of the site is 1,200 square metres or less—0.7:1, or
   - (ii) if the area of the site is more than 1,200 square metres and less than 1,800 square metres—the ratio calculated as follows—
-or
+    ((area of site in square metres × 0.0005) + 0.1):1,or
   - (iii) if a floor space ratio is specified on the Height and Density Controls Map in relation to the site concerned—the floor space ratio specified on that map,
 - (c) in the case of a townhouse or a villa house—0.7:1,
 - (d) in any other case—

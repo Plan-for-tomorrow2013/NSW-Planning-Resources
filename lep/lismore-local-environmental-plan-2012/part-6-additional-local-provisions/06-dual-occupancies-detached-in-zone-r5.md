@@ -4,7 +4,7 @@ council: "Lismore City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.7"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 zones: [R5]
 tags: [dual-occupancy]
 defined_terms: ["dual occupancy (detached)", "dwelling"]

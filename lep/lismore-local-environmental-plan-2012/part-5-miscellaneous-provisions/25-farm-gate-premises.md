@@ -4,7 +4,7 @@ council: "Lismore City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.25"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 tags: [agritourism, bush-fire, flood]
 defined_terms: ["bush fire prone land", "farm gate premises", "residential accommodation"]
 ---

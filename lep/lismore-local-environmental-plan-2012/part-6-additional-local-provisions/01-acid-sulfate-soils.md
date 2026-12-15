@@ -4,7 +4,7 @@ council: "Lismore City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.1"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 tags: [acid-sulfate-soils, coastal, waterways-and-wetlands]
 defined_terms: ["acid sulfate soils", "Acid Sulfate Soils Manual", "Acid Sulfate Soils Map", "agriculture", "public authority", "wetland"]
 ---

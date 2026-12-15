@@ -3,7 +3,7 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Lismore City Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 tags: [additional-permitted-uses, community-title, subdivision]
 defined_terms: ["Additional Permitted Uses Map", "food and drink premises", "function centre", "general industry", "office premises", "retail premises", "timber yard", "transport depot"]
 ---
@@ -105,3 +105,11 @@ This clause applies to Lot 12, DP 1156149, 98 Terania Street, North Lismore, ide
 
 **(2)**
 Development for the purposes of a single timber yard is permitted with development consent.
+
+## 11 Use of certain land at 202 Caniaba Road, Caniaba
+
+**(1)**
+This clause applies to land identified as "Item 11" on the *Additional Permitted Uses Map*.
+
+**(2)**
+Development for the purposes of light industries, limited to a single plumbing and gas fitting business is permitted with development consent.

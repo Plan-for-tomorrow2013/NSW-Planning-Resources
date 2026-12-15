@@ -3,7 +3,7 @@ title: "Schedule 5, Part 2 — Heritage conservation areas"
 council: "Lismore City Council"
 document_type: LEP
 clause: "Schedule 5 (Clause 5.10)"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 tags: [heritage, heritage-conservation-areas]
 ---
 

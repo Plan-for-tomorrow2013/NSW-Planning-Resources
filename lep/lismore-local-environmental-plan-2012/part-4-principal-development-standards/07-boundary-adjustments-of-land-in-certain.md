@@ -4,7 +4,7 @@ council: "Lismore City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2D"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 zones: [RU1, RU2, R5, C2, C3]
 tags: [bush-fire, lot-size, subdivision]
 defined_terms: ["dwelling", "Lot Size Map"]

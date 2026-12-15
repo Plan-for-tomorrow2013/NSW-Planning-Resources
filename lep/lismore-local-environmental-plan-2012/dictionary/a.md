@@ -3,7 +3,7 @@ title: "Dictionary — A"
 council: "Lismore City Council"
 document_type: LEP
 dictionary_range: "A"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 tags: [dictionary]
 ---
 

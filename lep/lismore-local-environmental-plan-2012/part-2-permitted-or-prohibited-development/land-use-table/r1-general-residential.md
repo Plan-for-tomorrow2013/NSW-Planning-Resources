@@ -4,7 +4,7 @@ council: "Lismore City Council"
 document_type: LEP
 zone_code: R1
 zone: "General Residential"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 zones: [R1]
 tags: [land-use-table, residential-zones]
 ---

@@ -4,7 +4,7 @@ council: "Lismore City Council"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.9A"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 tags: [biodiversity, subdivision]
 defined_terms: ["property vegetation plan", "public authority", "the Act"]
 ---

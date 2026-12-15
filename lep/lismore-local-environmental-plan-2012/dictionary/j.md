@@ -3,7 +3,7 @@ title: "Dictionary — J"
 council: "Lismore City Council"
 document_type: LEP
 dictionary_range: "J"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 tags: [dictionary]
 ---
 

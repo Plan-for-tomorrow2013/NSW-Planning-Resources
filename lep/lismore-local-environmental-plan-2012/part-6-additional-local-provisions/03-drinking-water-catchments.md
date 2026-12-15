@@ -4,7 +4,7 @@ council: "Lismore City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.4"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 defined_terms: ["Drinking Water Catchment Map", "waterway"]
 ---
 

@@ -4,7 +4,7 @@ council: "Lismore City Council"
 document_type: LEP
 zone_code: RU1
 zone: "Primary Production"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 zones: [RU1]
 tags: [land-use-table, rural-zones]
 ---

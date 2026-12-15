@@ -32,18 +32,55 @@ defined_terms: ["sun access plane"]
 
 Diagram A Belmore Park
 
+Diagram A (Belmore Park) – map of streets (Liverpool, George, Goulburn, Castlereagh, Campbell, Hay, Parker, Barlow, Pitt Streets, Eddy Avenue) with Belmore Park at the bottom. Sun access plane contour lines are labelled 235, 200, 100, 50 and 25m. Dashed lines are labelled "21 JUNE 12 NOON" and "21 JUNE 2PM". Arrows point to "25m HEIGHT" and "35m HEIGHT".
+
+Key: contour line = "Sun access plane height contours showing maximum building height above ground"; heavy line = "Street alignment"; scale bar 0 to 50m; north arrow. Typed from the picture; it is not the instrument's wording.
+
 Diagram B Hyde Park North
+
+Diagram B (Hyde Park North) – map with Martin Place across the top, King Street, Market Street, Macquarie Street, Phillip Street, Castlereagh, Elizabeth, St James Road, The Mall and Pitt Street, with Hyde Park at the bottom. Shaded blocks sit along Martin Place. Contour lines are labelled 100 and 50 (plus one label that may read 150). Dashed lines are labelled "21 JUNE 2 PM" and "21 JUNE 12 NOON". Text "SEE HYDE PARK WEST" appears on one block. A label reads "23.5m HEIGHT".
+
+Key: contour line = "Sun access plane height contours showing maximum building height above ground"; heavy line = "Street alignment"; shaded = "Nominated height"; scale bar in metres; north arrow. Typed from the picture; it is not the instrument's wording.
 
 Diagram C Hyde Park West
 
+Diagram C (Hyde Park West) – map of the blocks between Martin Place (top) and Park Street, west of Hyde Park (labelled "HYDE PARK" twice, right side). Streets include Pitt Street, The Mall, Market Street, Castlereagh and Elizabeth Streets, St James Road and Park Street. Contour lines labelled 150, 100 and 50 and 200. Dashed lines labelled "21 JUNE 2 PM" and "14 APRIL 10.30 AM". Arrows labelled "45m HEIGHT" (three places). A shaded block at top (Martin Place) and at the left of Park Street.
+
+Key: contour line = "Sun access plane height contours showing maximum building height above ground"; heavy line = "Street alignment"; shaded = "Nominated height"; scale bar in metres; north arrow. Typed from the picture; it is not the instrument's wording.
+
 Diagram D Macquarie Place
+
+Diagram D (Macquarie Place) – map of streets (Alfred Street, Circular Quay, Cahill Expressway, Macquarie Pl, Bridge Street, Loftus, Young, Pitt, Gresham, Bent, Spring, O'Connell, Farrer Place, Phillip). A shaded block ("Nominated height") with a heavy street-alignment line sits beside a dashed line labelled "14 APRIL 10AM". A label reads "35m HEIGHT" with an arrow. A contour is labelled 100.
+
+Key: contour line = "Sun access plane height contours showing maximum building height above ground"; heavy line = "Street alignment"; shaded = "Nominated height"; scale bar in metres; north arrow. Typed from the picture; it is not the instrument's wording.
 
 Diagram E Martin Place
 
+Diagram E (Martin Place) – map of the blocks south of Martin Place between George Street and Macquarie Street (Hunter, Bligh, Elizabeth, Phillip, Castlereagh, King, Market Streets, The Mall). Shaded blocks along the north side of Martin Place have contour lines running north, labelled 100, 150, 175, 200, 225 and 235 (some labels hard to read). A heavy street-alignment line runs along Martin Place. Arrows labelled "45m HEIGHT" (three places). Text at right: "REFER THE DOMAIN SUN ACCESS PLANE".
+
+Key: contour line = "Sun access plane height contours showing maximum building height above ground"; heavy line = "Street alignment"; shaded = "Nominated height"; scale bar in metres; north arrow. Typed from the picture; it is not the instrument's wording.
+
 Diagram F Pitt Street Mall
+
+Diagram F (Pitt Street Mall) – map around Martin Place (top), King Street, Pitt Street, George Street, The Mall, Market Street, Barrack St, Wynyard St. A shaded block at Martin Place; dashed lines labelled "14 APRIL 12 NOON" and "14 APRIL 1 PM"; contour lines labelled 100 and 50; dimensions "21m" and "20m"; an arrow labelled "45m HEIGHT".
+
+Key: contour line = "Sun access plane height contours showing maximum building height above ground"; heavy line = "Street alignment"; shaded = "Nominated height"; scale bar in metres; north arrow. Typed from the picture; it is not the instrument's wording.
 
 Diagram G The Domain
 
+Diagram G (The Domain) – map of the area between Macquarie Street and The Domain, with Royal Botanic Gardens at top right. A large shaded area (nominated height) along Macquarie Street and the Domain; a dashed line labelled "21 JUNE 2 PM"; "94m" labelled on a dimension; contour lines labelled 235, 200 and 150. Arrows labelled "25m HEIGHT" (two places). Text: "REFER MARTIN PLACE PLANE" and "REFER HYDE PARK PLANE".
+
+Key: contour line = "Sun access plane height contours showing maximum building height above ground"; heavy line = "Street alignment"; shaded = "Nominated height"; scale bar in metres; north arrow. Typed from the picture; it is not the instrument's wording.
+
 Diagram H Royal Botanic Gardens
 
+Diagram H (Royal Botanic Gardens) – map of the area west of the Royal Botanic Gardens (Cahill Expressway, Albert St, Bridge Street, Young, Farrer Place, Bent Street, Phillip, Shakespeare Place, Macquarie). Shaded blocks (nominated height) with contour lines labelled 150, 100 and one smaller label; dashed line labelled "21 JUNE 2 PM"; "94m" dimension; arrows labelled "45m HEIGHT" (two places).
+
+Key: contour line = "Sun access plane height contours showing maximum building height above ground"; heavy line = "Street alignment"; shaded = "Nominated height"; scale bar in metres; north arrow. Typed from the picture; it is not the instrument's wording.
+
 Diagram I Wynyard Park
+
+Diagram I (Wynyard Park) – map of the area around Wynyard Park / York Street (Jamison Street, Margaret Street, Clarence Street, Carrington St, Wynyard St, Barrack Street, Lang Park, Grosvenor Street, Lang St, George Street, Western Distributor). Shaded blocks (nominated height); dashed lines labelled "21 JUNE 2 PM" and "21 JUNE 12 NOON"; contour labels 100, 50, 30 and 20 (small); arrows labelled "30m HEIGHT" and "45m HEIGHT".
+
+Key: contour line = "Sun access plane height contours showing maximum building height above ground"; heavy line = "Street alignment"; shaded = "Nominated height"; scale bar in metres; north arrow. Typed from the picture; it is not the instrument's wording.
+

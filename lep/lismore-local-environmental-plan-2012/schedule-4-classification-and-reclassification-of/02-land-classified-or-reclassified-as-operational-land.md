@@ -3,7 +3,7 @@ title: "Schedule 4, Part 2 — Land classified, or reclassified, as operational 
 council: "Lismore City Council"
 document_type: LEP
 clause: "Schedule 4 (Clause 5.2)"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 tags: [public-land-classification]
 ---
 

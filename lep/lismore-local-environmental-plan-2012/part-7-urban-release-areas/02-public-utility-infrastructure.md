@@ -4,7 +4,7 @@ council: "Lismore City Council"
 document_type: LEP
 part: "7 — Urban release areas"
 clause: "7.3"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 tags: [urban-release-areas]
 defined_terms: ["urban release area"]
 ---

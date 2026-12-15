@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Lismore City Council"
 document_type: LEP
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 ---
 
 # Amendment history
 
-109 instruments have amended this LEP.
+111 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -122,6 +122,8 @@ last_verified: 2026-10-16
 |  | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
 |  | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
 |  | (567) | *Lismore Local Environmental Plan 2012 (Amendment No 61)*. LW 16.10.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (616) | *Lismore Local Environmental Plan 2012 (Amendment No 62)*. LW 6.11.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (621) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) (No 2) 2026*. LW 6.11.2026. Date of commencement, on publication on LW, sec 2. |
 
 ## Table of amendments
 
@@ -161,10 +163,10 @@ last_verified: 2026-10-16
 | Cl 7.2 | Ins 2025 (347), Sch 1[1]. Rep 2026 (286), Sch 3.19. |
 | Cl 7.3 | Ins 2025 (347), Sch 1[1]. |
 | Cl 7.4 | Ins 2025 (347), Sch 1[1]. |
-| Sch 1 | Am 2017 (89), cl 5; 2018 (660), Sch 1 [5]; 2020 (46), cl 5; 2020 (246), cl 5; 2020 (293), cl 5; 2020 (294), cl 5; 2026 (102), Sch 1; 2026 (567), Sch 1[1]. |
+| Sch 1 | Am 2017 (89), cl 5; 2018 (660), Sch 1 [5]; 2020 (46), cl 5; 2020 (246), cl 5; 2020 (293), cl 5; 2020 (294), cl 5; 2026 (102), Sch 1; 2026 (567), Sch 1[1]; 2026 (616), Sch 1[1]. |
 | Sch 2 | Am 2014 (171), Sch 1 [4] [5]; 2014 (822), Sch 1 [6] [7]; 2020 (771), Sch 1[9]; 2022 (832), Sch 1.15[6] [7]; 2023 (418), Sch 1[6]. |
 | Sch 3 | Am 2014 (822), Sch 1 [8]; 2022 (833), Sch 3[1] [2]. |
 | Sch 4 | Am 2014 (777), Sch 1 [1] [2]; 2014 (805), Sch 1 [1]-[3]; 2016 (817), Sch 1 [1] [2]; 2017 (722), cl 4 (1)-(3); 2019 (414), cl 5; 2021 (15), cl 5; 2022 (832), Sch 1.15[8]. |
 | Sch 5 | Am 2017 (198), Sch 1 [7] [8]; 2018 (660), Sch 1 [6]; 2020 (771), Sch 1[10] [11]; 2020 (786), Sch 1; 2021 (784), cl 5(2); 2022 (514), Sch 1[6] [7]; 2023 (605), Sch 1[5]. |
-| Dictionary | Am 2014 (777), Sch 1 [3]; 2021 (225), Sch 1; 2025 (347), Sch 1[2]. |
+| Dictionary | Am 2014 (777), Sch 1 [3]; 2021 (225), Sch 1; 2025 (347), Sch 1[2]; 2026 (621), Sch 2.23[1]. |
 | Maps | Am 2014 (38), cl 4; 2014 (50), cl 4; 2014 (74), cl 4 (ruled invalid, Land and Environment Court, 5.6.2015); 2014 (171), cl 4; 2014 (777), cl 4; 2014 (805), cl 4; 2014 (822), cl 4. Maps revised on 5.6.2015 to reflect Land and Environment Court ruling on validity of Lismore Local Environmental Plan 2012 (Amendment No 3). Am 2015 (549), cl 4; 2015 (705), cl 4; 2016 (51), cl 4; 2016 (193), cl 4; 2016 (817), cl 4; 2016 (818), cl 4; 2016 (819), cl 4; 2017 (25), cl 4; 2017 (46), cl 4; 2017 (89), cl 4; 2017 (198), cl 4; 2017 (568), cl 4; 2017 (723), cl 4; 2017 (745), cl 4; 2018 (74), cl 4; 2018 (80), cl 4; 2018 (100), cl 4; 2019 (173), cl 4; 2019 (322), cl 4; 2019 (369), cl 4; 2019 (414), cl 4; 2020 (46), cl 4; 2020 (161), cl 4; 2020 (246), cl 4; 2020 (293), cl 4; 2020 (294), cl 4; 2020 (434), cl 4; 2020 (629), cl 4; 2020 (771), cl 4; 2020 (786), cl 4; 2021 (15), cl 4; 2021 (67), cl 4; 2021 (85), cl 4. Entries discontinued from July 2021 when responsibility for map updates moved to Department of Planning, Industry and Environment. |

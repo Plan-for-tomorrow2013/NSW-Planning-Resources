@@ -34,10 +34,10 @@ The following is taken to be excluded from the site of proposed development for 
 The minimum landscaped area of the site of any development for the purpose of a building on any land in Zone 1—Environmental Housing (Environmentally Sensitive Land) or Zone 2—Environmental Housing (Scenic Quality) is indicated in the Table below—
 | Area of site (m2) | Minimum landscaped area (m2) |
 |---|---|
-| Less than 850 |  |
-| 850-less than 1,200 |  |
-| 1,200- less than 1,800 |  |
-| 1,800 or more |  |
+| Less than 850 | AS × 0.45 |
+| 850-less than 1,200 | (AS – 850) × 0.55 + 383 |
+| 1,200- less than 1,800 | (AS – 1,200) × 0.65 + 576 |
+| 1,800 or more | (AS – 1,800) × 0.7 + 966 |
 where *AS* is the area of the site in square metres.
 
 **(4)**

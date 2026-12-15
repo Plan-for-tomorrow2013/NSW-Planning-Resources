@@ -4,7 +4,7 @@ council: "Lismore City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.8"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 tags: [biodiversity, dual-occupancy, dwelling-houses, lot-size, subdivision]
 defined_terms: ["agriculture", "biodiversity", "dual occupancy", "dwelling", "dwelling house", "Lot Size Map", "Potential Rural Landsharing Community Development Map", "public reserve", "school"]
 ---
@@ -40,8 +40,8 @@ Development consent may be granted to development for the purpose of 3 or more d
 Despite subclause (3), development consent must not be granted to development on a lot to which this clause applies that has an area within the range specified in Column 1 of the Table to this subclause unless the number of proposed dwellings on the lot, together with any existing dwellings on the lot, will not exceed the number calculated in accordance with the formula specified opposite that area in Column 2 of that Table.
 | Column 1 | Column 2 |
 |---|---|
-| At least 10 hectares, but not more than 210 hectares |  |
-| More than 210 hectares, but not more than 360 hectares |  |
+| At least 10 hectares, but not more than 210 hectares | 4 + ((A – 10) / 4) |
+| More than 210 hectares, but not more than 360 hectares | 54 + ((A – 210) / 6) |
 | More than 360 hectares | 80 |
 where— *A* is the area of the lot measured in hectares.
 

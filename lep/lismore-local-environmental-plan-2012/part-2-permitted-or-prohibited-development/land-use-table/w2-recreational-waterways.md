@@ -4,7 +4,7 @@ council: "Lismore City Council"
 document_type: LEP
 zone_code: W2
 zone: "Recreational Waterways"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 zones: [W2]
 tags: [land-use-table, waterway-zones]
 ---

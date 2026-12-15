@@ -4,7 +4,7 @@ council: "Lismore City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.14"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 tags: [not-adopted]
 ---
 

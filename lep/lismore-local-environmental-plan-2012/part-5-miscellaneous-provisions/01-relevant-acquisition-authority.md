@@ -4,7 +4,7 @@ council: "Lismore City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.1"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 zones: [RU1, R1, SP2, RE1, C1, W1]
 tags: [land-acquisition]
 defined_terms: ["Land Reservation Acquisition Map", "the Act"]

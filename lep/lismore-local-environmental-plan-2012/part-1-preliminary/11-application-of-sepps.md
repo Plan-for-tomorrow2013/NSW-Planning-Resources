@@ -4,7 +4,7 @@ council: "Lismore City Council"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.9"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 defined_terms: ["the Act"]
 ---
 

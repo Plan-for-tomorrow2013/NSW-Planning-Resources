@@ -4,7 +4,7 @@ council: "Lismore City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.8A"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 tags: [biodiversity, community-title, lot-size, subdivision]
 defined_terms: ["agriculture", "biodiversity", "dwelling", "environmental facility", "environmental protection works", "Lot Size Map", "recreation area"]
 ---

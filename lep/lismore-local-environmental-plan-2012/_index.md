@@ -1,7 +1,7 @@
 ---
 title: "Lismore Local Environmental Plan 2012"
 document_id: epi-2013-0066
-current_from: 2026-10-16
+current_from: 2026-11-06
 council: "Lismore City Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Lismore City Council"
 - Instrument number: [2013-66]
 - Made: 2013-02-22
 - Gazette reference: LW 22 February 2013
-- This version valid from: 2026-10-16
-- Latest amendment included: epi-2026-0567
+- This version valid from: 2026-11-06
+- Latest amendment included: epi-2026-0616 epi-2026-0621
 
 ## Parts
 

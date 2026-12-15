@@ -4,7 +4,7 @@ council: "Lismore City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.11"
-last_verified: 2026-10-16
+last_verified: 2026-11-06
 zones: [RU1]
 tags: [agritourism, dual-occupancy, dwelling-houses]
 defined_terms: ["agriculture", "bed and breakfast accommodation", "camping ground", "caravan park", "cellar door premises", "dual occupancy", "dwelling house", "farm experience premises", "farm gate premises", "farm stay accommodation", "kiosk"]

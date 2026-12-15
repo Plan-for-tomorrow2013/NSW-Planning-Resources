@@ -19,6 +19,9 @@ council: "City of Sydney"
 
 | Part | Title | Folder |
 |---|---|---|
+| Chapter 1 | General | [chapter-1-general/](chapter-1-general/_index.md) |
+| Chapter 2 | Central Sydney | [chapter-2-central-sydney/](chapter-2-central-sydney/_index.md) |
+| Chapter 3 | Ultimo-Pyrmont | [chapter-3-ultimo-pyrmont/](chapter-3-ultimo-pyrmont/_index.md) |
 
 ## Schedules
 
