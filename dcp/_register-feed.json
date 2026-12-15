@@ -1,14 +1,14 @@
 {
  "feed_version": 1,
- "generated": "2026-12-14T11:08:28+13:00",
+ "generated": "2026-12-15T15:37:12+13:00",
  "master_folder": "00 NSW-Planning-Resources/dcp",
  "match_key": "MDPath",
- "entry_count": 906,
+ "entry_count": 924,
  "counts": {
-  "DCP": 36,
+  "DCP": 37,
   "Stand-alone plan": 3,
-  "Chapter": 764,
-  "Supporting guide": 80,
+  "Chapter": 772,
+  "Supporting guide": 89,
   "Retired (replaced)": 23
  },
  "issues": [],
@@ -1990,6 +1990,72 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/shellharbour-development-control-plan, shellharbour-development-control-plan"
+    }
+   ]
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012",
+   "Title": "DCP-NSW-SYDNEY-2012",
+   "RowLevel": "DCP",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "DCP"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012, sydney-development-control-plan-2012"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2012-12-14"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "Part A Significant habitat development application checklist → part-a-significant-habitat-development-application-checkl/\nSection 1 Introduction → section-01-introduction/\nSection 2 Locality statements → section-02-locality-statements/\nSection 3 General provisions → section-03-general-provisions/\nSection 4 Development types → section-04-development-types/\nSection 5 Specific areas → section-05-specific-areas/\nSection 6 Specific sites → section-06-specific-sites/\nAlternative natural ventilation of apartments in noisy environments: Performance pathway guideline (draft) → supporting-guides/alternative-natural-ventilation-of-apartments-in-n/\nDevelopment guidelines: Boarding houses (including student accommodation) → supporting-guides/development-guidelines-boarding-houses-including-s/\nDevelopment guidelines: Child care centres → supporting-guides/development-guidelines-child-care-centres/\nDevelopment guidelines: Sex industry and adult entertainment premises → supporting-guides/development-guidelines-sex-industry-and-adult-ente/\nLandscape code (volume 1): Single dwellings → supporting-guides/landscape-code-volume-1-single-dwellings/\nLandscape code (volume 2): All development except single dwellings → supporting-guides/landscape-code-volume-2-all-development-except-sin/\nMinimising overshadowing of neighbouring apartments: Excel data tables (draft) → supporting-guides/minimising-overshadowing-of-neighbouri-spreadsheet/\nMinimising overshadowing of neighbouring apartments: Documentation guidelines (draft) → supporting-guides/minimising-overshadowing-of-neighbouring-apartment/\nSchedules → supporting-guides/schedules/\nTable of contents and glossary of terms → table-of-contents-and-glossary-of-terms/"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · master status: OK · 17 chapter(s) published; 3 checked by Tania."
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/development-control-plans/sydney-dcp-2012"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012, sydney-development-control-plan-2012"
     }
    ]
   },
@@ -47050,6 +47116,566 @@
    ]
   },
   {
+   "MDPath": "sydney-development-control-plan-2012/part-a-significant-habitat-development-application-checkl",
+   "Title": "DCP-NSW-SYDNEY-2012--PART-A-SIGNIFICANT-HABITAT-DEVELOPMENT-APPLICATION-CHECKL",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "sydney-development-control-plan-2012",
+   "ParentDCP": "DCP-NSW-SYDNEY-2012",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012 - Part A Significant habitat development application checklist",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part A Significant habitat development application checklist"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/part-a-significant-habitat-development-application-checkl, part-a-significant-habitat-development-application-checkl"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012/part-a-significant-habitat-development-application-checkl"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "Inspection details → 01-inspection-details.md\nPerson conducting inspection to sign off and confrm the inspection is complete: → 02-person-conducting-inspection-to-sign-off.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/publications/development-control-plans/significanthabitat_da-checklist.pdf?download=true"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/part-a-significant-habitat-development-application-checkl, part-a-significant-habitat-development-application-checkl"
+    }
+   ]
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012/section-01-introduction",
+   "Title": "DCP-NSW-SYDNEY-2012--SECTION-01-INTRODUCTION",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "sydney-development-control-plan-2012",
+   "ParentDCP": "DCP-NSW-SYDNEY-2012",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012 - Section 1 Introduction",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Section 1 Introduction"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/section-01-introduction, section-01-introduction"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012/section-01-introduction"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2012-12-14"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "Section 1 Introduction\n1 Introduction\nContents\n1.1 Purpose of this Development Control Plan\n1.2 DCP name and commencement\n1.3 Aims of this DCP\n1.4 Land to which this DCP applies\n1.5 Relationship of this DCP to other plans and policies\n1.6 Relationship of this DCP to other DCPs and policies\n1.7 Savings Provision\n1.8 Interpretation\n1.9 Structure of this DCP\n1.10 How to use this DCP\nSECTION 1 INTRODUCTION\nSECTION 2 LOCALITY STATEMENTS\nSECTION 3 GENERAL PROVISIONS\nSECTION 4 DEVELOPMENT TYPES\nSECTION 5 SPECIFIC AREAS\nSECTION 6 SPECIFIC SITES\n1.11 Development contributions and planning agreements\nSection 61 Development Contributions Plan\nSection 94 Development Contributions Plan 2006\n1.12 Monitoring and review"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/publications/development-control-plans/section1-dcp2012_280223.pdf?download=true"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/section-01-introduction, section-01-introduction"
+    }
+   ]
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012/section-02-locality-statements",
+   "Title": "DCP-NSW-SYDNEY-2012--SECTION-02-LOCALITY-STATEMENTS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "sydney-development-control-plan-2012",
+   "ParentDCP": "DCP-NSW-SYDNEY-2012",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012 - Section 2 Locality statements",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Section 2 Locality statements"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/section-02-locality-statements, section-02-locality-statements"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012/section-02-locality-statements"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "2 Locality Statements → 001-2-locality-statements.md\nIntroduction → 002-introduction.md\n2.1 Central Sydney → 003-2-1-central-sydney.md\n2.1.1 York Street Special Character Area including Clarence Street and → 004-2-1-1-york-street-special-character-area.md\n2.1.2 College Street/Hyde Park Special Character Area → 005-2-1-2-college-street-hyde-park-special.md\n2.1.3 Haymarket/Chinatown Special Character Area → 006-2-1-3-haymarket-chinatown-special-character.md\n2.1.4 Circular Quay Special Character Area → 007-2-1-4-circular-quay-special-character-area.md\n2.1.5 Bridge Street/Macquarie Place/Bulletin Place Special → 008-2-1-5-bridge-street-macquarie-place-bulletin.md\n2.1.6 Macquarie Street Special Character Area → 009-2-1-6-macquarie-street-special-character-area.md\n2.1.7 Martin Place Special Character Area → 010-2-1-7-martin-place-special-character-area.md\n2.1.8 Pitt Street Mall Special Character Area → 011-2-1-8-pitt-street-mall-special-character-area.md\n2.1.9 Wynyard Park/Lang Park Special Character Area → 012-2-1-9-wynyard-park-lang-park-special-character.md\n2.1.10 Sydney Square/Town Hall/St Andrews Special Character Area → 013-2-1-10-sydney-square-town-hall-st-andrews.md\n2.1.11 Railway Square/Central Station Special Character Area → 014-2-1-11-railway-square-central-station-special.md\n2.1.12 Chifley Square/Richard Johnson Square Special → 015-2-1-12-chifley-square-richard-johnson-square.md\n2.1.13 Farrer Place Special Character Area → 016-2-1-13-farrer-place-special-character-area.md\n2.2 Rosebery Estate → 017-2-2-rosebery-estate.md\n2.3 Chippendale, Camperdown, Darlington, West Redfern and North Newtown → 018-2-3-chippendale-camperdown-darlington-west.md\n2.3.1 Chippendale → 019-2-3-1-chippendale.md\n2.3.2 Darlington/West Redfern → 020-2-3-2-darlington-west-redfern.md\n2.3.3 North Newtown → 021-2-3-3-north-newtown.md\n2.3.4 Camperdown → 022-2-3-4-camperdown.md\n2.3.5 University of Sydney/Royal Prince Alfred Hospital → 023-2-3-5-university-of-sydney-royal-prince-alfred.md\n2.4.1 William Street → 024-2-4-1-william-street.md\n2.4.2 Cathedral Street → 025-2-4-2-cathedral-street.md\n2.4.3 Woolloomooloo → 026-2-4-3-woolloomooloo.md\n2.4.4 Potts Point → 027-2-4-4-potts-point.md\n2.4.5 Macleay and Wylde Street → 028-2-4-5-macleay-and-wylde-street.md\n2.4.6 The Bays → 029-2-4-6-the-bays.md\n2.4.7 Kings Cross → 030-2-4-7-kings-cross.md\n2.4.8 Darlinghurst East → 031-2-4-8-darlinghurst-east.md\n2.4.9 East Sydney → 032-2-4-9-east-sydney.md\n2.4.10 Oxford Street, Darlinghurst → 033-2-4-10-oxford-street-darlinghurst.md\n2.4.11 Taylor Square and Darlinghurst Civic Precinct → 034-2-4-11-taylor-square-and-darlinghurst-civic.md\n2.4.12 Darlinghurst West → 035-2-4-12-darlinghurst-west.md\n2.5 Green Square → 036-2-5-green-square.md\n2.5.1 Alexandria Park → 037-2-5-1-alexandria-park.md\n2.5.2 Beaconsfield → 038-2-5-2-beaconsfield.md\n2.5.3 Danks Street → 039-2-5-3-danks-street.md\n2.5.4 North Alexandria → 040-2-5-4-north-alexandria.md\n2.5.5 Epsom Park → 041-2-5-5-epsom-park.md\n2.5.6 Green Square Town Centre → 042-2-5-6-green-square-town-centre.md\n2.5.7 Lachlan → 043-2-5-7-lachlan.md\n2.5.8 Mary O’Brien Park → 044-2-5-8-mary-o-brien-park.md\n2.5.9 North Rosebery → 045-2-5-9-north-rosebery.md\n2.5.10 Victoria Park → 046-2-5-10-victoria-park.md\n2.5.11 Waterloo Park → 047-2-5-11-waterloo-park.md\n2.6 Glebe and Forest Lodge → 048-2-6-glebe-and-forest-lodge.md\n2.6.1 Glebe Point Road → 049-2-6-1-glebe-point-road.md\n2.6.2 Ross Street → 050-2-6-2-ross-street.md\n2.6.3 Wentworth Park → 051-2-6-3-wentworth-park.md\n2.6.4 Bishopthorpe → 052-2-6-4-bishopthorpe.md\n2.6.5 Toxteth → 053-2-6-5-toxteth.md\n2.6.6 Western Parklands → 054-2-6-6-western-parklands.md\n2.6.7 Hereford → 055-2-6-7-hereford.md\n2.6.8 Forest Lodge → 056-2-6-8-forest-lodge.md\n2.6.9 St Phillips → 057-2-6-9-st-phillips.md\n2.6.10 Glebe Point → 058-2-6-10-glebe-point.md\n2.6.11 Mountain Street → 059-2-6-11-mountain-street.md\n2.7 Erskineville, Alexandria (west) and Newtown (south) → 060-2-7-erskineville-alexandria-west-and-newtown.md\n2.7.1 Erskineville Road village centre → 061-2-7-1-erskineville-road-village-centre.md\n2.7.2 Erskineville neighbourhood north → 062-2-7-2-erskineville-neighbourhood-north.md\n2.7.3 Erskineville neighbourhood south → 063-2-7-3-erskineville-neighbourhood-south.md\n2.7.4 King Street retail strip → 064-2-7-4-king-street-retail-strip.md\n2.7.5 Pleasant Avenue and Macdonald Street → 065-2-7-5-pleasant-avenue-and-macdonald-street.md\n2.7.6 Erskineville oval → 066-2-7-6-erskineville-oval.md\n2.7.7 Alexandria Park and Wyndham Street → 067-2-7-7-alexandria-park-and-wyndham-street.md\n2.7.8 Ashmore → 068-2-7-8-ashmore.md\n2.7.9 Belmont Street (Coopers estate) → 069-2-7-9-belmont-street-coopers-estate.md\n2.7.10 Euston Road and McEvoy Street → 070-2-7-10-euston-road-and-mcevoy-street.md\n2.7.11 Sydney Park residential edge → 071-2-7-11-sydney-park-residential-edge.md\n2.8 Millers Point → 072-2-8-millers-point.md\n2.9 Paddington/Centennial Park → 073-2-9-paddington-centennial-park.md\n2.9.1 Oxford Street, Paddington → 074-2-9-1-oxford-street-paddington.md\n2.9.2 Selwyn Street → 075-2-9-2-selwyn-street.md\n2.9.3 South Paddington → 076-2-9-3-south-paddington.md\n2.9.4 Furber Road → 077-2-9-4-furber-road.md\n2.9.5 Centennial Park → 078-2-9-5-centennial-park.md\n2.10 Southern Enterprise Area → 079-2-10-southern-enterprise-area.md\n2.10.1 Alexandra Canal → 080-2-10-1-alexandra-canal.md\n2.10.2 North Alexandria → 081-2-10-2-north-alexandria.md\n2.10.3 Enterprise Corridor → 082-2-10-3-enterprise-corridor.md\n2.10.4 Rosebery West → 083-2-10-4-rosebery-west.md\n2.11.1 City Edge → 084-2-11-1-city-edge.md\n2.11.2 Riley → 085-2-11-2-riley.md\n2.11.3 Surry Hills North → 086-2-11-3-surry-hills-north.md\n2.11.4 Flinders → 087-2-11-4-flinders.md\n2.11.5 Surry Hills East → 088-2-11-5-surry-hills-east.md\n2.11.6 Surry Hills South → 089-2-11-6-surry-hills-south.md\n2.11.7 Surry Hills Central → 090-2-11-7-surry-hills-central.md\n2.11.8 Prince Alfred Park East → 091-2-11-8-prince-alfred-park-east.md\n2.12 Ultimo/Pyrmont → 092-2-12-ultimo-pyrmont.md\n2.12.1 Pyrmont Point → 093-2-12-1-pyrmont-point.md\n2.12.2 Pyrmont → 094-2-12-2-pyrmont.md\n2.12.3 Ultimo → 095-2-12-3-ultimo.md\n2.12.4 Student Precinct → 096-2-12-4-student-precinct.md\n2.13 Waterloo and Redfern → 097-2-13-waterloo-and-redfern.md\n2.13.1 Cleveland Street → 098-2-13-1-cleveland-street.md\n2.13.2 Thurlow Street → 099-2-13-2-thurlow-street.md\n2.13.3 Moore Park Gardens → 100-2-13-3-moore-park-gardens.md\n2.13.4 Baptist Street → 101-2-13-4-baptist-street.md\n2.13.5 Cooper Street → 102-2-13-5-cooper-street.md\n2.13.6 Kettle Street → 103-2-13-6-kettle-street.md\n2.13.7 Young Street → 104-2-13-7-young-street.md\n2.13.8 Prince Alfred Park South → 105-2-13-8-prince-alfred-park-south.md\n2.13.9 Redfern Street and Redfern Park → 106-2-13-9-redfern-street-and-redfern-park.md\n2.13.10 Redfern Park South → 107-2-13-10-redfern-park-south.md\n2.13.11 Redfern Park West → 108-2-13-11-redfern-park-west.md\n2.13.12 Waterloo Estate (Central and North) → 109-2-13-12-waterloo-estate-central-and-north.md\n2.13.13 Botany Road Precinct → 110-2-13-13-botany-road-precinct.md\n2.13.14 Waterloo Estate (South) → 111-2-13-14-waterloo-estate-south.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "retail premises"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/publications/development-control-plans/2023/section2-dcp2012_061023.pdf?download=true"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/section-02-locality-statements, section-02-locality-statements"
+    }
+   ]
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012/section-03-general-provisions",
+   "Title": "DCP-NSW-SYDNEY-2012--SECTION-03-GENERAL-PROVISIONS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "sydney-development-control-plan-2012",
+   "ParentDCP": "DCP-NSW-SYDNEY-2012",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012 - Section 3 General provisions",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Section 3 General provisions"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/section-03-general-provisions, section-03-general-provisions"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012/section-03-general-provisions"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "3 General Provisions → 001-3-general-provisions.md\nIntroduction → 002-introduction.md\n3.1 Public Domain Elements → 003-3-1-public-domain-elements.md\n3.1.1 Streets, lanes and footpaths → 004-3-1-1-streets-lanes-and-footpaths.md\n3.1.1.1 General → 005-3-1-1-1-general.md\n3.1.1.2 Streets → 006-3-1-1-2-streets.md\n3.1.1.3 Lanes → 007-3-1-1-3-lanes.md\n3.1.1.4 Footpaths → 008-3-1-1-4-footpaths.md\n3.1.2 Pedestrian and bike network → 009-3-1-2-pedestrian-and-bike-network.md\n3.1.2.1 Bike network → 010-3-1-2-1-bike-network.md\n3.1.2.2 Through-site links → 011-3-1-2-2-through-site-links.md\n3.1.3 Pedestrian underpasses and overpasses → 012-3-1-3-pedestrian-underpasses-and-overpasses.md\n3.1.4 Public open space → 013-3-1-4-public-open-space.md\n3.1.5 Public art → 014-3-1-5-public-art.md\n3.1.6 Sites greater than 5,000sqm → 015-3-1-6-sites-greater-than-5-000sqm.md\n3.2.1 Improving the public domain → 016-3-2-1-improving-the-public-domain.md\n3.2.1.1 Sunlight to publicly accessible spaces → 017-3-2-1-1-sunlight-to-publicly-accessible-spaces.md\n3.2.1.2 Public views → 018-3-2-1-2-public-views.md\n3.2.2 Addressing the street and public domain → 019-3-2-2-addressing-the-street-and-public-domain.md\n3.2.3 Active frontages → 020-3-2-3-active-frontages.md\n3.2.4 Footpath awnings → 021-3-2-4-footpath-awnings.md\n3.2.4.1 Awnings with posts and balconies → 022-3-2-4-1-awnings-with-posts-and-balconies.md\n3.2.4.2 Other awning types → 023-3-2-4-2-other-awning-types.md\n3.2.5 Colonnades → 024-3-2-5-colonnades.md\n3.2.6 Wind effects → 025-3-2-6-wind-effects.md\n3.2.7 Reflectivity → 026-3-2-7-reflectivity.md\n3.2.8 External lighting → 027-3-2-8-external-lighting.md\n3.3 Design Excellence and Competitive Design Processes → 028-3-3-design-excellence-and-competitive-design.md\n3.3.1 Competitive design process → 029-3-3-1-competitive-design-process.md\n3.3.2 Design excellence strategy → 030-3-3-2-design-excellence-strategy.md\n3.3.3 Award for design excellence → 031-3-3-3-award-for-design-excellence.md\n3.3.4 Awarding additional height → 032-3-3-4-awarding-additional-height.md\n3.3.5 Awarding additional floor space → 033-3-3-5-awarding-additional-floor-space.md\n3.3.6 Distribution of additional floor space → 034-3-3-6-distribution-of-additional-floor-space.md\n3.3.7 Public art → 035-3-3-7-public-art.md\n3.3.8 Site specific development control plans and concept development applications → 036-3-3-8-site-specific-development-control-plans.md\n3.4 Hierarchy of Centres, City South → 037-3-4-hierarchy-of-centres-city-south.md\n3.4.1 Land use → 038-3-4-1-land-use.md\n3.4.2 Economic impact assessment → 039-3-4-2-economic-impact-assessment.md\n3.4.3 Retail greater than 2,000 sqm of consolidated floor space → 040-3-4-3-retail-greater-than-2-000-sqm-of.md\n3.4.4 Retail in the expanded retail area → 041-3-4-4-retail-in-the-expanded-retail-area.md\n3.5.1 Biodiversity → 042-3-5-1-biodiversity.md\n3.5.2 Urban vegetation → 043-3-5-2-urban-vegetation.md\n3.5.3 Tree management → 044-3-5-3-tree-management.md\n3.6 Ecologically Sustainable Development → 045-3-6-ecologically-sustainable-development.md\n3.6.1 Energy efficiency in non residential developments → 046-3-6-1-energy-efficiency-in-non-residential.md\n3.6.2 Water efficiency in non-residential development → 047-3-6-2-water-efficiency-in-non-residential.md\n3.6.3 Photovoltaic solar panels → 048-3-6-3-photovoltaic-solar-panels.md\n3.6.4 Wind turbines → 049-3-6-4-wind-turbines.md\n3.6.5 Materials and building components → 050-3-6-5-materials-and-building-components.md\n3.7 Water and Flood Management → 051-3-7-water-and-flood-management.md\n3.7.1 Site specific flood study → 052-3-7-1-site-specific-flood-study.md\n3.7.2 Drainage and stormwater management → 053-3-7-2-drainage-and-stormwater-management.md\n3.7.3 Stormwater quality → 054-3-7-3-stormwater-quality.md\n3.7.4 Additional provisions for commercial and industrial properties → 055-3-7-4-additional-provisions-for-commercial-and.md\n3.7.5 Water re-use, recycling and harvesting → 056-3-7-5-water-re-use-recycling-and-harvesting.md\n3.8 Subdivision, Strata Subdivision and Consolidation → 057-3-8-subdivision-strata-subdivision-and.md\n3.8.1 General → 058-3-8-1-general.md\n3.8.2 Subdivision and lot consolidation affecting heritage items or in heritage conservation areas → 059-3-8-2-subdivision-and-lot-consolidation.md\n3.9 Heritage → 060-3-9-heritage.md\n3.9.1 Heritage Impact Statements → 061-3-9-1-heritage-impact-statements.md\n3.9.2 Conservation Management Plans → 062-3-9-2-conservation-management-plans.md\n3.9.3 Archaeological assessments → 063-3-9-3-archaeological-assessments.md\n3.9.4 Committee for development of state significant or multiple heritage items → 064-3-9-4-committee-for-development-of-state.md\n3.9.5 Demolition → 065-3-9-5-demolition.md\n3.9.6 Heritage items → 066-3-9-6-heritage-items.md\n3.9.7 Heritage conservation areas → 067-3-9-7-heritage-conservation-areas.md\n3.10.1 Warehouses and industrial buildings older than 50 years → 068-3-10-1-warehouses-and-industrial-buildings.md\n3.10.2 Weatherboard buildings older than 50 years → 069-3-10-2-weatherboard-buildings-older-than-50.md\n3.10.3 Pubs and hotels older than 50 years → 070-3-10-3-pubs-and-hotels-older-than-50-years.md\n3.10.4 Significant Shopfronts → 071-3-10-4-significant-shopfronts.md\n3.10.5 Public and community buildings older than 50 years → 072-3-10-5-public-and-community-buildings-older.md\n3.11 Transport and Parking → 073-3-11-transport-and-parking.md\n3.11.1 Managing transport demand → 074-3-11-1-managing-transport-demand.md\n3.11.2 Car share scheme parking spaces → 075-3-11-2-car-share-scheme-parking-spaces.md\n3.11.3 Bike parking and associated facilities → 076-3-11-3-bike-parking-and-associated-facilities.md\n3.11.4 Vehicle parking → 077-3-11-4-vehicle-parking.md\n3.11.5 Car parks under the public domain → 078-3-11-5-car-parks-under-the-public-domain.md\n3.11.6 Service vehicle parking → 079-3-11-6-service-vehicle-parking.md\n3.11.7 Motorbike parking → 080-3-11-7-motorbike-parking.md\n3.11.8 Bus parking → 081-3-11-8-bus-parking.md\n3.11.9 Accessible parking → 082-3-11-9-accessible-parking.md\n3.11.10 Vehicle access for developments greater than 1000sqm GFA → 083-3-11-10-vehicle-access-for-developments-greater.md\n3.11.11 Vehicle access and footpaths → 084-3-11-11-vehicle-access-and-footpaths.md\n3.11.12 Tandem, stacked and mechanical parking areas → 085-3-11-12-tandem-stacked-and-mechanical-parking.md\n3.11.13 Design and location of waste collection points and loading areas → 086-3-11-13-design-and-location-of-waste-collection.md\n3.11.14 Parking area design → 087-3-11-14-parking-area-design.md\n3.11.15 Public car parking in Central Sydney → 088-3-11-15-public-car-parking-in-central-sydney.md\n3.12 Accessible Design → 089-3-12-accessible-design.md\n3.12.1 General → 090-3-12-1-general.md\n3.12.2 Adaptable dwelling mix → 091-3-12-2-adaptable-dwelling-mix.md\n3.13.1 Crime prevention through environmental design → 092-3-13-1-crime-prevention-through-environmental.md\n3.13.2 Air quality for development near the Cross City Tunnel → 093-3-13-2-air-quality-for-development-near-the.md\n3.13.3 Social Impact → 094-3-13-3-social-impact.md\n3.13.4 All-electric development → 095-3-13-4-all-electric-development.md\n3.14 Waste → 096-3-14-waste.md\n3.14.1 Waste and Recycling Management Plans → 097-3-14-1-waste-and-recycling-management-plans.md\n3.14.2 Construction and demolition waste → 098-3-14-2-construction-and-demolition-waste.md\n3.14.3 Collection and minimisation of waste during occupation → 099-3-14-3-collection-and-minimisation-of-waste.md\n3.15 Late Night Trading Management → 100-3-15-late-night-trading-management.md\n3.15.1 General → 101-3-15-1-general.md\n3.15.2 Late night trading areas → 102-3-15-2-late-night-trading-areas.md\n3.15.3 Matters for consideration → 103-3-15-3-matters-for-consideration.md\n3.15.4 Trading hours and trial periods → 104-3-15-4-trading-hours-and-trial-periods.md\n3.15.5 Plans of management requirements → 105-3-15-5-plans-of-management-requirements.md\n3.15.5.1 Preparation → 106-3-15-5-1-preparation.md\n3.15.5.2 Monitoring and Review → 107-3-15-5-2-monitoring-and-review.md\n3.16 Signs and Advertisements → 108-3-16-signs-and-advertisements.md\n3.16.1 Signage strategy → 109-3-16-1-signage-strategy.md\n3.16.2 Changes to content → 110-3-16-2-changes-to-content.md\n3.16.3 General requirements for signage → 111-3-16-3-general-requirements-for-signage.md\n3.16.4 Illuminated signage → 112-3-16-4-illuminated-signage.md\n3.16.5.1 General requirement → 113-3-16-5-1-general-requirement.md\n3.16.5.2 Top of building signs → 114-3-16-5-2-top-of-building-signs.md\n3.16.6.1 General requirements → 115-3-16-6-1-general-requirements.md\n3.16.6.2 Signs with design excellence → 116-3-16-6-2-signs-with-design-excellence.md\n3.16.6.3 Flat mounted wall signs → 117-3-16-6-3-flat-mounted-wall-signs.md\n3.16.6.4 Projecting wall signs → 118-3-16-6-4-projecting-wall-signs.md\n3.16.6.5 Under awning signs → 119-3-16-6-5-under-awning-signs.md\n3.16.6.6 Awning fascia signs → 120-3-16-6-6-awning-fascia-signs.md\n3.16.6.7 Above awning signs → 121-3-16-6-7-above-awning-signs.md\n3.16.6.8 Window signs and top hamper signs → 122-3-16-6-8-window-signs-and-top-hamper-signs.md\n3.16.6.9 Dynamic content signs → 123-3-16-6-9-dynamic-content-signs.md\n3.16.6.10 Automatic teller machine (ATM) signs → 124-3-16-6-10-automatic-teller-machine-atm-signs.md\n3.16.6.11 Freestanding signs → 125-3-16-6-11-freestanding-signs.md\n3.16.6.12 Banners, flags and fabric signs → 126-3-16-6-12-banners-flags-and-fabric-signs.md\n3.16.6.13 Other business identification signage → 127-3-16-6-13-other-business-identification-signage.md\n3.16.7.1 General requirements → 128-3-16-7-1-general-requirements.md\n3.16.7.2 Replacement, modification or conversion of an existing approved → 129-3-16-7-2-replacement-modification-or-conversion.md\n3.16.8 Special promotional signage → 130-3-16-8-special-promotional-signage.md\n3.16.9 Light projection signage → 131-3-16-9-light-projection-signage.md\n3.16.10 Signage on construction hoardings, scaffolding and cranes → 132-3-16-10-signage-on-construction-hoardings.md\n3.16.11 Signage related to heritage items and conservation areas → 133-3-16-11-signage-related-to-heritage-items-and.md\n3.16.12 Signage precincts → 134-3-16-12-signage-precincts.md\n3.16.12.1 Millers Point signage precinct → 135-3-16-12-1-millers-point-signage-precinct.md\n3.16.12.2 Circular Quay signage precinct → 136-3-16-12-2-circular-quay-signage-precinct.md\n3.16.12.3 Bridge Street signage precinct → 137-3-16-12-3-bridge-street-signage-precinct.md\n3.16.12.4 Wynyard signage precinct → 138-3-16-12-4-wynyard-signage-precinct.md\n3.16.12.5 George Street signage precinct → 139-3-16-12-5-george-street-signage-precinct.md\n3.16.12.6 Macquarie Street and College Street East signage precincts → 140-3-16-12-6-macquarie-street-and-college-street-east.md\n3.16.12.7 Town Hall and Martin Place signage precincts → 141-3-16-12-7-town-hall-and-martin-place-signage.md\n3.16.12.8 Pitt Street Mall signage precinct → 142-3-16-12-8-pitt-street-mall-signage-precinct.md\n3.16.12.9 Chinatown signage precinct → 143-3-16-12-9-chinatown-signage-precinct.md\n3.16.12.10 Darlinghurst Road Kings Cross signage precinct → 144-3-16-12-10-darlinghurst-road-kings-cross-signage.md\n3.16.12.11 Oxford Street West signage precinct → 145-3-16-12-11-oxford-street-west-signage-precinct.md\n3.16.12.12 William Street signage precinct → 146-3-16-12-12-william-street-signage-precinct.md\n3.16.12.13 King Street Newtown signage precinct → 147-3-16-12-13-king-street-newtown-signage-precinct.md\n3.16.12.14 Broadway and Parramatta Road signage precinct → 148-3-16-12-14-broadway-and-parramatta-road-signage.md\n3.16.12.15 Mixed Use Village Main Street signage precinct → 149-3-16-12-15-mixed-use-village-main-street-signage.md\n3.16.12.16 The Rocks signage precinct → 150-3-16-12-16-the-rocks-signage-precinct.md\n3.16.12.17 Darling Harbour signage precinct → 151-3-16-12-17-darling-harbour-signage-precinct.md\n3.17 Contamination → 152-3-17-contamination.md\n3.18.1 Entertainment sound management → 153-3-18-1-entertainment-sound-management.md\n3.18.1.1 Development generating entertainment sound → 154-3-18-1-1-development-generating-entertainment.md\n3.18.1.2 Development affected by entertainment sound → 155-3-18-1-2-development-affected-by-entertainment.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "mixed use development, hotel or motel accommodation, pubs, late night trading, retail premises, shops, commercial premises, business premises, industries, warehouse or distribution centres, vehicle sales/repair, car parks, car parking, signage, subdivision, heritage items and conservation areas, demolition, trees, waste management, stormwater, flood-prone land, contaminated land"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/publications/development-control-plans/sydney-development-control-plan-2012/section3-dcp2012_070926.pdf?download=true"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/section-03-general-provisions, section-03-general-provisions"
+    }
+   ]
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012/section-04-development-types",
+   "Title": "DCP-NSW-SYDNEY-2012--SECTION-04-DEVELOPMENT-TYPES",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "sydney-development-control-plan-2012",
+   "ParentDCP": "DCP-NSW-SYDNEY-2012",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012 - Section 4 Development types",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Section 4 Development types"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/section-04-development-types, section-04-development-types"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012/section-04-development-types"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "4 Development Types → 01-4-development-types.md\nIntroduction → 02-introduction.md\n4.1 Single Dwellings, Terraces and Dual Occupancies → 03-4-1-single-dwellings-terraces-and-dual.md\n4.1.1 Building height → 04-4-1-1-building-height.md\n4.1.2 Building setbacks → 05-4-1-2-building-setbacks.md\n4.1.3 Residential amenity → 06-4-1-3-residential-amenity.md\n4.1.4 Additions and alterations → 07-4-1-4-additions-and-alterations.md\n4.1.5 Roof alterations and additions → 08-4-1-5-roof-alterations-and-additions.md\n4.1.6 Secondary and laneway dwellings → 09-4-1-6-secondary-and-laneway-dwellings.md\n4.1.7 Fences → 10-4-1-7-fences.md\n4.1.8 Balconies, verandahs and decks → 11-4-1-8-balconies-verandahs-and-decks.md\n4.1.9 Car parking → 12-4-1-9-car-parking.md\n4.2 Residential Flat, Non-Residential and Mixed Use Developments → 13-4-2-residential-flat-non-residential-and.md\n4.2.1 Building height → 14-4-2-1-building-height.md\n4.2.2 Building setbacks → 15-4-2-2-building-setbacks.md\n4.2.3 Amenity → 16-4-2-3-amenity.md\n4.2.4 Fine grain, architectural diversity and articulation → 17-4-2-4-fine-grain-architectural-diversity-and.md\n4.2.5 Types of development → 18-4-2-5-types-of-development.md\n4.2.6 Waste and recycling management → 19-4-2-6-waste-and-recycling-management.md\n4.2.7 Heating and cooling infrastructure → 20-4-2-7-heating-and-cooling-infrastructure.md\n4.2.8 Letterboxes → 21-4-2-8-letterboxes.md\n4.2.9 Non-residential development in the B4 Mixed Uses zone → 22-4-2-9-non-residential-development-in-the-b4.md\n4.3.1 General requirements → 23-4-3-1-general-requirements.md\n4.4.1 Boarding houses and student accommodation → 24-4-4-1-boarding-houses-and-student.md\n4.4.2 Bulky goods retailing → 25-4-4-2-bulky-goods-retailing.md\n4.4.3 Car showrooms → 26-4-4-3-car-showrooms.md\n4.4.4 Child care centres → 27-4-4-4-child-care-centres.md\n4.4.5 Convenience stores → 28-4-4-5-convenience-stores.md\n4.4.6 Sex industry premises and adult entertainment → 29-4-4-6-sex-industry-premises-and-adult.md\n4.4.7 Telecommunications → 30-4-4-7-telecommunications.md\n4.4.8 Visitor accommodation → 31-4-4-8-visitor-accommodation.md\n4.4.9 Small scale and other cultural activities → 32-4-4-9-small-scale-and-other-cultural.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "dual occupancies, terraces, residential flat buildings, mixed use development, boarding houses, centre-based child care, retail premises, car parks, car parking, telecommunications facilities, fences, waste management"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/publications/development-control-plans/section4_dcp2012_091222.pdf?download=true"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/section-04-development-types, section-04-development-types"
+    }
+   ]
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012/section-05-specific-areas",
+   "Title": "DCP-NSW-SYDNEY-2012--SECTION-05-SPECIFIC-AREAS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "sydney-development-control-plan-2012",
+   "ParentDCP": "DCP-NSW-SYDNEY-2012",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012 - Section 5 Specific areas",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Section 5 Specific areas"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/section-05-specific-areas, section-05-specific-areas"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012/section-05-specific-areas"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "5 Specific Areas → 01-5-specific-areas.md\nIntroduction → 02-introduction.md\n5.1 Central Sydney → 03-5-1-central-sydney.md\n5.1.1 Built form controls → 04-5-1-1-built-form-controls.md\n5.1.2 Development outlook and demonstrating amenity compliance → 05-5-1-2-development-outlook-and-demonstrating.md\n5.1.3 Heritage items, warehouses and special character areas → 06-5-1-3-heritage-items-warehouses-and-special.md\n5.1.4 Building exteriors → 07-5-1-4-building-exteriors.md\n5.1.5 Temporary use and appearance of vacant sites and buildings → 08-5-1-5-temporary-use-and-appearance-of-vacant.md\n5.1.6 Heritage floor space → 09-5-1-6-heritage-floor-space.md\n5.1.7 Sun protection of public parks and places → 10-5-1-7-sun-protection-of-public-parks-and.md\n5.1.8 Views from public places → 11-5-1-8-views-from-public-places.md\n5.1.9 Managing wind impacts → 12-5-1-9-managing-wind-impacts.md\n5.2 Green Square → 13-5-2-green-square.md\n5.2.1 Green Square Urban Strategy → 14-5-2-1-green-square-urban-strategy.md\n5.2.2 Objectives for Green Square → 15-5-2-2-objectives-for-green-square.md\n5.2.3 Community infrastructure → 16-5-2-3-community-infrastructure.md\n5.2.4 Local infrastructure → 17-5-2-4-local-infrastructure.md\n5.2.5 Pedestrian and bike networks → 18-5-2-5-pedestrian-and-bike-networks.md\n5.2.6 Public open space → 19-5-2-6-public-open-space.md\n5.2.7 Stormwater management and waterways → 20-5-2-7-stormwater-management-and-waterways.md\n5.2.8 Highly visible sites → 21-5-2-8-highly-visible-sites.md\n5.2.9 Building design → 22-5-2-9-building-design.md\n5.2.10 Setbacks → 23-5-2-10-setbacks.md\n5.2.11 Carparks under the public domain → 24-5-2-11-carparks-under-the-public-domain.md\n5.2.12 Above ground parking spaces and adaptable car parking spaces → 25-5-2-12-above-ground-parking-spaces-and.md\n5.2.13 Daylight access to circulation space within shopping centres in Green Square → 26-5-2-13-daylight-access-to-circulation-space.md\n5.3 Green Square - Epsom Park → 27-5-3-green-square-epsom-park.md\n5.3.1 Epsom Park Urban Strategy → 28-5-3-1-epsom-park-urban-strategy.md\n5.3.2 Urban Design Principles → 29-5-3-2-urban-design-principles.md\n5.3.3 Local infrastructure and public domain → 30-5-3-3-local-infrastructure-and-public-domain.md\n5.3.4 Building form and design → 31-5-3-4-building-form-and-design.md\n5.3.5 Staging and implementation → 32-5-3-5-staging-and-implementation.md\n5.3.6 118-130 Epsom Road and 905 South Dowling Street, Zetland → 33-5-3-6-118-130-epsom-road-and-905-south-dowling.md\n5.4 Green Square – Lachlan → 34-5-4-green-square-lachlan.md\n5.4.1 Lachlan urban strategy → 35-5-4-1-lachlan-urban-strategy.md\n5.4.2 Local infrastructure and public domain → 36-5-4-2-local-infrastructure-and-public-domain.md\n5.4.3 Building layout, form and design → 37-5-4-3-building-layout-form-and-design.md\n5.5 Ashmore Neighbourhood → 38-5-5-ashmore-neighbourhood.md\n5.5.1 Ashmore urban strategy → 39-5-5-1-ashmore-urban-strategy.md\n5.5.2 Urban design principles → 40-5-5-2-urban-design-principles.md\n5.5.3 Local infrastructure and public domain → 41-5-5-3-local-infrastructure-and-public-domain.md\n5.5.4 Accessibility and amenity in the public domain → 42-5-5-4-accessibility-and-amenity-in-the-public.md\n5.5.5 Staging → 43-5-5-5-staging.md\n5.5.6 Floor space ratio → 44-5-5-6-floor-space-ratio.md\n5.5.7 Land use mix → 45-5-5-7-land-use-mix.md\n5.5.8 Building layout, form and design → 46-5-5-8-building-layout-form-and-design.md\n5.5.9 Terrace housing → 47-5-5-9-terrace-housing.md\n5.5.10 Biodiversity → 48-5-5-10-biodiversity.md\n5.6 Rosebery Estate, Rosebery → 49-5-6-rosebery-estate-rosebery.md\n5.6.1 Building height → 50-5-6-1-building-height.md\n5.6.2 Site coverage → 51-5-6-2-site-coverage.md\n5.6.3 Dual occupancy development → 52-5-6-3-dual-occupancy-development.md\n5.6.4 Front setbacks → 53-5-6-4-front-setbacks.md\n5.6.5 Side setbacks → 54-5-6-5-side-setbacks.md\n5.6.6 Rear setbacks → 55-5-6-6-rear-setbacks.md\n5.6.7 Architectural design controls → 56-5-6-7-architectural-design-controls.md\n5.6.8 Demolition → 57-5-6-8-demolition.md\n5.7 Green Square - North Rosebery → 58-5-7-green-square-north-rosebery.md\n5.7.1 Local infrastructure and public domain → 59-5-7-1-local-infrastructure-and-public-domain.md\n5.7.2 Building form and design → 60-5-7-2-building-form-and-design.md\n5.7.3 Building type and use → 61-5-7-3-building-type-and-use.md\n5.7.4 Staging and implementation → 62-5-7-4-staging-and-implementation.md\n5.7.5 Land Amalgamation → 63-5-7-5-land-amalgamation.md\n5.7.6 Design Excellence → 64-5-7-6-design-excellence.md\n5.8 Southern Enterprise Area → 65-5-8-southern-enterprise-area.md\n5.8.1 General → 66-5-8-1-general.md\n5.8.2 Land Use → 67-5-8-2-land-use.md\n5.8.3 Development → 68-5-8-3-development.md\n5.8.4 Public domain → 69-5-8-4-public-domain.md\n5.8.5 Managing transport demand → 70-5-8-5-managing-transport-demand.md\n5.8.6 Environment → 71-5-8-6-environment.md\n5.9 Danks Street South → 72-5-9-danks-street-south.md\n5.9.1 Danks Street South urban strategy → 73-5-9-1-danks-street-south-urban-strategy.md\n5.9.2 Urban design principles → 74-5-9-2-urban-design-principles.md\n5.9.3 Local infrastructure and public domain → 75-5-9-3-local-infrastructure-and-public-domain.md\n5.9.4 Building layout, form and design → 76-5-9-4-building-layout-form-and-design.md\n5.9.5 Heritage → 77-5-9-5-heritage.md\n5.9.6 Staging and implementation → 78-5-9-6-staging-and-implementation.md\n5.10 Botany Road Precinct → 79-5-10-botany-road-precinct.md\n5.10.1 General → 80-5-10-1-general.md\n5.10.2 Land use → 81-5-10-2-land-use.md\n5.10.3 Movement and local infrastructure → 82-5-10-3-movement-and-local-infrastructure.md\n5.10.4 Building layout, form and design → 83-5-10-4-building-layout-form-and-design.md\n5.10.5 Connecting with Country → 84-5-10-5-connecting-with-country.md\n5.10.6 Site-specific provisions → 85-5-10-6-site-specific-provisions.md\n5.11 Oxford Street Cultural and Creative Precinct → 86-5-11-oxford-street-cultural-and-creative.md\n5.11.1 Locality statement → 87-5-11-1-locality-statement.md\n5.11.2 Cultural and creative spaces → 88-5-11-2-cultural-and-creative-spaces.md\n5.11.3 Built form and high quality design on Taylor Square and other public spaces on Oxford Street → 89-5-11-3-built-form-and-high-quality-design-on.md\n5.11.4 Heritage conservation → 90-5-11-4-heritage-conservation.md\n5.11.5 Built form and design → 91-5-11-5-built-form-and-design.md\n5.11.6 Active frontages and street level tenancy design → 92-5-11-6-active-frontages-and-street-level.md\n5.11.7 Development fronting laneways → 93-5-11-7-development-fronting-laneways.md\n5.11.8 Servicing and access → 94-5-11-8-servicing-and-access.md\n5.12.1 General provisions → 95-5-12-1-general-provisions.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "dual occupancies, terraces, shops, warehouse or distribution centres, car parks, car parking, heritage items and conservation areas, demolition, stormwater"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/publications/development-control-plans/section5-dcp2012_041124.pdf?download=true"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/section-05-specific-areas, section-05-specific-areas"
+    }
+   ]
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012/section-06-specific-sites",
+   "Title": "DCP-NSW-SYDNEY-2012--SECTION-06-SPECIFIC-SITES",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "sydney-development-control-plan-2012",
+   "ParentDCP": "DCP-NSW-SYDNEY-2012",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012 - Section 6 Specific sites",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Section 6 Specific sites"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/section-06-specific-sites, section-06-specific-sites"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012/section-06-specific-sites"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "6 Specific Sites → 01-6-specific-sites.md\nIntroduction → 02-introduction.md\n6.1 Sites identified in previous DCPs, masterplans or development consents → 03-6-1-sites-identified-in-previous-dcps.md\n6.1.3 Commonwealth Bank “Money Box” site 108-120 Pitt Street, Sydney (Lot 120 in Deposited Plan 882436) → 04-6-1-3-commonwealth-bank-money-box-site-108-120.md\n6.1.4 The APDG site (bounded by Alfred, Pitt, Dalley and George Streets) → 05-6-1-4-the-apdg-site-bounded-by-alfred-pitt.md\n6.1.6 50-58 & 60-72 Sir John Young Crescent, Former Sydney Eye Hospital, Woolloomooloo → 06-6-1-6-50-58-and-60-72-sir-john-young-crescent.md\n6.1.7 Victoria Park – South Dowling Corridor → 07-6-1-7-victoria-park-south-dowling-corridor.md\n6.1.8 Email Site – 13 Joynton Avenue, Zetland → 08-6-1-8-email-site-13-joynton-avenue-zetland.md\n6.1.9 AMP Circular Quay Precinct → 09-6-1-9-amp-circular-quay-precinct.md\n6.2 Sites identified through Urban Design Studies → 10-6-2-sites-identified-through-urban-design.md\n6.2.6 25-33 Erskineville Road, Erskineville → 11-6-2-6-25-33-erskineville-road-erskineville.md\n6.2.7 349-351 and 361-379 Oxford Street, Paddington → 12-6-2-7-349-351-and-361-379-oxford-street.md\n6.2.8 397-399 Cleveland Street and 2-38 Baptist Street, Surry Hills Shopping Village, Redfern → 13-6-2-8-397-399-cleveland-street-and-2-38.md\n6.2.10 219-241 Cleveland Street (Australia Post site) → 14-6-2-10-219-241-cleveland-street-australia-post.md\n6.2.11 97-101 Pyrmont Bridge Road, Pyrmont → 15-6-2-11-97-101-pyrmont-bridge-road-pyrmont.md\n6.2.12 Darlinghurst Road, Potts Point → 16-6-2-12-darlinghurst-road-potts-point.md\n6.3 Specific site controls prepared as part of a Planning Proposal → 17-6-3-specific-site-controls-prepared-as-part.md\n6.3.2 287-289 Crown Street, Surry Hills → 18-6-3-2-287-289-crown-street-surry-hills.md\n6.3.5 65-79 Sussex Street, Sydney → 19-6-3-5-65-79-sussex-street-sydney.md\n6.3.6 230-238 Sussex Street, Sydney → 20-6-3-6-230-238-sussex-street-sydney.md\n6.3.7 505-523 George Street, Sydney → 21-6-3-7-505-523-george-street-sydney.md\n6.3.9 51-55 Missenden Road, Camperdown → 22-6-3-9-51-55-missenden-road-camperdown.md\n6.3.10 296-298 Botany Road and 284 Wyndham Street, Alexandria → 23-6-3-10-296-298-botany-road-and-284-wyndham.md\n6.3.11 7-15 Randle Street, Surry Hills → 24-6-3-11-7-15-randle-street-surry-hills.md\n6.3.12 2-32 Junction Street, Forest Lodge → 25-6-3-12-2-32-junction-street-forest-lodge.md\n6.3.13 102-106 Dunning Avenue, Rosebery → 26-6-3-13-102-106-dunning-avenue-rosebery.md\n6.3.14 4-6 Bligh Street, Sydney → 27-6-3-14-4-6-bligh-street-sydney.md\n6.3.15 225-279 Broadway, Glebe → 28-6-3-15-225-279-broadway-glebe.md\n6.3.16 12-22 and 24 Rothschild Avenue, Rosebery → 29-6-3-16-12-22-and-24-rothschild-avenue-rosebery.md\n6.3.17 72-84 Foveaux Street, Surry Hills → 30-6-3-17-72-84-foveaux-street-surry-hills.md\n6.3.18 1-11 Oxford Street, Paddington → 31-6-3-18-1-11-oxford-street-paddington.md\n6.3.19 1-3 Burrows Road, St Peters → 32-6-3-19-1-3-burrows-road-st-peters.md\n6.3.20 4-44 Wentworth Avenue, Surry Hills → 33-6-3-20-4-44-wentworth-avenue-surry-hills.md\n6.3.22 17-31 Cowper Street and 2A-2D Wentworth Park Road, Glebe → 34-6-3-22-17-31-cowper-street-and-2a-2d-wentworth.md\n6.3.23 30-62 Barcom Avenue, Darlinghurst → 35-6-3-23-30-62-barcom-avenue-darlinghurst.md\n6.3.25 757-763 George Street, Haymarket → 36-6-3-25-757-763-george-street-haymarket.md\n6.3.26 15-23 Hunter Street and 103-107 Pitt Street, Sydney → 37-6-3-26-15-23-hunter-street-and-103-107-pitt.md\n6.3.27 923-935 Bourke Street, Waterloo → 38-6-3-27-923-935-bourke-street-waterloo.md\n6.3.28 232-236A & 238 Elizabeth Street, Surry Hills → 39-6-3-28-232-236a-and-238-elizabeth-street-surry.md\n6.3.29 8-24 Kippax Street, Surry Hills → 40-6-3-29-8-24-kippax-street-surry-hills.md\n6.3.30 47-51 Riley Street, Woolloomooloo → 41-6-3-30-47-51-riley-street-woolloomooloo.md\n6.3.31 383-395A Kent Street, Sydney → 42-6-3-31-383-395a-kent-street-sydney.md\n6.3.32 56-60 Pitt Street and 3 Spring Street, Sydney → 43-6-3-32-56-60-pitt-street-and-3-spring-street.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "shops"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/publications/development-control-plans/2026/section6_dcp2012_061126.pdf?download=true"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Specific sites/places (see Sections)"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/section-06-specific-sites, section-06-specific-sites"
+    }
+   ]
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012/table-of-contents-and-glossary-of-terms",
+   "Title": "DCP-NSW-SYDNEY-2012--TABLE-OF-CONTENTS-AND-GLOSSARY-OF-TERMS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "sydney-development-control-plan-2012",
+   "ParentDCP": "DCP-NSW-SYDNEY-2012",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012 - Table of contents and glossary of terms",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Table of contents and glossary of terms"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/table-of-contents-and-glossary-of-terms, table-of-contents-and-glossary-of-terms"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012/table-of-contents-and-glossary-of-terms"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "Sydney\nDevelopment Control Plan\nSydney\nDevelopment Control Plan\n2012\n2012\nText\nText"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/publications/development-control-plans/sydney-development-control-plan-2012/tableofcontents_061126.pdf?download=true"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/table-of-contents-and-glossary-of-terms, table-of-contents-and-glossary-of-terms"
+    }
+   ]
+  },
+  {
    "MDPath": "vineyard-precinct-stage-1-development-control-plan/vineyard-precinct-stage-1-development-control-plan",
    "Title": "SEPP-PRECINCT-HAWKESBURY--VINEYARD-PRECINCT-STAGE-1-DEVELOPMENT-CONTROL-PLAN",
    "RowLevel": "Chapter",
@@ -60986,6 +61612,636 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/parramatta-development-control-plan-2023/standalone-plans/wentworth-point-precinct-development-control-plan-2014, wentworth-point-precinct-development-control-plan-2014"
+    }
+   ]
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012/supporting-guides/alternative-natural-ventilation-of-apartments-in-n",
+   "Title": "DCP-NSW-SYDNEY-2012--SG-ALTERNATIVE-NATURAL-VENTILATION-OF-APARTMENTS-IN-N",
+   "RowLevel": "Supporting guide",
+   "ParentMDPath": "sydney-development-control-plan-2012",
+   "ParentDCP": "DCP-NSW-SYDNEY-2012",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012 - Alternative natural ventilation of apartments in noisy environments: Performance pathway guideline (draft)",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Supporting guide"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Alternative natural ventilation of apartments in noisy environments: Performance pathway guideline (draft)"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/alternative-natural-ventilation-of-apartments-in-n, alternative-natural-ventilation-of-apartments-in-n"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012/supporting-guides/alternative-natural-ventilation-of-apartments-in-n"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "01 Performance pathway purpose and application → 01-performance-pathway-purpose-and.md\n02 How the performance pathway works → 02-how-the-performance-pathway-works.md\n03 Minimum performance requirements → 03-minimum-performance-requirements.md\n04 Additional purge ventilation requirements → 04-additional-purge-ventilation.md\n05 Relationship between the performance requirements for natural ventilation and the natural cross ventilation requirements of ADG Objective 4B-3 → 05-relationship-between-the-performance.md\n06 Performance pathway assessment → 06-performance-pathway-assessment.md\n07 Minimum level of reporting → 07-minimum-level-of-reporting.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "residential flat buildings"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/2020-07-migrated/files_n/natural-ventilation-guide-note-310818.pdf?download=true"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/alternative-natural-ventilation-of-apartments-in-n, alternative-natural-ventilation-of-apartments-in-n"
+    }
+   ]
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012/supporting-guides/development-guidelines-boarding-houses-including-s",
+   "Title": "DCP-NSW-SYDNEY-2012--SG-DEVELOPMENT-GUIDELINES-BOARDING-HOUSES-INCLUDING-S",
+   "RowLevel": "Supporting guide",
+   "ParentMDPath": "sydney-development-control-plan-2012",
+   "ParentDCP": "DCP-NSW-SYDNEY-2012",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012 - Development guidelines: Boarding houses (including student accommodation)",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Supporting guide"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Development guidelines: Boarding houses (including student accommodation)"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/development-guidelines-boarding-houses-including-s, development-guidelines-boarding-houses-including-s"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012/supporting-guides/development-guidelines-boarding-houses-including-s"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.1 Introduction → 01-1-1-introduction.md\n1.2 Planning Framework → 02-1-2-planning-framework.md\n1.3 State Environmental Planning Policy (Affordable Rental Housing) 2009 → 03-1-3-state-environmental-planning-policy.md\n1.4 The Building Code of Australia → 04-1-4-the-building-code-of-australia.md\n1.5 Incentives for the retention of boarding houses → 05-1-5-incentives-for-the-retention-of-boarding.md\n1.6 Strata Subdivision → 06-1-6-strata-subdivision.md\n1.7 Operation and Management → 07-1-7-operation-and-management.md\n1.8 Information to be submitted with a development application → 08-1-8-information-to-be-submitted-with-a.md\n1.9 Council contact details → 09-1-9-council-contact-details.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "boarding houses, subdivision"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/2020-07-migrated/files_g/guidelines-boardinghouses-dcp2012.pdf?download=true"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/development-guidelines-boarding-houses-including-s, development-guidelines-boarding-houses-including-s"
+    }
+   ]
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012/supporting-guides/development-guidelines-child-care-centres",
+   "Title": "DCP-NSW-SYDNEY-2012--SG-DEVELOPMENT-GUIDELINES-CHILD-CARE-CENTRES",
+   "RowLevel": "Supporting guide",
+   "ParentMDPath": "sydney-development-control-plan-2012",
+   "ParentDCP": "DCP-NSW-SYDNEY-2012",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012 - Development guidelines: Child care centres",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Supporting guide"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Development guidelines: Child care centres"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/development-guidelines-child-care-centres, development-guidelines-child-care-centres"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012/supporting-guides/development-guidelines-child-care-centres"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "3.1 Introduction → 01-3-1-introduction.md\n3.2 Planning Framework → 02-3-2-planning-framework.md\n3.3 The approval process → 03-3-3-the-approval-process.md\n3.4 Information to be included → 04-3-4-information-to-be-included.md\n3.5 Designing for shade → 05-3-5-designing-for-shade.md\n3.6 Important issues → 06-3-6-important-issues.md\n3.7 Shade planning and design → 07-3-7-shade-planning-and-design.md\n3.8 Emergency evacuation → 08-3-8-emergency-evacuation.md\n3.9 Council contact details → 09-3-9-council-contact-details.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "centre-based child care"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/2020-07-migrated/files_g/guidelines-childcare-centres.pdf?download=true"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/development-guidelines-child-care-centres, development-guidelines-child-care-centres"
+    }
+   ]
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012/supporting-guides/development-guidelines-sex-industry-and-adult-ente",
+   "Title": "DCP-NSW-SYDNEY-2012--SG-DEVELOPMENT-GUIDELINES-SEX-INDUSTRY-AND-ADULT-ENTE",
+   "RowLevel": "Supporting guide",
+   "ParentMDPath": "sydney-development-control-plan-2012",
+   "ParentDCP": "DCP-NSW-SYDNEY-2012",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012 - Development guidelines: Sex industry and adult entertainment premises",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Supporting guide"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Development guidelines: Sex industry and adult entertainment premises"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/development-guidelines-sex-industry-and-adult-ente, development-guidelines-sex-industry-and-adult-ente"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012/supporting-guides/development-guidelines-sex-industry-and-adult-ente"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.1 Introduction → 01-1-1-introduction.md\n1.2 Planning framework → 02-1-2-planning-framework.md\n1.3 Preparing a development application → 03-1-3-preparing-a-development-application.md\n1.4 Operation and management → 04-1-4-operation-and-management.md\n1.5 Health service access and inspections → 05-1-5-health-service-access-and-inspections.md\n1.6 Sanitary facilities → 06-1-6-sanitary-facilities.md\n1.7 Cleaning and general cleanliness → 07-1-7-cleaning-and-general-cleanliness.md\n1.8 Provision of cleaning and drying facilities, equipment and products → 08-1-8-provision-of-cleaning-and-drying.md\n1.9 General waste → 09-1-9-general-waste.md\n1.10 Sharps → 10-1-10-sharps.md\n1.11 Skin penetration → 11-1-11-skin-penetration.md\n1.12 Noise → 12-1-12-noise.md\n1.13 Ventilation and lighting → 13-1-13-ventilation-and-lighting.md\n1.14 Bars and food preparation areas → 14-1-14-bars-and-food-preparation-areas.md\n1.15 Water cooling and water systems → 15-1-15-water-cooling-and-water-systems.md\n1.16 Disinfection of swimming pools, spa pools and spa baths → 16-1-16-disinfection-of-swimming-pools-spa-pools.md\n1.17 Additional health standards for premises providing douching facilities → 17-1-17-additional-health-standards-for-premises.md\n1.18 Additional health standards for all types of brothels → 18-1-18-additional-health-standards-for-all.md\n1.19 Education of sex workers and clients → 19-1-19-education-of-sex-workers-and-clients.md\n1.20 Health of sex workers → 20-1-20-health-of-sex-workers.md\n1.21 Additional health standards for sex on premises venues and swingers clubs → 21-1-21-additional-health-standards-for-sex-on.md\n1.22 Additional health standards for bondage and discipline premises → 22-1-22-additional-health-standards-for-bondage.md\n1.23 Additional health standards for strip club premises → 23-1-23-additional-health-standards-for-strip.md\n1.24 Additional health standards for restricted premises → 24-1-24-additional-health-standards-for.md\n1.25 Relevant health service providers, regulatory agencies and groups and organisations → 25-1-25-relevant-health-service-providers.md\n1.26 Health information → 26-1-26-health-information.md\n1.27 Summary of legislation relevant to adult entertainment and sex industry premises → 27-1-27-summary-of-legislation-relevant-to-adult.md\n1.28 Council contact details → 28-1-28-council-contact-details.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "health services facilities, sex services premises, swimming pools, waste management, noise"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/2020-07-migrated/files_g/guidelines-sexservices-adultent-dcp2012.pdf?download=true"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/development-guidelines-sex-industry-and-adult-ente, development-guidelines-sex-industry-and-adult-ente"
+    }
+   ]
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012/supporting-guides/landscape-code-volume-1-single-dwellings",
+   "Title": "DCP-NSW-SYDNEY-2012--SG-LANDSCAPE-CODE-VOLUME-1-SINGLE-DWELLINGS",
+   "RowLevel": "Supporting guide",
+   "ParentMDPath": "sydney-development-control-plan-2012",
+   "ParentDCP": "DCP-NSW-SYDNEY-2012",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012 - Landscape code (volume 1): Single dwellings",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Supporting guide"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Landscape code (volume 1): Single dwellings"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/landscape-code-volume-1-single-dwellings, landscape-code-volume-1-single-dwellings"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012/supporting-guides/landscape-code-volume-1-single-dwellings"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "Introduction → 01-introduction.md\nA1 OVERVIEW → 02-a1-overview.md\nA2 WHO SHOULD USE THIS CODE → 03-a2-who-should-use-this-code.md\nA3 HOW TO USE THE CODE → 04-a3-how-to-use-the-code.md\nA4 LANDSCAPE CODE – DA CHECKLIST → 05-a4-landscape-code-da-checklist.md\nB1 TREES → 06-b1-trees.md\nB2 FRONT FENCES → 07-b2-front-fences.md\nB3 FRONT YARD → 08-b3-front-yard.md\nB4 GREEN ROOFS AND WALLS → 09-b4-green-roofs-and-walls.md\nC1 BEST PRACTICE LANDSCAPE DESIGN → 10-c1-best-practice-landscape-design.md\nC2 SITE PLANNING AND DESIGN → 11-c2-site-planning-and-design.md\nC3 LANDSCAPE DESIGN ELEMENTS → 12-c3-landscape-design-elements.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "fences, landscaping, trees"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/2020-07-migrated/files_l/landscape-code-volume-1-single-dwellings-web.pdf?download=true"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/landscape-code-volume-1-single-dwellings, landscape-code-volume-1-single-dwellings"
+    }
+   ]
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012/supporting-guides/landscape-code-volume-2-all-development-except-sin",
+   "Title": "DCP-NSW-SYDNEY-2012--SG-LANDSCAPE-CODE-VOLUME-2-ALL-DEVELOPMENT-EXCEPT-SIN",
+   "RowLevel": "Supporting guide",
+   "ParentMDPath": "sydney-development-control-plan-2012",
+   "ParentDCP": "DCP-NSW-SYDNEY-2012",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012 - Landscape code (volume 2): All development except single dwellings",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Supporting guide"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Landscape code (volume 2): All development except single dwellings"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/landscape-code-volume-2-all-development-except-sin, landscape-code-volume-2-all-development-except-sin"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012/supporting-guides/landscape-code-volume-2-all-development-except-sin"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "Introduction → 01-introduction.md\nA1 PURPOSE → 02-a1-purpose.md\nA2 HOW TO USE THE CODE → 03-a2-how-to-use-the-code.md\nA3 RELATIONSHIP OF THE CODE TO OTHER PLANS AND POLICIES → 04-a3-relationship-of-the-code-to-other-plans.md\nA4 GREENING SYDNEY → 05-a4-greening-sydney.md\nA5 LANDSCAPE DESIGN PRINCIPLES → 06-a5-landscape-design-principles.md\nA6 DA CHECKLIST OF REQUIRED INFORMATION → 07-a6-da-checklist-of-required-information.md\nB1 PRIMARY GUIDANCE: LANDSCAPE DESIGN → 08-b1-primary-guidance-landscape-design.md\nB2 THE CITY SCALE → 09-b2-the-city-scale.md\nB3 SITE SCALE → 10-b3-site-scale.md\nB4 DETAIL SCALE → 11-b4-detail-scale.md\nC1 PRIMARY GUIDANCE: → 12-c1-primary-guidance.md\nC2 SITE PLANNING → 13-c2-site-planning.md\nC3 LANDSCAPE SPACES → 14-c3-landscape-spaces.md\nD1 PRIMARY GUIDANCE: COMMERCIAL AND INDUSTRIAL DEVELOPMENTS → 15-d1-primary-guidance-commercial-and.md\nD3 SITE PLANNING → 16-d3-site-planning.md\nD4 LANDSCAPE SPACES PRIVATE OPEN SPACE → 17-d4-landscape-spaces-private-open-space.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "commercial premises, industries, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/2020-07-migrated/files_l/landscape-code-volume-2-web.pdf?download=true"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/landscape-code-volume-2-all-development-except-sin, landscape-code-volume-2-all-development-except-sin"
+    }
+   ]
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012/supporting-guides/minimising-overshadowing-of-neighbouri-spreadsheet",
+   "Title": "DCP-NSW-SYDNEY-2012--SG-MINIMISING-OVERSHADOWING-OF-NEIGHBOURI-SPREADSHEET",
+   "RowLevel": "Supporting guide",
+   "ParentMDPath": "sydney-development-control-plan-2012",
+   "ParentDCP": "DCP-NSW-SYDNEY-2012",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012 - Minimising overshadowing of neighbouring apartments: Excel data tables (draft)",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Supporting guide"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Minimising overshadowing of neighbouring apartments: Excel data tables (draft)"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/minimising-overshadowing-of-neighbouri-spreadsheet, minimising-overshadowing-of-neighbouri-spreadsheet"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012/supporting-guides/minimising-overshadowing-of-neighbouri-spreadsheet"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "residential flat buildings"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/2020-07-migrated/files_e/excel-data-tables.xlsx?download=true"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/minimising-overshadowing-of-neighbouri-spreadsheet, minimising-overshadowing-of-neighbouri-spreadsheet"
+    }
+   ]
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012/supporting-guides/minimising-overshadowing-of-neighbouring-apartment",
+   "Title": "DCP-NSW-SYDNEY-2012--SG-MINIMISING-OVERSHADOWING-OF-NEIGHBOURING-APARTMENT",
+   "RowLevel": "Supporting guide",
+   "ParentMDPath": "sydney-development-control-plan-2012",
+   "ParentDCP": "DCP-NSW-SYDNEY-2012",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012 - Minimising overshadowing of neighbouring apartments: Documentation guidelines (draft)",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Supporting guide"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Minimising overshadowing of neighbouring apartments: Documentation guidelines (draft)"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/minimising-overshadowing-of-neighbouring-apartment, minimising-overshadowing-of-neighbouring-apartment"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012/supporting-guides/minimising-overshadowing-of-neighbouring-apartment"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "DRAFT\nMinimising\novershadowing\nof neighbouring\napartments\nDocumentation guide\nPurpose of this guide\nWhat the ADG requires\nADG Objective 3B-2\nOvershadowing of neighbouring properties1 is minimised during mid winter\nADG Objective 3B-2\nOvershadowing of neighbouring properties1 is minimised during mid winter\nDocumentation requirements\nView from the sun drawings\nOptions"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "residential flat buildings"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/2020-07-migrated/files_o/overshadowingguidelines-260219.pdf?download=true"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/minimising-overshadowing-of-neighbouring-apartment, minimising-overshadowing-of-neighbouring-apartment"
+    }
+   ]
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012/supporting-guides/schedules",
+   "Title": "DCP-NSW-SYDNEY-2012--SG-SCHEDULES",
+   "RowLevel": "Supporting guide",
+   "ParentMDPath": "sydney-development-control-plan-2012",
+   "ParentDCP": "DCP-NSW-SYDNEY-2012",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012 - Schedules",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Supporting guide"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Schedules"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/schedules, schedules"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012/supporting-guides/schedules"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "Schedule 2 Information required in a Development Application → 01-schedule-2-information-required-in-a-development.md\nSchedule 3 Late Night Trading → 02-schedule-3-late-night-trading.md\nSchedule 4 Projections over or into public roads → 03-schedule-4-projections-over-or-into-public-roads.md\nSchedule 5 Public open space dedication and design criteria → 04-schedule-5-public-open-space-dedication-and-design.md\nSchedule 6 Signage in The Rocks → 05-schedule-6-signage-in-the-rocks.md\nSchedule 7 Transport, parking and access → 06-schedule-7-transport-parking-and-access.md\nSchedule 8 Tree management → 07-schedule-8-tree-management.md\nSchedule 9 Green roofs and walls → 08-schedule-9-green-roofs-and-walls.md\nSchedule 10 Providing community infrastructure in Green Square → 09-schedule-10-providing-community-infrastructure-in.md\nSchedule 11 Electronic variable content advertising structures → 10-schedule-11-electronic-variable-content-advertising.md\nSchedule 12 Procedures for demonstrating compliance with variation provisions for street frontage height and setbacks, side and rear setbacks, building separations and tapering controls in Central Sydney → 11-schedule-12-procedures-for-demonstrating-compliance.md\nSchedule 13 Oxford Street Cultural and Creative Precinct spatial requirements of specific creative spaces → 12-schedule-13-oxford-street-cultural-and-creative.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "late night trading, car parking, signage, trees"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/publications/development-control-plans/sydney-development-control-plan-2012/schedulesdcp2012_070926.pdf?download=true"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/schedules, schedules"
     }
    ]
   },
