@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Planning Systems) 2021"
 document_id: epi-2021-0724
-current_from: 2026-12-07
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Planning Systems) 2021
@@ -996,6 +996,20 @@ Development consent must not be granted to the erection of, or change of use to,
 ***Urban Release Area Map*** means the *State Environmental Planning Policy (Planning Systems) 2021 Urban Release Area Map*.
 
 **s 4.42:** Ins 2026 (286), Sch 1.4[1].
+
+##### 4.42A West Wilton Precinct
+
+(1) This section applies to development on land identified as “West Wilton Precinct” on the *Land Application Map*.
+
+(2) Development consent must not be granted to development on the land unless the consent authority has obtained the concurrence of the Development Coordination Authority.
+
+(3) In deciding whether to grant concurrence, the Development Coordination Authority must consider whether the development will have sufficient access to wastewater infrastructure and roads.
+
+(4) In this section—
+
+***Land Application Map*** means the *State Environmental Planning Policy (Sydney Region Growth Centres) 2006 Wilton Growth Area Land Application Map*.
+
+**s 4.42A:** Ins 2026 (756), Sch 1[1].
 
 ### Part 4.3 Consultation requirements for modifications of consents
 

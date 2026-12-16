@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Biodiversity and Conservation) 2021"
 document_id: epi-2021-0722
-current_from: 2026-10-23
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Biodiversity and Conservation) 2021
@@ -32,6 +32,8 @@ current_from: 2026-10-23
 |  | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
 |  | (408) | *State Environmental Planning Policy Amendment (Cherrybrook Station Precinct) 2026*. LW 7.8.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (583) | *State Environmental Planning Policy Amendment (Vegetation) 2026*. LW 23.10.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (621) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) (No 2) 2026*. LW 6.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (754) | *Waverley Local Environmental Plan Amendment (Biodiversity and Conservation) 2026*. LW 11.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ### Table of amendments
 
@@ -43,7 +45,7 @@ current_from: 2026-10-23
 | Sec 2.5 | Am 2026 (79), Sch 1[1]. |
 | Sec 2.6 | Am 2026 (583), Sch 1[8] [9]. |
 | Sec 2.7 | Am 2024 (42), Sch 1.38[5]; 2026 (583), Sch 1[10]. |
-| Sec 2.9 | Am 2022 (571), Sch 1.2; 2026 (583), Sch 1[11]. |
+| Sec 2.9 | Am 2022 (571), Sch 1.2; 2026 (583), Sch 1[11]; 2026 (754), Sch 1[1]. |
 | Sec 2.10 | Am 2026 (583), Sch 1[12] [13]. |
 | Sec 2.14 | Am 2026 (583), Sch 1[14]. |
 | Sec 2.15 | Am 2024 No 96, Sch 3[2]. |
@@ -148,7 +150,7 @@ current_from: 2026-10-23
 | Sec 6.53 | Ins 2022 (629), Sch 1[1]. Am 2026 (583), Sch 1[16] [17]. |
 | Sec 6.54 | Ins 2022 (629), Sch 1[1]. Am 2026 (286), Sch 1.1[10]. |
 | Sec 6.55 | Ins 2022 (629), Sch 1[1]. Rep 2026 (286), Sch 1.1[4]. |
-| Sec 6.56 | Ins 2022 (629), Sch 1[1]. |
+| Sec 6.56 | Ins 2022 (629), Sch 1[1]. Rep 2026 (621), Sch 1.1[1]. |
 | Sec 6.57 | Ins 2022 (629), Sch 1[1]. |
 | Part 6.5 | Ins 2022 (629), Sch 1[1]. |
 | Sec 6.58 | Ins 2022 (629), Sch 1[1]. Am 2026 (79), Sch 1[44]. |

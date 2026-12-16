@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Planning Systems) 2021"
 document_id: epi-2021-0724
-current_from: 2026-12-07
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Planning Systems) 2021
@@ -94,6 +94,7 @@ current_from: 2026-12-07
 |  | (657) | *State Environmental Planning Policy Amendment (Beverly Hills Town Centre West) 2026*. LW 20.11.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (722) | *State Environmental Planning Policy (Precincts—Central River City) Amendment (Marsden Park North and West Schofields Precincts) 2026*. LW 4.12.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (726) | *Blacktown Local Environmental Plan Amendment (Housing and Planning Systems) 2026*. LW 7.12.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (756) | *Wollondilly Local Environmental Plan Amendment (West Wilton Precinct) 2026*. LW 11.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ### Table of amendments
 
@@ -184,6 +185,7 @@ current_from: 2026-12-07
 | Sec 4.40 | Ins 2026 (286), Sch 1.4[1]. Am 2026 (621), Sch 1.3[8]. |
 | Sec 4.41 | Ins 2026 (286), Sch 1.4[1]. |
 | Sec 4.42 | Ins 2026 (286), Sch 1.4[1]. |
+| Sec 4.42A | Ins 2026 (756), Sch 1[1]. |
 | Chapter 4, Part 4.3 | Ins 2026 (286), Sch 1.4[1]. |
 | Sec 4.43 | Ins 2026 (286), Sch 1.4[1]. Am 2026 (621), Sch 1.3[9]. |
 | Sec 4.44 | Ins 2026 (286), Sch 1.4[1]. Am 2026 (621), Sch 1.3[10]. |

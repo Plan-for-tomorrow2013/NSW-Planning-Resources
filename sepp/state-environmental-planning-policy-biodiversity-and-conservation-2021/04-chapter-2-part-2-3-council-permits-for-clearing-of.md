@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Biodiversity and Conservation) 2021"
 document_id: epi-2021-0722
-current_from: 2026-10-23
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Biodiversity and Conservation) 2021
@@ -10,9 +10,9 @@ current_from: 2026-10-23
 
 #### 2.9 Vegetation to which Part applies
 
-(1) This part applies to vegetation—
+(1) This part applies to vegetation in a non-rural area of the State that is—
 
-- (a) in a non-rural area of the State that is declared by a development control plan to be vegetation to which this part applies, and
+- (a) declared by a development control plan to be vegetation to which this part applies, or
 - (b) planted in accordance with a development control order.
 
 (2) A development control plan may make the declaration in any manner, including by reference to any of the following—
@@ -27,7 +27,7 @@ current_from: 2026-10-23
 - (a) declared by a development control plan to be vegetation to which *State Environmental Planning Policy (Vegetation in Non-Rural Areas) 2017*, Part 3 applies, or
 - (b) prescribed by a development control plan under the standard instrument set out in the *Standard Instrument (Local Environmental Plans) Order 2006*, clause 5.9, as in force immediately before 25 August 2017.
 
-**s 2.9:** Am 2022 (571), Sch 1.2; 2026 (583), Sch 1[11].
+**s 2.9:** Am 2022 (571), Sch 1.2; 2026 (583), Sch 1[11]; 2026 (754), Sch 1[1].
 
 #### 2.10 Council may issue permit for clearing of vegetation
 

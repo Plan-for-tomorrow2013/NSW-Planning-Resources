@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Biodiversity and Conservation) 2021"
 document_id: epi-2021-0722
-current_from: 2026-10-23
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Biodiversity and Conservation) 2021
@@ -1307,27 +1307,13 @@ In this Part—
 
 **s 6.54:** Ins 2022 (629), Sch 1[1]. Am 2026 (286), Sch 1.1[10].
 
-#### 6.55
+#### 6.55, 6.56
 
 [Repealed]
 
 **s 6.55:** Ins 2022 (629), Sch 1[1]. Rep 2026 (286), Sch 1.1[4].
 
-#### 6.56 Demolition of nominated State heritage items
-
-(1) Development consent must not be granted to the demolition of a nominated State heritage item unless the consent authority has—
-
-- (a) notified the Heritage Council of the demolition, and
-- (b) considered any submissions made by the Heritage Council within 28 days after the notice is given.
-
-(2) In this section—
-
-***nominated State heritage item*** means a heritage item that—
-
-- (a) is identified as an item of State significance in a publicly exhibited heritage study adopted by a council, and
-- (b) the council has, by written notice to the Heritage Council, nominated as an item of potential State significance.
-
-**s 6.56:** Ins 2022 (629), Sch 1[1].
+**s 6.56:** Ins 2022 (629), Sch 1[1]. Rep 2026 (621), Sch 1.1[1].
 
 #### 6.57 Conservation incentives
 
