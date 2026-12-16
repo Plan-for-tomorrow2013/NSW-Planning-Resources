@@ -4,7 +4,7 @@ council: "Willoughby City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.10"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [R2, R3, R4, C4]
 tags: [dual-occupancy, lot-size, secondary-dwellings]
 defined_terms: ["attached dwelling", "Dual Occupancy Restriction Map", "dwelling", "multi dwelling housing", "residential flat building", "secondary dwelling", "shop top housing", "site area", "Special Provisions Area Map"]

@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2C"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 zones: [RU1, RU2]
 tags: [dwelling-houses]
 defined_terms: ["agriculture", "dwelling house", "rural industry", "rural worker's dwelling"]

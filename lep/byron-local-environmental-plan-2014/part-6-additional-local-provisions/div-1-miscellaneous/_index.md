@@ -2,7 +2,7 @@
 title: "Division 1 Miscellaneous"
 council: "Byron Shire Council"
 document_type: LEP
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 ---
 
 # Division 1 Miscellaneous

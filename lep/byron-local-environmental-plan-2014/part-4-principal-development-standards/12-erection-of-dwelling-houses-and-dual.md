@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2A"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 zones: [RU1, RU2, C3]
 tags: [dual-occupancy, dwelling-houses, lot-size, subdivision]
 defined_terms: ["dual occupancy", "dwelling", "dwelling house", "Lot Size Map", "public reserve"]
@@ -26,13 +26,14 @@ This clause applies to land in the following zones—
 **(3)**
 Development consent must not be granted for the erection of a dwelling house or a dual occupancy on land to which this clause applies unless the land—
 - (a) is a lot that is at least the minimum lot size shown on the *Lot Size Map* in relation to that land, or
-- (b) is a lot created under this Plan (other than under clause 4.1C(3) or 4.2(3)), or
+- (b) is a lot created under this Plan (other than under clause 4.2(3)), or
 - (c) is a lot created before this Plan commenced and on which the erection of a dwelling house or a dual occupancy was permissible immediately before that commencement, or
 - (d) is a lot resulting from a subdivision for which development consent (or equivalent) was granted before this Plan commenced and on which the erection of a dwelling house or a dual occupancy would have been permissible if the plan of subdivision had been registered before that commencement, or
 - (e) would have been a lot referred to in paragraph (a), (b), (c) or (d) had it not been affected by—
   - (i) a minor realignment of its boundaries that did not create an additional lot, or
   - (ii) a subdivision creating or widening a public road or public reserve or for another public purpose, or
-  - (iii) a consolidation with an adjoining public road or public reserve or for another public purpose.
+  - (iii) a consolidation with an adjoining public road or public reserve or for another public purpose, or
+  - (iv) a consolidation with a lot on which the erection of a dwelling house or a dual occupancy would not have been permissible.
 
 > Note: A dwelling cannot be erected on a lot created under clause 9 of *State Environmental Planning Policy (Rural Lands) 2008* or clause 4.2.
 
@@ -40,7 +41,8 @@ Development consent must not be granted for the erection of a dwelling house or 
 Development consent must not be granted under subclause (3) unless—
 - (a) no dwelling house or dual occupancy is currently erected on the land, and
 - (b) if a development application has been made for development for the purpose of a dwelling house or a dual occupancy on the land—the application has been refused or it was withdrawn before it was determined, and
-- (c) if development consent has been granted in relation to such an application—the consent has been surrendered or it has lapsed.
+- (c) if development consent has been granted in relation to such an application—the consent has been surrendered or it has lapsed, and
+- (d) for a lot specified in subclause (3)(e)(ii)—no other lot created by the subdivision has a dwelling house or dual occupancy lawfully erected or has development consent for the erection of a dwelling house or dual occupancy on the land.
 
 **(5)**
 Development consent may be granted for the erection of a dwelling house or a dual occupancy on land to which this clause applies if—

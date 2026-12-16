@@ -4,7 +4,7 @@ council: "Willoughby City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.26"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [dual-occupancy, dwelling-houses, floor-space-ratio]
 defined_terms: ["dual occupancy", "dwelling house", "floor space ratio"]
 ---

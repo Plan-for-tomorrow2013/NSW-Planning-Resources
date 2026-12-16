@@ -4,7 +4,7 @@ council: "Willoughby City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.7"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [coastal]
 defined_terms: ["mean high water mark"]
 ---

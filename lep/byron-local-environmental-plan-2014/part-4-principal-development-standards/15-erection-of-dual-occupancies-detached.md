@@ -4,10 +4,10 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2D"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 zones: [RU1, RU2]
-tags: [dual-occupancy, secondary-dwellings]
-defined_terms: ["agriculture", "dual occupancy (detached)", "dwelling", "secondary dwelling"]
+tags: [biodiversity, dual-occupancy, secondary-dwellings]
+defined_terms: ["agriculture", "biodiversity", "dual occupancy (detached)", "dwelling", "secondary dwelling"]
 ---
 
 # 4.2D Erection of dual occupancies (detached) and secondary dwellings in Zones RU1 and RU2
@@ -21,7 +21,10 @@ The objectives of this clause are as follows—
 **(2)**
 Development consent must not be granted to development for the purpose of a dual occupancy (detached) or secondary dwelling on land in Zone RU1 Primary Production or Zone RU2 Rural Landscape unless the consent authority is satisfied that—
 - (a) the development will not impair the use of the land, or neighbouring land, for agriculture or rural industries, and
-- (b) each dwelling will use the same vehicular access to and from a public road, and
+- (b) vehicular access to and from the dwelling will not adversely impact any of the following on the land—
+  - (i) Aboriginal cultural heritage,
+  - (ii) areas of high environmental value,
+  - (iii) biodiversity values, and
 - (c) (Repealed)
 - (d) the land is physically suitable for the development, and
 - (e) the land is capable of accommodating the on-site disposal and management of sewage for the development, and

@@ -1,7 +1,7 @@
 ---
 title: "Willoughby Local Environmental Plan 2012"
 document_id: epi-2012-0679
-current_from: 2026-07-01
+current_from: 2026-12-11
 council: "Willoughby City Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Willoughby City Council"
 - Instrument number: [2012-679]
 - Made: 2012-12-21
 - Gazette reference: LW 21 December 2012
-- This version valid from: 2026-07-01
-- Latest amendment included: epi-2026-0285
+- This version valid from: 2026-12-11
+- Latest amendment included: epi-2026-0755
 
 ## Parts
 

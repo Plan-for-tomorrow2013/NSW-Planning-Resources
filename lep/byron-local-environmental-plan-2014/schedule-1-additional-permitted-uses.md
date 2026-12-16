@@ -3,10 +3,10 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Byron Shire Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 zones: [E1]
 tags: [additional-permitted-uses, dwelling-houses, tourist-accommodation]
-defined_terms: ["Additional Permitted Uses Map", "attached dwelling", "business premises", "dwelling house", "entertainment facility", "function centre", "ground level (existing)", "group home (transitional)", "information and education facility", "light industry", "Local Clauses Map", "mixed use development", "multi dwelling housing", "office premises", "passenger transport facility", "recreation area", "recreation facility (major)", "recreation facility (outdoor)", "registered club", "residential flat building", "restaurant or cafe", "tourist and visitor accommodation"]
+defined_terms: ["Additional Permitted Uses Map", "attached dwelling", "business premises", "dwelling house", "entertainment facility", "function centre", "ground level (existing)", "group home (transitional)", "information and education facility", "light industry", "Local Clauses Map", "mixed use development", "multi dwelling housing", "office premises", "passenger transport facility", "recreation area", "recreation facility (major)", "recreation facility (outdoor)", "registered club", "residential flat building", "restaurant or cafe", "tourist and visitor accommodation", "warehouse or distribution centre"]
 ---
 
 # Schedule 1 Additional permitted uses
@@ -165,3 +165,11 @@ Development for the following purposes is permitted with development consent—
 - (c) office premises,
 - (d) passenger transport facilities,
 - (e) recreation areas.
+
+## 16 Use of certain land at 258 Mullumbimby Road, Mullumbimby
+
+**(1)**
+This clause applies to Lot 1, DP 5356589, 258 Mullumbimby Road, Mullumbimby, identified as "Area L" on the *Additional Permitted Uses Map*.
+
+**(2)**
+Development for the purposes of warehouse or distribution centres is permitted with development consent.

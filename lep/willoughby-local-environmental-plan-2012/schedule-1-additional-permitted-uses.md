@@ -3,7 +3,7 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Willoughby City Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [R2, R3, E2, E3, E4, MU1]
 tags: [additional-permitted-uses, dwelling-houses, floor-space-ratio, tourist-accommodation]
 defined_terms: ["animal boarding or training establishment", "business premises", "car park", "centre-based child care facility", "community facility", "dwelling house", "eco-tourist facility", "educational establishment", "floor space ratio", "Floor Space Ratio Map", "food and drink premises", "function centre", "gross floor area", "health consulting rooms", "high technology industry", "hospital", "information and education facility", "landscaping material supplies", "medical centre", "multi dwelling housing", "non-residential purposes", "office premises", "place of public worship", "public administration building", "recreation area", "recreation facility (indoor)", "registered club", "residential accommodation", "residential flat building", "restaurant or cafe", "retail premises", "semi-detached dwelling", "serviced apartment", "sex services premises", "shop top housing", "Special Provisions Area Map", "specialised retail premises", "storage premises", "tourist and visitor accommodation"]
@@ -646,3 +646,11 @@ This clause applies to Lots 5-7, DP 809, 92-96 Victoria Avenue, North Willoughby
 
 **(2)**
 Development for the purposes of multi dwelling housing is permitted with development consent.
+
+## 77 Use of certain land at 61A Albert Avenue, Chatswood
+
+**(1)**
+This clause applies to land identified as "Area 7" on the *Special Provisions Area Map*.
+
+**(2)**
+Development for the purposes of shop top housing is permitted with development consent.

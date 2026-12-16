@@ -4,7 +4,7 @@ council: "Willoughby City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.16"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [E2, MU1]
 tags: [lot-size]
 defined_terms: ["commercial premises", "mixed use development", "Special Provisions Area Map"]

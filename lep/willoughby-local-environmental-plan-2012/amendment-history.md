@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Willoughby City Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 ---
 
 # Amendment history
 
-100 instruments have amended this LEP.
+101 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -113,6 +113,7 @@ last_verified: 2026-07-01
 | 2026 | (58) | *Willoughby Local Environmental Plan 2012 (Amendment No 41)*. LW 27.2.2026. Date of commencement, on publication on LW, cl 2. |
 |  | (104) | *Willoughby Local Environmental Plan 2012 (Amendment No 42)*. LW 20.3.2026. Date of commencement, on publication on LW, cl 2. |
 |  | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
+|  | (755) | *Willoughby Local Environmental Plan 2012 (Amendment No 45)*. LW 11.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
@@ -159,12 +160,12 @@ last_verified: 2026-07-01
 | Cl 6.21 | Ins 2015 (789), cl 5. Am 2016 (271), cl 4 (1) (2). Subst 2023 (373), Sch 1[22]. |
 | Cl 6.22 | Ins 2017 (180), Sch 1 [3]. Am 2017 (588), Sch 1 [2]—[4]. Subst 2023 (373), Sch 1[22]. |
 | Cl 6.23 | Ins 2021 (99), Sch 1[4]. Subst 2023 (373), Sch 1[22]. Am 2023 (698), Sch 1.14[1]-[4]; 2025 (366), Sch 1[1] [2]. |
-| Cl 6.24 | Ins 2021 (504), Sch 1[4]. Am 2022 (61), cl 5. Subst 2023 (373), Sch 1[22]. |
+| Cl 6.24 | Ins 2021 (504), Sch 1[4]. Am 2022 (61), cl 5. Subst 2023 (373), Sch 1[22]. Am 2026 (755), Sch 1[1]-[4]. |
 | Cl 6.25 | Ins 2022 (74), Sch 1[5]. Am 2022 (114), cl 5(1) (2); 2022 (167), cl 5(1) (2); 2022 (205), cl 5; 2022 (221), cl 5; 2022 (315), cl 5; 2022 (316), cl 5; 2022 (353), cl 4; 2022 (427), cl 5; 2022 (602), cl 5; 2022 (603), cl 5; 2022 (700), cl 5; 2023 (264), cl 5. Subst 2023 (373), Sch 1[22]; 2025 (366), Sch 1[3]. |
 | Cl 6.26 | Ins 2023 (373), Sch 1[22]. |
 | Cl 6.27 | Ins 2024 (593), Sch 3[3]. |
 | Cl 6.28 | Ins 2024 (593), Sch 3[3]. Rep 2025 (366), Sch 1[4]. |
-| Sch 1 | Am 2014 (368), Sch 1 [4]; 2016 (117), cl 5 (2); 2016 No 27, Sch 2.57; 2016 (456), cl 4; 2017 (37), cl 4 (1) (2); 2017 (180), Sch 1 [4]; 2017 (327), Sch 1 [14]-[16]; 2017 (493), Sch 1.2 [1]; 2018 (109), cl 5 (2); 2018 (488), Sch 1.2; 2021 (504), Sch 1[5] [6]; 2023 (292), Sch 1[3]; 2023 (373), Sch 1[23]-[37]; 2023 (460), Sch 1[4]; 2024 (64), Sch 1[4]-[6]; 2025 (434), Sch 1[2]-[21]. |
+| Sch 1 | Am 2014 (368), Sch 1 [4]; 2016 (117), cl 5 (2); 2016 No 27, Sch 2.57; 2016 (456), cl 4; 2017 (37), cl 4 (1) (2); 2017 (180), Sch 1 [4]; 2017 (327), Sch 1 [14]-[16]; 2017 (493), Sch 1.2 [1]; 2018 (109), cl 5 (2); 2018 (488), Sch 1.2; 2021 (504), Sch 1[5] [6]; 2023 (292), Sch 1[3]; 2023 (373), Sch 1[23]-[37]; 2023 (460), Sch 1[4]; 2024 (64), Sch 1[4]-[6]; 2025 (434), Sch 1[2]-[21]; 2026 (755), Sch 1[5]. |
 | Sch 2 | Am 2020 (501), Sch 2.12; 2023 (373), Sch 1[38]. |
 | Sch 4 | Am 2017 (327), Sch 1 [17]. |
 | Sch 5 | Am 2019 (494), cl 5; 2020 (658), Sch 1[1] [2]; 2023 (373), Sch 1[39]-[41]; 2024 (320), Sch 1; 2026 (72), Sch 1; 2026 (104), Sch 1[1] [2]. |

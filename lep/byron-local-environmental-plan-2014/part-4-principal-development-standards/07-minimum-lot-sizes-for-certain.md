@@ -4,10 +4,10 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1E"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 zones: [RU1, RU2, RU5, R2, R3, R5]
 tags: [complying-development, dual-occupancy, lot-size]
-defined_terms: ["attached dwelling", "dual occupancy (attached)", "dual occupancy (detached)", "dwelling", "multi dwelling housing", "residential flat building"]
+defined_terms: ["attached dwelling", "dual occupancy (attached)", "dual occupancy (detached)", "dwelling", "multi dwelling housing", "residential flat building", "semi-detached dwelling"]
 ---
 
 # 4.1E Minimum lot sizes for certain residential accommodation
@@ -36,3 +36,4 @@ In this clause, *manor house* has the same meaning as in clause 1.5 of *State En
 | Multi dwelling housing | Zone R2 Low Density Residential | 1,000 square metres |
 | Multi dwelling housing | Zone R3 Medium Density Residential | 800 square metres |
 | Residential flat building | Zone R3 Medium Density Residential | 800 square metres |
+| Semi-detached dwelling | Zone R2 Low Density Residential, Zone R3 Medium Density Residential | 800m2 |

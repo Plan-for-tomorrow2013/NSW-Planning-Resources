@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 zone_code: E1
 zone: "Local Centre"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 zones: [E1]
 tags: [employment-zones, land-use-table]
 ---
@@ -25,7 +25,7 @@ Environmental protection works; Home-based child care; Home occupations
 
 ## 3 Permitted with consent
 
-Amusement centres; Boarding houses; Centre-based child care facilities; Commercial premises; Community facilities; Entertainment facilities; Function centres; Home industries; Hostels; Hotel or motel accommodation; Information and education facilities; Local distribution premises; Medical centres; Oyster aquaculture; Places of public worship; Public administration buildings; Recreation facilities (indoor); Respite day care centres; Service stations; Shop top housing; Tank-based aquaculture; Veterinary hospitals; Any other development not specified in item 2 or 4
+Amusement centres; Boarding houses; Centre-based child care facilities; Commercial premises; Community facilities; Creative industries; Entertainment facilities; Function centres; Home industries; Hostels; Hotel or motel accommodation; Information and education facilities; Local distribution premises; Medical centres; Oyster aquaculture; Places of public worship; Public administration buildings; Recreation facilities (indoor); Respite day care centres; Service stations; Shop top housing; Tank-based aquaculture; Veterinary hospitals; Any other development not specified in item 2 or 4
 
 ## 4 Prohibited
 

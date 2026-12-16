@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Miscellaneous"
 clause: "6.11"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 zones: [RU2]
 tags: [temporary-uses]
 defined_terms: ["agriculture", "function centre"]

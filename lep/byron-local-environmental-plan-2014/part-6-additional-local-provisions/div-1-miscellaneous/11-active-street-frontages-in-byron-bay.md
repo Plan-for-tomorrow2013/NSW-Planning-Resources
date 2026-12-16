@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions / Division 1 Miscellaneous"
 clause: "6.14"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 defined_terms: ["Active Street Frontages Map", "business premises", "commercial premises", "retail premises"]
 ---
 

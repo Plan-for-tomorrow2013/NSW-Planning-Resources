@@ -1,15 +1,15 @@
 ---
-title: "Clause 4.2B Maximum number of dwelling houses or dual occupancies on multiple occupancy or rural landsharing community developments"
+title: "Clause 4.2B Maximum number of dwelling houses or dual occupancies on multiple occupancy or community title developments"
 council: "Byron Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2B"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 tags: [biodiversity, community-title, dual-occupancy, dwelling-houses]
 defined_terms: ["biodiversity", "dual occupancy (attached)", "dwelling", "dwelling house", "Multiple Occupancy and Community Title Map"]
 ---
 
-# 4.2B Maximum number of dwelling houses or dual occupancies on multiple occupancy or rural landsharing community developments
+# 4.2B Maximum number of dwelling houses or dual occupancies on multiple occupancy or community title developments
 
 **(1)**
 The objectives of this clause are as follows—

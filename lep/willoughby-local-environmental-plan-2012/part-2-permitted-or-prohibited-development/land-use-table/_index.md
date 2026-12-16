@@ -2,7 +2,7 @@
 title: "Land Use Table"
 council: "Willoughby City Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 ---
 
 # Land Use Table

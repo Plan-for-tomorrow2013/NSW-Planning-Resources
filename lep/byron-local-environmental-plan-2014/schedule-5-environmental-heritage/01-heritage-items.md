@@ -3,7 +3,7 @@ title: "Schedule 5, Part 1 — Heritage items"
 council: "Byron Shire Council"
 document_type: LEP
 clause: "Schedule 5 (Clause 5.10)"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 tags: [dwelling-houses, heritage, heritage-items]
 ---
 
@@ -44,6 +44,7 @@ tags: [dwelling-houses, heritage, heritage-items]
 | Bangalow | "Avalon" house | 39 Granuaille Road | Lot 200, DP 849228 | Local | I028 |
 | Bangalow | "Prentice" house | 42 Granuaille Road | Lot 1, DP 926598 | Local | I029 |
 | Bangalow | Brick house | 55 Granuaille Road | Lot 1, DP 1166459 | Local | I030 |
+| Bangalow | House | 7 Leslie Street | Lots 12 and 13, DP 6041 | Local | I197 |
 | Bangalow | George Reading building | Lismore Road (on Corner of Robinson Street) | Lot 17, DP 1227099 | Local | I031 |
 | Bangalow | Catholic Church "St Kevin's" and Catholic Hall | 1 Lismore Road | Lot 2, DP 122668; Lot 1, DP 929753; Lot 1, DP 926452 | Local | I032 |
 | Bangalow | Group of dwelling houses and former Temperance Hall | 9, 11, 13, 15, 17 and 25 Lismore Road | Lots 3-6, DP 24009; Lot 1, DP 933383; Lot 1, DP 1120819 | Local | I189 |
@@ -130,12 +131,13 @@ tags: [dwelling-houses, heritage, heritage-items]
 | Ewingsdale | "Weetalabah" Johnston House | Pacific Highway | Lot 11, DP 858256 | Local | I110 |
 | Ewingsdale | Flick farm and sugar mill site—"Carabene" | 73 Quarry Lane | Part of Lot 8, DP 7189 | Local | I111 |
 | Ewingsdale | St Columbus Church group (including church, hall and former school site and trees) | William Flick Lane (Old Pacific Highway) | Lot 1, DP 124387; Lot 1, DP 134548; Lot 377, DP 47409 | Local | I112 |
+| Federal | House | 911 Binna Burra Road | Part Lot 2, DP 869145 | Local | I198 |
 | Federal | School of Arts | Federal Drive | Lot 1, DP 122284 | Local | I113 |
 | Federal | Holy Trinity Anglican Church | Federal Drive (corner Roses Road) | Lot 1, DP 966172 | Local | I114 |
 | Hayters Hill | Eli Hayter House | 253 Bangalow Road | Part of Lot 1, DP 932996 | Local | I115 |
 | McLeods Shoot | McLeods Shoot Lookout | Corner of Coolamon Scenic Drive and Pacific Highway | In road reserve | Local | I116 |
 | Mullumbimby | Stationmasters Cottage (including Mango trees) | Argyle Street (at Railway Crossing) | Part of Lot 2, DP 1121508 | Local | I118 |
-| Mullumbimby | House | 11 Argyle Street | Lots 11 and 12, Section 1, DP 4721 | Local | I119 |
+| Mullumbimby | House | 11 Argyle Street | Lot 1, DP 1295394 | Local | I119 |
 | Mullumbimby | "Summerset" | 12 Azalea Street | Lot 2, DP 209440 | Local | I120 |
 | Mullumbimby | Heritage Park | Brunswick Terrace and Gordon Street | Lot 1, DP 47449 | Local | I121 |
 | Mullumbimby | Commercial buildings | Burringbar Street | Part of Lot 2, DP 592980 | Local | I122 |
@@ -147,7 +149,7 @@ tags: [dwelling-houses, heritage, heritage-items]
 | Mullumbimby | National Bank building (including bank fittings) | 68-70 Burringbar Street | Lots 24 and 25, DP 1131780 | Local | I128 |
 | Mullumbimby | Mullumbimby Cemetery | Coolamon Avenue, Poplar and Eugenia Streets | Lots 184-186, DP 728513 | Local | I129 |
 | Mullumbimby | Catholic Convent, presbytery and bell tower | Coolamon Scenic Drive | Lots 59-61, DP 755687; Lot 4, DP 606423 | Local | I130 |
-| Mullumbimby | House | Coolamon Scenic Drive | Lot 23, DP 1089627 | Local | I131 |
+| Mullumbimby | House | Coolamon Scenic Drive | Part of Lot 31, DP 1266932 | Local | I131 |
 | Mullumbimby | House | 2-4 Dalley Street | Lot 1, DP 817318 | Local | I132 |
 | Mullumbimby | House | 28 Dalley Street | Lot 1, DP 122662 | Local | I133 |
 | Mullumbimby | Civic Centre (includes group of 8 buildings, waterfall feature and park setting with mature trees) | 55 Dalley Street | Lot 8, Section 8, DP 758725 | Local | I134 |
@@ -159,6 +161,7 @@ tags: [dwelling-houses, heritage, heritage-items]
 | Mullumbimby | "Cedar House" | 140 Dalley Street | Lot 4, Section 12, DP 758725 | Local | I140 |
 | Mullumbimby | House | 5 Fern Street | Lot 1, DP 384372 | Local | I141 |
 | Mullumbimby | House | 6 Jubilee Avenue | Lot 3, Section 15, DP 758725 | Local | I142 |
+| Mullumbimby | House | 35 Lomandra Lane | Part Lot 86, DP 755722 | Local | I196 |
 | Mullumbimby | "Inverary" | 130 Main Arm Road | Lot 1, DP 216754 | Local | I143 |
 | Mullumbimby | Ross Industrial Complex (including three main factory buildings and original fittings) | 26 Mill Street | Lot 3, DP 540706 | Local | I145 |
 | Mullumbimby | Federation Bridge | Murwillumbah Road |  | Local | I146 |
@@ -169,17 +172,17 @@ tags: [dwelling-houses, heritage, heritage-items]
 | Mullumbimby | House | 37 Prince Street | Lot 4, Section 1, DP 4721 | Local | I151 |
 | Mullumbimby | Public lavatory (including timber shingled roof) | 57 Station Street (near boundary with McGougan's Lane) | Lots 6 and 7, Section 3, DP 2772 | Local | I152 |
 | Mullumbimby | House | 87 Station Street | Lots 16 and 17, Section 4, DP 2772 | Local | I153 |
-| Mullumbimby | House (including stables at rear) | 93 Station Street | Lots 21-23, Section 4, DP 2772 | Local | I154 |
+| Mullumbimby | House, including stables at rear | 93 Station Street and 93 McGoughans Lane | Lot 1, DP 1228509; SP 107730 | Local | I154 |
 | Mullumbimby | House | 1 Stuart Street | Lots 18-20, DP 5046 | Local | I155 |
 | Mullumbimby | House | 21 Stuart Street | Lots 3 and 4, DP 5046 | Local | I156 |
 | Mullumbimby | "Botany" house | 31 Stuart Street | Lot 1, DP 122660 | Local | I157 |
-| Mullumbimby | Church of England (including former church now office) | 38-42 Stuart Street | Lots 69-72, Section 3, DP 2772 | Local | I158 |
-| Mullumbimby | Rectory Church of England | 38-42 Stuart Street | Lots 73-75, Section 3, DP 2772 | Local | I159 |
-| Mullumbimby | House | 2 Tincogan Street | Lots 2 and 3, DP 303076 | Local | I160 |
+| Mullumbimby | Church of England, including former church now office | 38 and 40 Stuart Street and 40 McGoughans Lane | Lots 60 and 69, Section 3, DP 2772; Lots 3 and 4, DP 1268493 | Local | I158 |
+| Mullumbimby | Rectory Church of England | 42 Stuart Street and 42 McGoughans Lane | Lots 1 and 2, DP 1268493 | Local | I159 |
+| Mullumbimby | House | 2 Tincogan Street | Lot 20, DP 1312697 | Local | I160 |
 | Mullumbimby | House | 18 Tincogan Street | Lot A, DP 350883 | Local | I161 |
 | Mullumbimby | House | 4 Tyagarah Street | Lot 11, DP 518613 | Local | I162 |
 | Mullumbimby | Railway Tunnel 1 | Vallances Road | Railway corridor near intersection with Vallances Road | Local | I163 |
-| Myocum | Plane crash site | 385 Myocum Road (Barlow Property) | Part of Lot 1, DP 1138652 | Local | I164 |
+| Myocum | Plane crash site | 385 Myocum Road | Part of Lot 6, DP 1283520 | Local | I164 |
 | Myocum | Walker family farm | 939 Myocum Road | Lot 1, DP 1073755 | Local | I165 |
 | Myocum | Tulloch House | 1149 Myocum Road | Lot 1, DP 123280 | Local | I166 |
 | Myocum | W A Flick House | 185 Tyagarah Road | Lot 27, DP 607289 | Local | I167 |

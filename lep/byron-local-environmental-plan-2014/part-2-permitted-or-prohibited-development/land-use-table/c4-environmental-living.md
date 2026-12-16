@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 zone_code: C4
 zone: "Environmental Living"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 zones: [C4]
 tags: [conservation-zones, land-use-table]
 ---

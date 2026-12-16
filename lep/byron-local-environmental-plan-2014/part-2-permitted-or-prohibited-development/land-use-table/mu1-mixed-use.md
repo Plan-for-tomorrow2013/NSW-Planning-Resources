@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 zone_code: MU1
 zone: "Mixed Use"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 zones: [MU1]
 tags: [land-use-table, mixed-use-zones]
 ---
@@ -20,7 +20,7 @@ tags: [land-use-table, mixed-use-zones]
 
 ## 2 Permitted without consent
 
-Environmental protection works
+Environmental protection works; Home occupations
 
 ## 3 Permitted with consent
 

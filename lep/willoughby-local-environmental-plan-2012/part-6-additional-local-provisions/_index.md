@@ -2,7 +2,7 @@
 title: "Part 6 — Additional local provisions"
 council: "Willoughby City Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 ---
 
 # Part 6 — Additional local provisions
@@ -32,7 +32,7 @@ last_verified: 2026-07-01
 | 6.21 | Dwellings at 126 Greville Street, Chatswood and part of 25 Millwood Avenue, Chatswood West | [21-dwellings-at-126-greville-street.md](21-dwellings-at-126-greville-street.md) |
 | 6.22 | Business and office premises at Broadcast Way, Artarmon | [22-business-and-office-premises-at.md](22-business-and-office-premises-at.md) |
 | 6.23 | Design excellence | [23-design-excellence.md](23-design-excellence.md) |
-| 6.24 | 61A Albert Avenue, Chatswood | [24-61a-albert-avenue-chatswood.md](24-61a-albert-avenue-chatswood.md) |
+| 6.24 | Development at 61A Albert Avenue, Chatswood | [24-development-at-61a-albert-avenue.md](24-development-at-61a-albert-avenue.md) |
 | 6.25 | Shop top housing in Zone MU1 | [25-shop-top-housing-in-zone-mu1.md](25-shop-top-housing-in-zone-mu1.md) |
 | 6.26 | Maximum floor space ratio for certain dual occupancies | [26-maximum-floor-space-ratio-for-certain.md](26-maximum-floor-space-ratio-for-certain.md) |
 | 6.27 | Crows Nest Transport Oriented Development Precinct Design Guide | [27-crows-nest-transport-oriented.md](27-crows-nest-transport-oriented.md) |

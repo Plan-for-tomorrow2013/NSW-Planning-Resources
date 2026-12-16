@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 zone_code: RU2
 zone: "Rural Landscape"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 zones: [RU2]
 tags: [land-use-table, rural-zones]
 ---
@@ -25,7 +25,7 @@ Environmental protection works; Extensive agriculture; Home-based child care; Ho
 
 ## 3 Permitted with consent
 
-Agricultural produce industries; Agriculture; Airstrips; Animal boarding or training establishments; Aquaculture; Artisan food and drink industries; Business identification signs; Camping grounds; Cemeteries; Centre-based child care facilities; Community facilities; Crematoria; Depots; Dual occupancies; Dwelling houses; Eco-tourist facilities; Environmental facilities; Extractive industries; Farm buildings; Flood mitigation works; Forestry; Funeral homes; Garden centres; Health consulting rooms; Helipads; Home businesses; Home industries; Hostels; Industrial retail outlets; Industrial training facilities; Information and education facilities; Landscaping material supplies; Livestock processing industries; Neighbourhood shops; Places of public worship; Plant nurseries; Recreation areas; Recreation facilities (indoor); Recreation facilities (outdoor); Respite day care centres; Restaurants or cafes; Roads; Roadside stalls; Rural supplies; Rural workers' dwellings; Secondary dwellings; Stock and sale yards; Storage premises; Tourist and visitor accommodation; Transport depots; Truck depots; Veterinary hospitals; Warehouse or distribution centres
+Agricultural produce industries; Agriculture; Airstrips; Animal boarding or training establishments; Aquaculture; Artisan food and drink industries; Business identification signs; Camping grounds; Cemeteries; Centre-based child care facilities; Community facilities; Crematoria; Depots; Dual occupancies; Dwelling houses; Eco-tourist facilities; Environmental facilities; Extractive industries; Farm buildings; Flood mitigation works; Forestry; Funeral homes; Garden centres; Health consulting rooms; Helipads; Home businesses; Home industries; Industrial retail outlets; Industrial training facilities; Information and education facilities; Landscaping material supplies; Livestock processing industries; Neighbourhood shops; Places of public worship; Plant nurseries; Recreation areas; Recreation facilities (indoor); Recreation facilities (outdoor); Respite day care centres; Restaurants or cafes; Roads; Roadside stalls; Rural supplies; Rural workers' dwellings; Secondary dwellings; Stock and sale yards; Storage premises; Tourist and visitor accommodation; Transport depots; Truck depots; Veterinary hospitals; Warehouse or distribution centres
 
 ## 4 Prohibited
 

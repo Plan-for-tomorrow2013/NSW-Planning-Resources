@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 zone_code: SP3
 zone: "Tourist"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 zones: [SP3]
 tags: [land-use-table, special-purpose-zones]
 ---

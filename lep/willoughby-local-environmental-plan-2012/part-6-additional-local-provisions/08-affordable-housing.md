@@ -4,7 +4,7 @@ council: "Willoughby City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.8"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [affordable-housing, boarding-houses]
 defined_terms: ["affordable housing", "Affordable Housing Map", "boarding house", "dwelling", "gross floor area", "group home", "hostel", "residential accommodation"]
 ---

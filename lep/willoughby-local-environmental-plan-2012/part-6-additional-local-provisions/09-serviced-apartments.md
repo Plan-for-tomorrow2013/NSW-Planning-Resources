@@ -4,7 +4,7 @@ council: "Willoughby City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.9"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [strata-title, subdivision]
 defined_terms: ["dwelling", "residential flat building", "serviced apartment", "shop top housing"]
 ---

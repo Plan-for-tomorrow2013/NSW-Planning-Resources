@@ -4,7 +4,7 @@ council: "Willoughby City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.1A"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [R2, R3, E1, MU1, SP2, RE1, C2]
 defined_terms: ["Land Reservation Acquisition Map"]
 ---

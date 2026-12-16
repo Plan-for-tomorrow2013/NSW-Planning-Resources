@@ -4,7 +4,7 @@ council: "Willoughby City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.3A"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [C4]
 tags: [dual-occupancy, dwelling-houses, height-of-buildings, secondary-dwellings]
 defined_terms: ["commercial premises", "dual occupancy (detached)", "dwelling", "dwelling house", "foreshore area", "ground level (existing)", "Height of Buildings Map", "multi dwelling housing", "secondary dwelling", "storey"]

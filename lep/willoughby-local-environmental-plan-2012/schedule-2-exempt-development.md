@@ -3,7 +3,7 @@ title: "Schedule 2 — Exempt development"
 council: "Willoughby City Council"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [RE1, RE2]
 tags: [complying-development, exempt-development, heritage-items, public-land-classification, temporary-uses]
 defined_terms: ["community land", "heritage item", "hospital", "place of public worship", "public land", "school", "signage", "temporary structure", "the Act"]

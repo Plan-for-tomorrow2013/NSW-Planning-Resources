@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 zone_code: RU1
 zone: "Primary Production"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 zones: [RU1]
 tags: [land-use-table, rural-zones]
 ---

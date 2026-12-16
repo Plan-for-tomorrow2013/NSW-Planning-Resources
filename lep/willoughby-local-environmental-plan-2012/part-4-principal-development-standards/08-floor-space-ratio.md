@@ -4,7 +4,7 @@ council: "Willoughby City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.4"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [R2, C4]
 tags: [affordable-housing, floor-space-ratio, heritage, heritage-items]
 defined_terms: ["affordable housing", "floor space ratio", "Floor Space Ratio Map", "gross floor area", "heritage item"]

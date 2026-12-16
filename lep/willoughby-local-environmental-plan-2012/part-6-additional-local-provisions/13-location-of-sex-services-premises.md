@@ -4,7 +4,7 @@ council: "Willoughby City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.13"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 defined_terms: ["commercial premises", "community facility", "hospital", "medical centre", "place of public worship", "school", "sex services premises"]
 ---
 

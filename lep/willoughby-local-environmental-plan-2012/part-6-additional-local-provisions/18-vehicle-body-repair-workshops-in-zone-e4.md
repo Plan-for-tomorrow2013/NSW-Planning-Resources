@@ -4,7 +4,7 @@ council: "Willoughby City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.18"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [E4]
 defined_terms: ["vehicle body repair workshop"]
 ---

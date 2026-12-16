@@ -4,7 +4,7 @@ council: "Willoughby City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.3"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 tags: [groundwater]
 defined_terms: ["basement", "car park", "commercial premises", "green infrastructure", "private open space", "residential accommodation", "site area", "swimming pool"]
 ---

@@ -4,7 +4,7 @@ council: "Byron Shire Council"
 document_type: LEP
 zone_code: R1
 zone: "General Residential"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 zones: [R1]
 tags: [land-use-table, residential-zones]
 ---
@@ -20,12 +20,12 @@ tags: [land-use-table, residential-zones]
 
 ## 2 Permitted without consent
 
-Environmental protection works; Flood mitigation works; Home occupations; Home-based child care
+Environmental protection works; Home occupations; Home-based child care
 
 ## 3 Permitted with consent
 
-Attached dwellings; Boarding houses; Building identification signs; Car parks; Centre-based child care facilities; Community facilities; Dwelling houses; Emergency services facilities; Environmental facilities; Exhibition homes; Group homes; Health services facilities; Home businesses; Home industries; Hostels; Multi dwelling housing; Neighbourhood shops; Oyster aquaculture; Places of public worship; Pond-based aquaculture; Public administration buildings; Recreation areas; Residential accommodation; Residential flat buildings; Respite day care centres; Roads; School-based child care; Semi-detached dwellings; Seniors housing; Sewerage systems; Shop top housing; Tank-based aquaculture
+Attached dwellings; Boarding houses; Building identification signs; Business identification signs; Car parks; Centre-based child care facilities; Community facilities; Dwelling houses; Emergency services facilities; Environmental facilities; Exhibition homes; Flood mitigation works; Group homes; Health services facilities; Home businesses; Home industries; Hostels; Multi dwelling housing; Neighbourhood shops; Oyster aquaculture; Places of public worship; Pond-based aquaculture; Public administration buildings; Recreation areas; Residential accommodation; Residential flat buildings; Respite day care centres; Roads; School-based child care; Semi-detached dwellings; Seniors housing; Sewage reticulation systems; Shop top housing; Tank-based aquaculture
 
 ## 4 Prohibited
 
-Any development not specified in item 2 or 3
+Rural workers' dwellings; Any development not specified in item 2 or 3

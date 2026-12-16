@@ -4,7 +4,7 @@ council: "Willoughby City Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.7"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [E1, E2, E3, MU1]
 defined_terms: ["Active Street Frontages Map", "business premises", "commercial premises", "mixed use development", "non-residential purposes", "retail premises"]
 ---

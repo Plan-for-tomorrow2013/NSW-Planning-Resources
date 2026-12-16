@@ -3,10 +3,10 @@ title: "Schedule 2 — Exempt development"
 council: "Byron Shire Council"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 zones: [RU1, RU2, RU5, R1, R2, R3, R5, E1, E3, E4, MU1, RE1]
-tags: [acid-sulfate-soils, boarding-houses, bush-fire, complying-development, exempt-development, flood, strata-title, subdivision, waterways-and-wetlands]
-defined_terms: ["acid sulfate soils", "Acid Sulfate Soils Map", "bed and breakfast accommodation", "boarding house", "bush fire prone land", "business premises", "classified road", "curtilage", "dwelling", "function centre", "gross floor area", "landholding", "temporary structure", "the Act", "watercourse", "waterway"]
+tags: [acid-sulfate-soils, boarding-houses, bush-fire, complying-development, exempt-development, flood, secondary-dwellings, strata-title, subdivision, waterways-and-wetlands]
+defined_terms: ["acid sulfate soils", "Acid Sulfate Soils Map", "bed and breakfast accommodation", "boarding house", "bush fire prone land", "business premises", "curtilage", "dwelling", "function centre", "gross floor area", "secondary dwelling", "temporary structure", "the Act", "watercourse", "waterway"]
 ---
 
 # Schedule 2 Exempt development
@@ -120,45 +120,13 @@ Light spill must be confined to the source property.
 **(2)**
 Must not be a danger to traffic.
 
-## Roadside stalls
-
-**(1)**
-Must be for the sale of agricultural produce only.
-
-**(2)**
-Must be on land in Zone RU1 Primary Production or Zone RU2 Rural Landscape.
-
-**(3)**
-Must not have a gross floor area of more than 4m2.
-
-**(4)**
-Must be located on private property.
-
-**(5)**
-Must be located at least 5m from an adjoining property boundary.
-
-**(6)**
-Must not be located on land adjacent to a classified road.
-
-**(7)**
-Only 1 stall per landholding.
-
-**(8)**
-Must provide customer parking on the side of a road or within the property.
-
-**(9)**
-If parking is provided on the side of a road—must provide for vehicles to park at least 3m from the road.
-
-**(10)**
-If parking is provided within the property—must provide for vehicles to access and leave the property in a forward direction.
-
 ## Strata subdivision of a lawfully erected building
 
 **(1)**
 Must be of a building situated in Zone RU5 Village, Zone R1 General Residential, Zone R2 Low Density Residential, Zone R3 Medium Density Residential, Zone E1 Local Centre, Zone E3 Productivity Support Zone, E4 General Industrial or Zone MU1 Mixed Use.
 
 **(2)**
-Must not be the strata subdivision of a boarding house.
+Must not be the strata subdivision of boarding houses or secondary dwellings.
 
 **(3)**
 Must not be a development lot under the *Strata Schemes (Freehold Development) Act 1973*.

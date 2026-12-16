@@ -4,7 +4,7 @@ council: "Willoughby City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.4A"
-last_verified: 2026-07-01
+last_verified: 2026-12-11
 zones: [R2, E1, E2, E3, E4, C4]
 tags: [dual-occupancy, floor-space-ratio]
 defined_terms: ["commercial premises", "dual occupancy", "floor space ratio", "Floor Space Ratio Map", "hospital", "multi dwelling housing", "non-residential purposes", "shop top housing", "site area", "site coverage"]

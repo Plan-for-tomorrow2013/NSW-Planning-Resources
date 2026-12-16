@@ -2,7 +2,7 @@
 title: "Part 7 — Urban release areas"
 council: "Byron Shire Council"
 document_type: LEP
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 ---
 
 # Part 7 — Urban release areas

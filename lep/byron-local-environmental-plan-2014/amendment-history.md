@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Byron Shire Council"
 document_type: LEP
-last_verified: 2026-11-27
+last_verified: 2026-12-11
 ---
 
 # Amendment history
 
-104 instruments have amended this LEP.
+105 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -117,6 +117,7 @@ last_verified: 2026-11-27
 |  | (335) | *Byron Local Environmental Plan 2014 (Amendment No 52)*. LW 3.7.2026. Date of commencement, on publication on LW, cl 2. |
 |  | (621) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) (No 2) 2026*. LW 6.11.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (677) | *Byron Local Environmental Plan 2014 (Amendment No 54)*. LW 27.11.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (738) | *Byron Local Environmental Plan 2014 (Amendment No 53)*. LW 11.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
@@ -126,19 +127,20 @@ last_verified: 2026-11-27
 | Cl 1.8B | Rep 2016 (310), Sch 4.4. |
 | Cl 1.9A | Am 2019 (621), Sch 5[2]-[4]. |
 | Cl 2.1 | Am 2020 (66), Sch 1[1]; 2022 (195), Sch 1[1]; 2022 (828), Sch 1.6[1]; 2024 (483), Sch 1[1]. |
-| Land Use Table | Am 2015 (392), Sch 1 [1]-[4]; 2016 (31), cl 4; 2016 (168), Sch 1 [1] [2]; 2016 (451), Sch 1 [1]-[5]; 2017 (87), Sch 1 [1]-[3]; 2017 (493), Sch 1.1 [1]; 2017 (529), Sch 1 [1]-[16]; 2018 (488), Sch 1.1 [1]; 2019 (137), Sch 6 [1]; 2020 (66), Sch 1[2] [3]; 2021 (638), Sch 1[1]; 2021 (714), Sch 10.3; 2022 (195), Sch 1[2]; 2022 (314), Sch 1; 2022 (828), Sch 1.6[2]; 2024 (483), Sch 1[3]. |
+| Land Use Table | Am 2015 (392), Sch 1 [1]-[4]; 2016 (31), cl 4; 2016 (168), Sch 1 [1] [2]; 2016 (451), Sch 1 [1]-[5]; 2017 (87), Sch 1 [1]-[3]; 2017 (493), Sch 1.1 [1]; 2017 (529), Sch 1 [1]-[16]; 2018 (488), Sch 1.1 [1]; 2019 (137), Sch 6 [1]; 2020 (66), Sch 1[2] [3]; 2021 (638), Sch 1[1]; 2021 (714), Sch 10.3; 2022 (195), Sch 1[2]; 2022 (314), Sch 1; 2022 (828), Sch 1.6[2]; 2024 (483), Sch 1[3]; 2026 (738), Sch 1[1]-[8]. |
 | Cl 3.3 | Am 2024 (483), Sch 1[2]. |
 | Cl 4.1A | Am 2021 (638), Sch 1[2] [3]; 2022 (828), Sch 1.6[3]. |
 | Cl 4.1AA | Am 2021 (638), Sch 1[4]; 2022 (828), Sch 1.6[3]; 2024 (168), Sch 1[1]. |
-| Cl 4.1B | Am 2017 (529), Sch 1 [17] [18]; 2021 (780), cl 5; 2023 (14), Sch 1[1]-[3]. |
+| Cl 4.1B | Am 2017 (529), Sch 1 [17] [18]; 2021 (780), cl 5; 2023 (14), Sch 1[1]-[3]; 2026 (738), Sch 1[9]-[15]. |
 | Cl 4.1C | Subst 2024 (168), Sch 1[2]. |
 | Cl 4.1D | Am 2017 (529), Sch 1 [19]; 2021 (638), Sch 1[5]; 2022 (828), Sch 1.6[3]-[5]. |
-| Cl 4.1E | Am 2015 (392), Sch 1 [5]; 2017 (87), Sch 1 [4]; 2020 (327), cl 4(2)(3); 2021 (638), Sch 1[6]-[8] |
+| Cl 4.1E | Am 2015 (392), Sch 1 [5]; 2017 (87), Sch 1 [4]; 2020 (327), cl 4(2)(3); 2021 (638), Sch 1[6]-[8]; 2026 (738), Sch 1[16]. |
 | Cl 4.1F | Ins 2017 (529), Sch 1 [20]. |
 | Cl 4.1G | Ins 2025 (39), Sch 1[1]. Am 2025 (185), Sch 1. |
 | Cl 4.1H | Ins 2025 (39), Sch 1[1]. |
-| Cl 4.2A | Am 2015 (392), Sch 1 [6]; 2021 (638), Sch 1[9]-[11]; 2022 (828), Sch 1.6[3] [6]; 2024 (168), Sch 1[3]. |
-| Cl 4.2D | Ins 2015 (392), Sch 1 [7]. Am 2021 (714), Sch 11.6[1]; 2024 (168), Sch 1[4] [5]. |
+| Cl 4.2A | Am 2015 (392), Sch 1 [6]; 2021 (638), Sch 1[9]-[11]; 2022 (828), Sch 1.6[3] [6]; 2024 (168), Sch 1[3]; 2026 (738), Sch 1[17]-[19]. |
+| Cl 4.2B | Am 2026 (738), Sch 1[20]. |
+| Cl 4.2D | Ins 2015 (392), Sch 1 [7]. Am 2021 (714), Sch 11.6[1]; 2024 (168), Sch 1[4] [5]; 2026 (738), Sch 1[21]. |
 | Cl 4.3A | Ins 2021 (467), Sch 1[1]. |
 | Cl 4.4 | Am 2022 (828), Sch 1.6[7]; 2024 (168), Sch 1[6]. |
 | Cl 4.6 | Am 2020 (459), Sch 1[1]; 2020 No 30, Sch 2.4. |
@@ -173,9 +175,9 @@ last_verified: 2026-11-27
 | Cl 7.1 | Ins 2025 (39), Sch 1[2]. Rep 2026 (286), Sch 2.18. |
 | Cl 7.2 | Ins 2025 (39), Sch 1[2]. |
 | Cl 7.3 | Ins 2025 (39), Sch 1[2]. |
-| Sch 1 | Am 2017 (529), Sch 1 [21]; 2019 (478), Sch 1; 2020 (66), Sch 1[4]; 2020 (482), cl 5; 2022 (828), Sch 1.6[10]; 2024 (483), Sch 1[9]; 2025 (245), Sch 1[2]; 2025 (539), Sch 1. |
-| Sch 2 | Am 2016 (451), Sch 1 [7]; 2021 (638), Sch 1[13]; 2022 (72), Sch 1.13[4]; 2022 (388), cl 4; 2022 (828), Sch 1.6[11] [12]; 2023 (178), cl 4(1) (2); 2023 (432), cl 4; 2024 (483), Sch 1[10]; 2025 (246), Sch 1. |
+| Sch 1 | Am 2017 (529), Sch 1 [21]; 2019 (478), Sch 1; 2020 (66), Sch 1[4]; 2020 (482), cl 5; 2022 (828), Sch 1.6[10]; 2024 (483), Sch 1[9]; 2025 (245), Sch 1[2]; 2025 (539), Sch 1; 2026 (738), Sch 1[22]. |
+| Sch 2 | Am 2016 (451), Sch 1 [7]; 2021 (638), Sch 1[13]; 2022 (72), Sch 1.13[4]; 2022 (388), cl 4; 2022 (828), Sch 1.6[11] [12]; 2023 (178), cl 4(1) (2); 2023 (432), cl 4; 2024 (483), Sch 1[10]; 2025 (246), Sch 1; 2026 (738), Sch 1[23] [24]. |
 | Sch 4 | Am 2015 (375), cl 4; 2015 (633), Sch 1 [2]; 2016 (30), cl 5; 2018 (249), cl 5 (1). |
-| Sch 5 | Am 2017 (87), Sch 1 [5] [6]; 2017 (529), Sch 1 [22]; 2020 (381), Sch 1[1]-[6]; 2024 (291), Sch 1. |
+| Sch 5 | Am 2017 (87), Sch 1 [5] [6]; 2017 (529), Sch 1 [22]; 2020 (381), Sch 1[1]-[6]; 2024 (291), Sch 1; 2026 (738), Sch 1[25] [26]. |
 | Dictionary | Am 2017 (529), Sch 1 [23]; 2018 (249), cl 5 (2); 2021 (467), Sch 1[3]; 2023 (3), Sch 1[4]; 2024 (483), Sch 1[11]; 2025 (39), Sch 1[3]; 2025 (245), Sch 1[3]; 2026 (621), Sch 2.6[1]. |
 | Maps | Am 2015 (431), cl 4; 2015 (432), cl 4; 2015 (633), cl 4; 2016 (29), cl 4; 2016 (30), cl 4; 2016 (81), cl 4; 2017 (87), cl 4; 2017 (529), cl 4; 2017 (530), cl 4; 2018 (249), cl 4; 2019 (478), cl 4; 2020 (66), cl 4; 2020 (381), cl 4; 2020 (482), cl 4; 2021 (28), cl 4; 2021 (47), cl 4; 2021 (48), cl 4; 2021 (82), cl 4; 2021 (222), cl 4. Entries discontinued from July 2021 when responsibility for map updates moved to Department of Planning, Industry and Environment. |
