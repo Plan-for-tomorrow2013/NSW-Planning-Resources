@@ -1,7 +1,7 @@
 ---
 title: "Mining Act 1992"
 document_id: act-1992-029
-current_from: 2026-06-10
+current_from: 2026-11-20
 ---
 
 # Mining Act 1992
@@ -1302,6 +1302,14 @@ In this Part—
 (2) Sections 30(1) and 48(1), as substituted by the 2022 amending Act, do not extend to the holder of an exploration licence or assessment lease who applied to the Minister for consent under the section if the application was determined before the amendments commenced.
 
 (3) Sections 30(1) and 48(1), as in force immediately before the subsections were substituted by the 2022 amending Act, continue to apply to the holder of an exploration licence or assessment lease referred to in subclause (2).
+
+#### 183 Conditions of mining leases regarding suspension of mining operations—section 100 and Schedule 1B, clause 7A
+
+(1) Section 100(a) and Schedule 1B, clause 7A(1), as amended by the 2022 amending Act, extend to mining operations suspended at the time the amendments commenced.
+
+(2) The regulations may make further provision regarding the application of section 100(a) and Schedule 1B, clause 7A(1), as amended by the 2022 amending Act, to mining operations in suspension at that time.
+
+(3) To avoid doubt, section 100(a) and Schedule 1B, clause 7A(1), as amended by the 2022 amending Act, apply even if an application for written consent was made before the amendments commenced.
 
 #### 184 Security required before transfer of authority—sections 122 and 261BAA
 

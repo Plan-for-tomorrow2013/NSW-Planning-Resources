@@ -6,7 +6,7 @@ generated_by: build_indexes.py
 
 # NSW Acts - index
 
-Acts as converted word for word from the NSW legislation XML (runner: `Python Scripts\ACT_xml_to_md`). 28 titles. This file is generated; it is rewritten when a folder changes (the old copy is kept in `Python Scripts\build-indexes\old-version`). Do not edit it by hand.
+Acts as converted word for word from the NSW legislation XML (runner: `Python Scripts\ACT_xml_to_md`). 29 titles. This file is generated; it is rewritten when a folder changes (the old copy is kept in `Python Scripts\build-indexes\old-version`). Do not edit it by hand.
 
 | Title | ID | Current from | Markdown files | Last published | Folder |
 |---|---|---|---|---|---|
@@ -21,11 +21,12 @@ Acts as converted word for word from the NSW legislation XML (runner: `Python Sc
 | [Environmental Planning and Assessment Act 1979](environmental-planning-and-assessment-act-1979/00-title.md) | act-1979-203 | 2026-12-03 | 23 | 2026-12-08 | [environmental-planning-and-assessment-act-1979/](environmental-planning-and-assessment-act-1979/) |
 | [Fisheries Management Act 1994](fisheries-management-act-1994/00-title.md) | act-1994-038 | 2026-07-01 | 31 | 2026-10-18 | [fisheries-management-act-1994/](fisheries-management-act-1994/) |
 | [Food Act 2003](food-act-2003/00-title.md) | act-2003-043 | 2024-08-09 | 16 | 2026-11-13 | [food-act-2003/](food-act-2003/) |
+| [Government Information (Public Access) Act 2009](government-information-public-access-act-2009/00-title.md) | act-2009-052 | 2026-10-28 | 14 | 2026-12-17 | [government-information-public-access-act-2009/](government-information-public-access-act-2009/) |
 | [Heritage Act 1977](heritage-act-1977/00-title.md) | act-1977-136 | 2026-06-10 | 16 | 2026-10-17 | [heritage-act-1977/](heritage-act-1977/) |
 | [Hunter Water Act 1991](hunter-water-act-1991/00-title.md) | act-1991-053 | 2026-07-01 | 10 | 2026-11-13 | [hunter-water-act-1991/](hunter-water-act-1991/) |
 | [Local Government Act 1993](local-government-act-1993/00-title.md) | act-1993-030 | 2026-06-10 | 34 | 2026-10-17 | [local-government-act-1993/](local-government-act-1993/) |
 | [Local Land Services Act 2013](local-land-services-act-2013/00-title.md) | act-2013-051 | 2026-06-10 | 29 | 2026-10-18 | [local-land-services-act-2013/](local-land-services-act-2013/) |
-| [Mining Act 1992](mining-act-1992/00-title.md) | act-1992-029 | 2026-06-10 | 37 | 2026-10-18 | [mining-act-1992/](mining-act-1992/) |
+| [Mining Act 1992](mining-act-1992/00-title.md) | act-1992-029 | 2026-11-20 | 37 | 2026-12-17 | [mining-act-1992/](mining-act-1992/) |
 | [National Parks and Wildlife Act 1974](national-parks-and-wildlife-act-1974/00-title.md) | act-1974-080 | 2026-12-04 | 37 | 2026-12-10 | [national-parks-and-wildlife-act-1974/](national-parks-and-wildlife-act-1974/) |
 | [Native Title Act 1993](native-title-act-1993/00-title.md) | C2004A04665 | 2024-06-12 | 23 | 2026-10-29 | [native-title-act-1993/](native-title-act-1993/) |
 | [Native Title (New South Wales) Act 1994](native-title-new-south-wales-act-1994/00-title.md) | act-1994-045 | 2026-12-04 | 14 | 2026-12-10 | [native-title-new-south-wales-act-1994/](native-title-new-south-wales-act-1994/) |

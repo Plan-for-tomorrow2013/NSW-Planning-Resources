@@ -1,7 +1,7 @@
 ---
 title: "Mining Act 1992"
 document_id: act-1992-029
-current_from: 2026-06-10
+current_from: 2026-11-20
 ---
 
 # Mining Act 1992
@@ -106,7 +106,7 @@ current_from: 2026-06-10
 | **2020** | No 5 | *COVID-19 Legislation Amendment (Emergency Measures—Miscellaneous) Act 2020*. Assented to 14.5.2020. Date of commencement of Sch 1.22, assent, sec 2(1). |
 | **2021** | No 5 | *COVID-19 Recovery Act 2021*. Assented to 25.3.2021. Date of commencement of Sch 1.21, assent, sec 2(1). |
 | **2022** | No 5 | *COVID-19 and Other Legislation Amendment (Regulatory Reforms) Act 2022*. Assented to 24.3.2022. Date of commencement of Sch 1.13, assent, sec 2(1). |
-|  | No 21 | *Mining and Petroleum Legislation Amendment Act 2022*. Assented to 6.6.2022. Date of commencement of Sch 1[1] [3]–[6] [14] [16] [17] [21] [22] [24] [29] [30] [32]–[34] [41] [47] [50] [63] [67] [72] [76] [78] [81]–[94] [106] [107] [121] [123] to the extent it inserts secs 292W and 292X, [124]–[126] [128]–[133] [135] [136] [138] [141]–[143] [145]–[151] [155] [157] [160] [161] [163]–[165] [174] [176] [177] [178] to the extent it inserts Sch 6, Part 27, cll 181, 182 and 186, [179]–[181] [182] to the extent it inserts the definitions of ***Planning Secretary***, ***Royalties for Rejuvenation Fund*** or ***Rejuvenation Fund*** and ***state conservation area*** [183] and [185], 21.10.22, sec 2 and 2022 (620) LW 21.10.2022; date of commencement of Sch 1[2] [7]–[9] [10] to the extent it inserts section 13C(3A) and (3B), [11]–[13] [15] [18]–[20] [23] [25]–[27] [31] [37]–[40] [42]–[46] [54] [60]–[62] [64]–[66] [73]–[75] [80] [95]–[105] [108]–[119] [123] to the extent it inserts sec 292Y(1), (2), (3)(b), (c) and (e)–(h) (as amended by the *Statute Law (Miscellaneous Provisions) Act (No 2) 2022*) and (4)–(6), [127] [134] [137] [139] [140] [144] [152] [154] except to the extent it inserts Sch 1A, cl 3A(2), [162] [166]–[173] [175] [178] to the extent it inserts Sch 6, Part 27, heading and cll 184, 187, 189, 190 and 192–194 and [182] to the extent it inserts definitions of ***incapacitated person*** and ***reject***, 1.3.2023, sec 2 and 2022 (775) LW 16.12.2022; date of commencement of Sch 1[10] to the extent it inserts sec 13C(3C), [28] [35] [36] [48] [49] [51]–[53] [55]–[59] [68]–[71] [77] [79] [122] [123] to the extent it inserts sec 292Y(3)(a) and (d), [153] [154] to the extent it inserts Sch 1A, cl 3A(2), [156] [158] [159] [178] to the extent it inserts Sch 6, Part 27, cll 183, 185, 188, 191 and 195 and [184]: not in force; date of commencement of Sch 1[120], 1.5.2023, sec 2 and 2022 (775) LW 16.12.2022. Amended by *Statute Law (Miscellaneous Provisions) Act (No 2) 2022* No 59. Assented to 26.10.2022. Date of commencement, 13.1.2023, sec 2. |
+|  | No 21 | *Mining and Petroleum Legislation Amendment Act 2022*. Assented to 6.6.2022. Date of commencement of Sch 1[1] [3]–[6] [14] [16] [17] [21] [22] [24] [29] [30] [32]–[34] [41] [47] [50] [63] [67] [72] [76] [78] [81]–[94] [106] [107] [121] [123] to the extent it inserts secs 292W and 292X, [124]–[126] [128]–[133] [135] [136] [138] [141]–[143] [145]–[151] [155] [157] [160] [161] [163]–[165] [174] [176] [177] [178] to the extent it inserts Sch 6, Part 27, cll 181, 182 and 186, [179]–[181] [182] to the extent it inserts the definitions of ***Planning Secretary***, ***Royalties for Rejuvenation Fund*** or ***Rejuvenation Fund*** and ***state conservation area*** [183] and [185], 21.10.22, sec 2 and 2022 (620) LW 21.10.2022; date of commencement of Sch 1[2] [7]–[9] [10] to the extent it inserts section 13C(3A) and (3B), [11]–[13] [15] [18]–[20] [23] [25]–[27] [31] [37]–[40] [42]–[46] [54] [60]–[62] [64]–[66] [73]–[75] [80] [95]–[105] [108]–[119] [123] to the extent it inserts sec 292Y(1), (2), (3)(b), (c) and (e)–(h) (as amended by the *Statute Law (Miscellaneous Provisions) Act (No 2) 2022*) and (4)–(6), [127] [134] [137] [139] [140] [144] [152] [154] except to the extent it inserts Sch 1A, cl 3A(2), [162] [166]–[173] [175] [178] to the extent it inserts Sch 6, Part 27, heading and cll 184, 187, 189, 190 and 192–194 and [182] to the extent it inserts definitions of ***incapacitated person*** and ***reject***, 1.3.2023, sec 2 and 2022 (775) LW 16.12.2022; date of commencement of Sch 1[10] to the extent it inserts sec 13C(3C), [28] [48] [49] [51]–[53] [55]–[59] [68]–[71] [77] [79] [122] [123] to the extent it inserts sec 292Y(3)(a) and (d), [153] [154] to the extent it inserts Sch 1A, cl 3A(2), [156] [178] to the extent it inserts Sch 6, Part 27, cll 185, 188, 191 and 195 and [184]: not in force; date of commencement of Sch 1[35] [36] [158] [159] and [178], to the extent it inserts Sch 6, Part 27, cl 183, 20.11.2026, sec 2 and 2026 (644) LW 20.11.2026; date of commencement of Sch 1[120], 1.5.2023, sec 2 and 2022 (775) LW 16.12.2022. Amended by *Statute Law (Miscellaneous Provisions) Act (No 2) 2022* No 59. Assented to 26.10.2022. Date of commencement, 13.1.2023, sec 2. |
 |  | No 59 | *Statute Law (Miscellaneous Provisions) Act (No 2) 2022*. Assented to 26.10.2022. Date of commencement, 13.1.2023, sec 2. |
 | **2023** | No 7 | *Statute Law (Miscellaneous Provisions) Act 2023*. Assented to 3.7.2023. Date of commencement, 14.7.2023, sec 2. |
 |  | No 29 | *Mining Amendment (Mineral Claims—Opal) Act 2023*. Assented to 24.10.2023. Date of commencement, 14.2.2023, sec 2. |
@@ -229,7 +229,7 @@ current_from: 2026-06-10
 | Sec 92 | Am 2008 No 107, Sch 19 [9]. |
 | Sec 93 | Am 2015 No 40, Sch 1 [39]. |
 | Sec 98 | Am 1996 No 137, Sch 1 [100]. |
-| Sec 100 | Subst 2005 No 64, Sch 1.20 [2]. Am 2012 No 46, Sch 5.2 [8]. |
+| Sec 100 | Subst 2005 No 64, Sch 1.20 [2]. Am 2012 No 46, Sch 5.2 [8]; 2022 No 21, Sch 1[35] [36]. |
 | Part 6, Div 6 (secs 105–107) | Rep 2008 No 19, Sch 1 [79]. |
 | Sec 109 | Am 2008 No 107, Sch 19 [10]. |
 | Sec 110 | Am 2005 No 43, Sch 7.11 [4]. |
@@ -693,7 +693,7 @@ current_from: 2026-06-10
 | Sec 395 | Ins 2022 No 21, Sch 1[152]. |
 | Sec 396 | Ins 2022 No 21, Sch 1[152]. |
 | Sch 1A | Ins 2015 No 39, Sch 1 [19]. Am 2022 No 21, Sch 1[154]. |
-| Sch 1B | Ins 2015 No 40, Sch 1 [127]. Am 2016 No 27, Sch 1.16 [5]–[7]; 2016 No 55, Sch 1.17; 2017 No 27, Sch 1 [5] [23]–[27]; 2022 No 21, Sch 1[2] [155] [157] [160]–[162]. |
+| Sch 1B | Ins 2015 No 40, Sch 1 [127]. Am 2016 No 27, Sch 1.16 [5]–[7]; 2016 No 55, Sch 1.17; 2017 No 27, Sch 1 [5] [23]–[27]; 2022 No 21, Sch 1[2] [155] [157]–[162]. |
 | Sch 1 | Am 1994 No 45, Sch 1; 1996 No 137, Sch 1 [50]–[52] [75]–[77] [105] [129]–[134]; 1999 No 43, Schs 1 [101]–[106], 3 [11]; 2000 No 90, Sch 2.1 [38]–[40]; 2005 No 43, Sch 7.11 [8]–[11]; 2005 No 64, Sch 1.20 [6]; 2008 No 19, Sch 1 [268]–[270]; 2008 No 68, Sch 1 [9]–[11]; 2008 No 107, Sch 19 [48]–[50]; 2010 No 135, Sch 16 [3] [4]; 2011 No 22, Sch 2.16 [2]; 2015 No 26, Sch 3.6[5]–[7]; 2015 No 40, Sch 1 [128]; 2017 No 27, Sch 1 [5] [28]; 2022 No 21, Sch 1[163]–[168]. |
 | Sch 2 | Am 1996 No 137, Sch 1 [135]–[138]; 2010 No 59, Sch 2.61 [2]; 2022 No 21, Sch 1[169]–[173]. |
 | Sch 3 | Am 1999 No 94, sec 7 (2) and Sch 5, Part 2. Rep 2001 No 56, Sch 2.31. |

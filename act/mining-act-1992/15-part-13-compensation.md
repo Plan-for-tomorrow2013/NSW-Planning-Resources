@@ -1,7 +1,7 @@
 ---
 title: "Mining Act 1992"
 document_id: act-1992-029
-current_from: 2026-06-10
+current_from: 2026-11-20
 ---
 
 # Mining Act 1992

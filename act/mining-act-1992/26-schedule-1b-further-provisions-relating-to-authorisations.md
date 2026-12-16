@@ -1,7 +1,7 @@
 ---
 title: "Mining Act 1992"
 document_id: act-1992-029
-current_from: 2026-06-10
+current_from: 2026-11-20
 ---
 
 # Mining Act 1992
@@ -110,7 +110,9 @@ Without limiting the generality of any other provision of this Act, the relevant
 
 #### 7A Additional conditions of mining leases
 
-(1) A mining lease is subject to a condition that the holder of the lease may suspend mining operations in the mining area only if the operations are suspended in accordance with the written consent of the decision-maker.
+(1) A mining lease is subject to a condition that the holder of the lease may suspend mining operations in the mining area only if the operations are suspended in accordance with the requirements specified by the regulations.
+
+(1A) Without limiting other requirements specified by the regulations under subclause (1), the regulations may require the consent of a specified person to be obtained before mining operations in the mining area are suspended.
 
 (2) However, a mining lease that is granted in relation to an ancillary mining activity or activities only is not subject to such a condition.
 
@@ -301,4 +303,4 @@ In addition to the conditions referred to in clause 7, an opal prospecting licen
 
 (13) This clause does not apply to a condition that is prescribed by the regulations.
 
-**sch 1B:** Ins 2015 No 40, Sch 1 [127]. Am 2016 No 27, Sch 1.16 [5]–[7]; 2016 No 55, Sch 1.17; 2017 No 27, Sch 1 [5] [23]–[27]; 2022 No 21, Sch 1[2] [155] [157] [160]–[162].
+**sch 1B:** Ins 2015 No 40, Sch 1 [127]. Am 2016 No 27, Sch 1.16 [5]–[7]; 2016 No 55, Sch 1.17; 2017 No 27, Sch 1 [5] [23]–[27]; 2022 No 21, Sch 1[2] [155] [157]–[162].

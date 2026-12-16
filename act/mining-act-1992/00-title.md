@@ -1,18 +1,18 @@
 ---
 title: "Mining Act 1992"
 document_id: act-1992-029
-current_from: 2026-06-10
+current_from: 2026-11-20
 ---
 
 # Mining Act 1992
 
 **Does not include amendments by—**
 
-*Mining and Petroleum Legislation Amendment Act 2022* No 21 (amended by *Statute Law (Miscellaneous Provisions) Act (No 2) 2022* No 59), Sch 1[10], to the extent it inserts sec 13C(3C), [28] [35] [36] [48] [49] [51]–[53] [55]–[59] [68]–[71] [77] [79] [122] [123], to the extent it inserts sec 292Y(3)(a) and (d), [153] [154], to the extent it inserts Sch 1A, cl 3A(2), [156] [158] [159] [178], to the extent it inserts Sch 6, Part 27, cll 183, 185, 188, 191 and 195, and [184] (not commenced)
+*Mining and Petroleum Legislation Amendment Act 2022* No 21 (amended by *Statute Law (Miscellaneous Provisions) Act (No 2) 2022* No 59), Sch 1[10], to the extent it inserts sec 13C(3C), [28] [48] [49] [51]–[53] [55]–[59] [68]–[71] [77] [79] [122] [123], to the extent it inserts sec 292Y(3)(a) and (d), [153] [154], to the extent it inserts Sch 1A, cl 3A(2), [156] [178], to the extent it inserts Sch 6, Part 27, cll 185, 188, 191 and 195, and [184] (not commenced)
+
+*Future Jobs and Investment Act 2026* No 47, Sch 2 (not commenced — to commence on 1.1.2027)
 
 **See also—**
-
-*Future Jobs and Investment Bill 2025*
 
 *Uranium Mining and Nuclear Facilities (Prohibitions) Repeal Bill 2025* [Non-government Bill— the Hon John Ruddick, MLC]
 

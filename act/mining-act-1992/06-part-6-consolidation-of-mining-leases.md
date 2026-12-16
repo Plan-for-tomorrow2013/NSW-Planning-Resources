@@ -1,7 +1,7 @@
 ---
 title: "Mining Act 1992"
 document_id: act-1992-029
-current_from: 2026-06-10
+current_from: 2026-11-20
 ---
 
 # Mining Act 1992
@@ -176,13 +176,15 @@ The land over which a consolidated mining lease may be granted is the aggregate 
 
 #### 100 Conditions of consolidated mining lease
 
-A consolidated mining lease is subject to—
+(1) A consolidated mining lease is subject to—
 
-- (a) a condition that the holder of the lease will not suspend mining operations in the mining area otherwise than in accordance with the written consent of the Minister, and
+- (a) a condition that the holder of the lease will not suspend mining operations in the mining area otherwise than in accordance with the requirements specified by the regulations, and
 - (b) such conditions as section 93 requires to be included in the lease, and
 - (c) such other conditions (if any) as the Minister imposes when the lease is granted, or at any other time under a power conferred by this Act.
 
-**s 100:** Subst 2005 No 64, Sch 1.20 [2]. Am 2012 No 46, Sch 5.2 [8].
+(2) Without limiting other requirements specified by the regulations under subsection (1)(a), the regulations may require the consent of a specified person to be obtained before mining operations in the mining area are suspended.
+
+**s 100:** Subst 2005 No 64, Sch 1.20 [2]. Am 2012 No 46, Sch 5.2 [8]; 2022 No 21, Sch 1[35] [36].
 
 #### 101 Term of consolidated mining lease
 
