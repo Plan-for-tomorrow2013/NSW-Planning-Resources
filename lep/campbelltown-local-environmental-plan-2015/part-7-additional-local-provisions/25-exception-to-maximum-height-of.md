@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.26"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 tags: [height-of-buildings, heritage-items]
 defined_terms: ["Height of Buildings Map", "heritage item", "recreation area"]
 ---

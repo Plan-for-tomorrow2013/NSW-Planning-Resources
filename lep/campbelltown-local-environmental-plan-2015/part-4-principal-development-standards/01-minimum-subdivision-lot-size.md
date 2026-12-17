@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 tags: [community-title, groundwater, heritage, heritage-conservation-areas, heritage-items, lot-size, strata-title, subdivision, waterways-and-wetlands]
 defined_terms: ["curtilage", "heritage conservation area", "heritage item", "Lot Size Map", "waterway"]
 ---

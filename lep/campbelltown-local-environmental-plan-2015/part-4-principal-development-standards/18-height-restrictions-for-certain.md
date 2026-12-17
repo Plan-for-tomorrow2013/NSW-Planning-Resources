@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.3A"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 tags: [dual-occupancy, dwelling-houses]
 defined_terms: ["attached dwelling", "dual occupancy", "dwelling", "dwelling house", "residential accommodation", "residential flat building", "semi-detached dwelling", "storey"]
 ---

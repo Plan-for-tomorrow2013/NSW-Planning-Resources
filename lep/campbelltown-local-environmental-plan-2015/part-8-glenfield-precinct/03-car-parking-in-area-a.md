@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "8 — Glenfield Precinct"
 clause: "8.3"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 defined_terms: ["centre-based child care facility", "commercial premises", "gross floor area", "parking space", "recreation facility (indoor)", "residential flat building", "retail premises"]
 ---
 

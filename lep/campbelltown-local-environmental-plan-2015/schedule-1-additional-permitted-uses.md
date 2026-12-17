@@ -3,7 +3,7 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Campbelltown City Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [RE1]
 tags: [additional-permitted-uses, dual-occupancy, dwelling-houses, home-business, secondary-dwellings, seniors-housing, urban-release-areas]
 defined_terms: ["Additional Permitted Uses Map", "animal boarding or training establishment", "attached dwelling", "building identification sign", "business identification sign", "business premises", "commercial premises", "correctional centre", "dwelling", "dwelling house", "exhibition home", "exhibition village", "function centre", "home business", "home occupation", "home-based child care", "medical centre", "multi dwelling housing", "neighbourhood shop", "place of public worship", "recreation area", "residential flat building", "resource recovery facility", "secondary dwelling", "semi-detached dwelling", "seniors housing", "service station", "Urban Release Area Map", "vehicle repair station", "vehicle sales or hire premises"]

@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.13"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [R3, R4, E1, E2, MU1]
 tags: [design-excellence]
 defined_terms: ["Clause Application Map", "ecologically sustainable development", "Glenfield Precinct"]

@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.23"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [E4]
 tags: [urban-release-areas]
 defined_terms: ["garden centre", "gross floor area", "hardware and building supplies", "landscaping material supplies", "rural supplies", "take away food and drink premises", "urban release area", "Urban Release Area Map", "warehouse or distribution centre"]

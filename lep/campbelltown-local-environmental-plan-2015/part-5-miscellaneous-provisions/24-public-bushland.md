@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.23"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [RU2, RU5]
 tags: [biodiversity, bush-fire, bushland, public-land-classification, waterways-and-wetlands]
 defined_terms: ["biodiversity", "classified road", "community land", "native vegetation", "public authority", "watercourse", "waterway", "wetland"]

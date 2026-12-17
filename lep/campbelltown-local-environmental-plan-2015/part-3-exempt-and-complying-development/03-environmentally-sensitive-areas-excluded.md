@@ -4,10 +4,10 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "3 — Exempt and complying development"
 clause: "3.3"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [C2]
 tags: [biodiversity, coastal, complying-development, heritage, waterways-and-wetlands]
-defined_terms: ["biodiversity", "Clause Application Map", "coastal lake", "coastal waters of the State", "waterbody", "waterway", "wetland"]
+defined_terms: ["biodiversity", "coastal lake", "coastal waters of the State", "Koala Corridors Map", "waterbody", "waterway", "wetland"]
 ---
 
 # 3.3 Environmentally sensitive areas excluded
@@ -31,4 +31,4 @@ For the purposes of this clause—
 - (ja) land within 40 metres of the top bank of a waterway or artificial waterbody,
 - (jb) land that has a gradient exceeding 16%,
 - (jc) land that is in Zone C2 Environmental Conservation,
-- (jd) land on part of Lot 4 and part of Lot 5, DP 1240836 identified as "Koala Corridor" on the *Clause Application Map*.
+- (jd) land identified as "koala habitat corridor" on the *Koala Corridors Map*.

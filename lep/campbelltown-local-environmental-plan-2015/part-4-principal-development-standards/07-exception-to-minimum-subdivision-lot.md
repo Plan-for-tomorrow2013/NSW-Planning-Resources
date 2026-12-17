@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1G"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [R3]
 tags: [lot-size, subdivision, urban-release-areas]
 defined_terms: ["dwelling", "residential accommodation", "Urban Release Area Map"]

@@ -2,12 +2,12 @@
 title: "Dictionary"
 council: "Campbelltown City Council"
 document_type: LEP
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 ---
 
 # Dictionary
 
-324 defined terms, split one file per starting letter.
+325 defined terms, split one file per starting letter.
 
 | Letter | Terms | File |
 |---|---|---|
@@ -21,7 +21,7 @@ last_verified: 2026-07-03
 | H | 30 | [h.md](h.md) |
 | I | 8 | [i.md](i.md) |
 | J | 1 | [j.md](j.md) |
-| K | 1 | [k.md](k.md) |
+| K | 2 | [k.md](k.md) |
 | L | 16 | [l.md](l.md) |
 | M | 16 | [m.md](m.md) |
 | N | 8 | [n.md](n.md) |

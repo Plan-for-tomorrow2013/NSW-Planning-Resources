@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.3"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [RU2, RU5, RE1, C1, C2, C3, C4, W1]
 tags: [waterways-and-wetlands, zone-boundaries]
 defined_terms: ["coastal zone", "restricted premises", "sex services", "watercourse"]

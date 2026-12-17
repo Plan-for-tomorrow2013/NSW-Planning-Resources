@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.1"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [R3, R4, E2, MU1, SP2, RE1, C1]
 tags: [land-acquisition]
 defined_terms: ["Land Reservation Acquisition Map", "the Act"]

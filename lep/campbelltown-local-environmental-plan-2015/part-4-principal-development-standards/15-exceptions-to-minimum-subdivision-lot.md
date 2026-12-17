@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2D"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [C4]
 tags: [biodiversity, bush-fire, dwelling-houses, lot-size, subdivision]
 defined_terms: ["dwelling house", "Lot Averaging Map", "Lot Size Map", "native vegetation"]

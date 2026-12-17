@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.5"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 tags: [not-adopted, secondary-dwellings]
 ---
 

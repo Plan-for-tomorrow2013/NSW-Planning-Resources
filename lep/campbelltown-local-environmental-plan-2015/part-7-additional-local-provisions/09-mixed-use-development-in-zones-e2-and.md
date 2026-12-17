@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.9"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [E2, MU1]
 defined_terms: ["business premises", "commercial premises", "gross floor area", "medical centre", "mixed use development", "retail premises"]
 ---

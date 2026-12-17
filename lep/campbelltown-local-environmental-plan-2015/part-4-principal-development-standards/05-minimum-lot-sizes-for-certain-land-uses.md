@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1D"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [C3, C4]
 tags: [lot-size]
 defined_terms: ["animal boarding or training establishment", "educational establishment"]

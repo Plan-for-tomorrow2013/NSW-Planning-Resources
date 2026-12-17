@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1C"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [R2, R3, R4]
 tags: [lot-size, subdivision]
 defined_terms: ["attached dwelling", "Clause Application Map", "dwelling", "residential flat building", "semi-detached dwelling"]

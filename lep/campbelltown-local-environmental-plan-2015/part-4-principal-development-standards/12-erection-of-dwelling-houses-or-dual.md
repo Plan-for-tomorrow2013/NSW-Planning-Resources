@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2A"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [RU2, C3, C4]
 tags: [dual-occupancy, dwelling-houses, lot-size, subdivision]
 defined_terms: ["dual occupancy (attached)", "dwelling", "dwelling house", "Former LEP and IDO Boundaries Map", "Lot Size Map", "public reserve"]

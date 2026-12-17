@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Campbelltown City Council"
 document_type: LEP
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 ---
 
 # Amendment history
 
-89 instruments have amended this LEP.
+90 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -102,6 +102,7 @@ last_verified: 2026-07-03
 | 2026 | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
 |  | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
 |  | (337) | *Campbelltown Local Environmental Plan 2015 (Amendment No 46)*. LW 3.7.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (621) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) (No 2) 2026*. LW 6.11.2026. Date of commencement, on publication on LW, sec 2. |
 
 ## Table of amendments
 
@@ -113,7 +114,7 @@ last_verified: 2026-07-03
 | Cl 1.9A | Am 2019 (621), Sch 5[2]-[4]. |
 | Cl 2.1 | Am 2017 (631), Sch 1 [1]; 2018 (390), Sch 1 [1]; 2022 (828), Sch 1.7[1]. |
 | Land Use Table | Am 2017 (493), Sch 1.1 [1] [2]; 2017 (631), Sch 1 [2]; 2018 (390), Sch 1 [2]; 2018 (488), Sch 1.1 [1]; 2019 (560), Sch 1[2]; 2019 (621), Sch 3; 2021 (199), Sch 1[4]-[16]; 2022 (314), Sch 1; 2022 (828), Sch 1.7[2]; 2023 (458), Sch 2.16; 2026 (337), Sch 1[1]. |
-| Cl 3.3 | Am 2022 (174), Sch 1[1]; 2022 (828), Sch 1.7[3]. |
+| Cl 3.3 | Am 2022 (174), Sch 1[1]; 2022 (828), Sch 1.7[3]; 2026 (621), Sch 2.7[1]. |
 | Cl 4.1 | Am 2017 (500), Sch 1 [1]; 2022 (174), Sch 1[2]. |
 | Cl 4.1AA | Am 2022 (828), Sch 1.7[4] [5]. |
 | Cl 4.1A | Rep 2021 (189), cl 4(1). |
@@ -176,5 +177,5 @@ last_verified: 2026-07-03
 | Sch 2 | Am 2022 (296), Sch 1; 2022 (828), Sch 1.7[6]. |
 | Sch 4 | Am 2019 (191), cl 4; 2022 (162), cl 4(1); 2022 (436), cl 5; 2024 (59), Sch 1. |
 | Sch 5 | Am 2017 (39), Sch 1 [3]; 2017 (631), Sch 1 [6]; 2018 (340), cl 5; 2018 (546), cl 4; 2019 (96), cl 5; 2021 (393), Sch 1[4]; 2023 (597), Sch 1; 2024 (207), Sch 2[1] [2]. |
-| Dictionary | Am 2017 (39), Sch 1 [4]; 2017 (500), Sch 1 [4]; 2017 (631), Sch 1 [4]; 2018 (266), Sch 1 [3]; 2021 (189), cl 4(2); 2021 (393), Sch 1[5]; 2022 (162), cl 4(2); 2023 (554), Sch 2.5[5]. |
+| Dictionary | Am 2017 (39), Sch 1 [4]; 2017 (500), Sch 1 [4]; 2017 (631), Sch 1 [4]; 2018 (266), Sch 1 [3]; 2021 (189), cl 4(2); 2021 (393), Sch 1[5]; 2022 (162), cl 4(2); 2023 (554), Sch 2.5[5]; 2026 (621), Sch 2.7[2]. |
 | Maps | Am 2017 (39), cl 4; 2017 (500), cl 4; 2017 (631), cl 4; 2018 (266), cl 4; 2018 (287), cl 4; 2018 (340), cl 4; 2018 (390), cl 4; 2018 (397), cl 4; 2018 (415), cl 4; 2019 (95), cl 4; 2019 (96), cl 4; 2020 (219), cl 4; 2020 (596), cl 4; 2020 (720), cl 4; 2021 (189), cl 4(2); 2021 (199), cl 4; 2021 (349), cl 4. Entries discontinued from July 2021 when responsibility for map updates moved to Department of Planning, Industry and Environment. |

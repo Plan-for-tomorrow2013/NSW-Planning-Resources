@@ -3,7 +3,7 @@ title: "Dictionary — N"
 council: "Campbelltown City Council"
 document_type: LEP
 dictionary_range: "N"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 tags: [dictionary]
 ---
 

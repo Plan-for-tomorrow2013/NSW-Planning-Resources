@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.1"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 tags: [earthworks, exempt-development, heritage, heritage-items]
 defined_terms: ["Aboriginal object", "earthworks", "heritage item", "relic", "waterway"]
 ---

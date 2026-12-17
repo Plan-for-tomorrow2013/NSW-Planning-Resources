@@ -1,7 +1,7 @@
 ---
 title: "Campbelltown Local Environmental Plan 2015"
 document_id: epi-2015-0754
-current_from: 2026-07-03
+current_from: 2026-11-06
 council: "Campbelltown City Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Campbelltown City Council"
 - Instrument number: [2015-754]
 - Made: 2015-12-11
 - Gazette reference: LW 11 December 2015
-- This version valid from: 2026-07-03
-- Latest amendment included: epi-2026-0337
+- This version valid from: 2026-11-06
+- Latest amendment included: epi-2026-0621
 
 ## Parts
 
@@ -41,7 +41,7 @@ council: "Campbelltown City Council"
 
 ## Dictionary
 
-[`dictionary/_index.md`](dictionary/_index.md) — 324 defined terms, one file per starting letter.
+[`dictionary/_index.md`](dictionary/_index.md) — 325 defined terms, one file per starting letter.
 
 ## Amendment history
 

@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2B"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [RU2, C3]
 tags: [dual-occupancy, dwelling-houses]
 defined_terms: ["agricultural produce industry", "dual occupancy (attached)", "dwelling house", "rural worker's dwelling", "storey"]

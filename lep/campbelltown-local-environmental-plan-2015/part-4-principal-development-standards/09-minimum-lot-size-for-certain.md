@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1I"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [R3]
 tags: [dual-occupancy, dwelling-houses, lot-size, subdivision, urban-release-areas]
 defined_terms: ["attached dwelling", "dwelling", "dwelling house", "semi-detached dwelling", "Urban Release Area Map"]

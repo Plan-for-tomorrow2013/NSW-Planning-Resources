@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.4"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [R2, R3, R5]
 tags: [dual-occupancy, dwelling-houses, floor-space-ratio, heritage, heritage-conservation-areas, heritage-items, urban-release-areas]
 defined_terms: ["attached dwelling", "dwelling", "dwelling house", "floor space ratio", "Floor Space Ratio Map", "heritage conservation area", "heritage item", "multi dwelling housing", "Urban Release Area Map"]

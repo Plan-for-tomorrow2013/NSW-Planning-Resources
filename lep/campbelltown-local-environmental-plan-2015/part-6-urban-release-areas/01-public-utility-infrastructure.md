@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "6 — Urban release areas"
 clause: "6.2"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 tags: [urban-release-areas]
 defined_terms: ["public utility infrastructure", "urban release area"]
 ---

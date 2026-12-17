@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "7 — Additional local provisions"
 clause: "7.22"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [E3]
 tags: [urban-release-areas]
 defined_terms: ["retail premises", "Urban Release Area Map"]

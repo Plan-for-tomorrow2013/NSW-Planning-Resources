@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1F"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [RU2]
 tags: [lot-size, subdivision]
 defined_terms: ["dwelling", "Lot Size Map"]

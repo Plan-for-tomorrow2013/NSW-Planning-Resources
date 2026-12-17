@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.1A"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [E2, MU1, SP2, RE1, C1]
 tags: [flood]
 defined_terms: ["flood mitigation work", "Land Reservation Acquisition Map"]

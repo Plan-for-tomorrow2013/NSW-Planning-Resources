@@ -3,7 +3,7 @@ title: "Schedule 2 — Exempt development"
 council: "Campbelltown City Council"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [RE1]
 tags: [complying-development, exempt-development, heritage, heritage-conservation-areas, heritage-items]
 defined_terms: ["advertisement", "business identification sign", "heritage conservation area", "heritage item", "public authority", "the Act"]

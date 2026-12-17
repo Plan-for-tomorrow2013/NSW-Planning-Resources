@@ -4,7 +4,7 @@ council: "Campbelltown City Council"
 document_type: LEP
 zone_code: RE1
 zone: "Public Recreation"
-last_verified: 2026-07-03
+last_verified: 2026-11-06
 zones: [RE1]
 tags: [land-use-table, recreation-zones]
 ---
