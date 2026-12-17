@@ -6,7 +6,7 @@ generated_by: build_indexes.py
 
 # Guides - index
 
-Guides held as PDFs in SharePoint (PDFs are not kept in git). Only this index and any .md live in the repo. 13 files listed from the SharePoint folder `00 NSW-Planning-Resources\guide`. This file is generated; do not edit it by hand.
+Guides held as PDFs in SharePoint (PDFs are not kept in git). Only this index and any .md live in the repo. 15 files listed from the SharePoint folder `00 NSW-Planning-Resources\guide`. This file is generated; do not edit it by hand.
 
 | File | Type | Size | Last modified |
 |---|---|---|---|
@@ -20,6 +20,8 @@ Guides held as PDFs in SharePoint (PDFs are not kept in git). Only this index an
 | UTNCC_Building_classifications.PDF | PDF | 1.7 MB | 2021-11-07 |
 | apartment-design-guide.pdf | PDF | 20.8 MB | 2024-09-30 |
 | community-participation-plan.pdf | PDF | 13.9 MB | 2026-11-09 |
+| design-verification-statement-template-complying-development-form.pdf | PDF | 2.2 MB | 2026-12-18 |
+| design-verification-statement-template-development-applications-form.pdf | PDF | 1.2 MB | 2026-12-18 |
 | guidelines-for-complying-development-variations.pdf | PDF | 5.8 MB | 2026-12-03 |
 | land-use-matrix/land-use-matrix-instructions.md | MD | 9 KB | 2026-11-23 |
 | land-use-matrix/land-use-matrix-list.csv | CSV | 46 KB | 2026-11-23 |
