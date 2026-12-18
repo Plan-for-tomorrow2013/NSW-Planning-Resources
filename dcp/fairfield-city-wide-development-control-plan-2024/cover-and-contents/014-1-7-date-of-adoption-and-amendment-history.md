@@ -1,0 +1,26 @@
+---
+title: "1.7 Date of Adoption and Amendment History"
+document_id: fairfield-city-wide-development-control-plan-2024/cover-and-contents/1-7-date-of-adoption-and-amendment-history
+register_id: DCP-NSW-FAIRFIELD-CITY-WIDE-2024
+current_from: 2026-12-18
+---
+### 1.7 Date of Adoption and Amendment History
+
+This Development Control Plan came into effect on 22 August 2024. From time to time, the Development Control Plan will be amended. The following table outlines the amendments that have taken place and their status at the time of printing.
+
+It is the responsibility of those submitting development applications to ensure that their proposal is in accordance with the most recent version of the development control plan.
+
+| Amend- ment No. | File Ref. | Purpose | Public exhibition | Effective Date |
+|---|---|---|---|---|
+| 1 | 25/11014 | Amendments throughout the DCP include formatting and grammatical updates, as well as several minor development control changes within the following chapters: 4A, 4B, 5A, 5B, 5C and 6B. All the chapters listed above include the following amendments: • Inclusion and update of BASIX requirements, • Privacy controls have been amended, and • Cut and fill controls have been amended to incorporate any soil movement or retaining walls which are associated as part of a development application to Council must be included in the description in the development application, which allows Council Officers to complete a full and accurate assessment. Chapter 4A include: • A reference to Council Vehicular Crossing Policy Chapter 4B include: • Changes to the internal design controls and combine the minimum square metre of the living, dining and kitchen area. Chapter 5A include: • Calculations of GFA to include basement, stairs, lift shafts • The minimum size of bedrooms amended to 9sqm • A reference to Council Vehicular Crossing Policy Chapter 5B include: • The internal design of living, dining and kitchen areas has increased, and removing a control for a minimum floor area of 11sqm for additional rooms, • Removing the detached outbuilding • Private open space controls have been amended to create consistency Chapter 5C include: • Removing a number of sections which had been previously deleted in the recent major review of the DCP, • A restriction on unusable void space, • Fencing control has been updated to reflect the SEPP (Exempt and Completing Development Codes) 2008, • Size of rooms have been updated Chapter 6B include: • Remove side setbacks controls • Additional control for corner lots • Size of rooms have been updated • Fencing control has been updated to reflect SEPP (Exempt and Completing Development Codes) 2008, and • Swimming pool controls | 28 Jan 2025 | 26 May 2025 |
+| 2 | 25/13177 | Amendment 2 primarily relates to waste and recycling services. The proposed changes ensure that the development controls provide clear direction to all stakeholders in relation to waste and recycling servicing across all development sites. This is particularly important given the new requirement to have Food Organics and Garden Organics (FOGO) bins for all residential development. | 10 Nov 2025 | 09 Mar 2026 |
+
+## Chapter 1 - Introduction
+
+6     Development Control Plan – Chapter 1 Introduction
+
+## Chapter 1 - Introduction
+
+| Amend- ment No. | File Ref. | Purpose This amendment also proposes a number of minor housekeeping amendments that seek to resolve issues or inconsistencies in the DCP. Amendments to Chapters 2, 4A, 4B, 5A, 5B, 5C, 6A, 6B, 7, 8, 9, 10, 12, 13, 14 and Appendix A include: • Reviewing of DCP chapters to ensure waste and recycling service provided to all residential dwellings in accordance with section 496 of the Local Government Act 1993. • Inclusion and update of Waste and Recycling Service controls to ensure a safe and efficient waste collection service to all part of the LGA. • Other minor wording or administrative changes to ensure that the DCP remains current and efficient. Appendix H is a new addition as part of Amendment 2 and has been prepared with details of waste and recycling infrastructure related dimensions and diagrams to provide clear guidance to applicants and developers. | Public exhibition | Effective Date |
+|---|---|---|---|---|
+| 3 | 25/13176 | Amendment 3 proposed following changes to the Development Control Plan: • Waste collection – Clearer requirements for bin storage, collection arrangements and waste truck access across residential, commercial and industrial developments. • Places of public worship – New controls addressing noise, amplified sound, operating hours, parking and traffic, in response to concerns about impacts on nearby residents. • Social impacts – Clearer guidance on when applicants must assess how a development could affect the surrounding community and what information they must provide. • Housing design – Changes to setbacks, private open space, landscaping, sunlight access for solar panels and building separation for townhouses and villas. • Accessibility – More consistent requirements to improve access for people with disability. • Other updates – Revised flood-related provisions, updated rural granny flat controls relating to aircraft noise and corrections to outdated references and inconsistencies. | 20/10/2026 | 18/12/2026 |

@@ -2,7 +2,7 @@
 title: "5B.0 Introduction 5B.0.1 Development to which this Chapter applies"
 document_id: fairfield-city-wide-development-control-plan-2024/chapter-05b-secondary-dwelling/5b-0-introduction-5b-0-1-development-to-which
 register_id: DCP-NSW-FAIRFIELD-CITY-WIDE-2024
-current_from: 2026-02-23
+current_from: 2026-03-09
 authoritative_url: "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/6/documents/plan_build/development-control-and-structure-plans/fairfield-city-wide-dcp-2024-amendment-no.2.pdf"
 ---
 #### 5B.0  Introduction 5B.0.1 Development to which this Chapter applies

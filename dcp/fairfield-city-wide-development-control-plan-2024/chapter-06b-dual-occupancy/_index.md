@@ -3,7 +3,7 @@ title: "Fairfield City Wide Development Control Plan 2024 - Chapter 6B Dual Occu
 document_id: fairfield-city-wide-development-control-plan-2024/chapter-06b-dual-occupancy
 register_id: DCP-NSW-FAIRFIELD-CITY-WIDE-2024
 dcp: "Fairfield City Wide Development Control Plan 2024"
-current_from: 2026-02-23
+current_from: 2026-03-09
 council: "Fairfield City Council"
 council_id: NSW-C-FAIRFIELD
 lep: "Fairfield Local Environmental Plan 2013"

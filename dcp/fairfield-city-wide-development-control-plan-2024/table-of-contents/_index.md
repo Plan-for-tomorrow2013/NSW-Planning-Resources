@@ -3,7 +3,7 @@ title: "Fairfield City Wide Development Control Plan 2024 - Table of contents"
 document_id: fairfield-city-wide-development-control-plan-2024/table-of-contents
 register_id: DCP-NSW-FAIRFIELD-CITY-WIDE-2024
 dcp: "Fairfield City Wide Development Control Plan 2024"
-current_from: 2026-02-23
+current_from: 2026-12-18
 council: "Fairfield City Council"
 council_id: NSW-C-FAIRFIELD
 lep: "Fairfield Local Environmental Plan 2013"

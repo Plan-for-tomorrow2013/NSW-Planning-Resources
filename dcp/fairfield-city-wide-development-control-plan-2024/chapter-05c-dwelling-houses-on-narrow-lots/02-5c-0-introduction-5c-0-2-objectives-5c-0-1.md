@@ -2,7 +2,7 @@
 title: "5C.0 Introduction 5C.0.2 Objectives 5C.0.1 Zones"
 document_id: fairfield-city-wide-development-control-plan-2024/chapter-05c-dwelling-houses-on-narrow-lots/5c-0-introduction-5c-0-2-objectives-5c-0-1
 register_id: DCP-NSW-FAIRFIELD-CITY-WIDE-2024
-current_from: 2026-02-23
+current_from: 2026-03-09
 authoritative_url: "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/6/documents/plan_build/development-control-and-structure-plans/fairfield-city-wide-dcp-2024-amendment-no.2.pdf"
 ---
 #### 5C.0  Introduction 5C.0.2 Objectives 5C.0.1 Zones

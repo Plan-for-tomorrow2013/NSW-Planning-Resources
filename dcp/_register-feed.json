@@ -1,13 +1,13 @@
 {
  "feed_version": 1,
- "generated": "2026-12-15T15:37:12+13:00",
+ "generated": "2026-12-19T09:44:44+13:00",
  "master_folder": "00 NSW-Planning-Resources/dcp",
  "match_key": "MDPath",
- "entry_count": 924,
+ "entry_count": 932,
  "counts": {
   "DCP": 37,
   "Stand-alone plan": 3,
-  "Chapter": 772,
+  "Chapter": 780,
   "Supporting guide": 89,
   "Retired (replaced)": 23
  },
@@ -1101,11 +1101,11 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-12-18"
     },
     {
      "FieldName": "Sections",
-     "FieldValue": "Appendix A Definitions → appendix-a-definitions/\nAppendix B Notification Policy → appendix-b-notification-policy/\nAppendix C Advice for Designing Advertising Signs → appendix-c-advice-for-designing-advertising-signs/\nAppendix D Preservation of Trees and Vegetation → appendix-d-preservation-of-trees-and-vegetation/\nAppendix E Waste Not Policy to Manage Demolition and Construction Waste → appendix-e-waste-not-policy-to-manage-demolition-and-construc/\nAppendix F Landscape Planning → appendix-f-landscape-planning/\nAppendix G Classified State and Regional Roads and Neighbourhood Centres → appendix-g-classified-state-and-regional-roads-and-neighbourh/\nAppendix H Model Waste Infrastructure → appendix-h-model-waste-infrastructure/\nChapter 1 Introduction → chapter-01-introduction/\nChapter 2 Development Application Process → chapter-02-development-application-process/\nChapter 3A Environmental Management and Constraints → chapter-03a-environmental-management-and-constraints/\nChapter 3B Heritage & Development → chapter-03b-heritage-development/\nChapter 4A Development in Rural Zones → chapter-04a-development-in-rural-zones/\nChapter 4B Secondary Dwelling in Rural Areas → chapter-04b-secondary-dwelling-in-rural-areas/\nChapter 5A Single Dwelling House → chapter-05a-single-dwelling-house/\nChapter 5B Secondary Dwelling → chapter-05b-secondary-dwelling/\nChapter 5C Dwelling Houses on Narrow Lots → chapter-05c-dwelling-houses-on-narrow-lots/\nChapter 6A Multi Dwelling Housing → chapter-06a-multi-dwelling-housing/\nChapter 6B Dual Occupancy → chapter-06b-dual-occupancy/\nChapter 7 Residential Flat Buildings → chapter-07-residential-flat-buildings/\nChapter 8 Neighbourhood and Local Centres → chapter-08-neighbourhood-and-local-centres/\nChapter 9 Industrial Development → chapter-09-industrial-development/\nChapter 10 Miscellaneous Development → chapter-10-miscellaneous-development/\nChapter 11 Flood Risk Management → chapter-11-flood-risk-management/\nChapter 12 Car Parking, Vehicle and Access Management → chapter-12-car-parking-vehicle-and-access-management/\nChapter 13 Child Care Centres → chapter-13-child-care-centres/\nChapter 14 Subdivision → chapter-14-subdivision/\nCover and Contents → cover-and-contents/\nBonnyrigg Living Communities Masterplan → supporting-guides/bonnyrigg-living-communities-masterplan/\nFairfield City Centre Master Plan → supporting-guides/fairfield-city-centre-master-plan/\nPrairiewood Master Plan (December 2005) → supporting-guides/prairiewood-master-plan-december-2005/\nTable of contents → table-of-contents/"
+     "FieldValue": "Appendix A Definitions → appendix-a-definitions/\nAppendix B Notification Policy → appendix-b-notification-policy/\nAppendix C Advice for Designing Advertising Signs → appendix-c-advice-for-designing-advertising-signs/\nAppendix D Preservation of Trees and Vegetation → appendix-d-preservation-of-trees-and-vegetation/\nAppendix E Waste Not Policy to Manage Demolition and Construction Waste → appendix-e-waste-not-policy-to-manage-demolition-and-construc/\nAppendix F Landscape Planning → appendix-f-landscape-planning/\nAppendix G Classified State and Regional Roads and Neighbourhood Centres → appendix-g-classified-state-and-regional-roads-and-neighbourh/\nAppendix H Model Waste Infrastructure → appendix-h-model-waste-infrastructure/\nChapter 1 Introduction → chapter-01-introduction/\nChapter 2 Development Application Process → chapter-02-development-application-process/\nChapter 3A Environmental Management and Constraints → chapter-03a-environmental-management-and-constraints/\nChapter 3B Heritage & Development → chapter-03b-heritage-development/\nChapter 4A Development in Rural Zones → chapter-04a-development-in-rural-zones/\nChapter 4B Secondary Dwelling in Rural Areas → chapter-04b-secondary-dwelling-in-rural-areas/\nChapter 5A Single Dwelling House → chapter-05a-single-dwelling-house/\nChapter 5B Secondary Dwelling → chapter-05b-secondary-dwelling/\nChapter 5C Dwelling Houses on Narrow Lots → chapter-05c-dwelling-houses-on-narrow-lots/\nChapter 6A Multi Dwelling Housing → chapter-06a-multi-dwelling-housing/\nChapter 6B Dual Occupancy → chapter-06b-dual-occupancy/\nChapter 7 Residential Flat Buildings → chapter-07-residential-flat-buildings/\nChapter 8 Neighbourhood and Local Centres → chapter-08-neighbourhood-and-local-centres/\nChapter 9 Industrial Development → chapter-09-industrial-development/\nChapter 10 Miscellaneous Development → chapter-10-miscellaneous-development/\nChapter 11 Flood Risk Management → chapter-11-flood-risk-management/\nChapter 12 Car Parking, Vehicle and Access Management → chapter-12-car-parking-vehicle-and-access-management/\nChapter 13 Child Care Centres → chapter-13-child-care-centres/\nChapter 14 Subdivision → chapter-14-subdivision/\nCover and Contents → cover-and-contents/\nSection 7 262 Development Control Plan – Chapter 7 – Residential Flat Buildings Fairfield CityWide DCP Residential Flat Buildings → section-07-262-development-control-plan-chapter-7-residential/\nSection 8 295 Development Control Plan – Chapter 8 – Neighbourhood and Local Centres Fairfield CityWide DCP Neighbourhood and Local Centres → section-08-295-development-control-plan-chapter-8-neighbourho/\nSection 9 315 Development Control Plan – Chapter 9 – Industrial Development Fairfield CityWide DCP Industrial Development → section-09-315-development-control-plan-chapter-9-industrial/\nSection 10 350 Development Control Plan – Chapter 10 - Miscellaneous Development Fairfield City Wide DCP Miscellaneous Development → section-10-350-development-control-plan-chapter-10-miscellane/\nSection 11 411 Development Control Plan – Chapter 11 – Flood Risk Management Fairfield CityWide DCP Flood Risk Management → section-11-411-development-control-plan-chapter-11-flood-risk/\nSection 12 437 Development Control Plan – Chapter 12 – Car Parking, Vehicle and Access Management Fairfield CityWide DCP Car Parking, Vehicle and Access Management → section-12-437-development-control-plan-chapter-12-car-parkin/\nSection 13 461 Development Control Plan – Chapter 13 – Child Care Centres Fairfield CityWide DCP Child Care Centres → section-13-461-development-control-plan-chapter-13-child-care/\nSection 14 479 Development Control Plan – Chapter 14 – Subdivision Fairfield CityWide DCP Subdivision → section-14-479-development-control-plan-chapter-14-subdivisio/\nBonnyrigg Living Communities Masterplan → supporting-guides/bonnyrigg-living-communities-masterplan/\nFairfield City Centre Master Plan → supporting-guides/fairfield-city-centre-master-plan/\nPrairiewood Master Plan (December 2005) → supporting-guides/prairiewood-master-plan-december-2005/\nTable of contents → table-of-contents/"
     },
     {
      "FieldName": "LandUses",
@@ -1113,7 +1113,7 @@
     },
     {
      "FieldName": "Flow_x0020_Note",
-     "FieldValue": "from _index.md · master status: OK · 32 chapter(s) published."
+     "FieldValue": "from _index.md · master status: OK · 40 chapter(s) published."
     }
    ],
    "fill_if_blank": [
@@ -26641,7 +26641,7 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-03-09"
     },
     {
      "FieldName": "Sections",
@@ -27131,7 +27131,7 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-03-09"
     },
     {
      "FieldName": "Sections",
@@ -27271,7 +27271,7 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-03-09"
     },
     {
      "FieldName": "Sections",
@@ -27481,7 +27481,7 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-03-09"
     },
     {
      "FieldName": "Sections",
@@ -27551,7 +27551,7 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-03-09"
     },
     {
      "FieldName": "Sections",
@@ -27621,7 +27621,7 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-03-09"
     },
     {
      "FieldName": "Sections",
@@ -27691,7 +27691,7 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-03-09"
     },
     {
      "FieldName": "Sections",
@@ -27761,7 +27761,7 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-03-09"
     },
     {
      "FieldName": "Sections",
@@ -27831,7 +27831,7 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-03-09"
     },
     {
      "FieldName": "Sections",
@@ -27901,7 +27901,7 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-03-09"
     },
     {
      "FieldName": "Sections",
@@ -27971,7 +27971,7 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-03-09"
     },
     {
      "FieldName": "Sections",
@@ -28041,7 +28041,7 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-03-09"
     },
     {
      "FieldName": "Sections",
@@ -28111,7 +28111,7 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-03-09"
     },
     {
      "FieldName": "Sections",
@@ -28181,7 +28181,7 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-03-09"
     },
     {
      "FieldName": "Sections",
@@ -28321,7 +28321,7 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-03-09"
     },
     {
      "FieldName": "Sections",
@@ -28391,7 +28391,7 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-03-09"
     },
     {
      "FieldName": "Sections",
@@ -28461,7 +28461,7 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-03-09"
     },
     {
      "FieldName": "Sections",
@@ -28531,15 +28531,15 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-12-18"
     },
     {
      "FieldName": "Sections",
-     "FieldValue": "Fairfield CityWide\nDevelopment Control Plan\n2024 Amendment No. 2"
+     "FieldValue": "7.6 Car Parking, Loading and Vehicle → 001-7-6-car-parking-loading-and-vehicle.md\n8.5 Site Servicing and Loading → 002-8-5-site-servicing-and-loading.md\n9.2 Car Parking, Access and Vehicle → 003-9-2-car-parking-access-and-vehicle.md\n9.6 Development Guidelines for Specific → 004-9-6-development-guidelines-for-specific.md\n9.8 Development Guidelines for land at → 005-9-8-development-guidelines-for-land-at.md\n10.0 Local Context → 006-10-0-local-context.md\n1 Introduction → 007-1-introduction.md\n1.1 Fairfield City Planning Framework → 008-1-1-fairfield-city-planning-framework.md\n1.2 Purpose of this Development Control Plan → 009-1-2-purpose-of-this-development-control-plan.md\n1.3 To What Land Does This Development Control Plan Apply To? → 010-1-3-to-what-land-does-this-development.md\n1.4 Relationship to other Environmental Planning Instruments → 011-1-4-relationship-to-other-environmental.md\n1.5 What Terms in this Development Control Plan mean? → 012-1-5-what-terms-in-this-development-control.md\n1.6 How does this Development Control Plan Work? → 013-1-6-how-does-this-development-control-plan.md\n1.7 Date of Adoption and Amendment History → 014-1-7-date-of-adoption-and-amendment-history.md\n1.8 Local Infrastructure Contributions Plan 2023 (s.7.11 & s.712) → 015-1-8-local-infrastructure-contributions-plan.md\n1.9 Variations to this DCP → 016-1-9-variations-to-this-dcp.md\n2 Development Application Process → 017-2-development-application-process.md\n2.0 Local Context → 018-2-0-local-context.md\n2.1 Development Applications → 019-2-1-development-applications.md\n2.2 Development Application Process Steps → 020-2-2-development-application-process-steps.md\n2.3 Step 1 - Understand Council’s land use and development controls and relevant planning policies → 021-2-3-step-1-understand-council-s-land-use-and.md\n2.4 Step 2 - Prepare Plans and Drawings → 022-2-4-step-2-prepare-plans-and-drawings.md\n2.5 Step 3 - Prepare Statement of Environmental Effects (SEE) and other required plans or reports → 023-2-5-step-3-prepare-statement-of.md\n2.6 Step 4 - Lodging an Application on NSW Planning Portal Website → 024-2-6-step-4-lodging-an-application-on-nsw.md\n3A.12 Erosion and Sediment → 025-3a-12-erosion-and-sediment.md\n3A.0 Context and Objectives → 026-3a-0-context-and-objectives.md\n3A.1 Statutory Provisions → 027-3a-1-statutory-provisions.md\n3A – Environmental Management & Constraints → 028-3a-environmental-management-and-constraints.md\n3B Heritage & Development → 029-3b-heritage-and-development.md\n3B.1 Aboriginal Heritage 3B.1 Introduction → 030-3b-1-aboriginal-heritage-3b-1-introduction.md\n3B.2 Built and Landscaped Heritage 3B.2  Introduction → 031-3b-2-built-and-landscaped-heritage-3b-2.md\n3B.3 Subdivision → 032-3b-3-subdivision.md\n3B.4 Development of Heritage Items 3B.4.1 Demolition → 033-3b-4-development-of-heritage-items-3b-4-1.md\n3B.5 Development Within the Vicinity of a Heritage Item 3B.5.0 Introduction → 034-3b-5-development-within-the-vicinity-of-a.md\n4A Development in Rural Zones → 035-4a-development-in-rural-zones.md\n4A.1 Existing Character → 036-4a-1-existing-character.md\n4A.2 Road Access and Points → 037-4a-2-road-access-and-points.md\n4A.3 Landscaping → 038-4a-3-landscaping.md\n4A.4 Sewage Management → 039-4a-4-sewage-management.md\n4A.5 Residential Development near Extractive Industries → 040-4a-5-residential-development-near-extractive.md\n4A.6 Aircraft Noise → 041-4a-6-aircraft-noise.md\n4A.7 Criteria for Rural Building Design → 042-4a-7-criteria-for-rural-building-design.md\n4A.8 Horsley Park Village → 043-4a-8-horsley-park-village.md\n4A.9 Agricultural Development → 044-4a-9-agricultural-development.md\n4A.10 Stormwater → 045-4a-10-stormwater.md\n4A.11 Energy Efficiency Measures → 046-4a-11-energy-efficiency-measures.md\n4A.12 Waste and Recycling Service → 047-4a-12-waste-and-recycling-service.md\n4B Secondary Dwelling in Rural Areas → 048-4b-secondary-dwelling-in-rural-areas.md\n4B.0 Introduction → 049-4b-0-introduction.md\n4B.1 Site Requirements → 050-4b-1-site-requirements.md\n4B.2 Built Form and Urban Design → 051-4b-2-built-form-and-urban-design.md\n4B.3 Car Parking and Access → 052-4b-3-car-parking-and-access.md\n4B.4 Open Space and Landscaping → 053-4b-4-open-space-and-landscaping.md\n4B.5 Amenity → 054-4b-5-amenity.md\n4B.6 Stormwater → 055-4b-6-stormwater.md\n4B.7 Sewage Management → 056-4b-7-sewage-management.md\n4B.8 Residential Development near Extractive Industries → 057-4b-8-residential-development-near-extractive.md\n4B.9 Acoustic Impacts → 058-4b-9-acoustic-impacts.md\n4B.10 Site Servicing → 059-4b-10-site-servicing.md\n5A Single Dwelling House → 060-5a-single-dwelling-house.md\n5A.0 Introduction 5A.0.1 Zones → 061-5a-0-introduction-5a-0-1-zones.md\n5A.1 Site Requirements → 062-5a-1-site-requirements.md\n5A.2 Built Form and Urban Design → 063-5a-2-built-form-and-urban-design.md\n5A.3 Car Parking and Access → 064-5a-3-car-parking-and-access.md\n5A.4 Open Space and Landscaping 5A.4.1 Open Space → 065-5a-4-open-space-and-landscaping-5a-4-1-open.md\n5A.5 Amenity 5A.5.1 Solar Access → 066-5a-5-amenity-5a-5-1-solar-access.md\n5A.6 Stormwater → 067-5a-6-stormwater.md\n5A.7 Site Servicing → 068-5a-7-site-servicing.md\n5B.0 Introduction 5B.0.1 Development to which this Chapter applies → 069-5b-0-introduction-5b-0-1-development-to-which.md\n5B – Secondary Dwelling → 070-5b-secondary-dwelling.md\n5B.1 Site Requirements → 071-5b-1-site-requirements.md\n5B.2 Built Form and Urban Design → 072-5b-2-built-form-and-urban-design.md\n5B.3 Car Parking and Access → 073-5b-3-car-parking-and-access.md\n5B.4 Open Space and Landscaping 5B.4.1 Open Space → 074-5b-4-open-space-and-landscaping-5b-4-1-open.md\n5B.5 Amenity 5B.5.1 Solar Access → 075-5b-5-amenity-5b-5-1-solar-access.md\n5B.6 Stormwater Disposal → 076-5b-6-stormwater-disposal.md\n5B.7 Waste and Recycling Service → 077-5b-7-waste-and-recycling-service.md\n5B.8 Site Servicing → 078-5b-8-site-servicing.md\n5C Dwelling Houses on Narrow Lots → 079-5c-dwelling-houses-on-narrow-lots.md\n5C.0 Introduction 5C.0.2 Objectives 5C.0.1 Zones → 080-5c-0-introduction-5c-0-2-objectives-5c-0-1.md\n5C.1 Site Requirements → 081-5c-1-site-requirements.md\n5C.2 Built Form and Urban Design 5C.2.1 Floor Space Ratio (FSR) → 082-5c-2-built-form-and-urban-design-5c-2-1-floor.md\n5C.3 Car Parking and Access → 083-5c-3-car-parking-and-access.md\n5C.4 Open Space and Landscaping 5C.4.1 Open Space → 084-5c-4-open-space-and-landscaping-5c-4-1-open.md\n5C.5 Amenity 5C.5.1 Solar Access → 085-5c-5-amenity-5c-5-1-solar-access.md\n5C.6 Stormwater → 086-5c-6-stormwater.md\n5C.7 Site Servicing → 087-5c-7-site-servicing.md\n6A Multi-Dwelling Housing → 088-6a-multi-dwelling-housing.md\n6A.0 Local Context → 089-6a-0-local-context.md\n6A.1 Site Requirements → 090-6a-1-site-requirements.md\n6A.2 Built Form and Urban Design → 091-6a-2-built-form-and-urban-design.md\n6A.3 Car Parking and Access → 092-6a-3-car-parking-and-access.md\n6A.4 Landscaping and Open Space → 093-6a-4-landscaping-and-open-space.md\n6A.5 Amenity → 094-6a-5-amenity.md\n6A.6 Stormwater → 095-6a-6-stormwater.md\n6A.7 Site Servicing → 096-6a-7-site-servicing.md\n6B.0 Introduction 6B.0.1 Zones and development to which this Chapter applies → 097-6b-0-introduction-6b-0-1-zones-and.md\n6B.1 Site Requirements → 098-6b-1-site-requirements.md\n6B.2 Built Form and Urban Design 6B.2.1 Floor Space Ratio (FSR) → 099-6b-2-built-form-and-urban-design-6b-2-1-floor.md\n6B – Dual Occupancy → 100-6b-dual-occupancy.md\n6B.3 Car Parking and Access → 101-6b-3-car-parking-and-access.md\n6B.4 Open Space and Landscaping → 102-6b-4-open-space-and-landscaping.md\n6B.5 Amenity 6B.5.1 Solar Access → 103-6b-5-amenity-6b-5-1-solar-access.md\n6B.6 Stormwater 6B.6.1 Stormwater Disposal → 104-6b-6-stormwater-6b-6-1-stormwater-disposal.md\n6B.7 Site Servicing → 105-6b-7-site-servicing.md"
     },
     {
      "FieldName": "LandUses",
-     "FieldValue": ""
+     "FieldValue": "dwelling houses, secondary dwellings, dual occupancies, multi dwelling housing, vehicle sales/repair, car parks, car parking, agriculture, rural land uses, extractive industries, subdivision, heritage items and conservation areas, demolition, landscaping, waste management, stormwater, noise"
     },
     {
      "FieldName": "Flow_x0020_Note",
@@ -28549,7 +28549,7 @@
    "fill_if_blank": [
     {
      "FieldName": "AuthoritativeURL",
-     "FieldValue": "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/6/documents/plan_build/development-control-and-structure-plans/fairfield-city-wide-dcp-2024-amendment-no.2.pdf"
+     "FieldValue": "https://www.fairfieldcity.nsw.gov.au/Planning-and-Building/Developments-and-Buildings/Development-Control-and-Structure-Plans"
     },
     {
      "FieldName": "Appliesto",
@@ -28562,6 +28562,566 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/fairfield-city-wide-development-control-plan-2024/cover-and-contents, cover-and-contents"
+    }
+   ]
+  },
+  {
+   "MDPath": "fairfield-city-wide-development-control-plan-2024/section-07-262-development-control-plan-chapter-7-residential",
+   "Title": "DCP-NSW-FAIRFIELD-CITY-WIDE-2024--SECTION-07-262-DEVELOPMENT-CONTROL-PLAN-CHAPTER-7-RESIDENTIAL",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "fairfield-city-wide-development-control-plan-2024",
+   "ParentDCP": "DCP-NSW-FAIRFIELD-CITY-WIDE-2024",
+   "Counci": "NSW-C-FAIRFIELD",
+   "LEP": "LEP-NSW-FAIRFIELD-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Fairfield City Wide Development Control Plan 2024 - Section 7 262 Development Control Plan – Chapter 7 – Residential Flat Buildings Fairfield CityWide DCP Residential Flat Buildings",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Fairfield City Wide Development Control Plan 2024"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Section 7 262 Development Control Plan – Chapter 7 – Residential Flat Buildings Fairfield CityWide DCP Residential Flat Buildings"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/fairfield-city-wide-development-control-plan-2024/section-07-262-development-control-plan-chapter-7-residential, section-07-262-development-control-plan-chapter-7-residential"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "fairfield-city-wide-development-control-plan-2024/section-07-262-development-control-plan-chapter-7-residential"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2026-12-18"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "7 Residential Flat Buildings → 01-7-residential-flat-buildings.md\n7.0 Local Context → 02-7-0-local-context.md\n7.1 Introduction → 03-7-1-introduction.md\n7 – Residential Flat Buildings → 04-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 05-7-residential-flat-buildings.md\n7.2 Special considerations → 06-7-2-special-considerations.md\n7 – Residential Flat Buildings → 07-residential-flat-buildings.md\n7 – Residential Flat Buildings → 08-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 09-7-residential-flat-buildings.md\n7.3 Public Domain → 10-7-3-public-domain.md\n7 – Residential Flat Buildings → 11-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 12-7-residential-flat-buildings.md\n7.4 Built Form → 13-7-4-built-form.md\n7 – Residential Flat Buildings neighbourhood; and → 14-7-residential-flat-buildings-neighbourhood.md\n7 – Residential Flat Buildings → 15-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 16-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 17-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 18-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 19-7-residential-flat-buildings.md\n7.5 Amenity → 20-7-5-amenity.md\n7 – Residential Flat Buildings → 21-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 22-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 23-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 24-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 25-7-residential-flat-buildings.md\n7.6 Car parking, Loading and Vehicle Access → 26-7-6-car-parking-loading-and-vehicle-access.md\n7 – Residential Flat Buildings → 27-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 28-7-residential-flat-buildings.md\n7.7 Site Servicing and Loading → 29-7-7-site-servicing-and-loading.md\n7 – Residential Flat Buildings → 30-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 31-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 32-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 33-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 34-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 35-7-residential-flat-buildings.md\n7 – Residential Flat Buildings i. Scaled architectural plans ii. Swept path models → 36-7-residential-flat-buildings-i-scaled.md\n7 – Residential Flat Buildings → 37-7-residential-flat-buildings.md\n7.8 Landscaping → 38-7-8-landscaping.md\n7 – Residential Flat Buildings → 39-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 40-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 41-7-residential-flat-buildings.md\n7 – Residential Flat Buildings → 42-7-residential-flat-buildings.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "residential flat buildings, vehicle sales/repair, car parks, car parking, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.fairfieldcity.nsw.gov.au/Planning-and-Building/Developments-and-Buildings/Development-Control-and-Structure-Plans"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/fairfield-city-wide-development-control-plan-2024/section-07-262-development-control-plan-chapter-7-residential, section-07-262-development-control-plan-chapter-7-residential"
+    }
+   ]
+  },
+  {
+   "MDPath": "fairfield-city-wide-development-control-plan-2024/section-08-295-development-control-plan-chapter-8-neighbourho",
+   "Title": "DCP-NSW-FAIRFIELD-CITY-WIDE-2024--SECTION-08-295-DEVELOPMENT-CONTROL-PLAN-CHAPTER-8-NEIGHBOURHO",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "fairfield-city-wide-development-control-plan-2024",
+   "ParentDCP": "DCP-NSW-FAIRFIELD-CITY-WIDE-2024",
+   "Counci": "NSW-C-FAIRFIELD",
+   "LEP": "LEP-NSW-FAIRFIELD-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Fairfield City Wide Development Control Plan 2024 - Section 8 295 Development Control Plan – Chapter 8 – Neighbourhood and Local Centres Fairfield CityWide DCP Neighbourhood and Local Centres",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Fairfield City Wide Development Control Plan 2024"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Section 8 295 Development Control Plan – Chapter 8 – Neighbourhood and Local Centres Fairfield CityWide DCP Neighbourhood and Local Centres"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/fairfield-city-wide-development-control-plan-2024/section-08-295-development-control-plan-chapter-8-neighbourho, section-08-295-development-control-plan-chapter-8-neighbourho"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "fairfield-city-wide-development-control-plan-2024/section-08-295-development-control-plan-chapter-8-neighbourho"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2026-12-18"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "8.0 Local Context → 01-8-0-local-context.md\n8 – Neighbourhood and Local Centres → 02-8-neighbourhood-and-local-centres.md\n8 – Neighbourhood and Local Centres → 03-8-neighbourhood-and-local-centres.md\n8.1 Public Domain → 04-8-1-public-domain.md\n8 – Neighbourhood and Local Centres → 05-8-neighbourhood-and-local-centres.md\n8 – Neighbourhood and Local Centres → 06-8-neighbourhood-and-local-centres.md\n8 – Neighbourhood and Local Centres → 07-8-neighbourhood-and-local-centres.md\n8.2 Built Form and Urban Design → 08-8-2-built-form-and-urban-design.md\n8 – Neighbourhood and Local Centres → 09-8-neighbourhood-and-local-centres.md\n8 – Neighbourhood and Local Centres → 10-8-neighbourhood-and-local-centres.md\n8 – Neighbourhood and Local Centres → 11-8-neighbourhood-and-local-centres.md\n8 – Neighbourhood and Local Centres → 12-8-neighbourhood-and-local-centres.md\n8.3 Amenity → 13-8-3-amenity.md\n8 – Neighbourhood and Local Centres → 14-8-neighbourhood-and-local-centres.md\n8 – Neighbourhood and Local Centres → 15-8-neighbourhood-and-local-centres.md\n8.4 Car Parking and Access → 16-8-4-car-parking-and-access.md\n8 – Neighbourhood and Local Centres → 17-8-neighbourhood-and-local-centres.md\n8.5 Site Servicing and Loading → 18-8-5-site-servicing-and-loading.md\n8 – Neighbourhood and Local Centres → 19-8-neighbourhood-and-local-centres.md\n8 – Neighbourhood and Local Centres → 20-8-neighbourhood-and-local-centres.md\n8 – Neighbourhood and Local Centres → 21-8-neighbourhood-and-local-centres.md\n8 – Neighbourhood and Local Centres → 22-8-neighbourhood-and-local-centres.md\n8 – Neighbourhood and Local Centres → 23-8-neighbourhood-and-local-centres.md\n8 – Neighbourhood and Local Centres → 24-8-neighbourhood-and-local-centres.md\n8 – Neighbourhood and Local Centres → 25-8-neighbourhood-and-local-centres.md\n8.6 Landscaping, Drainage and Stormwater Detention → 26-8-6-landscaping-drainage-and-stormwater.md\n8 – Neighbourhood and Local Centres → 27-8-neighbourhood-and-local-centres.md\n8 – Neighbourhood and Local Centres → 28-8-neighbourhood-and-local-centres.md\n8 – Neighbourhood and Local Centres → 29-8-neighbourhood-and-local-centres.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "car parks, car parking, landscaping, stormwater"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.fairfieldcity.nsw.gov.au/Planning-and-Building/Developments-and-Buildings/Development-Control-and-Structure-Plans"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Specific sites/places (see Sections)"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/fairfield-city-wide-development-control-plan-2024/section-08-295-development-control-plan-chapter-8-neighbourho, section-08-295-development-control-plan-chapter-8-neighbourho"
+    }
+   ]
+  },
+  {
+   "MDPath": "fairfield-city-wide-development-control-plan-2024/section-09-315-development-control-plan-chapter-9-industrial",
+   "Title": "DCP-NSW-FAIRFIELD-CITY-WIDE-2024--SECTION-09-315-DEVELOPMENT-CONTROL-PLAN-CHAPTER-9-INDUSTRIAL",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "fairfield-city-wide-development-control-plan-2024",
+   "ParentDCP": "DCP-NSW-FAIRFIELD-CITY-WIDE-2024",
+   "Counci": "NSW-C-FAIRFIELD",
+   "LEP": "LEP-NSW-FAIRFIELD-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Fairfield City Wide Development Control Plan 2024 - Section 9 315 Development Control Plan – Chapter 9 – Industrial Development Fairfield CityWide DCP Industrial Development",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Fairfield City Wide Development Control Plan 2024"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Section 9 315 Development Control Plan – Chapter 9 – Industrial Development Fairfield CityWide DCP Industrial Development"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/fairfield-city-wide-development-control-plan-2024/section-09-315-development-control-plan-chapter-9-industrial, section-09-315-development-control-plan-chapter-9-industrial"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "fairfield-city-wide-development-control-plan-2024/section-09-315-development-control-plan-chapter-9-industrial"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2026-12-18"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "9.0 Local Context → 01-9-0-local-context.md\n9 - Industrial Development → 02-9-industrial-development.md\n9.1 Site and Built Form → 03-9-1-site-and-built-form.md\n9 - Industrial Development → 04-9-industrial-development.md\n9 - Industrial Development → 05-9-industrial-development.md\n9.2 Car Parking, Vehicle and Access Management → 06-9-2-car-parking-vehicle-and-access.md\n9 - Industrial Development of multi-purpose trips, and → 07-9-industrial-development-of-multi-purpose.md\n9 - Industrial Development → 08-9-industrial-development.md\n9 - Industrial Development → 09-industrial-development.md\n9 - Industrial Development → 10-9-industrial-development.md\n9 - Industrial Development → 11-9-industrial-development.md\n9.3 Advertising Signage → 12-9-3-advertising-signage.md\n9 - Industrial Development → 13-9-industrial-development.md\n9.4 Streetscape and Amenity → 14-9-4-streetscape-and-amenity.md\n9 - Industrial Development → 15-9-industrial-development.md\n9 - Industrial Development → 16-9-industrial-development.md\n9.5 Stormwater → 17-9-5-stormwater.md\n9 - Industrial Development → 18-9-industrial-development.md\n9.6 Development Guidelines for Specific Activities and Uses → 19-9-6-development-guidelines-for-specific.md\n9 - Industrial Development → 20-9-industrial-development.md\n9 - Industrial Development → 21-9-industrial-development.md\n9 - Industrial Development → 22-9-industrial-development.md\n9 - Industrial Development → 23-9-industrial-development.md\n9 - Industrial Development → 24-9-industrial-development.md\n9 - Industrial Development → 25-9-industrial-development.md\n9 - Industrial Development → 26-9-industrial-development.md\n9 - Industrial Development → 27-9-industrial-development.md\n9.7 Development Guidelines for land in Orchardleigh Street → 28-9-7-development-guidelines-for-land-in.md\n9 - Industrial Development → 29-9-industrial-development.md\n9 - Industrial Development → 30-9-industrial-development.md\n9.8 Development Guidelines for 636-644 Woodville Road Old Guildford (Service Station) → 31-9-8-development-guidelines-for-636-644.md\n9 - Industrial Development → 32-9-industrial-development.md\n9 - Industrial Development → 33-9-industrial-development.md\n9 - Industrial Development → 34-9-industrial-development.md\n9 - Industrial Development → 35-9-industrial-development.md\n9 - Industrial Development → 36-9-industrial-development.md\n9 - Industrial Development → 37-9-industrial-development.md\n9.10 Industrial/Residential Interface → 38-9-10-industrial-residential-interface.md\n9 - Industrial Development → 39-9-industrial-development.md\n9 - Industrial Development → 40-9-industrial-development.md\n9 - Industrial Development → 41-9-industrial-development.md\n9.11 Site Servicing → 42-9-11-site-servicing.md\n9.12 Waste and Recycling Service → 43-9-12-waste-and-recycling-service.md\n9 - Industrial Development → 44-9-industrial-development.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "industries, service stations, vehicle sales/repair, car parks, car parking, signage, waste management, stormwater"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.fairfieldcity.nsw.gov.au/Planning-and-Building/Developments-and-Buildings/Development-Control-and-Structure-Plans"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/fairfield-city-wide-development-control-plan-2024/section-09-315-development-control-plan-chapter-9-industrial, section-09-315-development-control-plan-chapter-9-industrial"
+    }
+   ]
+  },
+  {
+   "MDPath": "fairfield-city-wide-development-control-plan-2024/section-10-350-development-control-plan-chapter-10-miscellane",
+   "Title": "DCP-NSW-FAIRFIELD-CITY-WIDE-2024--SECTION-10-350-DEVELOPMENT-CONTROL-PLAN-CHAPTER-10-MISCELLANE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "fairfield-city-wide-development-control-plan-2024",
+   "ParentDCP": "DCP-NSW-FAIRFIELD-CITY-WIDE-2024",
+   "Counci": "NSW-C-FAIRFIELD",
+   "LEP": "LEP-NSW-FAIRFIELD-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Fairfield City Wide Development Control Plan 2024 - Section 10 350 Development Control Plan – Chapter 10 - Miscellaneous Development Fairfield City Wide DCP Miscellaneous Development",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Fairfield City Wide Development Control Plan 2024"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Section 10 350 Development Control Plan – Chapter 10 - Miscellaneous Development Fairfield City Wide DCP Miscellaneous Development"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/fairfield-city-wide-development-control-plan-2024/section-10-350-development-control-plan-chapter-10-miscellane, section-10-350-development-control-plan-chapter-10-miscellane"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "fairfield-city-wide-development-control-plan-2024/section-10-350-development-control-plan-chapter-10-miscellane"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2026-12-18"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "10 – Miscellaneous Development → 01-10-miscellaneous-development.md\n10 – Miscellaneous Development → 02-10-miscellaneous-development.md\n10 – Miscellaneous Development → 03-10-miscellaneous-development.md\n10 – Miscellaneous Development → 04-10-miscellaneous-development.md\n10 – Miscellaneous Development → 05-10-miscellaneous-development.md\n10 – Miscellaneous Development → 06-10-miscellaneous-development.md\n10 – Miscellaneous Development → 07-10-miscellaneous-development.md\n10 – Miscellaneous Development → 08-10-miscellaneous-development.md\n10 – Miscellaneous Development i) Zone E1 Local Centre j) Zone MU1 Mixed Use k) Zone E3 Productivity Support → 09-10-miscellaneous-development-i-zone-e1.md\n10.4 Controls for Exhibition Homes and Exhibition Villages → 10-10-4-controls-for-exhibition-homes-and.md\n10 – Miscellaneous Development → 11-10-miscellaneous-development.md\n10.5 Recreational Facilities (indoor) and certain Commercial Premises providing personal services in Town Centres → 12-10-5-recreational-facilities-indoor-and.md\n10 – Miscellaneous Development → 13-10-miscellaneous-development.md\n10 – Miscellaneous Development → 14-10-miscellaneous-development.md\n10 – Miscellaneous Development → 15-10-miscellaneous-development.md\n10 – Miscellaneous Development → 16-10-miscellaneous-development.md\n10.6 Controls for Stables and the Keeping of Animals → 17-10-6-controls-for-stables-and-the-keeping-of.md\n10.7 Controls for Boarding Houses and Co-Living (including Student Accommodation and Group Homes) → 18-10-7-controls-for-boarding-houses-and-co.md\n10 – Miscellaneous Development → 19-10-miscellaneous-development.md\n10 – Miscellaneous Development → 20-10-miscellaneous-development.md\n10 – Miscellaneous Development → 21-10-miscellaneous-development.md\n10 – Miscellaneous Development → 22-10-miscellaneous-development.md\n10 – Miscellaneous Development → 23-10-miscellaneous-development.md\n10 – Miscellaneous Development → 24-10-miscellaneous-development.md\n10.8 Neighbourhood Shops → 25-10-8-neighbourhood-shops.md\n10 – Miscellaneous Development → 26-10-miscellaneous-development.md\n10 – Miscellaneous Development → 27-10-miscellaneous-development.md\n10 – Miscellaneous Development → 28-10-miscellaneous-development.md\n10.9 Place of Public Worship → 29-10-9-place-of-public-worship.md\n10 – Miscellaneous Development → 30-10-miscellaneous-development.md\n10 – Miscellaneous Development → 31-10-miscellaneous-development.md\n10 – Miscellaneous Development → 32-10-miscellaneous-development.md\n10.11 Controls for the Cabravale Diggers site (Hotel or Motel accommodation) → 33-10-11-controls-for-the-cabravale-diggers-site.md\n10 – Miscellaneous Development → 34-10-miscellaneous-development.md\n10 – Miscellaneous Development → 35-10-miscellaneous-development.md\n10 – Miscellaneous Development → 36-10-miscellaneous-development.md\n10 – Miscellaneous Development → 37-10-miscellaneous-development.md\n10 – Miscellaneous Development → 38-10-miscellaneous-development.md\n10.12 Controls for 620 Elizabeth Drive, Bonnyrigg Heights (Service → 39-10-12-controls-for-620-elizabeth-drive.md\n10 – Miscellaneous Development → 40-10-miscellaneous-development.md\n10 – Miscellaneous Development → 41-10-miscellaneous-development.md\n10 – Miscellaneous Development → 42-10-miscellaneous-development.md\n10 – Miscellaneous Development → 43-10-miscellaneous-development.md\n10 – Miscellaneous Development → 44-10-miscellaneous-development.md\n10.13 Site Specific Development Controls for 17-23 Longfield Street, Cabramatta → 45-10-13-site-specific-development-controls-for.md\n10 – Miscellaneous Development → 46-10-miscellaneous-development.md\n10 – Miscellaneous Development → 47-10-miscellaneous-development.md\n10 – Miscellaneous Development → 48-10-miscellaneous-development.md\n10 – Miscellaneous Development → 49-10-miscellaneous-development.md\n10 – Miscellaneous Development → 50-10-miscellaneous-development.md\n10 – Miscellaneous Development → 51-10-miscellaneous-development.md\n10 – Miscellaneous Development → 52-10-miscellaneous-development.md\n10.14 Controls for 400-404 Cabramatta Road and 2 Links Avenue, Cabramatta → 53-10-14-controls-for-400-404-cabramatta-road-and.md\n10 – Miscellaneous Development → 54-10-miscellaneous-development.md\n10 – Miscellaneous Development → 55-10-miscellaneous-development.md\n10 – Miscellaneous Development → 56-10-miscellaneous-development.md\n10 – Miscellaneous Development → 57-10-miscellaneous-development.md\n10 – Miscellaneous Development a) Residential Flat Building Design → 58-10-miscellaneous-development-a-residential.md\n10 – Miscellaneous Development → 59-10-miscellaneous-development.md\n10 – Miscellaneous Development → 60-10-miscellaneous-development.md\n10 – Miscellaneous Development → 61-10-miscellaneous-development.md\n10 – Miscellaneous Development → 62-10-miscellaneous-development.md\n10 – Miscellaneous Development → 63-10-miscellaneous-development.md\n10 – Miscellaneous Development → 64-10-miscellaneous-development.md\n10 – Miscellaneous Development → 65-10-miscellaneous-development.md\n10 – Miscellaneous Development → 66-10-miscellaneous-development.md\n10 – Miscellaneous Development → 67-10-miscellaneous-development.md\n10.15 Special Entertainment Precincts → 68-10-15-special-entertainment-precincts.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "residential flat buildings, mixed use development, boarding houses, co-living housing, group homes, hotel or motel accommodation, shops, commercial premises, places of public worship, animal boarding or training establishments"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.fairfieldcity.nsw.gov.au/Planning-and-Building/Developments-and-Buildings/Development-Control-and-Structure-Plans"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/fairfield-city-wide-development-control-plan-2024/section-10-350-development-control-plan-chapter-10-miscellane, section-10-350-development-control-plan-chapter-10-miscellane"
+    }
+   ]
+  },
+  {
+   "MDPath": "fairfield-city-wide-development-control-plan-2024/section-11-411-development-control-plan-chapter-11-flood-risk",
+   "Title": "DCP-NSW-FAIRFIELD-CITY-WIDE-2024--SECTION-11-411-DEVELOPMENT-CONTROL-PLAN-CHAPTER-11-FLOOD-RISK",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "fairfield-city-wide-development-control-plan-2024",
+   "ParentDCP": "DCP-NSW-FAIRFIELD-CITY-WIDE-2024",
+   "Counci": "NSW-C-FAIRFIELD",
+   "LEP": "LEP-NSW-FAIRFIELD-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Fairfield City Wide Development Control Plan 2024 - Section 11 411 Development Control Plan – Chapter 11 – Flood Risk Management Fairfield CityWide DCP Flood Risk Management",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Fairfield City Wide Development Control Plan 2024"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Section 11 411 Development Control Plan – Chapter 11 – Flood Risk Management Fairfield CityWide DCP Flood Risk Management"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/fairfield-city-wide-development-control-plan-2024/section-11-411-development-control-plan-chapter-11-flood-risk, section-11-411-development-control-plan-chapter-11-flood-risk"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "fairfield-city-wide-development-control-plan-2024/section-11-411-development-control-plan-chapter-11-flood-risk"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2026-12-18"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "11 Flood Risk Management → 01-11-flood-risk-management.md\n11.0 Local Context and Background → 02-11-0-local-context-and-background.md\n11 – Flood Risk Management → 03-11-flood-risk-management.md\n11 – Flood Risk Management → 04-11-flood-risk-management.md\n11 – Flood Risk Management → 05-11-flood-risk-management.md\n11 – Flood Risk Management → 06-11-flood-risk-management.md\n11 – Flood Risk Management → 07-11-flood-risk-management.md\n11 – Flood Risk Management → 08-11-flood-risk-management.md\n11 – Flood Risk Management → 09-11-flood-risk-management.md\n11 – Flood Risk Management → 10-11-flood-risk-management.md\n11 – Flood Risk Management → 11-flood-risk-management.md\n11 – Flood Risk Management → 12-11-flood-risk-management.md\n11 – Flood Risk Management → 13-11-flood-risk-management.md\n11 – Flood Risk Management → 14-11-flood-risk-management.md\n11 – Flood Risk Management → 15-11-flood-risk-management.md\n11 – Flood Risk Management → 16-11-flood-risk-management.md\n11 – Flood Risk Management → 17-11-flood-risk-management.md\nSchedule 1 - Flood Compatible Materials & Building Components → 18-schedule-1-flood-compatible-materials-and-building.md\nSchedule 1 Flood Compatible Materials & Building Components continued. → 19-schedule-1-flood-compatible-materials-and-building.md\n11 – Flood Risk Management → 20-11-flood-risk-management.md\nSchedule 2 Land Use Categories → 21-schedule-2-land-use-categories.md\n11 – Flood Risk Management → 22-11-flood-risk-management.md\n11 – Flood Risk Management → 23-11-flood-risk-management.md\nSchedule 4 – Prescriptive Controls Matrix → 24-schedule-4-prescriptive-controls-matrix.md\n11 – Flood Risk Management → 25-11-flood-risk-management.md\n11 – Flood Risk Management → 26-11-flood-risk-management.md\n11 – Flood Risk Management → 27-11-flood-risk-management.md\n11 – Flood Risk Management → 28-11-flood-risk-management.md\n11 – Flood Risk Management → 29-11-flood-risk-management.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "flood-prone land"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.fairfieldcity.nsw.gov.au/Planning-and-Building/Developments-and-Buildings/Development-Control-and-Structure-Plans"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/fairfield-city-wide-development-control-plan-2024/section-11-411-development-control-plan-chapter-11-flood-risk, section-11-411-development-control-plan-chapter-11-flood-risk"
+    }
+   ]
+  },
+  {
+   "MDPath": "fairfield-city-wide-development-control-plan-2024/section-12-437-development-control-plan-chapter-12-car-parkin",
+   "Title": "DCP-NSW-FAIRFIELD-CITY-WIDE-2024--SECTION-12-437-DEVELOPMENT-CONTROL-PLAN-CHAPTER-12-CAR-PARKIN",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "fairfield-city-wide-development-control-plan-2024",
+   "ParentDCP": "DCP-NSW-FAIRFIELD-CITY-WIDE-2024",
+   "Counci": "NSW-C-FAIRFIELD",
+   "LEP": "LEP-NSW-FAIRFIELD-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Fairfield City Wide Development Control Plan 2024 - Section 12 437 Development Control Plan – Chapter 12 – Car Parking, Vehicle and Access Management Fairfield CityWide DCP Car Parking, Vehicle and Access Management",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Fairfield City Wide Development Control Plan 2024"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Section 12 437 Development Control Plan – Chapter 12 – Car Parking, Vehicle and Access Management Fairfield CityWide DCP Car Parking, Vehicle and Access Management"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/fairfield-city-wide-development-control-plan-2024/section-12-437-development-control-plan-chapter-12-car-parkin, section-12-437-development-control-plan-chapter-12-car-parkin"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "fairfield-city-wide-development-control-plan-2024/section-12-437-development-control-plan-chapter-12-car-parkin"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2026-12-18"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "12 Car Parking, Vehicle and Access Management → 01-12-car-parking-vehicle-and-access.md\n12.0 Introduction → 02-12-0-introduction.md\n12 – Car Parking, Vehicle and Access Management → 03-12-car-parking-vehicle-and-access.md\n12.1 Car Parking → 04-12-1-car-parking.md\n12 – Car Parking, Vehicle and Access Management → 05-12-car-parking-vehicle-and-access.md\n12 – Car Parking, Vehicle and Access Management → 06-12-car-parking-vehicle-and-access.md\n12 – Car Parking, Vehicle and Access Management → 07-12-car-parking-vehicle-and-access.md\n12 – Car Parking, Vehicle and Access Management → 08-12-car-parking-vehicle-and-access.md\n12 – Car Parking, Vehicle and Access Management → 09-12-car-parking-vehicle-and-access.md\n12 – Car Parking, Vehicle and Access Management → 10-12-car-parking-vehicle-and-access.md\n12 – Car Parking, Vehicle and Access Management → 11-12-car-parking-vehicle-and-access.md\n12 – Car Parking, Vehicle and Access Management → 12-car-parking-vehicle-and-access.md\n12.2 Design Guidelines → 13-12-2-design-guidelines.md\n12 – Car Parking, Vehicle and Access Management → 14-12-car-parking-vehicle-and-access.md\n12 – Car Parking, Vehicle and Access Management → 15-12-car-parking-vehicle-and-access.md\n12 – Car Parking, Vehicle and Access Management → 16-12-car-parking-vehicle-and-access.md\n12 – Car Parking, Vehicle and Access Management → 17-12-car-parking-vehicle-and-access.md\n12 – Car Parking, Vehicle and Access Management → 18-12-car-parking-vehicle-and-access.md\n12 – Car Parking, Vehicle and Access Management → 19-12-car-parking-vehicle-and-access.md\n12 – Car Parking, Vehicle and Access Management → 20-12-car-parking-vehicle-and-access.md\n12.3 Further Requirements → 21-12-3-further-requirements.md\n12 – Car Parking, Vehicle and Access Management → 22-12-car-parking-vehicle-and-access.md\n12 – Car Parking, Vehicle and Access Management → 23-12-car-parking-vehicle-and-access.md\n12 – Car Parking, Vehicle and Access Management → 24-12-car-parking-vehicle-and-access.md\n12.4 Overcoming Problems → 25-12-4-overcoming-problems.md\n12 – Car Parking, Vehicle and Access Management → 26-12-car-parking-vehicle-and-access.md\n12 – Car Parking, Vehicle and Access Management → 27-12-car-parking-vehicle-and-access.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "vehicle sales/repair, car parks, car parking"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.fairfieldcity.nsw.gov.au/Planning-and-Building/Developments-and-Buildings/Development-Control-and-Structure-Plans"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/fairfield-city-wide-development-control-plan-2024/section-12-437-development-control-plan-chapter-12-car-parkin, section-12-437-development-control-plan-chapter-12-car-parkin"
+    }
+   ]
+  },
+  {
+   "MDPath": "fairfield-city-wide-development-control-plan-2024/section-13-461-development-control-plan-chapter-13-child-care",
+   "Title": "DCP-NSW-FAIRFIELD-CITY-WIDE-2024--SECTION-13-461-DEVELOPMENT-CONTROL-PLAN-CHAPTER-13-CHILD-CARE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "fairfield-city-wide-development-control-plan-2024",
+   "ParentDCP": "DCP-NSW-FAIRFIELD-CITY-WIDE-2024",
+   "Counci": "NSW-C-FAIRFIELD",
+   "LEP": "LEP-NSW-FAIRFIELD-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Fairfield City Wide Development Control Plan 2024 - Section 13 461 Development Control Plan – Chapter 13 – Child Care Centres Fairfield CityWide DCP Child Care Centres",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Fairfield City Wide Development Control Plan 2024"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Section 13 461 Development Control Plan – Chapter 13 – Child Care Centres Fairfield CityWide DCP Child Care Centres"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/fairfield-city-wide-development-control-plan-2024/section-13-461-development-control-plan-chapter-13-child-care, section-13-461-development-control-plan-chapter-13-child-care"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "fairfield-city-wide-development-control-plan-2024/section-13-461-development-control-plan-chapter-13-child-care"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2026-12-18"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "13 Child Care Centres → 01-13-child-care-centres.md\n13.0 Local Context → 02-13-0-local-context.md\n13 – Child Care Centres → 03-13-child-care-centres.md\n13 – Child Care Centres → 04-13-child-care-centres.md\n13 – Child Care Centres → 05-13-child-care-centres.md\n13 – Child Care Centres → 06-13-child-care-centres.md\n13 – Child Care Centres → 07-13-child-care-centres.md\n13 – Child Care Centres → 08-13-child-care-centres.md\n13 – Child Care Centres → 09-13-child-care-centres.md\n13 – Child Care Centres → 10-13-child-care-centres.md\n13 – Child Care Centres → 11-13-child-care-centres.md\n13 – Child Care Centres → 12-13-child-care-centres.md\n13 – Child Care Centres → 13-child-care-centres.md\n13 – Child Care Centres → 14-13-child-care-centres.md\n13 – Child Care Centres → 15-13-child-care-centres.md\n13 – Child Care Centres → 16-13-child-care-centres.md\n13 – Child Care Centres → 17-13-child-care-centres.md\n13 – Child Care Centres → 18-13-child-care-centres.md\n13 – Child Care Centres → 19-13-child-care-centres.md\n13 – Child Care Centres → 20-13-child-care-centres.md\n13 – Child Care Centres → 21-13-child-care-centres.md\n13 – Child Care Centres → 22-13-child-care-centres.md\n13 – Child Care Centres → 23-13-child-care-centres.md\n13 – Child Care Centres → 24-13-child-care-centres.md\n13 – Child Care Centres → 25-13-child-care-centres.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "centre-based child care"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.fairfieldcity.nsw.gov.au/Planning-and-Building/Developments-and-Buildings/Development-Control-and-Structure-Plans"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/fairfield-city-wide-development-control-plan-2024/section-13-461-development-control-plan-chapter-13-child-care, section-13-461-development-control-plan-chapter-13-child-care"
+    }
+   ]
+  },
+  {
+   "MDPath": "fairfield-city-wide-development-control-plan-2024/section-14-479-development-control-plan-chapter-14-subdivisio",
+   "Title": "DCP-NSW-FAIRFIELD-CITY-WIDE-2024--SECTION-14-479-DEVELOPMENT-CONTROL-PLAN-CHAPTER-14-SUBDIVISIO",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "fairfield-city-wide-development-control-plan-2024",
+   "ParentDCP": "DCP-NSW-FAIRFIELD-CITY-WIDE-2024",
+   "Counci": "NSW-C-FAIRFIELD",
+   "LEP": "LEP-NSW-FAIRFIELD-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Fairfield City Wide Development Control Plan 2024 - Section 14 479 Development Control Plan – Chapter 14 – Subdivision Fairfield CityWide DCP Subdivision",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Fairfield City Wide Development Control Plan 2024"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Section 14 479 Development Control Plan – Chapter 14 – Subdivision Fairfield CityWide DCP Subdivision"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/fairfield-city-wide-development-control-plan-2024/section-14-479-development-control-plan-chapter-14-subdivisio, section-14-479-development-control-plan-chapter-14-subdivisio"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "fairfield-city-wide-development-control-plan-2024/section-14-479-development-control-plan-chapter-14-subdivisio"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2026-12-18"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "Schedule 1 → 01-schedule-1-schedule-1.md\nSchedule 2 → 02-schedule-2-schedule-2.md\nSchedule 3 Right of Carriageway Variable Width and Positive Covenant for Maintenance and → 03-schedule-3-right-of-carriageway-variable-width-and.md\nSchedule 4 → 04-schedule-4-schedule-4.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "subdivision"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.fairfieldcity.nsw.gov.au/Planning-and-Building/Developments-and-Buildings/Development-Control-and-Structure-Plans"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/fairfield-city-wide-development-control-plan-2024/section-14-479-development-control-plan-chapter-14-subdivisio, section-14-479-development-control-plan-chapter-14-subdivisio"
     }
    ]
   },
@@ -28601,7 +29161,7 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-02-23"
+     "FieldValue": "2026-12-18"
     },
     {
      "FieldName": "Sections",

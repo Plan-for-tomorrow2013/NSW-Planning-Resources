@@ -2,7 +2,7 @@
 title: "2.3 Step 1 - Understand Council’s land use and development controls and relevant planning policies"
 document_id: fairfield-city-wide-development-control-plan-2024/chapter-02-development-application-process/2-3-step-1-understand-council-s-land-use-and
 register_id: DCP-NSW-FAIRFIELD-CITY-WIDE-2024
-current_from: 2026-02-23
+current_from: 2026-03-09
 authoritative_url: "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/6/documents/plan_build/development-control-and-structure-plans/fairfield-city-wide-dcp-2024-amendment-no.2.pdf"
 ---
 ### 2.3 Step 1 - Understand Council’s land use and development controls and relevant planning policies
