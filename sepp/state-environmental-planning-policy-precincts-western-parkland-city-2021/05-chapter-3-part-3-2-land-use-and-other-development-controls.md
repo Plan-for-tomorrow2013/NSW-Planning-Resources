@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Western Parkland City) 2021"
 document_id: epi-2021-0728
-current_from: 2026-10-23
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Precincts—Western Parkland City) 2021
@@ -35,16 +35,17 @@ The provisions applying to the carrying out of development in a growth centre pr
 | South East Wilton Precinct | Appendix 7 |
 | North Wilton Precinct | Appendix 8 |
 | Wilton Town Centre Precinct | Appendix 9 |
+| West Wilton Precinct | Appendix 12 |
 
 **Table 3—Greater Macarthur Growth Area**
 
 | Column 1 | Column 2 |
 |---|---|
 | Growth centre precinct | Appendix |
-| Appin (Part) Precinct | Appendix 10 |
+| Appin (Part) and North Appin (Part) Precincts | Appendix 10 |
 | Gilead (Part) Precinct | Appendix 11 |
 
-**s 3.10:** Am 2022 (94), cl 5(1). Subst 2022 (835), Sch 4[12]. Am 2022 (119), Sch 1[2]; 2023 (370), Sch 1[7]; 2023 (458), Sch 3.5[1] [2]; 2024 (207), Sch 1[1]; 2025 (314), Sch 1[1]; 2026 (312), Sch 1[2].
+**s 3.10:** Am 2022 (94), cl 5(1). Subst 2022 (835), Sch 4[12]. Am 2022 (119), Sch 1[2]; 2023 (370), Sch 1[7]; 2023 (458), Sch 3.5[1] [2]; 2024 (207), Sch 1[1]; 2025 (314), Sch 1[1]; 2026 (312), Sch 1[2]; 2026 (586), Sch 1[2]; 2026 (756), Sch 2[2].
 
 #### 3.11 Controls applying to Edmondson Park, Bingara Gorge, Menangle Park, Mount Gilead and Glenlee Precincts
 

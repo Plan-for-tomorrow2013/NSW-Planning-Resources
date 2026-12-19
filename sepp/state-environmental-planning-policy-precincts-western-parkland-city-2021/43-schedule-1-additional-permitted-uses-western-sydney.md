@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Western Parkland City) 2021"
 document_id: epi-2021-0728
-current_from: 2026-10-23
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Precincts—Western Parkland City) 2021
@@ -51,14 +51,16 @@ Development for the purposes of exhibition homes is permitted with development c
 
 ### 4 Use of certain land at Adams Road, Luddenham
 
-(1) This section applies to Lot 2, DP 623799, 205 Adams Road, Luddenham, identified as “Area 3” on the *Additional Permitted Uses Map*.
+(1) This section applies to Lot 2, DP 623799, 205 Adams Road, Luddenham, identified as “Area 3” and “Area 4” on the Additional Permitted Uses Map.
 
 (2) Development for the purposes of registered clubs is permitted with development consent.
+
+(3) Development for the purposes of hotel or motel accommodation is permitted with development consent in “Area 4” if the total floor area used for the purposes of hotel or motel accommodation is not more than 16,200m<sup>2</sup>.
 
 ### 5
 
 [Repealed]
 
-**Appendix 1:** Am 2022 (835), Sch 4[23]; 2023 (524), Sch 1.2[2]; 2023 (609), Sch 2.21[16]–[18]; 2024 (92), Sch 1[2]; 2026 (286), Sch 1.8[15]; 2026 (583), Sch 8[9] [10].
+**Appendix 1:** Am 2022 (835), Sch 4[23]; 2023 (524), Sch 1.2[2]; 2023 (609), Sch 2.21[16]–[18]; 2024 (92), Sch 1[2]; 2026 (286), Sch 1.8[15]; 2026 (583), Sch 8[9] [10]; 2026 (621), Sch 1.6[7] [9].
 
-**sch 1:** Am 2022 (112), Sch 1.1[51]; 2022 (206), cl 4(2); 2026 (213), Sch 1[2].
+**sch 1:** Am 2022 (112), Sch 1.1[51]; 2022 (206), cl 4(2); 2026 (213), Sch 1[2]; 2026 (745), Sch 1[3].

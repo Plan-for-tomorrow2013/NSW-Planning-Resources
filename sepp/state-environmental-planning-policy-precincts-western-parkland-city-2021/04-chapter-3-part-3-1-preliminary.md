@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Western Parkland City) 2021"
 document_id: epi-2021-0728
-current_from: 2026-10-23
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Precincts—Western Parkland City) 2021
@@ -227,7 +227,7 @@ In this Chapter—
 - (b) for a precinct in the Wilton Growth Area—the *State Environmental Planning Policy (Sydney Region Growth Centres) 2006 Wilton Growth Area Heritage Map*,
 - (c) for a precinct in the Greater Macarthur Growth Area—the *State Environmental Planning Policy (Precincts—Western Parkland City) 2021 Greater Macarthur Growth Area Heritage Map*.
 
-***Koala Corridors Map***, for a precinct in the Greater Macarthur Growth Area, means the *State Environmental Planning Policy (Precincts—Western Parkland City) 2021 Greater Macarthur Growth Area Koala Corridors Map*.
+***Koala Corridors Map*** has the same meaning as in *State Environmental Planning Policy (Planning Systems) 2021*, section 4.10.
 
 ***Land Application Map*** means the following—
 
@@ -235,7 +235,10 @@ In this Chapter—
 - (b) for a precinct in the Wilton Growth Area—the *State Environmental Planning Policy (Sydney Region Growth Centres) 2006 Wilton Growth Area Land Application Map*,
 - (c) for a precinct in the Greater Macarthur Growth Area—the *State Environmental Planning Policy (Precincts—Western Parkland City) 2021 Greater Macarthur Growth Area Land Application Map*.
 
-***Land Reservation Acquisition Map***, for a precinct in the South West Growth Centre, means the *State Environmental Planning Policy (Sydney Region Growth Centres) 2006 South West Growth Centre Land Reservation Acquisition Map*.
+***Land Reservation Acquisition Map*** means the following—
+
+- (a) for a precinct in the South West Growth Centre—the *State Environmental Planning Policy (Sydney Region Growth Centres) 2006 South West Growth Centre Land Reservation Acquisition Map*,
+- (b) for a precinct in the Wilton Growth Area—the *State Environmental Planning Policy (Sydney Region Growth Centres) 2006 Wilton Growth Area Land Reservation Acquisition Map*.
 
 ***Land Zoning Map*** means the following—
 
@@ -261,8 +264,6 @@ In this Chapter—
 
 ***Special Areas Map***, for a precinct in the South West Growth Centre, means the *State Environmental Planning Policy (Sydney Region Growth Centres) 2006 South West Growth Centre Special Areas Map*.
 
-***Transport Corridors Map***, for a precinct in the Greater Macarthur Growth Area, means the *State Environmental Planning Policy (Precincts—Western Parkland City) 2021 Greater Macarthur Growth Area Transport Corridors Map*.
-
 ***Urban Release Area Map***, for a precinct in the Wilton Growth Area, means the *State Environmental Planning Policy (Sydney Region Growth Centres) Wilton Growth Area Urban Release Area Map*.
 
 ***Wilton Growth Area Precinct Boundary Map*** means the *State Environmental Planning Policy (Sydney Region Growth Centres) 2006 Wilton Growth Area Precinct Boundary Map*.
@@ -271,7 +272,7 @@ In this Chapter—
 
 ***Wilton Town Centre Precinct Key Sites Map*** means the *State Environmental Planning Policy (Precincts—Western Parkland City) 2021 Wilton Town Centre Precinct Key Sites Map*.
 
-**s 3.8:** Subst 2022 (835), Sch 4[11]. Am 2022 (119), Sch 1[1]; 2023 (370), Sch 1[1]–[6]; 2026 (312), Sch 1[1].
+**s 3.8:** Subst 2022 (835), Sch 4[11]. Am 2022 (119), Sch 1[1]; 2023 (370), Sch 1[1]–[6]; 2026 (312), Sch 1[1]; 2026 (586), Sch 1[1]; 2026 (621), Sch 1.6[1]; 2026 (756), Sch 2[1].
 
 #### 3.9 Savings
 

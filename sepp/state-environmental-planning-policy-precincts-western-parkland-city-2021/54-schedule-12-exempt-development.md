@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Western Parkland City) 2021"
 document_id: epi-2021-0728
-current_from: 2026-10-23
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Precincts—Western Parkland City) 2021
@@ -244,5 +244,3 @@ Must meet the development standards specified in clause 2.78F of *State Environm
 - (b) if comprising more than 1 lot—the lots are—
   - (i) contiguous, or
   - (ii) separated only by a road or watercourse.
-
-**sch 12:** Am 2025 (692), Sch 5[4].

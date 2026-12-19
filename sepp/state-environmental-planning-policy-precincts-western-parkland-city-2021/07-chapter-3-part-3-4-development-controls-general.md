@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Western Parkland City) 2021"
 document_id: epi-2021-0728
-current_from: 2026-10-23
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Precincts—Western Parkland City) 2021
@@ -61,8 +61,10 @@ current_from: 2026-10-23
 
 (2) A public authority, or a person acting on behalf of a public authority, must not carry out development comprising the clearing of native vegetation (within the meaning of the *Native Vegetation Act 2003*) on land that is not ***subject land*** (within the meaning of clause 17 of Schedule 7 to the *Threatened Species Conservation Act 1995*) unless the authority or person has—
 
-- (a) given written notice of the intention to carry out the development to the Department of Planning and Infrastructure, and
-- (b) taken into consideration any response to the notice that is received from that Department within 21 days after the notice is given.
+- (a) given written notice of the intention to carry out the development to the Development Coordination Authority, and
+- (b) taken into consideration any response to the notice that is received from the Development Coordination Authority within 21 days after the notice is given.
+
+**s 3.24:** Am 2026 (621), Sch 1.6[2] [3].
 
 #### 3.25 Electricity generating works and water recycling facilities
 

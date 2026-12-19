@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Western Parkland City) 2021"
 document_id: epi-2021-0728
-current_from: 2026-10-23
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Precincts—Western Parkland City) 2021
@@ -54,6 +54,10 @@ current_from: 2026-10-23
 |  | (312) | *State Environmental Planning Policy (Precincts—Western Parkland City) Amendment (Leppington Town Centre) 2026*. LW 26.6.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (367) | *State Environmental Planning Policy Amendment (Development Pathways) 2026*. LW 17.7.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (583) | *State Environmental Planning Policy Amendment (Vegetation) 2026*. LW 23.10.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (586) | *Wollondilly Local Environmental Plan Amendment (North Appin (Part) Precinct) 2026*. LW 27.10.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (621) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) (No 2) 2026*. LW 6.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (745) | *Liverpool Local Environmental Plan Amendment (Precincts—Western Parkland City) (No 4) 2026*. LW 11.12.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (756) | *Wollondilly Local Environmental Plan Amendment (West Wilton Precinct) 2026*. LW 11.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ### Table of amendments
 
@@ -67,27 +71,28 @@ current_from: 2026-10-23
 | Sec 3.1 | Am 2022 (835), Sch 4[5]. |
 | Sec 3.2 | Am 2022 (835), Sch 4[4] [6]–[9]; 2023 (120), Sch 2[1]–[3]. |
 | Sec 3.7 | Am 2022 (835), Sch 4[10]; 2024 (585), Sch 2.2[1]. |
-| Sec 3.8 | Subst 2022 (835), Sch 4[11]. Am 2022 (119), Sch 1[1]; 2023 (370), Sch 1[1]–[6]; 2026 (312), Sch 1[1]. |
+| Sec 3.8 | Subst 2022 (835), Sch 4[11]. Am 2022 (119), Sch 1[1]; 2023 (370), Sch 1[1]–[6]; 2026 (312), Sch 1[1]; 2026 (586), Sch 1[1]; 2026 (621), Sch 1.6[1]; 2026 (756), Sch 2[1]. |
 | Sec 3.9 | Am 2023 (524), Sch 2.4[2] [3]. |
-| Sec 3.10 | Am 2022 (94), cl 5(1). Subst 2022 (835), Sch 4[12]. Am 2022 (119), Sch 1[2]; 2023 (370), Sch 1[7]; 2023 (458), Sch 3.5[1] [2]; 2024 (207), Sch 1[1]; 2025 (314), Sch 1[1]; 2026 (312), Sch 1[2]. |
+| Sec 3.10 | Am 2022 (94), cl 5(1). Subst 2022 (835), Sch 4[12]. Am 2022 (119), Sch 1[2]; 2023 (370), Sch 1[7]; 2023 (458), Sch 3.5[1] [2]; 2024 (207), Sch 1[1]; 2025 (314), Sch 1[1]; 2026 (312), Sch 1[2]; 2026 (586), Sch 1[2]; 2026 (756), Sch 2[2]. |
 | Sec 3.11 | Am 2022 (835), Sch 4[13] [14]. |
 | Sec 3.19 | Am 2026 (286), Sch 1.8[1]. |
 | Part 3.4, note | Am 2026 (286), Sch 1.8[2]. |
 | Sec 3.22 | Am 2022 (835), Sch 4[15]–[17]; 2023 (523), Sch 2.6[1] [2]. Rep 2026 (286), Sch 1.8[3]. |
+| Sec 3.24 | Am 2026 (621), Sch 1.6[2] [3]. |
 | Sec 3.26 | Am 2022 (835), Sch 4[4] [18]. |
 | Sec 3.27 | Am 2022 (835), Sch 4[19]. |
 | Sec 3.28 | Am 2022 (835), Sch 4[20]–[22]; 2023 (458), Sch 3.5[3]. |
 | Sec 3.29 | Subst 2026 (583), Sch 8[1]. |
 | Sec 4.2 | Am 2026 (168), Sch 2[1]. |
 | Sec 4.2A | Ins 2026 (168), Sch 2[2]. Am 2026 (367), Sch 2. |
-| Sec 4.3 | Am 2022 (206), cl 4(1). |
+| Sec 4.3 | Am 2022 (206), cl 4(1); 2026 (621), Sch 1.6[4] [5]. |
 | Sec 4.5 | Subst 2024 (92), Sch 1[1]. |
-| Sec 4.8 | Am 2024 (585), Sch 2.2[1] |
+| Sec 4.8 | Am 2024 (585), Sch 2.2[1]. |
 | Sec 4.13 | Am 2022 (112), Sch 1.1[1]. |
 | Sec 4.13A | Ins 2022 (112), Sch 1.1[2]. |
 | Sec 4.14 | Am 2022 (112), Sch 1.1[3]. |
 | Chapter 4, Land Use Table | Am 2022 (112), Sch 1.1[4]–[6]. |
-| Sec 4.17 | Am 2022 (112), Sch 1.1[7]; 2026 (213), Sch 1[1]. |
+| Sec 4.17 | Am 2022 (112), Sch 1.1[7]; 2026 (213), Sch 1[1]; 2026 (745), Sch 1[1] [2]. |
 | Sec 4.18 | Am 2022 (112), Sch 1.1[8]. Rep 2026 (286), Sch 1.8[3]. |
 | Sec 4.19 | Am 2022 (112), Sch 1.1[9] [10]; 2024 (115), Sch 2.3; 2026 (286), Sch 1.8[4]. |
 | Sec 4.20 | Am 2022 (112), Sch 1.1[11]–[13]; 2024 (115), Sch 2.3; 2026 (286), Sch 1.8[5]. |
@@ -98,8 +103,8 @@ current_from: 2026-10-23
 | Sec 4.24 | Am 2022 (112), Sch 1.1[19]; 2023 (609), Sch 2.21[1]–[3]. |
 | Sec 4.25 | Am 2022 (112), Sch 1.1[20] [21]; 2022 (461), Sch 2.2[1]; 2026 (583), Sch 8[2]. |
 | Sec 4.25A | Ins 2022 (112), Sch 1.1[22]. Am 2026 (286), Sch 1.8[8] [9]. |
-| Sec 4.26 | Am 2026 (286), Sch 1.8[10]; 2026 (583), Sch 8[3]. |
-| Sec 4.27 | Am 2023 (523), Sch 2.6[3]. |
+| Sec 4.26 | Am 2026 (286), Sch 1.8[10]; 2026 (583), Sch 8[3]; 2026 (621), Sch 1.6[6] [7]. |
+| Sec 4.27 | Am 2023 (523), Sch 2.6[3]. Rep 2026 (621), Sch 1.6[8]. |
 | Sec 4.28 | Am 2022 (112), Sch 1.1[23]. Subst 2026 (286), Sch 1.8[11]. |
 | Sec 4.28A | Ins 2022 (112), Sch 1.1[24]. |
 | Sec 4.28B | Ins 2022 (112), Sch 1.1[24]. Am 2024 (185), Sch 1. |
@@ -131,7 +136,7 @@ current_from: 2026-10-23
 | Sec 5.21 | Am 2023 (524), Sch 1.2[1]. |
 | Sec 5.26 | Am 2026 (583), Sch 8[4] [5]. |
 | Sec 5.30 | Am 2023 (609), Sch 2.21[7]. |
-| Sec 5.33 | Am 2026 (286), Sch 1.8[12]; 2026 (583), Sch 8[6]. |
+| Sec 5.33 | Am 2026 (286), Sch 1.8[12]; 2026 (583), Sch 8[6]; 2026 (621), Sch 1.6[7] [9]. |
 | Sec 5.35 | Am 2024 (92), Sch 1[2]. |
 | Sec 5.37 | Am 2023 (523), Sch 2.6[4] [5]; 2024 (92), Sch 1[2]. |
 | Sec 5.38 | Subst 2023 (369), Sch 1[5]. Am 2023 (609), Sch 2.21[8]. |
@@ -162,19 +167,21 @@ current_from: 2026-10-23
 | Sec 8.3 | Ins 2025 (486), Sch 1[1]. Rep 2026 (286), Sch 1.8[3]. |
 | Sec 8.4 | Ins 2025 (486), Sch 1[1]. |
 | Appendix 1, heading | Subst 2022 (835), Sch 4[23]. |
-| Appendix 1 | Am 2022 (835), Sch 4[23]; 2023 (524), Sch 1.2[2]; 2023 (609), Sch 2.21[16]–[18]; 2024 (92), Sch 1[2]; 2026 (286), Sch 1.8[15]; 2026 (583), Sch 8[9] [10]. |
+| Appendix 1 | Am 2022 (835), Sch 4[23]; 2023 (524), Sch 1.2[2]; 2023 (609), Sch 2.21[16]–[18]; 2024 (92), Sch 1[2]; 2026 (286), Sch 1.8[15]; 2026 (583), Sch 8[9] [10]; 2026 (621), Sch 1.6[7] [9]. |
 | Appendix 2 | Am 2022 (93), Sch 1[1] [2]; 2022 (835), Sch 4[24]; 2023 (524), Sch 1.2[1]; 2024 (92), Sch 1[2]; 2025 (314), Sch 1[2] [3]; 2026 (286), Sch 1.8[16]; 2026 (312), Sch 1[3]; 2026 (583), Sch 8[11] [12]. |
 | Appendix 3 | Rep 2022 (835), Sch 4[25] (transferred to *State Environmental Planning Policy (Precincts—Central River City) 2021*, Appendix 13). Ins 2026 (312), Sch 1[4]. Am 2026 (286), Sch 1.8[17]. |
-| Appendix 4 | Am 2022 (181), cl 5; 2022 (835), Sch 4[24]; 2023 (524), Sch 1.2[1]; 2024 (92), Sch 1[2]; 2026 (6), Sch 1[1]–[3]; 2026 (175), Sch 1; 2026 (286), Sch 1.8[18]; 2026 (312), Sch 1[5]; 2026 (583), Sch 8[13]–[15]. |
-| Appendix 5 | Am 2022 (94), cl 5(2); 2022 (835), Sch 4[24]; 2023 (112), cl 5(1) (2); 2023 (524), Sch 1.2[1]; 2024 (92), Sch 1[2]; 2025 (314), Sch 1[4]–[11]; 2025 (419), Sch 1[1] [2]; 2026 (286), Sch 1.8[19]; 2026 (312), Sch 1[6] [7]; 2026 (583), Sch 8[16]–[18]. |
-| Appendix 6 | Am 2022 (835), Sch 4[24]; 2023 (524), Sch 1.2[1]; 2023 (609), Sch 2.21[19]–[21]; 2024 (92), Sch 1[2]; 2026 (286), Sch 1.8[20]; 2026 (583), Sch 8[19]–[21]. |
-| Appendix 7 | Am 2022 (351), sec 5(1) (2); 2022 (461), Sch 2.2[3]–[8]; 2022 (835), Sch 4[24]; 2023 (120), Sch 2[4]–[7]; 2023 (524), Sch 1.2[1]; 2023 (554), Sch 2.36[3] [4]; 2024 (92), Sch 1[2]–[7]; 2026 (286), Sch 1.8[21] [22]; 2026 (583), Sch 8[22]. |
-| Appendix 8 | Am 2022 (461), Sch 2.2[9]–[14]; 2022 (835), Sch 4[24]; 2023 (120), Sch 2[8]–[10]; 2023 (524), Sch 1.2[1]; 2023 (554), Sch 2.36[3] [4]; 2024 (92), Sch 1[2]–[7]; 2026 (286), Sch 1.8[23] [24]; 2026 (583), Sch 8[23]. |
-| Appendix 9 | Ins 2022 (119), Sch 1[4] (am 2022 (461), Sch 2.3[1]–[3]; 2023 (120), Sch 3[2] [3]). Am 2023 (524), Sch 1.2[1]; 2023 (554), Sch 2.36[4] [5]; 2024 (92), Sch 1[5] [6] [8] [9]; 2026 (286), Sch 1.8[25] [26]; 2026 (583), Sch 8[24]. |
-| Appendix 10 | Ins 2023 (370), Sch 1[8]. Am 2023 (523), Sch 2.6[7] [8]; 2023 (524), Sch 1.2[1]; 2023 (554), Sch 2.36[1] [6]; 2024 (207), Sch 1[2]–[11]; 2025 (486), Sch 1[2]; 2026 (190), Sch 1[1] [2]; 2026 (286), Sch 1.8[27] [28]; 2026 (583), Sch 8[25]. |
-| Appendix 11 | Ins 2024 (207), Sch 1[12]. Am 2024 (269), Sch 1[1] [2]; 2026 (286), Sch 1.8[29] [30]; 2026 (583), Sch 8[26]. |
+| Appendix 4 | Am 2022 (181), cl 5; 2022 (835), Sch 4[24]; 2023 (524), Sch 1.2[1]; 2024 (92), Sch 1[2]; 2026 (6), Sch 1[1]–[3]; 2026 (175), Sch 1; 2026 (286), Sch 1.8[18]; 2026 (312), Sch 1[5]; 2026 (583), Sch 8[13]–[15]; 2026 (621), Sch 1.6[7] [9]. |
+| Appendix 5 | Am 2022 (94), cl 5(2); 2022 (835), Sch 4[24]; 2023 (112), cl 5(1) (2); 2023 (524), Sch 1.2[1]; 2024 (92), Sch 1[2]; 2025 (314), Sch 1[4]–[11]; 2025 (419), Sch 1[1] [2]; 2026 (286), Sch 1.8[19]; 2026 (312), Sch 1[6] [7]; 2026 (583), Sch 8[16]–[18]; 2026 (621), Sch 1.6[7] [9]. |
+| Appendix 6 | Am 2022 (835), Sch 4[24]; 2023 (524), Sch 1.2[1]; 2023 (609), Sch 2.21[19]–[21]; 2024 (92), Sch 1[2]; 2026 (286), Sch 1.8[20]; 2026 (583), Sch 8[19]–[21]; 2026 (621), Sch 1.6[7] [9]. |
+| Appendix 7 | Am 2022 (351), sec 5(1) (2); 2022 (461), Sch 2.2[3]–[8]; 2022 (835), Sch 4[24]; 2023 (120), Sch 2[4]–[7]; 2023 (524), Sch 1.2[1]; 2023 (554), Sch 2.36[3] [4]; 2024 (92), Sch 1[2]–[7]; 2026 (286), Sch 1.8[21] [22]; 2026 (583), Sch 8[22]; 2026 (621), Sch 1.6[7] [9]. |
+| Appendix 8 | Am 2022 (461), Sch 2.2[9]–[14]; 2022 (835), Sch 4[24]; 2023 (120), Sch 2[8]–[10]; 2023 (524), Sch 1.2[1]; 2023 (554), Sch 2.36[3] [4]; 2024 (92), Sch 1[2]–[7]; 2026 (286), Sch 1.8[23] [24]; 2026 (583), Sch 8[23]; 2026 (621), Sch 1.6[7] [9]. |
+| Appendix 9 | Ins 2022 (119), Sch 1[4] (am 2022 (461), Sch 2.3[1]–[3]; 2023 (120), Sch 3[2] [3]). Am 2023 (524), Sch 1.2[1]; 2023 (554), Sch 2.36[4] [5]; 2024 (92), Sch 1[5] [6] [8] [9]; 2026 (286), Sch 1.8[25] [26]; 2026 (583), Sch 8[24]; 2026 (621), Sch 1.6[7] [9]. |
+| Appendix 10, heading | Am 2026 (586), Sch 1[3]. |
+| Appendix 10 | Ins 2023 (370), Sch 1[8]. Am 2023 (523), Sch 2.6[7] [8]; 2023 (524), Sch 1.2[1]; 2023 (554), Sch 2.36[1] [6]; 2024 (207), Sch 1[2]–[11]; 2025 (486), Sch 1[2]; 2026 (190), Sch 1[1] [2]; 2026 (286), Sch 1.8[27] [28]; 2026 (583), Sch 8[25]; 2026 (586), Sch 1[4]–[20]; 2026 (621), Sch 1.6[7] [9] [10]. |
+| Appendix 11 | Ins 2024 (207), Sch 1[12]. Am 2024 (269), Sch 1[1] [2]; 2026 (286), Sch 1.8[29] [30]; 2026 (583), Sch 8[26]; 2026 (621), Sch 1.6[7] [9] [11]–[13]. |
+| Appendix 12 | Ins 2026 (756), Sch 2[3]. |
 | Sch 1, heading | Am 2022 (112), Sch 1.1[50]. |
-| Sch 1 | Am 2022 (112), Sch 1.1[51]; 2022 (206), cl 4(2); 2026 (213), Sch 1[2]. |
+| Sch 1 | Am 2022 (112), Sch 1.1[51]; 2022 (206), cl 4(2); 2026 (213), Sch 1[2]; 2026 (745), Sch 1[3]. |
 | Sch 2, heading | Am 2022 (112), Sch 1.1[52]. |
 | Sch 2 | Am 2022 (112), Sch 1.1[53]. |
 | Sch 3 | Subst 2022 (112), Sch 1.1[54]. Am 2023 (523), Sch 2.6[9]; 2025 (351), Sch 1[2]; 2026 (168), Sch 2[3]. |

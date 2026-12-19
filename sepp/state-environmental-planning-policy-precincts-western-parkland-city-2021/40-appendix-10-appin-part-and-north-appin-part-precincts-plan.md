@@ -1,12 +1,12 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Western Parkland City) 2021"
 document_id: epi-2021-0728
-current_from: 2026-10-23
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Precincts—Western Parkland City) 2021
 
-## Appendix 10 Appin (Part) Precinct Plan
+## Appendix 10 Appin (Part) and North Appin (Part) Precincts Plan
 
 section 3.10
 
@@ -16,7 +16,7 @@ section 3.10
 
 #### 1.1 Name of precinct plan
 
-This precinct plan is the *Appin (Part) Precinct Plan 2023*.
+This precinct plan is the *Appin (Part) and North Appin (Part) Precincts Plan*.
 
 #### 1.1A Commencement
 
@@ -28,14 +28,14 @@ The aims of this precinct plan are as follows—
 
 - (a) to rezone land to allow for development to occur generally in the way envisaged by the growth centre structure plans,
 - (b) to deliver housing choice and affordability by accommodating a wide range of residential dwelling types catering for housing diversity,
-- (c) to guide the nature and scale of future development in the Appin (Part) Precinct to be generally consistent with the growth centre structure plans,
+- (c) to guide the nature and scale of future development in the Appin (Part) and North Appin (Part) Precincts to be generally consistent with the growth centre structure plans,
 - (d) to protect and enhance conservation areas and areas of significant native vegetation and habitat, as well as to establish development controls requiring the assessment of the impact of development on native flora and fauna, including koalas,
-- (e) to rezone land to allow for retail and commercial uses to meet the needs of future residents of the Appin (Part) Precinct,
+- (e) to rezone land to allow for retail and commercial uses to meet the needs of future residents of the Appin (Part) and North Appin (Part) Precincts,
 - (f) to protect and enhance Aboriginal cultural heritage and environmental heritage.
 
 #### 1.3 Land to which precinct plan applies
 
-This precinct plan applies to land in the Appin (Part) Precinct.
+This precinct plan applies to land in the Appin (Part) and North Appin (Part) Precincts.
 
 #### 1.4 Definitions
 
@@ -48,6 +48,8 @@ In this precinct plan—
 - (a) for land within the Wollondilly Shire local government area—Wollondilly Shire Council, or
 - (b) for land within the Campbelltown City local government area—the Campbelltown City Council.
 
+***North Appin (Part) Precinct*** means the land identified as “North Appin (Part) Precinct” on the *Land Application Map*.
+
 #### 1.5 Notes
 
 Notes in this precinct plan are provided for guidance and do not form part of this precinct plan.
@@ -58,9 +60,9 @@ The consent authority for the purposes of this precinct plan is, subject to the 
 
 #### 1.8 Repeal of other local planning instruments applying to land
 
-(1) All local environmental plans and deemed environmental planning instruments applying only to all or part of the Appin (Part) Precinct are repealed.
+(1) All local environmental plans and deemed environmental planning instruments applying only to all or part of the Appin (Part) and North Appin (Part) Precincts are repealed.
 
-(2) All local environmental plans and deemed environmental planning instruments applying to all or part of the Appin (Part) Precinct and to other land cease to apply to the Appin (Part) Precinct.
+(2) All local environmental plans and deemed environmental planning instruments applying to all or part of the Appin (Part) and North Appin (Part) Precincts and to other land cease to apply to the Appin (Part) and North Appin (Part) Precincts.
 
 > **Note—** *Wollondilly Local Environmental Plan 2011* and *Campbelltown Local Environmental Plan 2015* cease to apply to the land to which this precinct plan applies.
 
@@ -68,7 +70,9 @@ The consent authority for the purposes of this precinct plan is, subject to the 
 
 #### 1.8A Savings provision relating to pending development applications
 
-If a development application in relation to the Appin (Part) Precinct was made before the commencement of *Wollondilly Local Environmental Plan 2011 (Amendment No 45)* and the application was not finally determined before the commencement, the application must be determined as if that plan had not commenced.
+(1) If a development application in relation to the Appin (Part) Precinct was made before the commencement of *Wollondilly Local Environmental Plan 2011 (Amendment No 45)* and the application was not finally determined before the commencement, the application must be determined as if that plan had not commenced.
+
+(2) A development application lodged, but not finally determined, before the commencement of *Wollondilly Local Environmental Plan Amendment (North Appin (Part) Precinct) 2026* must be determined as if that plan had not commenced.
 
 #### 1.9 Application of SEPPs
 
@@ -130,7 +134,7 @@ For the purposes of this precinct plan, land is within the zones shown on the *L
 
 #### 2.6 Subdivision—consent requirements
 
-Land in the Appin (Part) Precinct may be subdivided, but only with development consent.
+Land in the Appin (Part) and North Appin (Part) Precincts may be subdivided, but only with development consent.
 
 > **Note 1—** If a subdivision is specified as **exempt development** in an applicable environmental planning instrument, such as this precinct plan or *State Environmental Planning Policy (Exempt and Complying Development Codes) 2008*, the Act enables it to be carried out without development consent.
 
@@ -168,8 +172,8 @@ The demolition of a building or work may be carried out only with development co
 ##### 1 Objectives of zone
 
 - To manage the transition of land from non-urban uses to urban uses.
-- To encourage the development of well-planned and well-serviced new urban communities in accordance with the Appin (Part) Precinct.
-- To ensure a range of uses, and uses located in a way, consistent with the strategic planning for the Appin (Part) Precinct.
+- To encourage the development of well-planned and well-serviced new urban communities in accordance with the Appin (Part) and North Appin (Part) Precincts.
+- To ensure a range of uses, and uses located in a way, consistent with the strategic planning for the Appin (Part) and North Appin (Part) Precincts.
 - To safeguard land used for non-urban purposes from development that could prejudice the use of the land for future urban purposes.
 - To ensure land adjacent to environmental conservation areas is developed in a way that enhances biodiversity outcomes for the precinct.
 
@@ -222,14 +226,14 @@ Any development not specified in item 2 or 3
 - (a) in a strata plan, or
 - (b) that results in a lot that is to be reserved or dedicated for a public purpose.
 
-#### 4.3A Residential density
+#### 4.3A Residential density—Appin (Part) Precinct
 
-(1) [Repealed]
+(1) This section applies to development in the Appin (Part) Precinct.
 
-(2) The density for development for the following purposes must be—
+(2) Development consent must not be granted to development on the land unless the consent authority is satisfied the development will result in a density of—
 
-- (a) for development for the purposes of dwelling houses and dual occupancies—between 15 and 25 dwellings per hectare,
-- (b) for development for the purposes of residential flat buildings, multi dwelling housing, mixed use development, seniors housing and shop top housing—between 25 and 45 dwellings per hectare,
+- (a) for development for the purposes of dwelling houses and dual occupancies—between 15 and 25 dwellings per hectare, or
+- (b) for development for the purposes of residential flat buildings, multi dwelling housing, mixed use development, seniors housing and shop top housing—between 25 and 45 dwellings per hectare, or
 - (c) for development for the purposes of attached dwellings—between 15 and 45 dwellings per hectare.
 
 (3) Subsection (2) does not prevent a subdivision providing for individual dwellings to be on separate lots if the consent authority is satisfied the subdivision does not also involve the creation of additional dwelling entitlements.
@@ -237,6 +241,24 @@ Any development not specified in item 2 or 3
 (4) In this section—
 
 ***density*** means the ratio of the number of dwellings to the area of the land to be occupied by the development, including internal streets and half the width of roads adjoining the development that provide vehicular access to the development, but excluding land used for non-residential purposes.
+
+#### 4.3B Residential density—North Appin (Part) Precinct
+
+(1) This section applies to development in the North Appin (Part) Precinct.
+
+(2) Development consent must not be granted to development on the land unless the consent authority is satisfied the development will result in a density of—
+
+- (a) for development for the purposes of dwelling houses and dual occupancies—at least 10 but not more than 25 dwellings per hectare, or
+- (b) for development for the purposes of residential flat buildings, multi dwelling housing, mixed use development, seniors housing and shop top housing—at least 26 but not more than 55 dwellings per hectare, or
+- (c) for development for the purposes of attached dwellings—at least 12 but not more than 35 dwellings per hectare.
+
+(3) Subsection (2) does not prevent a subdivision providing for individual dwellings to be on separate lots if the consent authority is satisfied the subdivision does not also involve the creation of additional dwelling entitlements.
+
+(4) In this section—
+
+***density*** means the net developable area in hectares of the land on which the development is situated divided by the number of dwellings proposed to be located on the land.
+
+***net developable area*** means the land occupied by the development, including internal streets plus half the width of any adjoining access roads that provide vehicular access, but excluding land that is use for a purpose other than residential accommodation.
 
 #### 4.6 Exceptions to development standards
 
@@ -275,7 +297,7 @@ Any development not specified in item 2 or 3
 
 #### 5.1A Consideration of development applications
 
-Development consent must not be granted to the carrying out of development on land in Appin (Part) Precinct unless the consent authority is satisfied mining operations, within the meaning of the *Mining Act 1992*, have ceased on the land.
+Development consent must not be granted to the carrying out of development on land in Appin (Part) and North Appin (Part) Precincts unless the consent authority is satisfied mining operations, within the meaning of the *Mining Act 1992*, have ceased on the land.
 
 #### 5.2 Classification and reclassification of public land
 
@@ -373,7 +395,7 @@ If development for the purposes of a secondary dwelling is permitted under this 
 
 The objectives of this section are as follows—
 
-- (a) to conserve the environmental heritage of the Appin (Part) Precinct,
+- (a) to conserve the environmental heritage of the Appin (Part) and North Appin (Part) Precincts,
 - (b) to conserve the heritage significance of heritage items and heritage conservation areas, including associated fabric, settings and views,
 - (c) to conserve archaeological sites,
 - (d) to conserve Aboriginal objects and Aboriginal places of heritage significance.
@@ -427,10 +449,7 @@ After considering the heritage significance of a heritage item and the extent of
 
 **(7) Archaeological sites**
 
-The consent authority must, before granting development consent under this section to the carrying out of development on an archaeological site, other than land listed on the State Heritage Register or to which an interim heritage order under the *Heritage Act 1977* applies—
-
-- (a) notify the Heritage Council of its intention to grant consent, and
-- (b) if the Heritage Council provides a response within 28 days after the notice is sent, take the response into consideration.
+The consent authority must, before granting development consent under this section to the carrying out of development on an archaeological site, other than land listed on the State Heritage Register or to which an interim heritage order under the *Heritage Act 1977* applies, consider the impact of the development on the archaeological site.
 
 **(8) Aboriginal places of heritage significance**
 
@@ -439,12 +458,7 @@ The consent authority must, before granting development consent to development i
 - (a) the place, and
 - (b) any Aboriginal object known to be, or reasonably likely to be, located at the place.
 
-**(9) Demolition of nominated State heritage items**
-
-The consent authority must, before granting development consent under this section for the demolition of a nominated State heritage item—
-
-- (a) notify the Heritage Council about the application, and
-- (b) if the Heritage Council provides a response within 28 days after the notice is sent, take the response into consideration.
+(9) [Repealed]
 
 **(10) Conservation incentives**
 
@@ -472,7 +486,7 @@ Bush fire hazard reduction work authorised by the *Rural Fires Act 1997* may be 
 
 #### 6.1 Structure plan
 
-(1) The Planning Secretary may approve a structure plan for the Appin (Part) Precinct.
+(1) The Planning Secretary may approve a structure plan for the Appin (Part) and North Appin (Part) Precincts.
 
 (2) A structure plan must provide for the general layout of the precinct, including by identifying the following—
 
@@ -482,11 +496,16 @@ Bush fire hazard reduction work authorised by the *Rural Fires Act 1997* may be 
 - (d) the land in Zone C2 Environmental Conservation,
 - (e) the proposed height of buildings,
 - (f) the location of educational facilities, roads and transport infrastructure and business and retail premises, if any,
-- (g) the location of at least 108.6ha of open space, including—
+- (g) for the Appin (Part) Precinct—the location of at least 108.6ha of open space, including—
   - (i) at least 52.59ha of open space for active recreation, including playing fields and associated facilities, and
-  - (ii) at least 56.01ha of open space for passive recreation, including parks, gardens, conservation bushland and nature reserves.
+  - (ii) at least 56.01ha of open space for passive recreation, including parks, gardens, conservation bushland and nature reserves,
+- (h) for the North Appin (Part) Precinct—the location of at least 25.47ha of open space, including—
+  - (i) at least 12.33ha of open space for active recreation, including playing fields and associated facilities, and
+  - (ii) at least 13.14ha of open space for passive recreation, including unstructured open space and local park.
 
-(3) The 108.6ha of open space identified in the structure plan under subsection (2)(g) must not include land identified as “koala corridor” on the *Koala Corridors Map*.
+(3) The 108.6ha of open space identified in the structure plan under subsection (2)(g) must not include land identified as “koala habitat corridor” on the *Koala Corridors Map*.
+
+(3A) The open space identified in the structure plan under subsection (2)(h) must not include land identified as “koala habitat corridor” on the *Koala Corridors Map*.
 
 (4) A structure plan may contain other matters the Planning Secretary considers appropriate.
 
@@ -505,6 +524,38 @@ Bush fire hazard reduction work authorised by the *Rural Fires Act 1997* may be 
 - (c) a subdivision of land in a zone in which the erection of structures is prohibited,
 - (d) development on land that is of a minor nature only, if the consent authority is of the opinion that the carrying out of the development would be consistent with the objectives of the zone in which the land is situated.
 
+#### 6.1A Structure plan—North Appin (Part) Precinct with less than 3,000 dwellings
+
+(1) If a structure plan provides for less than 3,000 dwellings to be constructed in the North Appin (Part) Precinct—
+
+- (a) section 6.1(2)(h) does not apply, and
+- (b) the structure plan must identify the location of a relevant area of open space, including active space.
+
+(2) For subsection 1(b)—
+
+- (a) open space is calculated as follows—
+  (Dwellings × Ratio × 2.83) / 1000 = Open space (ha)
+  where—
+  ***Dwellings*** means the number of dwellings the structure plan provides for.
+  ***Ratio*** means—
+  - (a) for low density residential development—3.1, and
+  - (b) for medium density residential development—2.6.
+- (b) active space is calculated as follows—
+  (Dwellings × Ratio × 1.37) / 1000 = Active space (ha)
+  where—
+  ***Dwellings*** means the number of dwellings the structure plan provides for.
+  ***Ratio*** means—
+  - (a) for low density residential development—3.1, and
+  - (b) for medium density residential development—2.6.
+
+(3) The open space identified in the structure plan under subsection (1)(b) must not include land identified as “koala habitat corridor” on the *Koala Corridors Map*.
+
+(4) In this section—
+
+***low density residential development*** means attached dwellings, dual occupancies and dwelling houses.
+
+***medium density residential development*** means mixed use development, multi dwelling housing, residential flat buildings, seniors housing and shop top housing.
+
 #### 6.2 Development control plan
 
 (1) The objective of this section is to ensure that development occurs—
@@ -512,7 +563,7 @@ Bush fire hazard reduction work authorised by the *Rural Fires Act 1997* may be 
 - (a) in a logical and cost-effective manner, in accordance with a staging plan, and
 - (b) only after a development control plan that includes specific controls has been prepared for the land.
 
-(2) Development consent must not be granted to development on land in the Appin (Part) Precinct unless a development control plan that complies with subsection (3) has been prepared for the land.
+(2) Development consent must not be granted to development on land in the Appin (Part) and North Appin (Part) Precincts unless a development control plan that complies with subsection (3) has been prepared for the land.
 
 (3) The development control plan must provide for the following—
 
@@ -540,7 +591,7 @@ Bush fire hazard reduction work authorised by the *Rural Fires Act 1997* may be 
 
 #### 6.6 Public utility infrastructure
 
-(1) Development consent must not be granted to development in the Appin (Part) Precinct unless the consent authority is satisfied—
+(1) Development consent must not be granted to development in the Appin (Part) and North Appin (Part) Precincts unless the consent authority is satisfied—
 
 - (a) public utility infrastructure that is essential for the development is available, or
 - (b) adequate arrangements have been made to make the infrastructure available when it is required.
@@ -650,19 +701,32 @@ Bush fire hazard reduction work authorised by the *Rural Fires Act 1997* may be 
   - (i) will have a gross floor area of at least 50m<sup>2</sup>, and
   - (ii) will be located within 400m walking distance of existing or proposed public transport, retail premises or public open space.
 
-#### 6.13 Environmental facilities prohibited in koala corridor
+#### 6.13 Environmental facilities prohibited in koala habitat corridor
 
-Development for the purposes of environmental facilities is prohibited on land in Zone C2 Environmental Conservation that is identified as “koala corridor” on the *Koala Corridors Map* if the development involves a building.
+Development for the purposes of environmental facilities is prohibited on land in Zone C2 Environmental Conservation that is identified as “koala habitat corridor” on the *Koala Corridors Map* if the development involves a building.
 
 ### Schedule 1 Additional permitted uses
 
 section 2.5
 
-#### 1 Use of transport corridor land
+#### 1 Use of land in infrastructure investigation areas
 
-(1) This section applies to land identified as “Transit Corridor”, “OSO2 Corridor Option” and “Indicative East-West Road” on the *Transport Corridors Map*.
+(1) This section applies to land identified as “Transit Corridor”, “OSO2 Corridor Option” and “Indicative East-West Road” on the *Infrastructure Investigation Areas Map*.
 
 (2) Development for the purposes of roads is permitted with development consent.
+
+(3) In this section—
+
+***Infrastructure Investigation Areas Map*** has the same meaning as in *State Environmental Planning Policy (Transport and Infrastructure) 2021*, section 4.12.
+
+#### 2 Use of certain land in Zone C2 in North Appin (Part) Precinct
+
+(1) This section applies to land in Zone C2 Environmental Conservation that is—
+
+- (a) in the North Appin (Part) Precinct, and
+- (b) not identified as “koala habitat corridor” on the *Koala Corridors Map*.
+
+(2) Development for the purposes of roads and water supply systems is permitted with development consent.
 
 ### Schedule 4 Classification and reclassification of public land
 

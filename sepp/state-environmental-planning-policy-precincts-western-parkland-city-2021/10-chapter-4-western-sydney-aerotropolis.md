@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Western Parkland City) 2021"
 document_id: epi-2021-0728
-current_from: 2026-10-23
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Precincts—Western Parkland City) 2021
@@ -53,19 +53,19 @@ The aims of this Chapter are as follows—
 
 (2) Section 4.40 and Part 4.7, Division 4 also apply to the Western Sydney Aerotropolis.
 
-(3) Section 4.13, Part 4.3 and section 4.27 also apply to land that surrounds—
+(3) Section 4.13 and Part 4.3 also apply to land that surrounds—
 
 - (a) land shown on the *Land Application Map*, and
 - (b) the Western Sydney Aerotropolis.
 
 > **Note 1.** The Western Sydney Aerotropolis comprises 9 precincts—Aerotropolis Core, Northern Gateway, Wianamatta–South Creek, Badgerys Creek, Agribusiness, Dwyer Road, Kemps Creek, North Luddenham and Rossmore. On the commencement of this Chapter, the *Land Application Map* will include Aerotropolis Core, Northern Gateway, Wianamatta–South Creek, Badgerys Creek and Agribusiness precincts only.
 
-> **Note 2.** Part 4.3 contains development controls that relate to Airport safeguards and section 4.27 relates to transport corridors. The provisions apply to surrounding land that—
+> **Note 2.** Part 4.3 contains development controls that relate to Airport safeguards. The provisions apply to surrounding land that—
 >
 > - (a) is shown on maps referred to in the provisions, and
 > - (b) extends to up to 30 kilometres from the Airport.
 
-**s 4.3:** Am 2022 (206), cl 4(1).
+**s 4.3:** Am 2022 (206), cl 4(1); 2026 (621), Sch 1.6[4] [5].
 
 #### 4.4 Relationship with other environmental planning instruments generally
 
@@ -122,7 +122,7 @@ Development for the purposes of extractive industries is prohibited on land show
 
 (5) For the purposes of this Chapter, a map may be in, and may be kept and made available in, electronic or paper form, or both.
 
-**s 4.8:** Am 2024 (585), Sch 2.2[1]
+**s 4.8:** Am 2024 (585), Sch 2.2[1].
 
 #### 4.9 Amendment and replacement of existing maps
 
@@ -371,7 +371,8 @@ Air transport facilities; Airstrips; Amusement centres; Backpackers’ accommoda
   - (ii) the consent authority has considered the *Aviation Safeguarding Guidelines—Western Sydney Aerotropolis and surrounding areas*, as published by the Department in May 2026, and
   - (iii) the consent authority is satisfied that the development—
     - (A) will meet the indoor design sound levels, and
-    - (B) will have a gross floor area of no more than 85m<sup>2</sup>.
+    - (B) will have a gross floor area of no more than 85m<sup>2</sup>, and
+- (c) hotel or motel accommodation on land that is in an ANEC contour of 25–30 if the consent authority is satisfied that the development will meet the indoor design sound levels.
 
 (4A) Subsection (2) does not apply to development for the purposes of subdivision of land in an ANEF or ANEC contour of 20 or greater if the development application was made before 1 October 2020.
 
@@ -391,13 +392,14 @@ Air transport facilities; Airstrips; Amusement centres; Backpackers’ accommoda
 - (d) exhibition villages,
 - (e) funeral homes,
 - (f) hospitals,
+- (f1) hotel or motel accommodation,
 - (g) information and education facilities,
 - (h) places of public worship,
 - (i) residential accommodation,
 - (j) respite day care centres,
 - (k) school-based child care (other than in an existing school).
 
-**s 4.17:** Am 2022 (112), Sch 1.1[7]; 2026 (213), Sch 1[1].
+**s 4.17:** Am 2022 (112), Sch 1.1[7]; 2026 (213), Sch 1[1]; 2026 (745), Sch 1[1] [2].
 
 #### 4.18
 
@@ -691,10 +693,7 @@ The consent authority may require, after considering the heritage significance o
 
 **(8) Archaeological sites**
 
-The consent authority must, before granting consent under this section to the carrying out of development on an archaeological site (other than land listed on the State Heritage Register or to which an interim heritage order under the *Heritage Act 1977* applies)—
-
-- (a) notify the Heritage Council of its intention to grant consent, and
-- (b) take into consideration a response received from the Heritage Council within 28 days after the notice is sent.
+The consent authority must, before granting development consent under this section to the carrying out of development on an archaeological site, other than land listed on the State Heritage Register or to which an interim heritage order under the *Heritage Act 1977* applies, consider the impact of the development on the archaeological site.
 
 **(9) Aboriginal places of heritage significance**
 
@@ -705,12 +704,7 @@ The consent authority must, before granting development consent to development i
   - (i) the place, and
   - (ii) any Aboriginal object known to be, or reasonably likely to be, located at the place.
 
-**(10) Demolition of nominated State heritage items**
-
-The consent authority must, before granting consent under this section for the demolition of a nominated State heritage item—
-
-- (a) notify the Heritage Council about the application, and
-- (b) take into consideration a response received from the Heritage Council within 28 days after the notice is sent.
+(10) [Repealed]
 
 **(11) Conservation incentives**
 
@@ -722,34 +716,13 @@ The consent authority may grant consent to development for any purpose of a buil
 - (d) the proposed development would not adversely affect the heritage significance of the heritage item, including its setting, or the heritage significance of the Aboriginal place of heritage significance, and
 - (e) the proposed development would not have a significant adverse effect on the amenity of the surrounding area.
 
-**s 4.26:** Am 2026 (286), Sch 1.8[10]; 2026 (583), Sch 8[3].
+**s 4.26:** Am 2026 (286), Sch 1.8[10]; 2026 (583), Sch 8[3]; 2026 (621), Sch 1.6[6] [7].
 
-#### 4.27 Transport corridors
+#### 4.27
 
-(1) Development consent must not be granted to the following development unless the consent authority has obtained the concurrence of Transport for NSW—
+[Repealed]
 
-- (a) development on transport corridor land with an estimated development cost of more than $200,000,
-- (b) development that involves the penetration of ground to a depth of at least 2 metres below ground level (existing) on land within 25 metres (measured horizontally) of transport corridor land.
-
-(2) In deciding whether to grant concurrence, Transport for NSW must take into account the following—
-
-- (a) the appropriateness of the development in relation to planned infrastructure on transport corridor land, including the service capability of planned infrastructure and the provision of sustainable transport options,
-- (b) the timing of the carrying out of the proposed development and the timing for constructing infrastructure on transport corridor land,
-- (c) the effect of the development on planned infrastructure, including the additional costs of constructing infrastructure on transport corridor land if the development is carried out.
-
-(3) Development consent must not be granted to development with an estimated development cost of more than $200,000 on land in the 400 metre zone unless the consent authority has consulted Sydney Metro about the following—
-
-- (a) the appropriateness of the development in relation to planned train stations, including the service capability of planned train stations and the provision of sustainable transport options,
-- (b) the timing of the carrying out of the proposed development and the timing for constructing train stations,
-- (c) the effect of the development on planned train stations.
-
-(4) In this section—
-
-***400 metre zone*** means the land within 400 metres of a train station as shown on the *Transport Corridors Map*.
-
-***transport corridor land*** means land shown as “transport corridor land” on the *Transport Corridors Map*.
-
-**s 4.27:** Am 2023 (523), Sch 2.6[3].
+**s 4.27:** Am 2023 (523), Sch 2.6[3]. Rep 2026 (621), Sch 1.6[8].
 
 #### 4.28 Warragamba Pipelines
 

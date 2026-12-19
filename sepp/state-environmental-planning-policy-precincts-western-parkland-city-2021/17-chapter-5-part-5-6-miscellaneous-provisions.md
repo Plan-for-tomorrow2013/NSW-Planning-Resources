@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Western Parkland City) 2021"
 document_id: epi-2021-0728
-current_from: 2026-10-23
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Precincts—Western Parkland City) 2021
@@ -72,10 +72,7 @@ The consent authority may require, after considering the heritage significance o
 
 **(7) Archaeological sites**
 
-The consent authority must, before granting consent under this section to the carrying out of development on an archaeological site (other than land listed on the State Heritage Register or to which an interim heritage order under the *Heritage Act 1977* applies)—
-
-- (a) notify the Heritage Council of its intention to grant consent, and
-- (b) take into consideration any response received from the Heritage Council within 28 days after the notice is sent.
+The consent authority must, before granting development consent under this section to the carrying out of development on an archaeological site, other than land listed on the State Heritage Register or to which an interim heritage order under the *Heritage Act 1977* applies, consider the impact of the development on the archaeological site.
 
 **(8) Aboriginal places of heritage significance**
 
@@ -86,12 +83,7 @@ The consent authority must, before granting development consent to development i
   - (i) the place, and
   - (ii) any Aboriginal object known to be, or reasonably likely to be, located at the place.
 
-**(9) Demolition of nominated State heritage items**
-
-The consent authority must, before granting consent under this section for the demolition of a nominated State heritage item—
-
-- (a) notify the Heritage Council about the application, and
-- (b) take into consideration any response received from the Heritage Council within 28 days after the notice is sent.
+(9) [Repealed]
 
 **(10) Conservation incentives**
 
@@ -103,7 +95,7 @@ The consent authority may grant consent to development for any purpose of a buil
 - (d) the proposed development would not adversely affect the heritage significance of the heritage item, including its setting, or the heritage significance of the Aboriginal place of heritage significance, and
 - (e) the proposed development would not have any significant adverse effect on the amenity of the surrounding area.
 
-**s 5.33:** Am 2026 (286), Sch 1.8[12]; 2026 (583), Sch 8[6].
+**s 5.33:** Am 2026 (286), Sch 1.8[12]; 2026 (583), Sch 8[6]; 2026 (621), Sch 1.6[7] [9].
 
 #### 5.34 Bush fire hazard reduction
 

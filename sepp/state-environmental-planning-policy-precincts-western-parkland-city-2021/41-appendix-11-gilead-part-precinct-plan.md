@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Western Parkland City) 2021"
 document_id: epi-2021-0728
-current_from: 2026-10-23
+current_from: 2026-12-11
 ---
 
 # State Environmental Planning Policy (Precincts—Western Parkland City) 2021
@@ -467,10 +467,7 @@ After considering the heritage significance of a heritage item and the extent of
 
 **(7) Archaeological sites**
 
-The consent authority must, before granting development consent under this section to the carrying out of development on an archaeological site, other than land listed on the State Heritage Register or to which an interim heritage order under the *Heritage Act 1977* applies—
-
-- (a) notify the Heritage Council of its intention to grant consent, and
-- (b) if the Heritage Council provides a response within 28 days after the notice is sent, take the response into consideration.
+The consent authority must, before granting development consent under this section to the carrying out of development on an archaeological site, other than land listed on the State Heritage Register or to which an interim heritage order under the *Heritage Act 1977* applies, consider the impact of the development on the archaeological site.
 
 **(8) Aboriginal places of heritage significance**
 
@@ -479,12 +476,7 @@ The consent authority must, before granting development consent to development i
 - (a) the place, and
 - (b) any Aboriginal object known to be, or reasonably likely to be, located at the place.
 
-**(9) Demolition of nominated State heritage items**
-
-The consent authority must, before granting development consent under this section for the demolition of a nominated State heritage item—
-
-- (a) notify the Heritage Council about the application, and
-- (b) if the Heritage Council provides a response within 28 days after the notice is sent, take the response into consideration.
+(9) [Repealed]
 
 **(10) Conservation incentives**
 
@@ -527,7 +519,7 @@ Bush fire hazard reduction work authorised by the *Rural Fires Act 1997* may be 
   - (ii) at least 8.2ha of open space for passive recreation, including parks, gardens, conservation bushland and nature reserves,
 - (h) a koala underpass on Appin Road.
 
-(3) The 29.1ha of open space identified in the structure plan under subsection (2)(g) must not include land identified as “Koala Corridor” on the *Koala Corridors Map*.
+(3) The 29.1ha of open space identified in the structure plan under subsection (2)(g) must not include land identified as “koala habitat corridor” on the *Koala Corridors Map*.
 
 (4) A structure plan may contain other matters the Planning Secretary considers appropriate.
 
@@ -699,9 +691,9 @@ Bush fire hazard reduction work authorised by the *Rural Fires Act 1997* may be 
   - (i) will have a gross floor area of at least 50m<sup>2</sup>, and
   - (ii) will be located within 400m walking distance of existing or proposed public transport, retail premises or public open space.
 
-#### 6.13 Environmental facilities prohibited in koala corridor
+#### 6.13 Environmental facilities prohibited in koala habitat corridor
 
-Development for the purposes of environmental facilities is prohibited on land in Zone C2 Environmental Conservation that is identified as “Koala Corridor” on the *Koala Corridors Map* if the development involves a building.
+Development for the purposes of environmental facilities is prohibited on land in Zone C2 Environmental Conservation that is identified as “koala habitat corridor” on the *Koala Corridors Map* if the development involves a building.
 
 ### Schedule 1 Additional permitted uses
 
@@ -723,11 +715,15 @@ section 2.5
 - (b) car parks,
 - (c) information and education facilities.
 
-#### 3 Use of transport corridor land in Zone C2
+#### 3 Use of land in infrastructure investigation areas in Zone C2
 
-(1) This section applies to land identified as “Transit Corridor” on the *Transport Corridors Map*.
+(1) This section applies to land identified as “Transit Corridor” on the *Infrastructure Investigation Areas Map*.
 
 (2) Development for the purposes of roads is permitted with development consent.
+
+(3) In this section—
+
+***Infrastructure Investigation Areas Map*** has the same meaning as in *State Environmental Planning Policy (Transport and Infrastructure) 2021*, section 4.12.
 
 ### Schedule 4 Classification and reclassification of public land
 
