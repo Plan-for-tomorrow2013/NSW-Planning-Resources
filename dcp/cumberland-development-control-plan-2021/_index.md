@@ -7,10 +7,10 @@ council_id: NSW-C-CUMBERLAND
 lep: "Cumberland Local Environmental Plan 2021"
 lep_id: LEP-NSW-CUMBERLAND-2021
 authoritative_url: "https://www.cumberland.nsw.gov.au/build/development-control-plans-dcp"
-current_from: 2026-06-05
-chapters: 12
+current_from: 2026-12-09
+chapters: 13
 status: OK
-flow_note: "12 chapter(s) published, 1 not converted."
+flow_note: "13 chapter(s) published, 1 not converted."
 ---
 # Cumberland Development Control Plan 2021
 
@@ -19,6 +19,7 @@ Contents of this DCP as converted. Each chapter is an exact copy of the council'
 | Chapter | Title | Type | Current from | Source | Authoritative URL |
 |---|---|---|---|---|---|
 |  | [Cover and List of Amendments](cover-and-list-of-amendments/_index.md) | Chapter | 2026-06-05 | Cumberland DCP 2021 Cover and List of Amendments - Updated.pdf | https://www.cumberland.nsw.gov.au/sites/default/files/inline-files/Cumberland%20DCP%202021%20Cover%20and%20List%20of%20Amendments%20-%20Updated.pdf |
+|  | [Cumberland Development Control Plan (DCP) 2021](cumberland-development-control-plan-dcp-2021/_index.md) | Chapter | 2026-12-09 | cumberland-dcp-cover and-list-amendments-updated-december-2026.pdf |  |
 |  | [Definitions](definitions/_index.md) | Definitions |  | cumberland-dcp-definitions_0.pdf | https://www.cumberland.nsw.gov.au/sites/default/files/inline-files/cumberland-dcp-definitions_0.pdf |
 | Part A | [Introduction and General Controls](part-a-introduction-and-general-controls/_index.md) | Chapter | 2021-11-05 | cumberland-dcp-part-a-adopted-050423.pdf | https://www.cumberland.nsw.gov.au/sites/default/files/inline-files/cumberland-dcp-part-a-adopted-050423.pdf |
 | Part B | [Development in Residential Zones](part-b-development-in-residential-zones/_index.md) | Chapter |  | Cumberland DCP Part B.pdf | https://www.cumberland.nsw.gov.au/sites/default/files/inline-files/Cumberland%20DCP%20Part%20B%20.pdf |

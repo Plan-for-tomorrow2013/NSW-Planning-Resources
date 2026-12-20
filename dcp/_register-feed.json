@@ -1,13 +1,13 @@
 {
  "feed_version": 1,
- "generated": "2026-12-19T09:44:44+13:00",
+ "generated": "2026-12-21T12:01:20+13:00",
  "master_folder": "00 NSW-Planning-Resources/dcp",
  "match_key": "MDPath",
- "entry_count": 932,
+ "entry_count": 933,
  "counts": {
   "DCP": 37,
   "Stand-alone plan": 3,
-  "Chapter": 780,
+  "Chapter": 781,
   "Supporting guide": 89,
   "Retired (replaced)": 23
  },
@@ -969,11 +969,11 @@
     },
     {
      "FieldName": "Current_x0020_From",
-     "FieldValue": "2026-06-05"
+     "FieldValue": "2026-12-09"
     },
     {
      "FieldName": "Sections",
-     "FieldValue": "Cover and List of Amendments → cover-and-list-of-amendments/\nDefinitions → definitions/\nPart A Introduction and General Controls → part-a-introduction-and-general-controls/\nPart B Development in Residential Zones → part-b-development-in-residential-zones/\nPart C Development in Business Zones → part-c-development-in-business-zones/\nPart D Development in Industrial Zones → part-d-development-in-industrial-zones/\nPart E Other Land Use Based Development Controls → part-e-other-land-use-based-development-controls/\nPart F1 Precinct and Site Specific Development Controls → part-f1-precinct-and-site-specific-development-controls/\nPart F2 Business Site Specific → part-f2-business-site-specific/\nPart F3 Industrial Site Specific → part-f3-industrial-site-specific/\nPart F4 Special Precincts → part-f4-special-precincts/\nPart G Miscellaneous Development Controls → part-g-miscellaneous-development-controls/"
+     "FieldValue": "Cover and List of Amendments → cover-and-list-of-amendments/\nCumberland Development Control Plan 2021 → cumberland-development-control-plan-dcp-2021/\nDefinitions → definitions/\nPart A Introduction and General Controls → part-a-introduction-and-general-controls/\nPart B Development in Residential Zones → part-b-development-in-residential-zones/\nPart C Development in Business Zones → part-c-development-in-business-zones/\nPart D Development in Industrial Zones → part-d-development-in-industrial-zones/\nPart E Other Land Use Based Development Controls → part-e-other-land-use-based-development-controls/\nPart F1 Precinct and Site Specific Development Controls → part-f1-precinct-and-site-specific-development-controls/\nPart F2 Business Site Specific → part-f2-business-site-specific/\nPart F3 Industrial Site Specific → part-f3-industrial-site-specific/\nPart F4 Special Precincts → part-f4-special-precincts/\nPart G Miscellaneous Development Controls → part-g-miscellaneous-development-controls/"
     },
     {
      "FieldName": "LandUses",
@@ -981,7 +981,7 @@
     },
     {
      "FieldName": "Flow_x0020_Note",
-     "FieldValue": "from _index.md · master status: OK · 12 chapter(s) published, 1 not converted."
+     "FieldValue": "from _index.md · master status: OK · 13 chapter(s) published, 1 not converted."
     }
    ],
    "fill_if_blank": [
@@ -23732,6 +23732,76 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/cumberland-development-control-plan-2021/cover-and-list-of-amendments, cover-and-list-of-amendments"
+    }
+   ]
+  },
+  {
+   "MDPath": "cumberland-development-control-plan-2021/cumberland-development-control-plan-dcp-2021",
+   "Title": "DCP-NSW-CUMBERLAND-2021--CUMBERLAND-DEVELOPMENT-CONTROL-PLAN-DCP-2021",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "cumberland-development-control-plan-2021",
+   "ParentDCP": "DCP-NSW-CUMBERLAND-2021",
+   "Counci": "NSW-C-CUMBERLAND",
+   "LEP": "LEP-NSW-CUMBERLAND-2021",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Cumberland Development Control Plan 2021",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Cumberland Development Control Plan 2021"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Cumberland Development Control Plan 2021"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/cumberland-development-control-plan-2021/cumberland-development-control-plan-dcp-2021, cumberland-development-control-plan-dcp-2021"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "cumberland-development-control-plan-2021/cumberland-development-control-plan-dcp-2021"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2026-12-09"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "List of Amendments"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cumberland.nsw.gov.au/build/development-control-plans-dcp"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/cumberland-development-control-plan-2021/cumberland-development-control-plan-dcp-2021, cumberland-development-control-plan-dcp-2021"
     }
    ]
   },
