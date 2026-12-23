@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Industry and Employment) 2021"
 document_id: epi-2021-0723
-current_from: 2026-10-23
+current_from: 2026-12-18
 ---
 
 # State Environmental Planning Policy (Industry and Employment) 2021
@@ -25,6 +25,8 @@ current_from: 2026-10-23
 | **2025** | (723) | *State Environmental Planning Policy Amendment (Central Precinct) 2025*. LW 15.8.2025. Date of commencement, on publication on LW, sec 2. |
 | **2026** | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
 |  | (583) | *State Environmental Planning Policy Amendment (Vegetation) 2026*. LW 23.10.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (621) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) (No 2) 2026*. LW 6.11.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (818) | *State Environmental Planning Policy Amendment (Miscellaneous) 2026*. LW 18.12.2026. Date of commencement, on publication on LW, sec 2. |
 
 ### Table of amendments
 
@@ -40,14 +42,22 @@ current_from: 2026-10-23
 | Sec 2.34 | Am 2023 (523), Sch 2.1[1] [2]. Rep 2026 (286), Sch 1.3[1]. |
 | Sec 2.35 | Am 2023 (523), Sch 2.1[1] [2]. Rep 2026 (286), Sch 1.3[1]. |
 | Sec 2.36 | Am 2022 (112), Sch 2.3. |
-| Sec 2.37 | Subst 2026 (286), Sch 1.3[2]. |
-| Sec 2.42 | Am 2026 (286), Sch 1.3[3]. |
+| Sec 2.37 | Subst 2026 (286), Sch 1.3[2]. Am 2026 (621), Sch 1.2[1]. |
+| Sec 2.42 | Am 2026 (286), Sch 1.3[3]; 2026 (621), Sch 1.2[2] [3]. |
 | Sec 2.43 | Am 2022 (416), Sch 2.4[2][3]. |
 | Sec 2.45 | Am 2022 (416), Sch 2.4[4]; 2023 (524), Sch 1.3[2]; 2023 (609), Sch 2.19[1]. |
+| Sec 3.2 | Am 2026 (818), Sch 1[1]–[4]. |
 | Sec 3.3 | Am 2022 (824), Sch 2.1. |
 | Sec 3.8 | Am 2025 (423), Sch 3[2]. |
+| Sec 3.10 | Am 2026 (818), Sch 1[5]–[7]. |
+| Sec 3.11 | Am 2026 (621), Sch 1.2[4]; 2026 (818), Sch 1[8]. |
+| Sec 3.13 | Am 2026 (818), Sch 1[9]. |
+| Sec 3.14 | Am 2026 (818), Sch 1[8]–[12]. |
 | Sec 3.15 | Am 2026 (286), Sch 1.3[4]. |
 | Sec 3.16 | Rep 2026 (286), Sch 1.3[5]. |
+| Sec 3.27 | Am 2026 (621), Sch 1.2[5]. |
+| Sec 3.30 | Am 2026 (818), Sch 1[13] [14]. |
+| Sec 3.33 | Ins 2026 (818), Sch 1[15]. |
 | Sch 2 | Am 2023 (609), Sch 2.19[2] [3]. |
 | Sch 4 | Am 2023 (523), Sch 2.1[3]; 2023 (554), Sch 2.32[3]; 2026 (286), Sch 1.3[6]; 2026 (583), Sch 4[8]. |
 | Sch 6 | Rep 2022 (723), Sch 6. |

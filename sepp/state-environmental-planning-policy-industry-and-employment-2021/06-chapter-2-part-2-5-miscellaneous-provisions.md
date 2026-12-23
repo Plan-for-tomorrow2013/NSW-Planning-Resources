@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Industry and Employment) 2021"
 document_id: epi-2021-0723
-current_from: 2026-10-23
+current_from: 2026-12-18
 ---
 
 # State Environmental Planning Policy (Industry and Employment) 2021
@@ -166,14 +166,14 @@ In determining a development application that relates to land to which this Chap
 
 (1) The objectives of this section are as follows—
 
-- (a) to provide for the effective and ongoing operation of the airport by ensuring the operation of the airport is not compromised by proposed development that penetrates the prescribed airspace for the airport,
-- (b) to protect the community from undue risk from the operation of the airport.
+- (a) to provide for the effective and ongoing operation of the Airport by ensuring the operation of the Airport is not compromised by proposed development that penetrates the prescribed airspace for the Airport,
+- (b) to protect the community from undue risk from the operation of the Airport.
 
 (2) This section applies to development that will penetrate the prescribed airspace.
 
 (3) Development consent must not be granted to development that will penetrate the prescribed airspace unless the consent authority is satisfied the development will not—
 
-- (a) compromise the operation of the airport, or
+- (a) compromise the operation of the Airport, or
 - (b) cause undue risk to the community.
 
 (4) In this section—
@@ -182,12 +182,12 @@ In determining a development application that relates to land to which this Chap
 
 ***prescribed airspace***, for an airport, means the airspace—
 
-- (a) above a part of an OLS, or TIFPOP surface, for the airport, and
+- (a) above a part of an OLS, or TIFPOP surface, for the Airport, and
 - (b) declared under the *Airports (Protection of Airspace) Regulations 2026*, regulation 9 to be prescribed airspace.
 
 ***TIFPOP surface*** has the same meaning as in the *Airports (Protection of Airspace) Regulations 2026* of the Commonwealth.
 
-**s 2.37:** Subst 2026 (286), Sch 1.3[2].
+**s 2.37:** Subst 2026 (286), Sch 1.3[2]. Am 2026 (621), Sch 1.2[1].
 
 #### 2.38 Development of land adjacent to Airport
 
@@ -301,10 +301,7 @@ The consent authority may require, after considering the heritage significance o
 
 **(7) Archaeological sites**
 
-The consent authority must, before granting consent under this section to the carrying out of development on an archaeological site (other than land listed on the State Heritage Register or to which an interim heritage order under the *Heritage Act 1977* applies)—
-
-- (a) notify the Heritage Council of its intention to grant consent, and
-- (b) take into consideration a response received from the Heritage Council within 28 days after the notice is sent.
+The consent authority must, before granting development consent under this section to the carrying out of development on an archaeological site, other than land listed on the State Heritage Register or to which an interim heritage order under the *Heritage Act 1977* applies, consider the impact of the development on the archaeological site.
 
 **(8) Aboriginal places of heritage significance**
 
@@ -315,12 +312,7 @@ The consent authority must, before granting development consent to development i
   - (i) the place, and
   - (ii) any Aboriginal object known to be, or reasonably likely to be, located at the place.
 
-**(9) Demolition of nominated State heritage items**
-
-The consent authority must, before granting consent under this section for the demolition of a nominated State heritage item—
-
-- (a) notify the Heritage Council about the application, and
-- (b) take into consideration a response received from the Heritage Council within 28 days after the notice is sent.
+(9) [Repealed]
 
 **(10) Conservation incentives**
 
@@ -332,7 +324,7 @@ The consent authority may grant consent to development for any purpose of a buil
 - (d) the proposed development would not adversely affect the heritage significance of the heritage item, including its setting, or the heritage significance of the Aboriginal place of heritage significance, and
 - (e) the proposed development would not have a significant adverse effect on the amenity of the surrounding area.
 
-**s 2.42:** Am 2026 (286), Sch 1.3[3].
+**s 2.42:** Am 2026 (286), Sch 1.3[3]; 2026 (621), Sch 1.2[2] [3].
 
 #### 2.43 Consent for clearing native vegetation
 

@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Industry and Employment) 2021"
 document_id: epi-2021-0723
-current_from: 2026-10-23
+current_from: 2026-12-18
 ---
 
 # State Environmental Planning Policy (Industry and Employment) 2021
@@ -53,14 +53,13 @@ A person must not display an advertisement, except with the consent of the conse
 
 For the purposes of this Chapter, the consent authority is—
 
-- (a) the council of a local government area in the case of an advertisement displayed in the local government area (unless paragraph (c), (d) or (e) applies), or
+- (a) the council of a local government area in the case of an advertisement displayed in the local government area, unless paragraph (c) or (e) applies, or
 - (b) TfNSW in the case of an advertisement displayed on a vessel, or
-- (c) the Minister for Planning in the case of an advertisement displayed by or on behalf of RailCorp, NSW Trains, Sydney Trains, Sydney Metro or TfNSW on a railway corridor, or
-- (d) the Minister for Planning in the case of an advertisement displayed by or on behalf of RMS on—
-  - (i) a road that is a freeway or tollway (under the *Roads Act 1993*) or associated road use land that is adjacent to such a road, or
-  - (ii) a bridge constructed by or on behalf of TfNSW on any road corridor, or
-  - (iii) land that is owned, occupied or managed by TfNSW, or
-- (e) the Minister for Planning in the case of an advertisement displayed on transport corridor land comprising a road known as the Sydney Harbour Tunnel, the Eastern Distributor, the M2 Motorway, the M4 Motorway, the M5 Motorway, the M7 Motorway, the Cross City Tunnel or the Lane Cove Tunnel, or associated road use land that is adjacent to such a road.
+- (c) the Transport Minister for an advertisement displayed by or for NSW Trains, Sydney Trains, Sydney Metro, TfNSW or Transport Asset Manager, or
+- (d) [Repealed]
+- (e) the Transport Minister in the case of an advertisement displayed on transport corridor land comprising a road known as the Sydney Harbour Tunnel, the Eastern Distributor, the M2 Motorway, the M4 Motorway, the M5 Motorway, the M7 Motorway, the Cross City Tunnel or the Lane Cove Tunnel, or associated road use land that is adjacent to such a road.
+
+**s 3.10:** Am 2026 (818), Sch 1[5]–[7].
 
 ##### 3.11 Matters for consideration
 
@@ -70,7 +69,7 @@ For the purposes of this Chapter, the consent authority is—
 - (b) has been assessed by the consent authority in accordance with the assessment criteria in Schedule 5 and the consent authority is satisfied that the proposal is acceptable in terms of its impacts, and
 - (c) satisfies any other relevant requirements of this Chapter.
 
-(2) If the Minister for Planning is the consent authority or section 3.16 or 3.22 applies to the case, the consent authority must not grant consent to an application to display an advertisement to which this Chapter applies unless the advertisement or the advertising structure, as the case requires—
+(2) If the Transport Minister is the consent authority or section 3.22 or *State Environmental Planning Policy (Planning Systems) 2021*, section 4.29 applies to the case, the consent authority must not grant consent to an application to display an advertisement to which this Chapter applies unless the advertisement or the advertising structure, as the case requires—
 
 - (a) is consistent with the objectives of this Chapter as set out in section 3.1(1)(a), and
 - (b) has been assessed by the consent authority in accordance with the assessment criteria in Schedule 5 and in the Guidelines and the consent authority is satisfied that the proposal is acceptable in terms of—
@@ -79,7 +78,9 @@ For the purposes of this Chapter, the consent authority is—
   - (iii) the public benefits to be provided in connection with the display of the advertisement, and
 - (c) satisfies any other relevant requirements of this Chapter.
 
-(3) In addition, if section 3.16 or 3.22 applies to the case, the consent authority must not grant consent unless arrangements that are consistent with the Guidelines have been entered into for the provision of the public benefits to be provided in connection with the display of the advertisement.
+(3) In addition, if section 3.22 or *State Environmental Planning Policy (Planning Systems) 2021*, section 4.29 applies to the case, the consent authority must not grant consent unless arrangements that are consistent with the Guidelines have been entered into for the provision of the public benefits to be provided in connection with the display of the advertisement.
+
+**s 3.11:** Am 2026 (621), Sch 1.2[4]; 2026 (818), Sch 1[8].
 
 ##### 3.12 Duration of consents
 
@@ -115,29 +116,33 @@ For the purposes of this Chapter, the consent authority is—
     - (D) particulars of the goods or services dealt with or provided on the land or premises, or
 - (c) if no such development control plan is in force, unless the advertisement is a notice directing the travelling public to tourist facilities or activities or to places of scientific, historical or scenic interest.
 
-(3) In the case of an application to display an advertisement on transport corridor land when the Minister is the consent authority, the consent authority must not grant consent to display an advertisement on land to which this section applies unless the consent authority is satisfied that the advertisement is consistent with the Guidelines.
+(3) In the case of an application to display an advertisement on transport corridor land when the Transport Minister is the consent authority, the consent authority must not grant consent to display an advertisement on land to which this section applies unless the consent authority is satisfied that the advertisement is consistent with the Guidelines.
 
 (4) Section 3.13(2)(a)(ii) is repealed at the end of 30 June 2023.
+
+**s 3.13:** Am 2026 (818), Sch 1[9].
 
 ##### 3.14 Transport corridor land
 
 (1) Despite section 3.8(1) and the provisions of any other environmental planning instrument, the display of an advertisement on transport corridor land is permissible with development consent in the following cases—
 
-- (a) the display of an advertisement by or on behalf of RailCorp, NSW Trains, Sydney Trains, Sydney Metro or TfNSW on a railway corridor,
+- (a) the display of an advertisement by or on behalf of NSW Trains, Sydney Trains, Sydney Metro, TfNSW or Transport Asset Manager on a railway corridor,
 - (b) the display of an advertisement by or on behalf of TfNSW on—
   - (i) a road that is a freeway or tollway (under the *Roads Act 1993*) or associated road use land that is adjacent to such a road, or
   - (ii) a bridge constructed by or on behalf of TfNSW on any road corridor, or
   - (iii) land that is owned, occupied or managed by TfNSW and that is within 250 metres of a classified road,
 - (c) the display of an advertisement on transport corridor land comprising a road known as the Sydney Harbour Tunnel, the Eastern Distributor, the M2 Motorway, the M4 Motorway, the M5 Motorway, the M7 Motorway, the Cross City Tunnel or the Lane Cove Tunnel, or associated road use land that is adjacent to such a road.
 
-(2) Before determining an application for consent to the display of an advertisement in such a case, the Minister for Planning may appoint a design review panel to provide advice to the Minister concerning the design quality of the proposed advertisement.
+(2) Before determining an application for consent to the display of an advertisement in such a case, the Transport Minister may appoint a design review panel to provide advice to the Transport Minister concerning the design quality of the proposed advertisement.
 
-(3) The Minister must not grant consent to the display of an advertisement in such a case unless—
+(3) The Transport Minister must not grant consent to the display of an advertisement in such a case unless—
 
-- (a) the advice of any design review panel appointed by the Minister has been considered by the Minister, and
-- (b) the Minister is satisfied that the advertisement is consistent with the Guidelines.
+- (a) the advice of any design review panel appointed by the Transport Minister has been considered by the Transport Minister, and
+- (b) the Transport Minister is satisfied that the advertisement is consistent with the Guidelines.
 
-(4) This section does not apply to the display of an advertisement if the Minister determines that display of the advertisement is not compatible with surrounding land use, taking into consideration any relevant provisions of the Guidelines.
+(4) This section does not apply to the display of an advertisement if the Transport Minister determines that display of the advertisement is not compatible with surrounding land use, taking into consideration any relevant provisions of the Guidelines.
+
+**s 3.14:** Am 2026 (818), Sch 1[8]–[12].
 
 ##### 3.15 Advertisements with display area greater than 20 square metres or higher than 8 metres above ground
 
@@ -285,4 +290,6 @@ The consent authority must not grant consent to the display of an advertisement 
 
 If more than one provision of this Division is capable of applying to the display of an advertisement, each such provision applies.
 
-> **Note.** It may be, for example, that section 3.17 will apply to the display of an advertisement in addition to sections 3.15 and 3.16, or that section 3.21 will apply in addition to section 3.15, 3.16 or 3.17.
+> **Note.** It may be, for example, that section 3.17 will apply to the display of an advertisement in addition to section 3.15 or that section 3.21 will apply in addition to section 3.15 or 3.17.
+
+**s 3.27:** Am 2026 (621), Sch 1.2[5].

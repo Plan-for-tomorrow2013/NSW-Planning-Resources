@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Exempt and Complying Development Codes) 2008"
 document_id: epi-2008-0572
-current_from: 2026-12-04
+current_from: 2026-12-18
 ---
 
 # State Environmental Planning Policy (Exempt and Complying Development Codes) 2008
@@ -1682,7 +1682,8 @@ The use of a footway or public open space within the meaning of the *Roads Act 1
 
 - (a) artisan food and drink industries, or
 - (b) farm gate premises, or
-- (c) food and drink premises.
+- (c) food and drink premises, or
+- (d) community facilities used as surf clubs.
 
 (2) To be exempt development, the development must not—
 
@@ -1697,7 +1698,7 @@ The use of a footway or public open space within the meaning of the *Roads Act 1
 
 ***public land*** has the same meaning as in the *Local Government Act 1993* and includes Crown land within the meaning of the *Crown Land Management Act 2016*.
 
-**cl 2.40C:** Ins 2021 (597), Sch 1. Am 2023 (695), Sch 1[1] (am 2023 (704), Sch 1[1]) [2]; 2024 (42), Sch 1.39[7]; 2025 (528), Sch 1[7].
+**cl 2.40C:** Ins 2021 (597), Sch 1. Am 2023 (695), Sch 1[1] (am 2023 (704), Sch 1[1]) [2]; 2024 (42), Sch 1.39[7]; 2025 (528), Sch 1[7]; 2026 (820), Sch 1[1].
 
 ##### 2.40D Development standards
 
@@ -1716,6 +1717,11 @@ The use of a footway or public open space within the meaning of the *Roads Act 1
     - (A) for development carried out in a special entertainment precinct within the meaning of the *Local Government Act 1993*, section 202B—by up to 30%, with a maximum of 100 additional patrons, or
     - (B) for development where subsubparagraph (A) does not apply and the development consent specifies patron capacity of up to 100 patrons—by up to 20%, or
     - (C) for development where subsubparagraph (A) does not apply and the development consent specifies patron capacity of over 100 patrons—by up to 15%, with a maximum of 50 additional patrons, and
+  - (x) for a community facility used as a surf club—
+    - (A) must not be on public land that is a beach or sand dune, and
+    - (B) must not restrict or impede public access, circulation or recreation on surrounding public land, and
+    - (C) must be located within or immediately adjoining the existing building footprint or approved curtilage of the surf club, and
+    - (D) must not include any permanent furniture, and
 - (b) at the end of the use the land must, as far as practicable, be restored to the condition in which it was before the commencement of the use.
 
 > **Note—** Other legal requirements for the consent of the owner of the land and for approvals, licences, permits and authorities still apply. This includes, for example, a requirement for an approval under the *Local Government Act 1993*, section 68.
@@ -1726,7 +1732,7 @@ The use of a footway or public open space within the meaning of the *Roads Act 1
 
 ***associated premises*** means the food and drink premises, farm gate premises or artisan food and drink industries with which the development is associated.
 
-**cl 2.40D:** Ins 2021 (597), Sch 1. Am 2022 (47), Sch 1[4]; 2023 (695), Sch 1[4] [5]; 2025 (528), Sch 1[8]–[10].
+**cl 2.40D:** Ins 2021 (597), Sch 1. Am 2022 (47), Sch 1[4]; 2023 (695), Sch 1[4] [5]; 2025 (528), Sch 1[8]–[10]; 2026 (820), Sch 1[2].
 
 ##### 2.40E
 
@@ -1975,11 +1981,21 @@ The standards specified for that development are that the development must—
   - (ii) from the beginning of 1 February 2024—6am–7pm,
 - (d) in Zones Zone E4, E5, IN1, IN2 or IN3 for all other premises—24 hours a day.
 
+(2A) The trading on or from a relevant rooftop up to 10pm is development specified for this code if the development is carried out in accordance with a precinct management plan.
+
+(2B) Clause 2.46D(b) does not apply to development specified in subclause (2A).
+
 (3) In this clause—
+
+***precinct management plan*** has the same meaning as in the *Local Government Act 1993*, Chapter 8, Part 3.
 
 ***relevant premises*** means boat building and repair facilities and vehicle body repair workshops that are located within 100m of a residential zone.
 
-**cl 2.46C:** Ins 2021 (777), Sch 1[9]. Am 2022 (47), Sch 1[7]; 2022 (768), Sch 1[8]–[11].
+***relevant rooftop*** means the rooftop of a food and drink premises in a Special Entertainment Precinct on which the carrying out of outdoor dining is permitted under a development consent or complying development certificate.
+
+***Special Entertainment Precinct*** has the same meaning as in the *Local Government Act 1993*, Chapter 8, Part 3.
+
+**cl 2.46C:** Ins 2021 (777), Sch 1[9]. Am 2022 (47), Sch 1[7]; 2022 (768), Sch 1[8]–[11]; 2026 (820), Sch 1[3] [4].
 
 ##### 2.46D Development standards
 
@@ -3744,7 +3760,7 @@ The standards specified for that development are as follows—
 
 (1) This Subdivision applies to the following land—
 
-- (a) land that is owned or controlled by a public authority, and
+- (a) land that is owned or controlled by a public authority, or
 - (b) the following major events sites—
   - (i) land identified as “Circular Quay”, “Darling Harbour” or “The Rocks” on the *Sydney Harbour Foreshore Sites Map*,
   - (ii) Lots 1 and 3, DP 876516, being the Overseas Passenger Terminal at Circular Quay,
@@ -3777,7 +3793,7 @@ The standards specified for that development are as follows—
 
 ***Sydney Harbour Foreshore Sites Map*** has the same meaning as in *State Environmental Planning Policy (Precincts—Eastern Harbour City) 2021*, Chapter 2.
 
-**cl 2.125:** Ins 2013 (706), Sch 1 [97]. Am 2022 (72), Sch 1.52[13]; 2022 (826), Sch 1.1[1] [2]; 2025 (423), Sch 2; 2025 (528), Sch 1[17]–[20].
+**cl 2.125:** Ins 2013 (706), Sch 1 [97]. Am 2022 (72), Sch 1.52[13]; 2022 (826), Sch 1.1[1] [2]; 2025 (423), Sch 2; 2025 (528), Sch 1[17]–[20]; 2026 (820), Sch 1[5].
 
 ##### 2.126 Development standards
 

@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Exempt and Complying Development Codes) 2008"
 document_id: epi-2008-0572
-current_from: 2026-12-04
+current_from: 2026-12-18
 ---
 
 # State Environmental Planning Policy (Exempt and Complying Development Codes) 2008
@@ -322,6 +322,8 @@ but does not include any of the following—
 
 ***fruit and produce picking***, by a visitor to farm gate premises, means picking, gathering, selecting or otherwise harvesting fruit, vegetables and other agricultural products from the farm for purchase by the visitor.
 
+***Garbage bin storage enclosure alterations***, for Part 4, means alterations to existing garbage bin storage enclosures associated with residential accommodation.
+
 ***General Development Code*** means the code for complying development set out in Part 4A.
 
 ***General Exempt Development Code*** means the code for exempt development set out in Division 1 of Part 2.
@@ -522,7 +524,7 @@ but does not include any of the following—
 
 (6) Notes and diagrams included in this Policy do not form part of this Policy.
 
-**cl 1.5:** Am 2009 (74), Sch 1 [3]; 2009 (387), Sch 1 [2]–[4]; 2010 (135), Sch 1 [3] [4]; 2010 (656), Sch 1 [3]–[6]; 2012 (670), Sch 2 [1]; 2013 (706), Sch 1 [2]–[12]; 2016 (310), Sch 4.29 [2]; 2017 (269), Sch 1 [1]–[6]; 2017 (270), Sch 1 [2] [3]; 2017 (359), Sch 1 [1] [2]; 2018 (68), Sch 2 [1]; 2018 (106), Sch 2.13; 2018 (132), Sch 1 [1] [2] (am 2018 (370), Sch 1 [1] [2]) [3]–[6]; 2018 (190), Sch 1 [1]–[4]; 2018 (505), Sch 1.3 [1]; 2018 (569), Sch 1 [1]–[5]; 2019 (621), Schs 2.25[1] and 6[1]; 2020 (69), Sch 2.3[1] [2]; 2020 (331), Sch 1[1] [2]; 2020 (696), cl 4(1); 2021 (16), Sch 1[2]–[4]; 2021 (545), Sch 2[1]; 2021 (596), cl 4(1); 2021 (777), Sch 1[1]; 2022 (47), Sch 1[1]; 2022 (72), Sch 1.52[4] [5]; 2022 (593), Sch 1[1]; 2022 (629), Sch 3.11[1]; 2022 (768), Sch 1[1] [2]; 2023 (83), Sch 2.2[1] [2]; 2023 (458), Sch 3.2[1]; 2023 (609), Sch 2.17[1] [2]; 2024 (483), Sch 2[2]; 2025 (355), Sch 1[1]; 2026 (583), Sch 2[1] [2].
+**cl 1.5:** Am 2009 (74), Sch 1 [3]; 2009 (387), Sch 1 [2]–[4]; 2010 (135), Sch 1 [3] [4]; 2010 (656), Sch 1 [3]–[6]; 2012 (670), Sch 2 [1]; 2013 (706), Sch 1 [2]–[12]; 2016 (310), Sch 4.29 [2]; 2017 (269), Sch 1 [1]–[6]; 2017 (270), Sch 1 [2] [3]; 2017 (359), Sch 1 [1] [2]; 2018 (68), Sch 2 [1]; 2018 (106), Sch 2.13; 2018 (132), Sch 1 [1] [2] (am 2018 (370), Sch 1 [1] [2]) [3]–[6]; 2018 (190), Sch 1 [1]–[4]; 2018 (505), Sch 1.3 [1]; 2018 (569), Sch 1 [1]–[5]; 2019 (621), Schs 2.25[1] and 6[1]; 2020 (69), Sch 2.3[1] [2]; 2020 (331), Sch 1[1] [2]; 2020 (696), cl 4(1); 2021 (16), Sch 1[2]–[4]; 2021 (545), Sch 2[1]; 2021 (596), cl 4(1); 2021 (777), Sch 1[1]; 2022 (47), Sch 1[1]; 2022 (72), Sch 1.52[4] [5]; 2022 (593), Sch 1[1]; 2022 (629), Sch 3.11[1]; 2022 (768), Sch 1[1] [2]; 2023 (83), Sch 2.2[1] [2]; 2023 (458), Sch 3.2[1]; 2023 (609), Sch 2.17[1] [2]; 2024 (483), Sch 2[2]; 2025 (355), Sch 1[1]; 2026 (583), Sch 2[1] [2]; 2026 (821), Sch 1[1].
 
 #### 1.6 Interpretation—references to land use zones
 

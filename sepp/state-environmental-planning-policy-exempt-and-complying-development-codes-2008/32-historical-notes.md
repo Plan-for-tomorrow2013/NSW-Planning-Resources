@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Exempt and Complying Development Codes) 2008"
 document_id: epi-2008-0572
-current_from: 2026-12-04
+current_from: 2026-12-18
 ---
 
 # State Environmental Planning Policy (Exempt and Complying Development Codes) 2008
@@ -165,6 +165,8 @@ current_from: 2026-12-04
 |  | (583) | *State Environmental Planning Policy Amendment (Vegetation) 2026*. LW 23.10.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (682) | *State Environmental Planning Policy Amendment (Wallerawang Power Station Precinct) 2026*. LW 27.11.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (722) | *State Environmental Planning Policy (Precincts—Central River City) Amendment (Marsden Park North and West Schofields Precincts) 2026*. LW 4.12.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (820) | *State Environmental Planning Policy Amendment (Vibrant Precincts) 2026*. LW 18.12.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (821) | *State Environmental Planning Policy Amendment (Waste Planning, Electricity Infrastructure and Solar Batteries) 2026*. LW 18.12.2026. Date of commencement, on publication on LW, sec 2. |
 
 ### Table of amendments
 
@@ -173,7 +175,7 @@ current_from: 2026-12-04
 | Cl 1.3 | Am 2010 (135), Sch 1 [1] [2]; 2013 (706), Sch 1 [1]. |
 | Cl 1.4 | Am 2009 (74), Sch 1 [1]; 2009 (91), Sch 3.11; 2009 (387), Sch 1 [1]; 2010 (244), Sch 1 [1]; 2010 (656), Sch 1 [1]; 2016 (310), Sch 4.29 [1]; 2022 (72), Sch 1.52[1] [2]; 2024 (483), Sch 2[1]. |
 | Cl 1.4A | Ins 2009 (74), Sch 1 [2]. Rep 2010 (656), Sch 1 [2]. Ins 2014 (453), Sch 1 [1]. Subst 2017 (270), Sch 1 [1]. Am 2022 (72), Sch 1.52[3]. |
-| Cl 1.5 | Am 2009 (74), Sch 1 [3]; 2009 (387), Sch 1 [2]–[4]; 2010 (135), Sch 1 [3] [4]; 2010 (656), Sch 1 [3]–[6]; 2012 (670), Sch 2 [1]; 2013 (706), Sch 1 [2]–[12]; 2016 (310), Sch 4.29 [2]; 2017 (269), Sch 1 [1]–[6]; 2017 (270), Sch 1 [2] [3]; 2017 (359), Sch 1 [1] [2]; 2018 (68), Sch 2 [1]; 2018 (106), Sch 2.13; 2018 (132), Sch 1 [1] [2] (am 2018 (370), Sch 1 [1] [2]) [3]–[6]; 2018 (190), Sch 1 [1]–[4]; 2018 (505), Sch 1.3 [1]; 2018 (569), Sch 1 [1]–[5]; 2019 (621), Schs 2.25[1] and 6[1]; 2020 (69), Sch 2.3[1] [2]; 2020 (331), Sch 1[1] [2]; 2020 (696), cl 4(1); 2021 (16), Sch 1[2]–[4]; 2021 (545), Sch 2[1]; 2021 (596), cl 4(1); 2021 (777), Sch 1[1]; 2022 (47), Sch 1[1]; 2022 (72), Sch 1.52[4] [5]; 2022 (593), Sch 1[1]; 2022 (629), Sch 3.11[1]; 2022 (768), Sch 1[1] [2]; 2023 (83), Sch 2.2[1] [2]; 2023 (458), Sch 3.2[1]; 2023 (609), Sch 2.17[1] [2]; 2024 (483), Sch 2[2]; 2025 (355), Sch 1[1]; 2026 (583), Sch 2[1] [2]. |
+| Cl 1.5 | Am 2009 (74), Sch 1 [3]; 2009 (387), Sch 1 [2]–[4]; 2010 (135), Sch 1 [3] [4]; 2010 (656), Sch 1 [3]–[6]; 2012 (670), Sch 2 [1]; 2013 (706), Sch 1 [2]–[12]; 2016 (310), Sch 4.29 [2]; 2017 (269), Sch 1 [1]–[6]; 2017 (270), Sch 1 [2] [3]; 2017 (359), Sch 1 [1] [2]; 2018 (68), Sch 2 [1]; 2018 (106), Sch 2.13; 2018 (132), Sch 1 [1] [2] (am 2018 (370), Sch 1 [1] [2]) [3]–[6]; 2018 (190), Sch 1 [1]–[4]; 2018 (505), Sch 1.3 [1]; 2018 (569), Sch 1 [1]–[5]; 2019 (621), Schs 2.25[1] and 6[1]; 2020 (69), Sch 2.3[1] [2]; 2020 (331), Sch 1[1] [2]; 2020 (696), cl 4(1); 2021 (16), Sch 1[2]–[4]; 2021 (545), Sch 2[1]; 2021 (596), cl 4(1); 2021 (777), Sch 1[1]; 2022 (47), Sch 1[1]; 2022 (72), Sch 1.52[4] [5]; 2022 (593), Sch 1[1]; 2022 (629), Sch 3.11[1]; 2022 (768), Sch 1[1] [2]; 2023 (83), Sch 2.2[1] [2]; 2023 (458), Sch 3.2[1]; 2023 (609), Sch 2.17[1] [2]; 2024 (483), Sch 2[2]; 2025 (355), Sch 1[1]; 2026 (583), Sch 2[1] [2]; 2026 (821), Sch 1[1]. |
 | Cl 1.6 | Am 2009 (74), Sch 1 [4]; 2009 (364), Sch 3.5 [1]; 2009 (387), Sch 1 [5]–[8]; 2010 (135), Sch 1 [5]; 2010 (656), Sch 1 [7]; 2011 (83), Sch 2; 2011 (649), Sch 6.1; 2013 (706), Sch 1 [13]–[15]; 2018 (68), Sch 2 [1]; 2021 (777), Sch 1[2]; 2024 (42), Sch 1.39[1]. |
 | Cl 1.7 | Am 2010 (656), Sch 1 [8]. |
 | Cl 1.8 | Am 2009 (74), Sch 1 [5]–[7]; 2009 (364), Sch 3.5 [2]; 2010 (68), Sch 1 [1] [2]; 2010 (375), Sch 2.1 [1]; 2010 (656), Sch 1 [9]; 2011 (600), Sch 1 [1]; 2013 (706), Sch 1 [16]–[18]; 2014 (453), Sch 1 [2]; 2018 (68), Sch 2 [1]; 2022 (72), Sch 1.52[6]–[8]; 2024 (585), Sch 2.1[1]. |
@@ -303,8 +305,8 @@ current_from: 2026-12-04
 | Cl 2.40A | Ins 2013 (706), Sch 1 [63]. |
 | Cl 2.40B | Ins 2013 (706), Sch 1 [63]. Am 2019 (621), Sch 6[7]; 2020 (611), cl 5; 2020 (638), cl 4; 2020 (696), cl 4(2); 2021 (596), cl 4(2); 2023 (83), Sch 2.2[4]. |
 | Part 2, Div 1, Subdiv 20B, 20C | Ins 2021 (597), Sch 1. |
-| Cl 2.40C | Ins 2021 (597), Sch 1. Am 2023 (695), Sch 1[1] (am 2023 (704), Sch 1[1]) [2]; 2024 (42), Sch 1.39[7]; 2025 (528), Sch 1[7]. |
-| Cl 2.40D | Ins 2021 (597), Sch 1. Am 2022 (47), Sch 1[4]; 2023 (695), Sch 1[4] [5]; 2025 (528), Sch 1[8]–[10]. |
+| Cl 2.40C | Ins 2021 (597), Sch 1. Am 2023 (695), Sch 1[1] (am 2023 (704), Sch 1[1]) [2]; 2024 (42), Sch 1.39[7]; 2025 (528), Sch 1[7]; 2026 (820), Sch 1[1]. |
+| Cl 2.40D | Ins 2021 (597), Sch 1. Am 2022 (47), Sch 1[4]; 2023 (695), Sch 1[4] [5]; 2025 (528), Sch 1[8]–[10]; 2026 (820), Sch 1[2]. |
 | Cl 2.40E | Ins 2021 (597), Sch 1. Am 2022 (47), Sch 1[5]; 2022 (321), sec 4(1). Rep 2023 (695), Sch 1[6]. |
 | Part 2, Div 1, Subdiv 20C | Ins 2021 (597), Sch 1. |
 | Cl 2.40F | Ins 2021 (597), Sch 1. Am 2024 (42), Sch 1.39[7]; 2026 (212), Sch 1. |
@@ -329,7 +331,7 @@ current_from: 2026-12-04
 | Cl 2.46A | Ins 2009 (387), Sch 1 [49]. |
 | Cl 2.46B | Ins 2009 (387), Sch 1 [49]. Am 2010 (656), Sch 1 [72]–[74]. |
 | Part 2, Div 1, Subdiv 23B | Ins 2021 (777), Sch 1[9]. |
-| Cl 2.46C | Ins 2021 (777), Sch 1[9]. Am 2022 (47), Sch 1[7]; 2022 (768), Sch 1[8]–[11]. |
+| Cl 2.46C | Ins 2021 (777), Sch 1[9]. Am 2022 (47), Sch 1[7]; 2022 (768), Sch 1[8]–[11]; 2026 (820), Sch 1[3] [4]. |
 | Cl 2.46D | Ins 2021 (777), Sch 1[9]. |
 | Cl 2.47 | Am 2009 (74), Sch 1 [13]; 2010 (656), Sch 1 [25]. |
 | Cl 2.49 | Am 2010 (656), Sch 1 [25]. |
@@ -478,7 +480,7 @@ current_from: 2026-12-04
 | Cl 2.124 | Ins 2013 (706), Sch 1 [97]. |
 | Part 2, Div 3, Subdiv 10, heading | Am 2025 (528), Sch 1[16]. |
 | Part 2, Div 3, Subdiv 10 | Ins 2013 (706), Sch 1 [97]. |
-| Cl 2.125 | Ins 2013 (706), Sch 1 [97]. Am 2022 (72), Sch 1.52[13]; 2022 (826), Sch 1.1[1] [2]; 2025 (423), Sch 2; 2025 (528), Sch 1[17]–[20]. |
+| Cl 2.125 | Ins 2013 (706), Sch 1 [97]. Am 2022 (72), Sch 1.52[13]; 2022 (826), Sch 1.1[1] [2]; 2025 (423), Sch 2; 2025 (528), Sch 1[17]–[20]; 2026 (820), Sch 1[5]. |
 | Cl 2.126 | Ins 2013 (706), Sch 1 [97]. Am 2021 (777), Sch 1[11]; 2025 (528), Sch 1[21] [22]. |
 | Part 2, Div 3, Subdiv 11 | Ins 2013 (706), Sch 1 [97]. |
 | Cl 2.127 | Ins 2013 (706), Sch 1 [97]. Am 2020 No 29, Sch 2.11. |
@@ -832,6 +834,9 @@ current_from: 2026-12-04
 | Part 4, Div 1, Subdiv 2A | Ins 2013 (706), Sch 1 [168]. |
 | Cl 4.4A | Ins 2013 (706), Sch 1 [168]. Am 2021 (16), Sch 1[97]. |
 | Cl 4.4B | Ins 2013 (706), Sch 1 [168]. |
+| Part 4, Div 1, Subdiv 2C | Ins 2026 (821), Sch 1[2]. |
+| Cl 4.4E | Ins 2026 (821), Sch 1[2]. |
+| Cl 4.4F | Ins 2026 (821), Sch 1[2]. |
 | Part 4, Div 1, Subdiv 3 | Ins 2010 (656), Sch 1 [124]. |
 | Cl 4.5 | Ins 2010 (656), Sch 1 [124]. Am 2021 (16), Sch 1[97]. |
 | Cl 4.6 | Ins 2010 (656), Sch 1 [124]. Am 2017 (270), Sch 1 [40]; 2021 (16), Sch 1[98]. |

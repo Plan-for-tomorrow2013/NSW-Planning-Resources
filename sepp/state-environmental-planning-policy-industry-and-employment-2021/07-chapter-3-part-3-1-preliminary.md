@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Industry and Employment) 2021"
 document_id: epi-2021-0723
-current_from: 2026-10-23
+current_from: 2026-12-18
 ---
 
 # State Environmental Planning Policy (Industry and Employment) 2021
@@ -75,12 +75,10 @@ but does not include a wall advertisement.
 
 ***public art policy*** means a policy adopted by a consent authority, in a development control plan or otherwise, that establishes forms and locations for art works in the public domain.
 
-***RailCorp*** means Rail Corporation New South Wales constituted under the *Transport Administration Act 1988*.
-
 ***railway corridor*** means the following land—
 
 - (a) land on which railway track and associated railway infrastructure is located (including stations and platforms),
-- (b) land that is adjacent to land referred to in paragraph (a) and that is owned, occupied or managed by RailCorp or Sydney Metro and used for railway purposes or associated purposes (such as administration, workshop and maintenance facilities and bus interchanges),
+- (b) land that is adjacent to land referred to in paragraph (a) and that is owned, occupied or managed by Sydney Metro or Transport Asset Manager and used for railway purposes or associated purposes (such as administration, workshop and maintenance facilities and bus interchanges),
 - (c) land zoned for railway (including railway corridor) purposes under an environmental planning instrument,
 - (d) land identified as a railway corridor in an approval of a transitional Part 3A project (within the meaning of Schedule 6A to the Act), an approval to carry out State significant infrastructure or a development consent given by the Minister.
 
@@ -104,17 +102,23 @@ but does not include traffic signs or traffic control facilities.
 
 ***Standard Instrument*** means the standard instrument set out in the *Standard Instrument (Local Environmental Plans) Order 2006*.
 
+***Sydney Metro*** means Sydney Metro constituted under the *Transport Administration Act 1988*.
+
 ***Sydney Trains*** means Sydney Trains constituted under the *Transport Administration Act 1988*.
 
 ***TfNSW*** means Transport for NSW constituted under the *Transport Administration Act 1988*.
 
 ***the Act*** means the *Environmental Planning and Assessment Act 1979*.
 
+***Transport Asset Manager*** means Transport Asset Manager of New South Wales constituted under the *Transport Administration Act 1988*, Part 2.
+
 ***transport corridor land*** means the following land—
 
 - (a) land comprising a railway corridor,
 - (b) land comprising a road corridor,
-- (c) land zoned industrial under an environmental planning instrument and owned, occupied or managed by TfNSW, Sydney Metro or RailCorp.
+- (c) land zoned industrial under an environmental planning instrument and owned, occupied or managed by TfNSW, Sydney Metro or Transport Asset Manager.
+
+***Transport Minister*** means the Minister administering the *Transport Administration Act 1988*.
 
 ***wall advertisement*** means an advertisement that is painted on or fixed flat to the wall of a building, but does not include a special promotional advertisement or building wrap advertisement.
 
@@ -125,6 +129,8 @@ but does not include traffic signs or traffic control facilities.
 (3) In this Chapter, a reference to a zone, in relation to an environmental planning instrument, is a reference to an area, reserve or zone (within the meaning of the instrument) identified in the instrument by the words or expressions used in this Chapter to describe the zone or by like descriptions or by descriptions that incorporate any of those words or expressions.
 
 (4) Notes in this Chapter do not form part of it.
+
+**s 3.2:** Am 2026 (818), Sch 1[1]–[4].
 
 #### 3.3 Area of application of this Chapter
 

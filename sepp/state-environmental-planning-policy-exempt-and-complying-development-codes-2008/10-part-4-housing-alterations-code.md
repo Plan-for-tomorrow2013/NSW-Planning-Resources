@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Exempt and Complying Development Codes) 2008"
 document_id: epi-2008-0572
-current_from: 2026-12-04
+current_from: 2026-12-18
 ---
 
 # State Environmental Planning Policy (Exempt and Complying Development Codes) 2008
@@ -137,6 +137,57 @@ External alterations to existing residential accommodation (other than a dwellin
 (4) If the development is for the purpose of an alteration to an existing balcony, deck, patio, terrace or verandah, the development must not increase the floor area or the floor level above ground level (existing) of the development.
 
 **cl 4.4B:** Ins 2013 (706), Sch 1 [168].
+
+**pt 4, div 1, sdiv 2C:** Ins 2026 (821), Sch 1[2].
+
+#### Subdivision 2C Garbage bin storage enclosure alterations
+
+##### 4.4E Specified development
+
+Development for the purposes of garbage bin storage enclosure alterations is development specified for this code if—
+
+- (a) the existing garbage bin storage enclosure area is associated with residential accommodation that—
+  - (i) contains more than 2 dwellings, and
+  - (ii) is on land that is not within a heritage conservation area or a draft heritage conservation area, and
+  - (iii) is on land that is not identified as being within a flood control lot, and
+- (b) the existing garbage bin storage enclosure is not located within a building containing dwellings, and
+- (c) the development will not result in—
+  - (i) the relocation of the existing garbage bin storage enclosure, and
+  - (ii) the erection of a new garbage bin storage enclosure.
+
+**cl 4.4E:** Ins 2026 (821), Sch 1[2].
+
+##### 4.4F Development standards
+
+(1) The standards specified for garbage bin storage enclosure alterations are the following—
+
+- (a) the building resulting from the development must be made from materials and finishes of a similar colour palette and substance to the existing garbage bin storage enclosure,
+- (b) the development must not affect the existing fire resisting components of the building used for the purposes of residential accommodation,
+- (c) the development must not affect the safe evacuation of people from a building containing dwellings,
+- (d) the building resulting from the development must be located at least 1m from the side or rear boundary, or not closer to a boundary than an existing garbage bin storage enclosure,
+- (e) if located forward of the building line of a primary or secondary road frontage, the building resulting from the development—
+  - (i) must be screened by a solid structure that has no individual opening more than 50mm wide, and
+  - (ii) if located on or within 1m of a front boundary—must not exceed 1.2m in height, and
+  - (iii) otherwise—must be at least 1.5m in height,
+- (f) if located forward of the building line, the building resulting from the development must not occupy more than 30% of the length of the primary or secondary road frontage, measured as the total horizontal width of the resulting building parallel to the street frontage,
+- (g) if a development control plan applies to the land that specifies requirements relating to the size or capacity of a garbage bin storage enclosure—the development will satisfy those requirements,
+- (h) the development must direct all stormwater from the building resulting from the development to a gravity fed drainage system connected to—
+  - (i) a public drainage system, or
+  - (ii) an inter-allotment drainage system, or
+  - (iii) an on-site disposal system,
+- (i) the development must not result in the gradient of an access route exceeding—
+  - (i) if there is an existing access route with a gradient that exceeds 1:20—the gradient of the existing access route, or
+  - (ii) otherwise—a gradient of 1:20,
+- (j) the development—
+  - (i) must not reduce the clear width of the existing access route to the existing garbage bin storage enclosure, and
+  - (ii) for bins exceeding 240L—must provide a clear width of not less than 1.2m,
+- (k) access to the building resulting from the development must not include steps.
+
+(2) In this clause—
+
+***access route*** means the route from the building resulting from the development and the road.
+
+**cl 4.4F:** Ins 2026 (821), Sch 1[2].
 
 #### Subdivision 3 Attic conversions
 
