@@ -4,7 +4,7 @@ council: "Bega Valley Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.14"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [RU5]
 tags: [flood, lot-size]
 defined_terms: ["multi dwelling housing", "sewerage system", "water reticulation system"]

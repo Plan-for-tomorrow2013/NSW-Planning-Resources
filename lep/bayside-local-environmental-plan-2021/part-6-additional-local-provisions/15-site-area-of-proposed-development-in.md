@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.15"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 tags: [floor-space-ratio]
 defined_terms: ["Arncliffe Precinct", "Banksia Precinct", "floor space ratio", "public authority", "site area"]
 ---

@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 zone_code: E3
 zone: "Productivity Support"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 zones: [E3]
 tags: [employment-zones, land-use-table]
 ---

@@ -4,7 +4,7 @@ council: "Balranald Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.6"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 tags: [flood, waterways-and-wetlands]
 defined_terms: ["flood mitigation work", "mooring", "river", "watercourse", "waterway"]
 ---

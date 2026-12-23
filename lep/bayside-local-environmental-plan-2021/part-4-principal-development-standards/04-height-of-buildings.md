@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.3"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 tags: [height-of-buildings, seniors-housing]
 defined_terms: ["building height", "Height of Buildings Map", "multi dwelling housing", "residential flat building", "seniors housing", "site area"]
 ---

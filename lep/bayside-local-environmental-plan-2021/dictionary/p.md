@@ -3,7 +3,7 @@ title: "Dictionary — P"
 council: "Bayside Council"
 document_type: LEP
 dictionary_range: "P"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 tags: [dictionary]
 ---
 

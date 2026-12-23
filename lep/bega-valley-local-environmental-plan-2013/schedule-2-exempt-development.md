@@ -3,7 +3,7 @@ title: "Schedule 2 — Exempt development"
 council: "Bega Valley Shire Council"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [RU1, RU2, E1, E2, E3, E4, MU1, C3]
 tags: [agritourism, coastal, complying-development, exempt-development, heritage, heritage-conservation-areas, heritage-items, public-land-classification, subdivision, temporary-uses]
 defined_terms: ["business identification sign", "car park", "community land", "farm gate premises", "heritage conservation area", "heritage item", "public land", "public reserve", "retail premises", "signage", "the Act"]

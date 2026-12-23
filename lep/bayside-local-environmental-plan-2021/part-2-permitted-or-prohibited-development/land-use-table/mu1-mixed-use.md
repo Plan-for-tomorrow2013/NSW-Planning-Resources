@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 zone_code: MU1
 zone: "Mixed Use"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 zones: [MU1]
 tags: [land-use-table, mixed-use-zones]
 ---

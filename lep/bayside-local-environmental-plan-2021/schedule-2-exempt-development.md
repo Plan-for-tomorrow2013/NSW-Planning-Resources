@@ -3,7 +3,7 @@ title: "Schedule 2 — Exempt development"
 council: "Bayside Council"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 tags: [complying-development, exempt-development, heritage, heritage-conservation-areas, heritage-items]
 defined_terms: ["heritage conservation area", "heritage item", "the Act"]
 ---

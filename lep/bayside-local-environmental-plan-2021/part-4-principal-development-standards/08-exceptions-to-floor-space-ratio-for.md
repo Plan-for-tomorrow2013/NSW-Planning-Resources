@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.4A"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 tags: [dual-occupancy, dwelling-houses, floor-space-ratio]
 defined_terms: ["attached dwelling", "dwelling house", "floor space ratio", "Floor Space Ratio Map", "semi-detached dwelling"]
 ---

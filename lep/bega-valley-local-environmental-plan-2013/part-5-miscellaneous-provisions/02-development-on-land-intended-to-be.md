@@ -4,7 +4,7 @@ council: "Bega Valley Shire Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.1A"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [C1, C2]
 defined_terms: ["Land Reservation Acquisition Map"]
 ---

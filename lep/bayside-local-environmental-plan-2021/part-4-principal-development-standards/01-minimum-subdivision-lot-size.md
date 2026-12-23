@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 zones: [R2, R3]
 tags: [community-title, dual-occupancy, lot-size, strata-title, subdivision]
 defined_terms: ["attached dwelling", "dual occupancy", "dwelling", "Lot Size Map", "multi dwelling housing", "semi-detached dwelling"]

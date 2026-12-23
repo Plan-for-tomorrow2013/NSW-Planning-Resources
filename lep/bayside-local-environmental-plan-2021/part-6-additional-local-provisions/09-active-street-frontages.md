@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.9"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 defined_terms: ["Active Street Frontages Map", "business premises", "medical centre", "mixed use development", "residential accommodation", "retail premises"]
 ---
 

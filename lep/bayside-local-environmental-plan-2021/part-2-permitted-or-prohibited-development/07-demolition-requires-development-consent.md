@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.7"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 tags: [complying-development, exempt-development]
 defined_terms: ["the Act"]
 ---

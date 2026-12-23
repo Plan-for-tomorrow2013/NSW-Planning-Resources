@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.4"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 zones: [R2, R3, R4]
 tags: [floor-space-ratio, seniors-housing]
 defined_terms: ["commercial premises", "floor space ratio", "Floor Space Ratio Map", "gross floor area", "multi dwelling housing", "residential accommodation", "residential flat building", "seniors housing", "site area"]

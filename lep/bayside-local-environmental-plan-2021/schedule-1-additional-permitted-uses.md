@@ -3,7 +3,7 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Bayside Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 zones: [R2, R3, E1, E3, E4]
 tags: [additional-permitted-uses, airports-and-airspace, tourist-accommodation]
 defined_terms: ["Additional Permitted Uses Map", "advertising structure", "airport", "business premises", "car park", "commercial premises", "depot", "educational establishment", "entertainment facility", "food and drink premises", "function centre", "garden centre", "gross floor area", "hardware and building supplies", "kiosk", "landscaping material supplies", "office premises", "public administration building", "recreation area", "registered club", "residential accommodation", "residential flat building", "restaurant or cafe", "restricted premises", "retail premises", "service station", "serviced apartment", "sex services premises", "storage premises", "tourist and visitor accommodation", "transport depot", "vehicle body repair workshop", "vehicle repair station", "warehouse or distribution centre", "waste or resource transfer station"]

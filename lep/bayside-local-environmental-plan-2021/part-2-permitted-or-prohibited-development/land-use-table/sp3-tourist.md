@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 zone_code: SP3
 zone: "Tourist"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 zones: [SP3]
 tags: [land-use-table, special-purpose-zones]
 ---

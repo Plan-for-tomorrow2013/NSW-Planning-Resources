@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.8A"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 tags: [savings-and-transitional]
 ---
 

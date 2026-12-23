@@ -4,7 +4,7 @@ council: "Berrigan Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1B"
-last_verified: 2026-08-28
+last_verified: 2026-12-18
 zones: [RU5]
 tags: [dual-occupancy, lot-size]
 defined_terms: ["dual occupancy", "dwelling", "multi dwelling housing", "residential flat building"]

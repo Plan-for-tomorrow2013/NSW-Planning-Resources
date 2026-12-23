@@ -1,7 +1,7 @@
 ---
 title: "Balranald Local Environmental Plan 2010"
 document_id: epi-2010-0363
-current_from: 2026-07-01
+current_from: 2026-12-18
 council: "Balranald Shire Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Balranald Shire Council"
 - Instrument number: [2010-363]
 - Made: 2010-07-09
 - Gazette reference: LW 9 July 2010
-- This version valid from: 2026-07-01
-- Latest amendment included: epi-2026-0285 epi-2026-0286
+- This version valid from: 2026-12-18
+- Latest amendment included: epi-2026-0812
 
 ## Parts
 

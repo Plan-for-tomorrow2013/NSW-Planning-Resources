@@ -4,7 +4,7 @@ council: "Bega Valley Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.16"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [R2]
 tags: [flood, lot-size]
 defined_terms: ["co-living housing", "coastal hazard", "multi dwelling housing", "sewerage system", "water reticulation system"]

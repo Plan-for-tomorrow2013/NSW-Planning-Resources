@@ -4,7 +4,7 @@ council: "Balranald Shire Council"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.1"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [RU1, RU3, RU4, RU5, C1, W1, W2]
 tags: [waterways-and-wetlands]
 defined_terms: ["waterway"]

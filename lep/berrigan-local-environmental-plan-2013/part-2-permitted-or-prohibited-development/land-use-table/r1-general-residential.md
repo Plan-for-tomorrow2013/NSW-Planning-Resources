@@ -4,7 +4,7 @@ council: "Berrigan Shire Council"
 document_type: LEP
 zone_code: R1
 zone: "General Residential"
-last_verified: 2026-08-28
+last_verified: 2026-12-18
 zones: [R1]
 tags: [land-use-table, residential-zones]
 ---

@@ -3,7 +3,7 @@ title: "Schedule 2 — Exempt development"
 council: "Berrigan Shire Council"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-08-28
+last_verified: 2026-12-18
 zones: [E4]
 tags: [complying-development, exempt-development]
 defined_terms: ["advertisement", "advertising structure", "building identification sign", "business identification sign", "ground level (existing)", "public land", "school", "the Act"]

@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.1A"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 zones: [R2, R3, R4, E1, MU1, SP2, RE1]
 defined_terms: ["Land Reservation Acquisition Map"]
 ---

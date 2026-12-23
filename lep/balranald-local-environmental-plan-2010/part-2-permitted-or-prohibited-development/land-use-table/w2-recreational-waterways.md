@@ -4,7 +4,7 @@ council: "Balranald Shire Council"
 document_type: LEP
 zone_code: W2
 zone: "Recreational Waterways"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [W2]
 tags: [land-use-table, waterway-zones]
 ---

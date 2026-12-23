@@ -3,7 +3,7 @@ title: "Dictionary — O"
 council: "Balranald Shire Council"
 document_type: LEP
 dictionary_range: "O"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 tags: [dictionary]
 ---
 

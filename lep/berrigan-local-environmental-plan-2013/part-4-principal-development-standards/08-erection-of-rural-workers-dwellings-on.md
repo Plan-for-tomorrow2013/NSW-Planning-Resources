@@ -4,7 +4,7 @@ council: "Berrigan Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2B"
-last_verified: 2026-08-28
+last_verified: 2026-12-18
 zones: [RU1, C3]
 tags: [dwelling-houses]
 defined_terms: ["agriculture", "dwelling house", "rural industry", "rural worker's dwelling"]

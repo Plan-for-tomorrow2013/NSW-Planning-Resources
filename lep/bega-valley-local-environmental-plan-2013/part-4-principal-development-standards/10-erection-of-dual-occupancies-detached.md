@@ -4,7 +4,7 @@ council: "Bega Valley Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2D"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [RU1, RU2]
 tags: [biodiversity, dual-occupancy]
 defined_terms: ["agriculture", "biodiversity", "dual occupancy (detached)", "dwelling"]

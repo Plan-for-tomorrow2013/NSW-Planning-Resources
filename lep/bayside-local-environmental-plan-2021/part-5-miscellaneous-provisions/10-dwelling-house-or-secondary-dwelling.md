@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.9"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 zones: [RU4, R2, R3, R4]
 tags: [dwelling-houses, secondary-dwellings]
 defined_terms: ["dwelling house", "secondary dwelling"]

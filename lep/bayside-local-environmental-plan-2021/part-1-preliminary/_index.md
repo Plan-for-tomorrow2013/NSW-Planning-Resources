@@ -2,7 +2,7 @@
 title: "Part 1 — Preliminary"
 council: "Bayside Council"
 document_type: LEP
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 ---
 
 # Part 1 — Preliminary

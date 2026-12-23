@@ -4,7 +4,7 @@ council: "Balranald Shire Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.1"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [C1]
 tags: [land-acquisition]
 defined_terms: ["Land Reservation Acquisition Map", "the Act"]

@@ -2,7 +2,7 @@
 title: "Part 5 — Miscellaneous provisions"
 council: "Bega Valley Shire Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 ---
 
 # Part 5 — Miscellaneous provisions
@@ -36,3 +36,4 @@ last_verified: 2026-07-01
 | 5.23 | Public bushland | [24-public-bushland.md](24-public-bushland.md) |
 | 5.24 | Farm stay accommodation | [25-farm-stay-accommodation.md](25-farm-stay-accommodation.md) |
 | 5.25 | Farm gate premises | [26-farm-gate-premises.md](26-farm-gate-premises.md) |
+| 5.26 | Waste minimisation and resource recovery | [27-waste-minimisation-and-resource-recovery.md](27-waste-minimisation-and-resource-recovery.md) |

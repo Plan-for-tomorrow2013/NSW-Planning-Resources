@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 zone_code: RE1
 zone: "Public Recreation"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 zones: [RE1]
 tags: [land-use-table, recreation-zones]
 ---

@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.12"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 zones: [R2, R3, RE1]
 defined_terms: ["centre-based child care facility", "community facility", "place of public worship", "school", "sex services premises"]
 ---

@@ -4,7 +4,7 @@ council: "Berrigan Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.8"
-last_verified: 2026-08-28
+last_verified: 2026-12-18
 tags: [airports-and-airspace]
 defined_terms: ["airport", "Obstacle Limitation Surface Map"]
 ---

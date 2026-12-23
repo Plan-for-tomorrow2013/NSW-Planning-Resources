@@ -4,7 +4,7 @@ council: "Berrigan Shire Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.16"
-last_verified: 2026-08-28
+last_verified: 2026-12-18
 zones: [RU1, R5, C3]
 tags: [existing-use, subdivision]
 defined_terms: ["dwelling"]

@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Berrigan Shire Council"
 document_type: LEP
-last_verified: 2026-08-28
+last_verified: 2026-12-18
 ---
 
 # Amendment history
 
-50 instruments have amended this LEP.
+51 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -63,6 +63,7 @@ last_verified: 2026-08-28
 | 2026 | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
 |  | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
 |  | (482) | *Berrigan Local Environmental Plan 2013 (Amendment No 6)*. LW 28.8.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (812) | *Standard Instrument (Local Environmental Plans) Amendment (Waste Planning, Electricity Infrastructure and Solar Batteries) Order 2026*. LW 18.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 

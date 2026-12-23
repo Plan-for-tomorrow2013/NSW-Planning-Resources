@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 zone_code: R4
 zone: "High Density Residential"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 zones: [R4]
 tags: [land-use-table, residential-zones]
 ---

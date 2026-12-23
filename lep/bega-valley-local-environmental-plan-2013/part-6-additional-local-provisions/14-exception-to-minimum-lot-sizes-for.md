@@ -4,7 +4,7 @@ council: "Bega Valley Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.15"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [R2]
 tags: [flood, lot-size, subdivision]
 defined_terms: ["coastal hazard", "Lot Size Map", "sewerage system", "water reticulation system"]

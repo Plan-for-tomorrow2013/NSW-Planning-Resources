@@ -3,7 +3,7 @@ title: "Schedule 6 — Pond-based and tank-based aquaculture"
 council: "Balranald Shire Council"
 document_type: LEP
 clause: "Schedule 6 (Clause 5.19)"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 tags: [aquaculture, biodiversity, flood, waterways-and-wetlands]
 defined_terms: ["aquaculture", "biodiversity", "pond-based aquaculture", "river", "tank-based aquaculture", "watercourse", "wetland"]
 ---

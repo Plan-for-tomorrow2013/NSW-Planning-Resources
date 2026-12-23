@@ -4,7 +4,7 @@ council: "Bega Valley Shire Council"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.9"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 defined_terms: ["the Act"]
 ---
 

@@ -4,7 +4,7 @@ council: "Berrigan Shire Council"
 document_type: LEP
 zone_code: R5
 zone: "Large Lot Residential"
-last_verified: 2026-08-28
+last_verified: 2026-12-18
 zones: [R5]
 tags: [land-use-table, residential-zones]
 ---

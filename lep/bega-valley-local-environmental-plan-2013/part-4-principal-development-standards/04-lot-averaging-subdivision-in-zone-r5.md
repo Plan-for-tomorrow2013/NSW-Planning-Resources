@@ -4,7 +4,7 @@ council: "Bega Valley Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1B"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [R5, C3, C4]
 tags: [community-title, lot-size, subdivision]
 defined_terms: ["residential accommodation"]

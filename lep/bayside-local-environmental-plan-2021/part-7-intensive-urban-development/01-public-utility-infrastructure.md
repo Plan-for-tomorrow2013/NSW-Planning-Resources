@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 part: "7 — Intensive urban development"
 clause: "7.1"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 defined_terms: ["intensive urban development area"]
 ---
 

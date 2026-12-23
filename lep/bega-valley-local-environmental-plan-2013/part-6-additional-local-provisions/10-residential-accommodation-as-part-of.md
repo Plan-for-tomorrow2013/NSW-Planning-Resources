@@ -4,7 +4,7 @@ council: "Bega Valley Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.11"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [E1, E2]
 tags: [dual-occupancy, dwelling-houses, strata-title, subdivision]
 defined_terms: ["amusement centre", "commercial premises", "dwelling house", "Local Clauses Map", "mixed use development", "multi dwelling housing", "residential flat building"]

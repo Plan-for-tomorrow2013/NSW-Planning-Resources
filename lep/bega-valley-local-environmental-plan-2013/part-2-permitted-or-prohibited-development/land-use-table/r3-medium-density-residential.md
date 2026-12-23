@@ -4,7 +4,7 @@ council: "Bega Valley Shire Council"
 document_type: LEP
 zone_code: R3
 zone: "Medium Density Residential"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [R3]
 tags: [land-use-table, residential-zones]
 ---

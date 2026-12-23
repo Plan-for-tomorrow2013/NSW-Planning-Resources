@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.3"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 tags: [bushland, flood, groundwater, waterways-and-wetlands]
 defined_terms: ["waterway"]
 ---

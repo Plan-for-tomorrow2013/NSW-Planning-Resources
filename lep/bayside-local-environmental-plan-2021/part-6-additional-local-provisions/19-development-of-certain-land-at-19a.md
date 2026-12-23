@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.20"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 defined_terms: ["food and drink premises", "gross floor area", "hotel or motel accommodation", "office premises", "serviced apartment"]
 ---
 

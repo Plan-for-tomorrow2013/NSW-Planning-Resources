@@ -4,7 +4,7 @@ council: "Bega Valley Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.10"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 defined_terms: ["commercial premises", "Local Clauses Map", "retail premises"]
 ---
 

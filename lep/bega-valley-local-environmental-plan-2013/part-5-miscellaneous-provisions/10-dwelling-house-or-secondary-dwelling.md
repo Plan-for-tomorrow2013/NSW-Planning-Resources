@@ -4,7 +4,7 @@ council: "Bega Valley Shire Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.9"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [RU1, RU2, RU4, RU5, R2, R3, R5, MU1, C3, C4]
 tags: [dwelling-houses, secondary-dwellings]
 defined_terms: ["dwelling house", "secondary dwelling"]

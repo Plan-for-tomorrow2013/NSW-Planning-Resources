@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.3A"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 tags: [height-of-buildings]
 defined_terms: ["building height", "ground level (existing)", "Height of Buildings Map"]
 ---

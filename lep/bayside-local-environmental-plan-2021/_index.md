@@ -1,7 +1,7 @@
 ---
 title: "Bayside Local Environmental Plan 2021"
 document_id: epi-2021-0498
-current_from: 2026-09-25
+current_from: 2026-12-18
 council: "Bayside Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Bayside Council"
 - Instrument number: [2021-498]
 - Made: 2021-08-27
 - Gazette reference: LW 27 August 2021
-- This version valid from: 2026-09-25
-- Latest amendment included: epi-2026-0532
+- This version valid from: 2026-12-18
+- Latest amendment included: epi-2026-0812
 
 ## Parts
 

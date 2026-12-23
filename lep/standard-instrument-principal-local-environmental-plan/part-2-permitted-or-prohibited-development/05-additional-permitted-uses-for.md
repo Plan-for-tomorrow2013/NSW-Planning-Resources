@@ -1,0 +1,24 @@
+---
+title: "Clause 2.5 Additional permitted uses for particular land [compulsory]"
+council: "Standard Instrument—Principal"
+document_type: LEP
+part: "2 — Permitted or prohibited development"
+clause: "2.5"
+last_verified: 2026-12-18
+tags: [additional-permitted-uses]
+---
+
+# 2.5 Additional permitted uses for particular land [compulsory]
+
+**(1)**
+Development on particular land that is described or referred to in Schedule 1 may be carried out—
+- (a) with development consent, or
+- (b) if the Schedule so provides—without development consent,
+in accordance with the conditions (if any) specified in that Schedule in relation to that development.
+
+**(2)**
+This clause has effect despite anything to the contrary in the Land Use Table or other provision of this Plan.
+
+> Note: While this clause and Schedule 1 are compulsory, it is not compulsory to include any items in the Schedule when the Plan is first made.
+
+> Note: A type of development may be included in Schedule 1 only if it is a type of development listed in Direction 5 at the beginning of the Land Use Table.

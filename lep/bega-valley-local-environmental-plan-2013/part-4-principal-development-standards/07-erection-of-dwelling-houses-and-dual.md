@@ -4,7 +4,7 @@ council: "Bega Valley Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2A"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [RU1, RU2, RU4, R5, C3, C4]
 tags: [dual-occupancy, dwelling-houses, existing-use, lot-size, subdivision]
 defined_terms: ["dual occupancy", "dwelling", "dwelling house", "Lot Size Map", "Original Holdings Map", "public reserve"]

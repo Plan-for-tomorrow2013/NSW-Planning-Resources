@@ -3,7 +3,7 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Bega Valley Shire Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [E1, E2]
 tags: [additional-permitted-uses, airports-and-airspace, aquaculture, dual-occupancy, dwelling-houses, seniors-housing, tourist-accommodation]
 defined_terms: ["Additional Permitted Uses Map", "airport", "aquaculture", "commercial premises", "dwelling house", "function centre", "landscaping material supplies", "multi dwelling housing", "neighbourhood shop", "residential accommodation", "residential flat building", "retail premises", "rural supplies", "seniors housing", "service station", "specialised retail premises", "storage premises", "timber yard", "tourist and visitor accommodation", "transport depot", "truck depot", "vehicle repair station", "vehicle sales or hire premises", "waste disposal facility"]

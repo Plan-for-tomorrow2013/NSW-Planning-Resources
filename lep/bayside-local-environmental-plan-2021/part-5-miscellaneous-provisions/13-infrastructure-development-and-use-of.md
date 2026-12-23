@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.12"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 tags: [exempt-development]
 defined_terms: ["public authority"]
 ---

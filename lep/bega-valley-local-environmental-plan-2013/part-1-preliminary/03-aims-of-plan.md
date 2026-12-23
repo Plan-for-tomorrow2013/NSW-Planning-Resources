@@ -4,7 +4,7 @@ council: "Bega Valley Shire Council"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.2"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 tags: [biodiversity]
 defined_terms: ["biodiversity", "ecologically sustainable development", "native vegetation", "the Act", "wetland"]
 ---

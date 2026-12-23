@@ -4,7 +4,7 @@ council: "Bega Valley Shire Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.3"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [RU1, RU2, RU3, SP1, SP2, RE1, RE2, C1, C2, C3, C4, W1, W2, W3]
 tags: [waterways-and-wetlands, zone-boundaries]
 defined_terms: ["coastal zone", "restricted premises", "sex services"]

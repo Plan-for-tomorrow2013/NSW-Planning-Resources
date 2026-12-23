@@ -4,7 +4,7 @@ council: "Bega Valley Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1A"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [RU5, R2]
 tags: [complying-development, dual-occupancy, lot-size, secondary-dwellings]
 defined_terms: ["multi dwelling housing", "secondary dwelling"]

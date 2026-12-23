@@ -4,7 +4,7 @@ council: "Berrigan Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.10"
-last_verified: 2026-08-28
+last_verified: 2026-12-18
 tags: [essential-services]
 ---
 

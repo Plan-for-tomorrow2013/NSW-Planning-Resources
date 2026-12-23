@@ -3,7 +3,7 @@ title: "Dictionary — I"
 council: "Bayside Council"
 document_type: LEP
 dictionary_range: "I"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 tags: [dictionary]
 ---
 

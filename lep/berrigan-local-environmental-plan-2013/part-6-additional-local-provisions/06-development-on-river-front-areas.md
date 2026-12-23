@@ -4,7 +4,7 @@ council: "Berrigan Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.7"
-last_verified: 2026-08-28
+last_verified: 2026-12-18
 zones: [RU1, R5, RE2, C3]
 tags: [heritage, waterways-and-wetlands]
 defined_terms: ["boat launching ramp", "boat shed", "environmental protection works", "extensive agriculture", "intensive plant agriculture", "marina", "recreation area", "water recreation structure", "wetland"]

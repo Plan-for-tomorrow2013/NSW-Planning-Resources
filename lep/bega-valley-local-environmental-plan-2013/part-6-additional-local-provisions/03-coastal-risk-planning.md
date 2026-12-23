@@ -4,7 +4,7 @@ council: "Bega Valley Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.4"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 tags: [coastal]
 defined_terms: ["coastal hazard", "coastal zone"]
 ---

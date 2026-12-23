@@ -4,7 +4,7 @@ council: "Bega Valley Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.20"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [RU5, R2, R3, E1, E2, MU1]
 defined_terms: ["dwelling", "multi dwelling housing", "residential accommodation", "residential flat building", "shop top housing"]
 ---

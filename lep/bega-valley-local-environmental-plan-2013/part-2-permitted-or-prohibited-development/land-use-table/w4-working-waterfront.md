@@ -4,7 +4,7 @@ council: "Bega Valley Shire Council"
 document_type: LEP
 zone_code: W4
 zone: "Working Waterfront"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [W4]
 tags: [land-use-table, waterway-zones]
 ---

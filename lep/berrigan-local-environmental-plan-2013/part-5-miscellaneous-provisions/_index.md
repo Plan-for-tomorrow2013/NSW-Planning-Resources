@@ -2,7 +2,7 @@
 title: "Part 5 — Miscellaneous provisions"
 council: "Berrigan Shire Council"
 document_type: LEP
-last_verified: 2026-08-28
+last_verified: 2026-12-18
 ---
 
 # Part 5 — Miscellaneous provisions
@@ -35,3 +35,4 @@ last_verified: 2026-08-28
 | 5.23 | Public bushland | [23-public-bushland.md](23-public-bushland.md) |
 | 5.24 | Farm stay accommodation | [24-farm-stay-accommodation.md](24-farm-stay-accommodation.md) |
 | 5.25 | Farm gate premises | [25-farm-gate-premises.md](25-farm-gate-premises.md) |
+| 5.26 | Waste minimisation and resource recovery | [26-waste-minimisation-and-resource-recovery.md](26-waste-minimisation-and-resource-recovery.md) |

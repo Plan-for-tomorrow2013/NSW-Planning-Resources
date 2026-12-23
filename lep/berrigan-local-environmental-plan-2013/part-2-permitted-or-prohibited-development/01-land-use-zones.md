@@ -4,7 +4,7 @@ council: "Berrigan Shire Council"
 document_type: LEP
 part: "2 — Permitted or prohibited development"
 clause: "2.1"
-last_verified: 2026-08-28
+last_verified: 2026-12-18
 zones: [RU1, RU5, R1, R5, E4, SP2, RE2, C1, C3, W2]
 tags: [waterways-and-wetlands]
 defined_terms: ["waterway"]

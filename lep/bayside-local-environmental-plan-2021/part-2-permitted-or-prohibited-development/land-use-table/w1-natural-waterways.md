@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 zone_code: W1
 zone: "Natural Waterways"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 zones: [W1]
 tags: [land-use-table, waterway-zones]
 ---

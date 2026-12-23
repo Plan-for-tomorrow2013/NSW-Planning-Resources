@@ -2,12 +2,12 @@
 title: "Amendment history"
 council: "Bayside Council"
 document_type: LEP
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 ---
 
 # Amendment history
 
-32 instruments have amended this LEP.
+34 instruments have amended this LEP.
 
 ## Table of amending instruments
 
@@ -45,6 +45,8 @@ last_verified: 2026-09-25
 |  | (285) | *Standard Instrument (Local Environmental Plans) Amendment (Concurrences and Consultations) Order 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, cl 2. |
 |  | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
 |  | (532) | *Bayside Local Environmental Plan 2021 (Amendment No 15)*. LW 25.9.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (564) | *Bayside Local Environmental Plan 2021 (Amendment No 16)*. LW 16.10.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (812) | *Standard Instrument (Local Environmental Plans) Amendment (Waste Planning, Electricity Infrastructure and Solar Batteries) Order 2026*. LW 18.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ## Table of amendments
 
@@ -74,6 +76,6 @@ last_verified: 2026-09-25
 | Cl 6.20 | Ins 2025 (202), Sch 1[4]. |
 | Sch 1 | Am 2022 (829), Sch 1.1[5] [6]; 2024 (571), Sch 1[1]-[8]; 2025 (127), Sch 1; 2025 (164), Sch 1; 2025 (202), Sch 1[5]; 2025 (606), Sch 1[2] [3]; 2026 (195), Sch 1[2]; 2026 (532), Sch 1[1]. |
 | Sch 2 | Am 2025 (262), Sch 1. |
-| Sch 4 | Am 2025 (202), Sch 1[6]. |
+| Sch 4 | Am 2025 (202), Sch 1[6]; 2026 (564), Sch 1[1]. |
 | Sch 5 | Am 2024 (226), Sch 1; 2024 (571), Sch 1[9]-[70]; 2025 (128), Sch 1[1]-[3]. |
 | Dictionary | Am 2025 (202), Sch 1[7]; 2026 (286), Sch 2.7[2]. |

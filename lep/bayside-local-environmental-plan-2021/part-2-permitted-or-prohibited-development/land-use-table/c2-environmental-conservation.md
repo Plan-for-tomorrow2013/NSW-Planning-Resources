@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 zone_code: C2
 zone: "Environmental Conservation"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 zones: [C2]
 tags: [conservation-zones, land-use-table]
 ---

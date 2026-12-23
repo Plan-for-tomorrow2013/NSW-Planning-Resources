@@ -4,7 +4,7 @@ council: "Balranald Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.9"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [RU1]
 tags: [lot-size, subdivision]
 defined_terms: ["Lot Size Map", "sewage reticulation system", "water reticulation system"]

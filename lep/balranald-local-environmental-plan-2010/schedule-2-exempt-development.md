@@ -3,7 +3,7 @@ title: "Schedule 2 — Exempt development"
 council: "Balranald Shire Council"
 document_type: LEP
 clause: "Schedule 2 (Clause 3.1)"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [RU5]
 tags: [complying-development, exempt-development]
 defined_terms: ["advertisement", "advertising structure", "ground level (existing)", "river front area", "the Act"]

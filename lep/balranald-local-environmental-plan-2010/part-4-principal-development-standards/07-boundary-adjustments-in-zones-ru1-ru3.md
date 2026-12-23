@@ -4,7 +4,7 @@ council: "Balranald Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2D"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [RU1, RU3, RU4, RU5]
 tags: [community-title, existing-use, lot-size, strata-title, subdivision]
 defined_terms: ["dwelling", "Lot Size Map"]

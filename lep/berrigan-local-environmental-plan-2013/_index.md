@@ -1,7 +1,7 @@
 ---
 title: "Berrigan Local Environmental Plan 2013"
 document_id: epi-2013-0587
-current_from: 2026-08-28
+current_from: 2026-12-18
 council: "Berrigan Shire Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Berrigan Shire Council"
 - Instrument number: [2013-587]
 - Made: 2013-10-04
 - Gazette reference: LW 4 October 2013
-- This version valid from: 2026-08-28
-- Latest amendment included: epi-2026-0482
+- This version valid from: 2026-12-18
+- Latest amendment included: epi-2026-0812
 
 ## Parts
 

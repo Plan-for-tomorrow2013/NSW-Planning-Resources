@@ -3,7 +3,7 @@ title: "Dictionary — F"
 council: "Berrigan Shire Council"
 document_type: LEP
 dictionary_range: "F"
-last_verified: 2026-08-28
+last_verified: 2026-12-18
 tags: [dictionary]
 ---
 

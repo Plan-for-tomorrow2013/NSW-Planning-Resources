@@ -3,7 +3,7 @@ title: "Dictionary — T"
 council: "Berrigan Shire Council"
 document_type: LEP
 dictionary_range: "T"
-last_verified: 2026-08-28
+last_verified: 2026-12-18
 tags: [dictionary]
 ---
 

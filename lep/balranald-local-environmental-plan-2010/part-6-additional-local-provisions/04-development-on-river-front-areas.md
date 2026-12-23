@@ -4,7 +4,7 @@ council: "Balranald Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.5"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 tags: [heritage]
 defined_terms: ["boat launching ramp", "boat shed", "charter and tourism boating facility", "environmental protection works", "extensive agriculture", "intensive plant agriculture", "marina", "river", "river front area", "water recreation structure", "wetland"]
 ---

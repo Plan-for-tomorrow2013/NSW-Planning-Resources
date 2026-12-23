@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.16"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 zones: [R2]
 tags: [acid-sulfate-soils, flood, groundwater, heritage, subdivision]
 defined_terms: ["acid sulfate soils", "ecologically sustainable development"]

@@ -4,7 +4,7 @@ council: "Berrigan Shire Council"
 document_type: LEP
 zone_code: C1
 zone: "National Parks and Nature Reserves"
-last_verified: 2026-08-28
+last_verified: 2026-12-18
 zones: [C1]
 tags: [conservation-zones, land-use-table]
 ---

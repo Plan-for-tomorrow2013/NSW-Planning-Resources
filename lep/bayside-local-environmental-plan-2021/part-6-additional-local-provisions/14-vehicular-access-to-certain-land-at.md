@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.14"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 ---
 
 # 6.14 Vehicular access to certain land at Hillsdale fronting Denison Street

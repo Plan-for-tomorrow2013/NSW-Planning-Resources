@@ -4,7 +4,7 @@ council: "Balranald Shire Council"
 document_type: LEP
 part: "5 — Miscellaneous provisions"
 clause: "5.18"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [RU4, RU5]
 tags: [complying-development, intensive-livestock]
 defined_terms: ["dairy (restricted)", "dwelling", "feedlot", "intensive livestock agriculture", "pig farm", "poultry farm", "watercourse"]

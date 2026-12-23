@@ -3,7 +3,7 @@ title: "Schedule 1 — Additional permitted uses"
 council: "Berrigan Shire Council"
 document_type: LEP
 clause: "Schedule 1 (Clause 2.5)"
-last_verified: 2026-08-28
+last_verified: 2026-12-18
 tags: [additional-permitted-uses, dwelling-houses]
 defined_terms: ["dwelling house"]
 ---

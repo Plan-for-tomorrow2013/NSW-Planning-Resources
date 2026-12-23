@@ -4,7 +4,7 @@ council: "Berrigan Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.1C"
-last_verified: 2026-08-28
+last_verified: 2026-12-18
 zones: [RU5, RE2]
 tags: [dwelling-houses, lot-size, subdivision]
 defined_terms: ["attached dwelling", "dwelling house", "semi-detached dwelling"]

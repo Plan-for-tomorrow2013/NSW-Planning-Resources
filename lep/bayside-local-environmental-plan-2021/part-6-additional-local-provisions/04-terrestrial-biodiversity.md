@@ -4,7 +4,7 @@ council: "Bayside Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.4"
-last_verified: 2026-09-25
+last_verified: 2026-12-18
 tags: [biodiversity]
 defined_terms: ["biodiversity", "native fauna", "Terrestrial Biodiversity Map"]
 ---

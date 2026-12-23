@@ -2,7 +2,7 @@
 title: "Part 3 — Exempt and complying development"
 council: "Bega Valley Shire Council"
 document_type: LEP
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 ---
 
 # Part 3 — Exempt and complying development

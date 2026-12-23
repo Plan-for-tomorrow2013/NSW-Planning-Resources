@@ -4,7 +4,7 @@ council: "Balranald Shire Council"
 document_type: LEP
 part: "1 — Preliminary"
 clause: "1.2"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 tags: [heritage, tourist-accommodation]
 defined_terms: ["agriculture", "the Act", "tourist and visitor accommodation"]
 ---
