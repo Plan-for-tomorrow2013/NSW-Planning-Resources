@@ -10,7 +10,7 @@ Regulations as converted word for word from the NSW legislation XML (runner: `Py
 
 | Title | ID | Current from | Markdown files | Last published | Folder |
 |---|---|---|---|---|---|
-| [Biodiversity Conservation Regulation 2017](biodiversity-conservation-regulation-2017/00-title.md) | sl-2017-0432 | 2025-05-09 | 18 | 2026-10-18 | [biodiversity-conservation-regulation-2017/](biodiversity-conservation-regulation-2017/) |
+| [Biodiversity Conservation Regulation 2017](biodiversity-conservation-regulation-2017/00-title.md) | sl-2017-0432 | 2026-12-18 | 19 | 2026-12-24 | [biodiversity-conservation-regulation-2017/](biodiversity-conservation-regulation-2017/) |
 | [Crown Land Management Regulation 2018](crown-land-management-regulation-2018/00-title.md) | sl-2018-0088 | 2026-12-04 | 13 | 2026-12-09 | [crown-land-management-regulation-2018/](crown-land-management-regulation-2018/) |
 | [Environmental Planning and Assessment (Development Certification and Fire Safety) Regulation 2021](environmental-planning-and-assessment-development-certification-and-fire-safety-regulation-2021/00-title.md) | sl-2021-0689 | 2026-06-19 | 25 | 2026-10-18 | [environmental-planning-and-assessment-development-certification-and-fire-safety-regulation-2021/](environmental-planning-and-assessment-development-certification-and-fire-safety-regulation-2021/) |
 | [Environmental Planning and Assessment (Regions) Order 2020](environmental-planning-and-assessment-regions-order-2020/00-title.md) | sl-2020-0537 | 2026-12-10 | 5 | 2026-12-15 | [environmental-planning-and-assessment-regions-order-2020/](environmental-planning-and-assessment-regions-order-2020/) |

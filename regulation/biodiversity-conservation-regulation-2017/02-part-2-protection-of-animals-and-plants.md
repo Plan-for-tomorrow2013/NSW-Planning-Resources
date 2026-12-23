@@ -1,7 +1,7 @@
 ---
 title: "Biodiversity Conservation Regulation 2017"
 document_id: sl-2017-0432
-current_from: 2025-05-09
+current_from: 2026-12-18
 ---
 
 # Biodiversity Conservation Regulation 2017
@@ -111,9 +111,9 @@ An order under this subclause is required to be published in the Gazette as soon
 - (b) the Australian Federal Police, or
 - (c) the New South Wales Crime Commission, or
 - (d) Transport for NSW, or
-- (e) the Department of Climate Change, Energy, the Environment and Water.
+- (e) the Department.
 
-**cl 2.3:** Am 2020 (598), Sch 1[5]; 2024 No 47, Sch 1.3[1].
+**cl 2.3:** Am 2020 (598), Sch 1[5]; 2024 No 47, Sch 1.3[1]; 2026 (774), Sch 1[2].
 
 #### 2.4 Operation of prohibited vessels approached by marine mammals
 

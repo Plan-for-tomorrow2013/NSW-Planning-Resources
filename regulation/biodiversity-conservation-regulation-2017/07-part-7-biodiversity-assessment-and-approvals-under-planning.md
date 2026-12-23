@@ -1,14 +1,30 @@
 ---
 title: "Biodiversity Conservation Regulation 2017"
 document_id: sl-2017-0432
-current_from: 2025-05-09
+current_from: 2026-12-18
 ---
 
 # Biodiversity Conservation Regulation 2017
 
 ## Part 7 Biodiversity assessment and approvals under Planning Act
 
-### 7.1 Biodiversity offsets scheme threshold (section 7.4)
+### Division 7.1 Preliminary
+
+**div 7.1:** Ins 2026 (774), Sch 1[58].
+
+#### 7.1AA Definition
+
+In this part—
+
+***Map*** means the *Biodiversity Values Map* published from time to time by the Environment Agency Head under clause 7.3(2).
+
+**cl 7.1AA:** Ins 2026 (774), Sch 1[58].
+
+### Division 7.2 Clearing of land
+
+**div 7.2, hdg:** Ins 2026 (774), Sch 1[58].
+
+#### 7.1 Biodiversity offsets scheme threshold (section 7.4)
 
 (1) Proposed development exceeds the biodiversity offsets scheme threshold for the purposes of Part 7 of the Act if it is or involves—
 
@@ -17,11 +33,15 @@ current_from: 2025-05-09
 
 (2) Proposed development that is or involves the clearing of native vegetation on Lord Howe Island does not exceed the biodiversity scheme threshold, despite anything to the contrary in subclause (1).
 
-(3) If proposed development is or involves the subdivision of land, the subdivision is taken to involve the clearing of native vegetation that, in the opinion of the relevant consent authority or other planning approval body, is required or likely to be required for the purposes for which the land is to be subdivided. Once that clearing has been taken into account, the clearing for the purposes of the subsequent development of the land for which it was subdivided is not to be taken into account when determining whether the subsequent development exceeds the threshold.
+(3) If proposed development involves the subdivision of land, the subdivision is taken to include the clearing of native vegetation that, in the opinion of the relevant consent authority or other planning approval body, is required or likely to be required for the purposes of the subdivision.
 
-> **Note.** *State Environmental Planning Policy (Vegetation in Non-Rural Areas) 2017* requires approval under the Policy for the clearing of native vegetation that exceeds the biodiversity offsets scheme threshold in the areas of the State that are not rural areas to which Part 5A of the *Local Land Services Act 2013* applies (and are not national park estate and certain other conservation areas or State forestry land). The Policy will apply the approval process of the Native Vegetation Panel under that Part.
+(4) Clearing taken to be included under subclause (3) must not be taken into account when determining whether subsequent development on the land exceeds the threshold.
 
-### 7.1A Certain bushfire-affected development involving clearing taken not to exceed threshold
+> **Note.** *State Environmental Planning Policy (Biodiversity and Conservation) 2021*, Chapter 2 requires approval under the Policy for the clearing of native vegetation that exceeds the biodiversity offsets scheme threshold in the areas of the State that are not rural areas to which Part 5A of the *Local Land Services Act 2013* applies (and are not national park estate and certain other conservation areas or State forestry land).
+
+**cl 7.1:** Am 2026 (774), Sch 1[60]–[62].
+
+#### 7.1A Certain bushfire-affected development involving clearing taken not to exceed threshold
 
 (1) Despite clause 7.1(1), bushfire-affected development involving the clearing of native vegetation is taken not to exceed the biodiversity offsets scheme threshold if—
 
@@ -34,18 +54,20 @@ current_from: 2025-05-09
 
 **cl 7.1A:** Ins 2020 (684), cl 3. Am 2022 (724), sec 3(1) (2).
 
-### 7.2 Clearing of area of land that exceeds threshold
+#### 7.2 Clearing of area of land that exceeds threshold
 
 (1) Clearing of native vegetation is declared by this clause to exceed the biodiversity offsets scheme threshold if the area proposed to be cleared is the area set out in Column 2 of the Table to this clause opposite the minimum lot size applicable to the land to be cleared in Column 1 of that Table.
 
 > **Note.** Section 7.4 of the Act provides that any part of development that involves the clearing of native vegetation on category 1-exempt land (within the meaning of Part 5A of the *Local Land Services Act 2013*) is to be disregarded for the purposes of determining whether proposed development exceeds the threshold.
 
-(2) The minimum lot size applicable to any land being cleared is as follows—
+(2) The minimum lot size applicable to land being cleared is as follows—
 
-- (a) if an environmental planning instrument under the *Environmental Planning and Assessment Act 1979* prescribes a standard minimum lot size in relation to the land on which the proposed development is to be carried out—that minimum lot size,
-- (b) in any other case—the actual size of the allotment of land on which the proposed development is to be carried out.
+- (a) if an environmental planning instrument under the *Environmental Planning and Assessment Act 1979* prescribes a standard minimum lot size in relation to the land on which the proposed development will be carried out—the minimum lot size,
+- (b) otherwise—
+  - (i) if the land on which the proposed development will be carried out is an allotment—the actual size of the allotment, or
+  - (ii) if the land on which the proposed development will be carried out is not an allotment—the minimum lot size of the smallest allotment of land adjacent to the land.
 
-For the purposes of paragraph (a), the standard minimum lot size is the minimum lot size that applies to development generally on the land, and not any different minimum lot size that applies to particular development or in particular circumstances.
+(2A) For subclause (2)(a), the standard minimum lot size is the minimum lot size that applies generally to development on the land, and not a different minimum lot size that applies to particular development or in particular circumstances.
 
 (3) In the application of the Table to this clause—
 
@@ -68,19 +90,19 @@ For the purposes of paragraph (a), the standard minimum lot size is the minimum 
 | Less than 1,000 hectares but not less than 40 hectares | 1 hectare or more |
 | 1,000 hectares or more | 2 hectares or more |
 
-### 7.3 Clearing on land within Biodiversity Values Map exceeds threshold
+**cl 7.2:** Am 2026 (774), Sch 1[63].
 
-(1) In this clause—
+#### 7.3 Clearing on land within Biodiversity Values Map exceeds threshold
 
-***the Map*** means the *Biodiversity Values Map* published, from time to time, on an appropriate Government website under this clause.
+(1) [Repealed]
 
-(2) The Environment Agency Head is to prepare and publish a *Biodiversity Values Map*. The Environment Agency Head may, from time to time, amend or replace the Map.
+(2) The Environment Agency Head is to prepare and publish, on an appropriate Government website, a *Biodiversity Values Map*. The Environment Agency Head may, from time to time, amend or replace the Map.
 
 (3) The Map may include the following land—
 
 - (a) land that is the coastal wetlands and littoral rainforest area of the coastal zone referred to in the *Coastal Management Act 2016*,
   > **Note.** See *Biodiversity Conservation (Savings and Transitional) Regulation 2017* for the application of this provision before the commencement of that Act.
-- (b) land identified as koala habitat in a plan of management made under *State Environmental Planning Policy No 44—Koala Habitat Protection*, being land that in the opinion of the Environment Agency Head is core koala habitat,
+- (b) land identified as koala habitat in a plan of management made under *State Environmental Planning Policy (Biodiversity and Conservation) 2021*, Chapters 3 and 4, being land that in the opinion of the Environment Agency Head is core koala habitat,
 - (c) land that is a declared Ramsar wetland within the meaning of the *Environmental Protection and Biodiversity Conservation Act 1999* of the Commonwealth,
 - (d) land that, in the opinion of the Environment Agency Head, contains any threatened species or threatened ecological communities that are identified in a list of potential serious and irreversible impacts on biodiversity values under section 6.5(2) of the Act,
 - (e) land that is identified by the Environment Agency Head as biodiverse riparian land,
@@ -89,23 +111,27 @@ For the purposes of paragraph (a), the standard minimum lot size is the minimum 
   - (ii) as determined by an independent field assessment undertaken before the commencement of the Act,
 - (g) land that is identified by the Environment Agency Head as containing old-growth forests, on the basis of—
   - (i) the mapping of old-growth forests for the purposes of the Comprehensive Regional Assessment under the *National Forest Policy Statement* (being the agreement between the Commonwealth, State and Territory governments made in 1992 and so described), but
-  - (ii) excluding any land containing native vegetation that does not meet the criteria for old-growth forests published jointly from time to time by the Minister for the Environment and the Minister for Primary Industries (as determined in accordance with the procedure so published),
+  - (ii) excluding any land containing native vegetation that does not meet the criteria for old-growth forests published jointly from time to time by the Minister for the Environment and the Minister for Agriculture (as determined in accordance with the procedure so published),
 - (h) land that is identified by the Environment Agency Head as containing rainforests, on the basis of—
   - (i) the mapping of rainforests for the purposes of the Comprehensive Regional Assessment under the *National Forest Policy Statement* (being the agreement between the Commonwealth, State and Territory governments made in 1992 and so described), but
-  - (ii) excluding any land containing native vegetation that does not meet the criteria for rainforests published jointly from time to time by the Minister for the Environment and the Minister for Primary Industries (as determined in accordance with the procedure so published),
+  - (ii) excluding any land containing native vegetation that does not meet the criteria for rainforests published jointly from time to time by the Minister for the Environment and the Minister for Agriculture (as determined in accordance with the procedure so published),
 - (i) land that is a declared area of outstanding biodiversity value,
 - (j) land that, in the opinion of the council of the local government area concerned, contains vegetation connectivity features or threatened species habitat and whose inclusion in the Map will, in the opinion of the Minister, conserve biodiversity at a bioregional or State scale,
 - (k) any other land that, in the opinion of the Environment Agency Head, is of sufficient biodiversity value to be included in the Map.
 
-> **Note.** Section 6.8(3) of the Act provides that the biodiversity assessment method is to exclude the assessment of the impacts of clearing of native vegetation and loss of habitat on category 1-exempt land (within the meaning of the *Local Land Services Act 2013*), other than impacts prescribed by the regulations under section 6.3 of the Act.
+> **Note.** Section 6.8(3) of the Act provides that the BAM is to exclude the assessment of the impacts of clearing of native vegetation and loss of habitat on category 1-exempt land (within the meaning of the *Local Land Services Act 2013*), other than impacts prescribed by the regulations under section 6.3 of the Act.
 
-(4) Despite anything to the contrary in this Part, proposed development (other than subdivision) does not exceed the biodiversity offsets scheme threshold merely because it is to be carried out on a lot included in the Map if the lot was the result of a subdivision carried out before the commencement of the Act and the lot is within land zoned R1 to R4, RU5, B1 to B8 or IN1 to IN3 under an environmental planning instrument.
+(4) [Repealed]
 
 (5) If an area of land is included in the Map, proposed development to be carried out in that area of land does not exceed the biodiversity offsets scheme threshold if it is the subject of an application for planning approval when the area is so included or within 90 days after it is so included.
 
-**cl 7.3:** Am 2020 (598), Sch 1[8].
+**cl 7.3:** Am 2020 (598), Sch 1[8]; 2026 (774), Sch 1[64]–[69].
 
-### 7.4 Amendments to list of vulnerable threatened species or ecological communities (section 7.10)
+### Division 7.3 Impact on species
+
+**div 7.3, hdg:** Ins 2026 (774), Sch 1[70].
+
+#### 7.4 Amendments to list of vulnerable threatened species or ecological communities (section 7.10)
 
 (1) This clause applies to a biodiversity assessment under Part 7 of the Act for the purposes of Part 5 of the *Environmental Planning and Assessment Act 1979* where the proponent obtains a species impact statement and not a biodiversity assessment report.
 
@@ -113,7 +139,21 @@ For the purposes of paragraph (a), the standard minimum lot size is the minimum 
 
 (3) This clause ceases to apply to a species impact statement if the relevant activity subject to biodiversity assessment has not been commenced or approved within 12 months after the statement has been publicly notified by the determining authority.
 
-### 7.5 Modification of Part 5 activity (sections 7.8 and 7.17)
+#### 7.4A Modification of Part 4 activity other than State significant development—the Act, s 7.17(3)
+
+(1) This clause applies to an application to—
+
+- (a) modify a development consent under the *Environmental Planning and Assessment Act 1979*, Part 4, other than a consent for State significant development, or
+- (b) modify a development subject to a complying development certificate.
+
+(2) If, when granting a modification application, the consent authority proposes to change an offset obligation—
+
+- (a) the application is taken to include a biodiversity development assessment report, and
+- (b) the Act, sections 7.11 and 7.12 apply to the application.
+
+**cl 7.4A:** Ins 2026 (774), Sch 1[71].
+
+#### 7.5 Modification of Part 5 activity (sections 7.8 and 7.17)
 
 (1) This clause applies to a modification of an activity under Part 5 of the *Environmental Planning and Assessment Act 1979* where the proponent obtained a species impact statement or a biodiversity assessment report for the purposes of biodiversity assessment under section 7.8 of the Act.
 
@@ -123,7 +163,7 @@ For the purposes of paragraph (a), the standard minimum lot size is the minimum 
 
 (4) The determining authority is required to take into account, in connection with the assessment of the modification, measures taken to avoid or minimise the impact on biodiversity values in connection with the original activity (including any measures calculated in terms of the retirement of biodiversity credits).
 
-### 7.6 Content of species impact statement relating to impact on threatened species or ecological communities (section 7.20(2))
+#### 7.6 Content of species impact statement relating to impact on threatened species or ecological communities (section 7.20(2))
 
 (1) In addition to a full description of the proposed development or activity (***the action***), a species impact statement must include, to the fullest extent reasonably practicable, the information referred to in this clause.
 
@@ -152,3 +192,21 @@ For the purposes of paragraph (a), the standard minimum lot size is the minimum 
 - (g) a description of any feasible alternatives to the action that are likely to be of lesser effect and the reasons justifying the carrying out of the action in the manner proposed, having regard to the biophysical, economic and social considerations and the principles of ecologically sustainable development,
 - (h) a full description and justification of the measures proposed to mitigate any adverse effect of the action on the ecological community, including a compilation (in a single section of the statement) of those measures,
 - (i) a list of any approvals that must be obtained under any other Act or law before the action may be lawfully carried out, including details of the conditions of any existing approvals that are relevant to the ecological community.
+
+### Division 7.4 Ministerial concurrence
+
+**div 7.4:** Ins 2026 (774), Sch 1[72].
+
+#### 7.7 State significant development or infrastructure
+
+(1) For the Act, section 7.14(3D), the prescribed period is 10 working days.
+
+(2) In this clause—
+
+***working day*** means a day that is not—
+
+- (a) a Saturday or Sunday, or
+- (b) a public holiday or bank holiday throughout the State, or
+- (c) in the period between 20 December in a year and 10 January in the next year, both dates inclusive.
+
+**cl 7.7:** Ins 2026 (774), Sch 1[72].

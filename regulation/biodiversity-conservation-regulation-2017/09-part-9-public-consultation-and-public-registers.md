@@ -1,7 +1,7 @@
 ---
 title: "Biodiversity Conservation Regulation 2017"
 document_id: sl-2017-0432
-current_from: 2025-05-09
+current_from: 2026-12-18
 ---
 
 # Biodiversity Conservation Regulation 2017
@@ -17,6 +17,16 @@ current_from: 2025-05-09
 (2) The period between 20 December and 10 January (inclusive) is excluded from the calculation of the minimum period of public exhibition.
 
 ### Division 9.2 Public registers
+
+#### 9.1A Definitions
+
+In this division—
+
+***relevant considerations*** means the matters set out in clause 6.7(2).
+
+***serious and irreversible impacts on biodiversity values*** has the same meaning as in the Act, section 7.16.
+
+**cl 9.1A:** Ins 2026 (774), Sch 1[76].
 
 #### 9.2 Public register of biodiversity conservation licences (sections 9.7(1)(a) and 9.11)
 
@@ -48,7 +58,7 @@ The following information is required to be included in the public register of b
 - (c) the lot and deposited plan numbers of the land comprising the biodiversity stewardship site in respect of which the credits were created,
 - (d) the local government area in which that land is situated,
 - (e) the status of the credits (for example, whether available, retired or committed),
-- (f) the profile attributes of the credits identified in the Biodiversity Assessment Method,
+- (f) the profile attributes of the credits identified in the BAM,
 - (g) in the case of a transfer of biodiversity credits—the credits transferred, the amount paid to the existing holder of the credits for the transfer and the date of the transfer (including, if disclosed, whether the transfer was made for philanthropic reasons),
 - (h) in the case of a retirement of biodiversity credits—
   - (i) the credits retired, and
@@ -60,6 +70,8 @@ The following information is required to be included in the public register of b
 - (j) in the case of the cancellation of biodiversity credits—the date the cancellation took effect and the reasons for the cancellation provided under section 6.23(3)(b) of the Act,
 - (k) any additional information the Environment Agency Head considers appropriate.
 
+**cl 9.4:** Am 2026 (774), Sch 1[77].
+
 #### 9.5 Public register of accredited persons who apply BAM (sections 9.7(1)(e) and 9.11)
 
 The following information is required to be included in the public register of accredited persons—
@@ -70,9 +82,99 @@ The following information is required to be included in the public register of a
 - (d) the contact details of each such person (but only if the person requests those details to be included in the register),
 - (e) any additional information the Environment Agency Head considers appropriate.
 
+#### 9.5A Public register of decisions by approval authority—the Act, ss 9.7(1)(e2) and 9.11
+
+The following information must be included in the public register of decisions by an approval authority—
+
+- (a) the name of the authority,
+- (b) the threatened species and threatened ecological communities likely to be subject to serious and irreversible impacts on biodiversity values because of the development or infrastructure that is the subject of the authority’s decision,
+- (c) the serious and irreversible impacts on biodiversity values to which each threatened species or threatened ecological community is likely to be subject,
+- (d) the relevant considerations contributing to the authority’s opinion that a development or infrastructure is likely to have a serious and irreversible impact on biodiversity values,
+- (e) the location of—
+  - (i) the development or infrastructure that is the subject of the approval, and
+  - (ii) if the serious and irreversible impacts on biodiversity values are expected to be outside the location of the development or infrastructure—the local government areas and Interim Biogeographic Regionalisation of Australia subregions in which the impacts will occur,
+- (f) information, including website addresses, about where the following can be obtained—
+  - (i) the biodiversity development assessment report for the development or infrastructure subject to the approval,
+  - (ii) other relevant documents,
+- (g) additional information the Environment Agency Head considers appropriate.
+
+**cl 9.5A:** Ins 2026 (774), Sch 1[78].
+
+#### 9.5B Public register of decisions by determining authority—the Act, ss 9.7(1)(e3) and 9.11
+
+The following information must be included in the public register of decisions by a determining authority—
+
+- (a) the name of the authority,
+- (b) the threatened species and threatened ecological communities likely to be subject to serious and irreversible impacts on biodiversity values because of activity that is the subject of the authority’s determination,
+- (c) the serious and irreversible impacts on biodiversity values to which each threatened species or threatened ecological community is likely to be subject,
+- (d) the relevant considerations contributing to the authority’s opinion that the activity is likely to have a serious and irreversible impact on biodiversity values,
+- (e) the location of—
+  - (i) the activity that is the subject of the determination, and
+  - (ii) if the serious and irreversible impacts on biodiversity values are expected to be outside the location of the activity—the local government areas and Interim Biogeographic Regionalisation of Australia subregions in which the impacts will occur,
+- (f) additional information the Environment Agency Head considers appropriate.
+
+**cl 9.5B:** Ins 2026 (774), Sch 1[78].
+
+#### 9.5C Public register of refused decisions—the Act, ss 9.7(1)(e4) and 9.11
+
+(1) This clause relates to the public register of decisions to—
+
+- (a) refuse to grant planning approvals or vegetation clearing approvals, or
+- (b) refuse to confer biodiversity certifications.
+
+(2) The following information must be included in the public register—
+
+- (a) the threatened species and threatened ecological communities that were likely to be subject to serious and irreversible impacts on biodiversity values because of the activity that was refused approval or biodiversity certification,
+- (b) the serious and irreversible impacts on biodiversity values to which each threatened species or threatened ecological community was likely to be subject,
+- (c) the relevant considerations contributing to the approval authority’s opinion that the development, activity, clearing or biodiversity certification would have been likely to have a serious and irreversible impact on biodiversity values,
+- (d) the name of the authority that refused approval for the development, activity, clearing or biodiversity certification,
+- (e) the location of—
+  - (i) the development, activity, clearing or biodiversity certification that is the subject of the refusal, and
+  - (ii) if the expected serious and irreversible impacts on biodiversity values were outside the location of the development, activity, clearing or biodiversity certification—the local government areas and Interim Biogeographic Regionalisation of Australia subregions in which the impacts would have occurred,
+- (f) additional information the Environment Agency Head considers appropriate.
+
+**cl 9.5C:** Ins 2026 (774), Sch 1[78].
+
 #### 9.6 Public register of remediation orders (sections 9.7(1)(h) and 9.11)
 
 Information relating to a remediation direction given under section 38 of the *Native Vegetation Act 2003* (being a direction that is taken under the Act to be a remediation order under section 11.15 of the Act) is not required to be included in the public register of remediation orders.
+
+#### 9.6A Public register of offset conditions on approvals—the Act, ss 9.7(1)(h1) and 9.11
+
+The following information must, for each condition, be included in the public register of conditions—
+
+- (a) the development, activity or clearing to which the condition relates,
+- (b) the local government areas and Interim Biogeographic Regionalisation of Australia subregions in which the development, activity or clearing to which the condition relates will occur,
+- (c) the biodiversity conservation measures required by the condition,
+- (d) if the details of the biodiversity conservation measures required by the condition are set out in an instrument under an approval—
+  - (i) the date the instrument was approved, and
+  - (ii) the date of each amendment of the instrument,
+- (e) the date the condition was imposed or modified,
+- (f) the authority that imposed or modified the condition,
+- (g) information about where the following can be obtained, including website addresses, for the development, activity or clearing to which the condition relates—
+  - (i) the biodiversity development assessment report,
+  - (ii) the details of a concurrence given under the Act, Part 7, Division 3,
+  - (iii) other relevant documents,
+- (h) additional information the Environment Agency Head considers appropriate.
+
+**cl 9.6A:** Ins 2026 (774), Sch 1[79].
+
+#### 9.6B Public register of measures to avoid and minimise impacts on biodiversity—the Act, ss 9.7(1)(h2) and 9.11
+
+The following information must, for each measure, be included in the public register of measures to avoid and minimise impacts on biodiversity—
+
+- (a) the development, activity or clearing to which the measure relates,
+- (b) the local government areas and Interim Biogeographic Regionalisation of Australia subregions in which the development, activity or clearing to which the measure relates will occur,
+- (c) the date the condition was imposed or modified,
+- (d) the authority that gave the approval to which the measure relates,
+- (e) if an agreement identifier for a private land conservation agreement applying to the land to which the measure relates is recorded in the register kept under clause 9.3—the agreement identifier,
+- (f) information about where the following can be obtained, including website addresses, for the development, activity or clearing to which the condition relates—
+  - (i) the biodiversity development assessment report,
+  - (ii) the details of a concurrence given under the Act, Part 7, Division 3,
+  - (iii) other relevant documents,
+- (g) additional information the Environment Agency Head considers appropriate.
+
+**cl 9.6B:** Ins 2026 (774), Sch 1[79].
 
 #### 9.7 Public register of biodiversity credits wanted (sections 9.7(1)(j) and 9.11)
 
@@ -117,9 +219,50 @@ Information relating to a remediation direction given under section 38 of the *N
 
 **cl 9.8A:** Ins 2025 (198), Sch 1[4].
 
+#### 9.8B Public register of conservation brokers—the Act, ss 6.6(3) and 9.11
+
+(1) The Environment Agency Head must keep a register of conservation brokers.
+
+(2) The register must include the following for each accredited conservation broker—
+
+- (a) the name and contact details of the broker,
+- (b) the broking services for which the broker is approved,
+- (c) the conditions of the broker’s approval,
+- (d) the date accreditation was granted,
+- (e) the date accreditation ends.
+
+(3) The register must also include the following for each conservation broker whose approval has been cancelled—
+
+- (a) the name of the broker,
+- (b) that the broker’s approval has been cancelled,
+- (c) the date on which the broker’s approval was cancelled.
+
+(4) The register must be publicly available and be published on a website maintained by the Environment Agency Head.
+
+**cl 9.8B:** Ins 2026 (774), Sch 1[80].
+
 #### 9.9 Correction of public registers (section 9.11)
 
 The Environment Agency Head may revise a public register kept under Division 2 of Part 9 of the Act to correct any error or out-of-date information in the register.
+
+#### 9.9A Obligation to give information for public registers
+
+(1) The Environment Agency Head may, by written notice, direct a person to give the Environment Agency Head information that is required to be included on a register to which this division applies.
+
+(2) A notice under this clause may specify the date by which the information must be given to the Environment Agency Head.
+
+(3) Information under this clause must be given to the Environment Agency Head electronically in the way determined by the Environment Agency Head.
+
+(4) A person who fails to comply with a written notice under this clause does not commit an offence, but may, if the person has or can reasonably obtain the information, be subject to civil proceedings under the Act, section 13.14.
+
+(5) It is a defence to proceedings for a contravention of this clause if the person subject to the proceedings establishes that—
+
+- (a) under the *Government Information (Public Access) Act 2009*—
+  - (i) there is an overriding public interest against disclosure of the information, or
+  - (ii) access to the information would otherwise be denied, or
+- (b) disclosing the information would contravene the *Privacy and Personal Information Protection Act 1998*.
+
+**cl 9.9A:** Ins 2026 (774), Sch 1[81].
 
 #### 9.10 Additional authority for restriction of access to information in public registers (section 9.10)
 

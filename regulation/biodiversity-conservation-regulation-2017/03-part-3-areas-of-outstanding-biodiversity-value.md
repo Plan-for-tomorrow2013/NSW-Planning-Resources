@@ -1,7 +1,7 @@
 ---
 title: "Biodiversity Conservation Regulation 2017"
 document_id: sl-2017-0432
-current_from: 2025-05-09
+current_from: 2026-12-18
 ---
 
 # Biodiversity Conservation Regulation 2017
@@ -45,9 +45,9 @@ current_from: 2025-05-09
 
 (5) An area makes a significant contribution to the persistence of outstanding ecological value for education or scientific research if it contains established infrastructure or data related to long-term ecological research monitoring programs that establish an irreplaceable historic baseline, being the best site anywhere in NSW for long-term research on particular species, ecological communities or ecological processes.
 
-(6) The Environment Agency Head may, following consultation with the Secretary of the Department of Planning, Housing and Infrastructure, publish guidelines on the application of the criteria under this clause that the Environment Agency Head will take into account when making a recommendation under section 3.3 of the Act for the declaration of an area of outstanding biodiversity value.
+(6) The Environment Agency Head may, following consultation with the Planning Agency Head, publish guidelines on the application of the criteria under this clause that the Environment Agency Head will take into account when making a recommendation under section 3.3 of the Act for the declaration of an area of outstanding biodiversity value.
 
-**cl 3.1:** Am 2024 No 47, Sch 1.3[2].
+**cl 3.1:** Am 2024 No 47, Sch 1.3[2]; 2026 (774), Sch 1[3].
 
 #### 3.2 Minister to publish map of area and reasons area eligible to be declared etc
 
@@ -68,7 +68,7 @@ current_from: 2025-05-09
 
 In this Division—
 
-***designated officer*** means an employee of the Office of Environment and Heritage, a person authorised by the Environment Agency Head as a designated officer for the purposes of this Division or a police officer.
+***designated officer*** means an employee of the Department, a person authorised by the Environment Agency Head as a designated officer for the purposes of this Division or a police officer.
 
 ***Little Penguin breeding season*** means the period from 1 July in any year until 28 February in the following year (both dates inclusive).
 
@@ -78,11 +78,13 @@ In this Division—
 
 ***Little Penguin declared area A*** means the area marked “A” on the map of the Little Penguin declared area published by the Environment Agency Head in the Gazette.
 
+**cl 3.3:** Am 2026 (774), Sch 1[4].
+
 #### 3.4 Companion animals prohibited
 
 (1) A person must not bring a companion animal into the Little Penguin declared area.
 
-Maximum penalty—$5,500
+Maximum penalty—$5,500.
 
 (2) If a companion animal is found in the Little Penguin declared area—
 
@@ -106,6 +108,8 @@ Maximum penalty—$5,500.
 ***assistance animal*** has the same meaning as in the *Disability Discrimination Act 1992* of the Commonwealth.
 
 ***companion animal*** and ***owner*** of a companion animal have the same meanings as in the *Companion Animals Act 1998*.
+
+**cl 3.4:** Am 2026 (774), Sch 1[5].
 
 #### 3.5 Anchoring, mooring and access by vessels
 
@@ -184,10 +188,12 @@ It is a defence to a prosecution for an offence against this Division if the def
 
 - (a) that the act was an act authorised under Division 2 (Defences) of Part 2 of the Act in relation to an alleged offence under section 2.3 of the Act of damaging a declared area of outstanding biodiversity value, or
 - (b) that the act was carried out—
-  - (i) by an employee of the Office of Environment and Heritage in the exercise of his or her functions as such an employee, or
+  - (i) by an employee of the Department in the exercise of his or her functions as such an employee, or
   - (ii) by a designated officer in the exercise of his or her functions as such an officer, or
   - (iii) by an employee of the local council of the area concerned or a State government agency in the exercise of his or her monitoring or enforcement functions as such an employee, or
   - (iv) with the written authorisation of the Environment Agency Head.
+
+**cl 3.10:** Am 2026 (774), Sch 1[4].
 
 ### Division 3.3 Wollemi Pine declared area
 
@@ -204,15 +210,17 @@ In this Division—
 - (c) harming any animal within the Wollemi Pine declared area, and
 - (d) introducing, or causing the spread of, *Phytophthora cinnamomi* within the Wollemi Pine declared area.
 
-***designated officer*** means an employee of the Office of Environment and Heritage, a person authorised by the Environment Agency Head as a designated officer for the purposes of this Division or a police officer.
+***designated officer*** means an employee of the Department, a person authorised by the Environment Agency Head as a designated officer for the purposes of this Division or a police officer.
 
 ***Wollemi Pine declared area*** means the area of land declared by the Minister for the Environment on 23 February 2007 to be the critical habitat of the endangered species *Wollemia nobilis* (Wollemi Pine), and notified in Gazette No 33 of 23 February 2007 under the *Threatened Species Conservation Act 1995*, and as continued as an area of outstanding biodiversity value by the regulations under the *Biodiversity Conservation Act 2016*.
 
-#### 3.12 Operation of Division
+**cl 3.11:** Am 2026 (774), Sch 1[4].
 
-Nothing in this Division affects the operation of Part 2 of the *National Parks and Wildlife Regulation 2009*.
+#### 3.12 Operation of division
 
-> **Note.** For example, under Divisions 1 and 3 of Part 2 of the *National Parks and Wildlife Regulation 2009*, a park authority may regulate the use and closure of a national park by means of a public notice, a written notice or an oral direction and an authorised officer may remove a person from a national park in certain circumstances.
+Nothing in this division affects the regulation of the use of a national park or other land acquired, reserved or dedicated under the *National Parks and Wildlife Act 1974*.
+
+**cl 3.12:** Subst 2026 (774), Sch 1[6].
 
 #### 3.13 Closure by public notice
 
@@ -259,6 +267,8 @@ It is a defence to a prosecution for an offence against this Division if the def
 
 - (a) that the act was an act authorised under Division 2 (Defences) of Part 2 of the Act in relation to an alleged offence under section 2.3 of the Act of damaging a declared area of outstanding biodiversity value, or
 - (b) that the act was carried out—
-  - (i) by an employee of the Office of Environment and Heritage in the exercise of his or her functions as such an employee, or
+  - (i) by an employee of the Department in the exercise of his or her functions as such an employee, or
   - (ii) by a designated officer in the exercise of his or her functions as such an officer, or
   - (iii) with the written authorisation of the Environment Agency Head.
+
+**cl 3.16:** Am 2026 (774), Sch 1[4].

@@ -1,7 +1,7 @@
 ---
 title: "Biodiversity Conservation Regulation 2017"
 document_id: sl-2017-0432
-current_from: 2025-05-09
+current_from: 2026-12-18
 ---
 
 # Biodiversity Conservation Regulation 2017
@@ -22,8 +22,10 @@ The following criteria are to be taken into account by the Minister when declari
 
 - (a) the size of the area of the land,
 - (b) any regional or district strategic plan under the *Environmental Planning and Assessment Act 1979* that applies to the area in which the land is situated,
-- (c) advice provided by the Minister for Planning regarding the proposed biodiversity certification,
+- (c) advice provided by the Planning Minister regarding the proposed biodiversity certification,
 - (d) the economic, social or environmental outcomes that the proposed biodiversity certification could facilitate.
+
+**cl 8.3:** Am 2026 (774), Sch 1[74].
 
 ### 8.4 Consultation with local councils on biodiversity certification applications (section 8.26(6))
 
@@ -54,9 +56,9 @@ Before suspending or revoking under section 8.21 of the Act the biodiversity cer
 
 ### 8.8 Currency of biodiversity certification assessment report (section 8.26(6))
 
-A biodiversity certification assessment report cannot be submitted in connection with an application for an extension or modification of biodiversity certification, unless the accredited person certifies in the report that the report has been prepared on the basis of the requirements of (and information provided under) the biodiversity assessment method as at a specified date and that date is within 14 days of the date the report is so submitted.
+A biodiversity certification assessment report cannot be submitted in connection with an application for an extension or modification of biodiversity certification, unless the accredited person certifies in the report that the report has been prepared on the basis of the requirements of (and information provided under) the BAM as at a specified date and that date is within 14 days of the date the report is so submitted.
 
-**cl 8.8:** Am 2020 (598), Sch 1[9] [10].
+**cl 8.8:** Am 2020 (598), Sch 1[9] [10]; 2026 (774), Sch 1[75].
 
 ### 8.9 Extension of period or modification of biodiversity certification (section 8.26(6))
 
