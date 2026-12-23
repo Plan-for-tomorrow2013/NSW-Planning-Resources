@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Planning Systems) 2021"
 document_id: epi-2021-0724
-current_from: 2026-12-11
+current_from: 2026-12-18
 ---
 
 # State Environmental Planning Policy (Planning Systems) 2021
@@ -1113,4 +1113,14 @@ Development that is ancillary to any other development in this section, includin
 - (a) in the Western Division within the meaning of the *Crown Land Management Act 2016*, and
 - (b) not in an area constituted under the *Local Government Act 1993*.
 
-**sch 5:** Am 2022 (410), Sch 1; 2022 (541), sec 3; 2022 (616), sec 3; 2022 (617), Sch 1; 2022 (655), Sch 1[1]–[6]; 2022 (774), Sch 1; 2022 (792), sec 3; 2022 (876), Sch 1[1]–[4]; 2023 (1), Sch 1[1]–[3]; 2023 (66), sec 3(1) (2); 2023 (96), Sch 1; 2023 (498), sec 3; 2024 (176), Sch 1[1]–[3]; 2024 (237), Sch 1; 2024 (238), Sch 1; 2024 (239), Sch 1; 2024 (240), Sch 1; 2024 (241), Sch 1; 2024 (242), Sch 1; 2026 (23), Sch 1; 2026 (24), Sch 1; 2026 (234), Sch 1; 2026 (366), Sch 1; 2026 (407), Sch 1[1] [2]; 2026 (636), Sch 1[1].
+### 49 Eastern Distributor project
+
+(1) Development for the purposes of the Eastern Distributor project.
+
+(2) The development must be carried out on land generally within and in the vicinity of the existing Eastern Distributor and Southern Cross Drive between the Cahill Expressway, Sydney and Mill Pond Road, Botany.
+
+(3) In this section—
+
+***Eastern Distributor project*** means the project known as the Eastern Distributor, approved on 26 June 1997 by the then Minister for Urban Affairs and Planning under the Act, Part 5, Division 4, section 115B as in force on that day.
+
+**sch 5:** Am 2022 (410), Sch 1; 2022 (541), sec 3; 2022 (616), sec 3; 2022 (617), Sch 1; 2022 (655), Sch 1[1]–[6]; 2022 (774), Sch 1; 2022 (792), sec 3; 2022 (876), Sch 1[1]–[4]; 2023 (1), Sch 1[1]–[3]; 2023 (66), sec 3(1) (2); 2023 (96), Sch 1; 2023 (498), sec 3; 2024 (176), Sch 1[1]–[3]; 2024 (237), Sch 1; 2024 (238), Sch 1; 2024 (239), Sch 1; 2024 (240), Sch 1; 2024 (241), Sch 1; 2024 (242), Sch 1; 2026 (23), Sch 1; 2026 (24), Sch 1; 2026 (234), Sch 1; 2026 (366), Sch 1; 2026 (407), Sch 1[1] [2]; 2026 (636), Sch 1[1]; 2026 (815), Sch 1[1].

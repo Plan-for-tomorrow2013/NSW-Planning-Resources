@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Housing) 2021"
 document_id: epi-2021-0714
-current_from: 2026-10-23
+current_from: 2026-12-16
 ---
 
 # State Environmental Planning Policy (Housing) 2021
@@ -123,13 +123,13 @@ If there is an inconsistency between this chapter and another provision of this 
 (2) Development consent must not be granted unless the consent authority is satisfied that—
 
 - (a) at least 2% of the gross floor area of the building will be used for affordable housing, and
-- (b) the affordable housing will be managed by a registered community housing provider in perpetuity.
+- (b) the affordable housing will be managed by a responsible housing manager in perpetuity.
 
 (3) A requirement under a provision of another chapter of this policy, another environmental planning instrument or a planning agreement that requires the development to provide more affordable housing prevails over this section.
 
 (4) Affordable housing provided as part of the development because of a requirement under another chapter of this policy, another environmental planning instrument or a planning agreement is not counted towards the affordable housing required under this section.
 
-**s 156:** Ins 2024 (135), Sch 1[12]. Am 2024 (652), Sch 1[7].
+**s 156:** Ins 2024 (135), Sch 1[12]. Am 2024 (652), Sch 1[7]; 2025 No 49, Sch 2.2[1].
 
 ### 157 Affordable housing parking spaces
 

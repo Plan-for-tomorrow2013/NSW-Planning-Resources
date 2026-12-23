@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Housing) 2021"
 document_id: epi-2021-0714
-current_from: 2026-10-23
+current_from: 2026-12-16
 ---
 
 # State Environmental Planning Policy (Housing) 2021
@@ -62,7 +62,12 @@ The objective of this division is to facilitate the delivery of new in-fill affo
 - (f) on land identified as “Leppington Town Centre” on the *Land Application Map*, within the meaning of *State Environmental Planning Policy (Precincts—Western Parkland City) 2021*, Chapter 3, or
 - (g) on land identified as “Parramatta North Precinct” on the *Key Sites Map* within the meaning of *Parramatta Local Environmental Plan 2023*, or
 - (h) on land in the Cherrybrook Station Precinct, within the meaning of *Hornsby Local Environmental Plan 2013*, Part 7, or
-- (i) on land in the Cherrybrook Station Precinct, within the meaning of *The Hills Local Environmental Plan 2019*, Part 10.
+- (i) on land in the Cherrybrook Station Precinct, within the meaning of *The Hills Local Environmental Plan 2019*, Part 10, or
+- (j) on land in the Coffs Harbour Jetty Foreshore Precinct, within the meaning of *Coffs Harbour Local Environmental Plan 2013*, or
+- (k) on land identified as “Kiama Depot Housing Area” on the *Affordable Housing Map*, within the meaning of *Kiama Local Environmental Plan 2011*, or
+- (l) on land identified as “Riverstone Sites” on the *State Significant Development Sites Map—Riverstone Sites*, within the meaning of *State Environmental Planning Policy (Planning Systems) 2021*, Chapter 2, or
+- (m) on land identified as “Tuggerah Gateway Site” on the *State Significant Development Sites Map—Tuggerah Gateway Site*, within the meaning of *State Environmental Planning Policy (Planning Systems) 2021*, Chapter 2, or
+- (n) on land in Waterloo Estate (South)—Area 1, within the meaning of *Sydney Local Environmental Plan 2012*.
 
 (3) In this section—
 
@@ -75,7 +80,7 @@ The objective of this division is to facilitate the delivery of new in-fill affo
 - (d) Zone B2 Local Centre,
 - (e) Zone B4 Mixed Use.
 
-**s 15C:** Ins 2023 (664), Sch 1[8]. Am 2024 (135), Sch 1[1]–[3]; 2024 (334), Sch 1[1]; 2024 (594), Sch 3[1]; 2025 (82), Sch 1; 2025 (105), Sch 1[1]; 2025 (350), Sch 3; 2025 (468), Sch 2; 2025 (512), Sch 1[1]; 2026 (133), Sch 2; 2026 (336), Sch 1; 2026 (405), Sch 1[1]; 2026 (408), Sch 4[1]; 2026 (409), Sch 2.
+**s 15C:** Ins 2023 (664), Sch 1[8]. Am 2024 (135), Sch 1[1]–[3]; 2024 (334), Sch 1[1]; 2024 (594), Sch 3[1]; 2025 (82), Sch 1; 2025 (105), Sch 1[1]; 2025 (350), Sch 3; 2025 (468), Sch 2; 2025 (512), Sch 1[1]; 2026 (133), Sch 2; 2026 (336), Sch 1; 2026 (405), Sch 1[1]; 2026 (408), Sch 4[1]; 2026 (409), Sch 2; 2026 (726), Sch 2[1]; 2026 (727), Sch 2[1].
 
 ##### 16 Affordable housing requirements for additional floor space ratio
 
@@ -178,11 +183,11 @@ affordable housing component = additional building height (as a percentage) ÷ 2
 (1) Development consent must not be granted to development under this division unless the consent authority is satisfied that for a period of at least 15 years commencing on the day an occupation certificate is issued for the development—
 
 - (a) the development will include the affordable housing component required for the development under section 16, 17 or 18, and
-- (b) the affordable housing component will be managed by a registered community housing provider.
+- (b) the affordable housing component will be managed by a responsible housing manager.
 
 (2) This section does not apply to development carried out by or on behalf of the Aboriginal Housing Office or the Land and Housing Corporation.
 
-**s 21:** Am 2022 (349), Sch 1[3]. Subst 2023 (664), Sch 1[8].
+**s 21:** Am 2022 (349), Sch 1[3]. Subst 2023 (664), Sch 1[8]. Am 2025 No 49, Sch 2.2[1].
 
 ##### 22 Subdivision permitted with consent
 
@@ -515,11 +520,11 @@ Development to which this Division applies is permitted without consent if the d
 (1) Development consent must not be granted under this Division unless the consent authority is satisfied that, for at least 15 years from the date of the issue of an occupation certificate—
 
 - (a) at least 50% of the dwellings to which the development relates will be used for affordable housing, and
-- (b) the dwellings used for affordable housing will be managed by a registered community housing provider.
+- (b) the dwellings used for affordable housing will be managed by a responsible housing manager.
 
 (2) Subsection (1) does not apply to development carried out by or on behalf of the Aboriginal Housing Office or the Land and Housing Corporation.
 
-**s 40:** Am 2022 (349), Sch 1[3]; 2023 (664), Sch 1[20].
+**s 40:** Am 2022 (349), Sch 1[3]; 2023 (664), Sch 1[20]; 2025 No 49, Sch 2.2[1].
 
 ##### 41
 
@@ -620,10 +625,10 @@ Before carrying out development to which this division applies, Landcom must—
 
 - (a) give written notice of the intention to carry out the development to the Secretary of the Department of Communities and Justice, including the measures proposed to ensure the dwellings resulting from the residential development will be—
   - (i) used for affordable housing, and
-  - (ii) managed by a registered community housing provider, and
+  - (ii) managed by a responsible housing manager, and
 - (b) take into account the responses to the notice that are received within 21 days after the notice is given.
 
-**s 43B:** Ins 2023 (664), Sch 1[22].
+**s 43B:** Ins 2023 (664), Sch 1[22]. Am 2025 No 49, Sch 2.2[1].
 
 ##### 43C Consideration of design of residential apartment development
 

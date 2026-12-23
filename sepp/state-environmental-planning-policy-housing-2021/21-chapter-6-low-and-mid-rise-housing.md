@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Housing) 2021"
 document_id: epi-2021-0714
-current_from: 2026-10-23
+current_from: 2026-12-16
 ---
 
 # State Environmental Planning Policy (Housing) 2021
@@ -76,7 +76,7 @@ In this chapter—
     - (C) City of Fairfield,
     - (D) Georges River,
     - (E) City of Liverpool,
-    - (F) Sutherland Shire.
+    - (F) Sutherland Shire,
 - (g) land in a flood planning area in the following local government areas—
   - (i) Armidale Regional,
   - (ii) Ballina,
@@ -103,7 +103,7 @@ In this chapter—
   - (xxiii) Walcha,
 - (h) land in an ANEF contour of 25 or greater or ANEC contour of 20 or greater,
 - (i) land within 200m of a relevant pipeline within the meaning of *State Environmental Planning Policy (Transport and Infrastructure) 2021*, section 2.77,
-- (j) [Repealed]
+- (j) land identified as “Marsden Park North” or “West Schofields” on the *Land Application Map*, within the meaning of *State Environmental Planning Policy (Precincts—Central River City) 2021*, Chapter 3,
 - (k) land within 800m of a public entrance to a railway, metro or light rail station listed in Schedule 12,
 - (l) land identified as “Accelerated TOD Precinct” on the *Accelerated Transport Oriented Development Precincts Rezoning Areas Map*,
 - (m) land identified as “exclusion area” on the *Low and Mid Rise Housing Exclusion Map*.
@@ -120,7 +120,7 @@ In this chapter—
 
 ***probable maximum flood*** has the same meaning as in the *Flood Risk Management Manual*.
 
-**s 164:** Ins 2025 (81), Sch 1[3]. Am 2025 (291), Sch 1[26]; 2025 (619), Sch 2[2] [3]; 2026 (33), Sch 2[3]; 2026 (177), Sch 2[11] [12].
+**s 164:** Ins 2025 (81), Sch 1[3]. Am 2025 (291), Sch 1[26]; 2025 (619), Sch 2[2] [3]; 2026 (33), Sch 2[3]; 2026 (177), Sch 2[11] [12]; 2026 (722), Sch 3[2] [3].
 
 #### 165 Non-discretionary development standards—the Act, s 4.15
 

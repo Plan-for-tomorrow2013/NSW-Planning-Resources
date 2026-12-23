@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Housing) 2021"
 document_id: epi-2021-0714
-current_from: 2026-10-23
+current_from: 2026-12-16
 ---
 
 # State Environmental Planning Policy (Housing) 2021
@@ -601,10 +601,10 @@ Before carrying out development to which this division applies, Landcom must—
 
 - (a) give written notice of the intention to carry out the development to the Secretary of the Department of Communities and Justice, including the measures proposed to ensure the seniors housing will be—
   - (i) used for affordable housing, and
-  - (ii) managed by a registered community housing provider, and
+  - (ii) managed by a responsible housing manager, and
 - (b) take into account the responses to the notice that are received within 21 days after the notice is given.
 
-**s 108CA:** Ins 2023 (664), Sch 1[60].
+**s 108CA:** Ins 2023 (664), Sch 1[60]. Am 2025 No 49, Sch 2.2[1].
 
 ##### 108CB Considerations before carrying out development
 

@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Central River City) 2021"
 document_id: epi-2021-0725
-current_from: 2026-12-07
+current_from: 2026-12-16
 ---
 
 # State Environmental Planning Policy (Precincts—Central River City) 2021
@@ -29,6 +29,7 @@ current_from: 2026-12-07
 | **2024** | (63) | *The Hills Local Environmental Plan Amendment (The Hills Growth Centre Precincts Plan) 2024*. LW 8.3.2024. Date of commencement, on publication on LW, cl 2. |
 |  | (584) | *State Environmental Planning Policy (Precinct—Central River City) Amendment (Railway Terrace Site) 2024*. LW 22.11.2024. Date of commencement, on publication on LW, sec 2. |
 | **2025** | (237) | *State Environmental Planning Policy Amendment (Riverstone East Stage 3 Precinct) 2025*. LW 23.5.2025. Date of commencement, on publication on LW, sec 2. |
+|  | No 49 | *Community Housing Providers (Adoption of National Law) Amendment Act 2025*. Assented to 15.8.2025. Date of commencement of Sch 2, 16.12.2026, sec 2 and 2026 (729) LW 11.12.2016. |
 |  | (692) | *State Environmental Planning Policy (Transport and Infrastructure) Amendment 2025*. LW 12.12.2025. Date of commencement, on publication on LW, sec 2. |
 | **2026** | (133) | *State Environmental Planning Policy (Precincts—Central River City) Amendment (Sydney Olympic Park Master Plan 2050) 2026*. LW 1.4.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (286) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) 2026*. LW 19.6.2026. Date of commencement, 1.7.2026, sec 2. |
@@ -37,6 +38,7 @@ current_from: 2026-12-07
 |  | (621) | *State Environmental Planning Policy Amendment (Concurrences and Consultations) (No 2) 2026*. LW 6.11.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (722) | *State Environmental Planning Policy (Precincts—Central River City) Amendment (Marsden Park North and West Schofields Precincts) 2026*. LW 4.12.2026. Date of commencement, on publication on LW, sec 2. |
 |  | (726) | *Blacktown Local Environmental Plan Amendment (Housing and Planning Systems) 2026*. LW 7.12.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (747) | *Parramatta Local Environmental Plan Amendment (Sydney Olympic Park) 2026*. LW 11.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ### Table of amendments
 
@@ -80,10 +82,10 @@ current_from: 2026-12-07
 | Appendix 3, heading | Subst 2022 (835), Sch 1[26]. |
 | Appendix 3 | Am 2023 (524), Sch 1.2[2]. |
 | Appendix 4, heading | Subst 2022 (835), Sch 1[27]. Am 2023 (698), Sch 2.2[1] [2]. |
-| Appendix 4 | Am 2022 (372), Sch 1[1]–[3]; 2023 (524), Sch 1.2[2]; 2023 (554), Sch 2.33; 2026 (133), Sch 1[2]–[18]; 2026 (286), Sch 1.5[7]; 2026 (464), Sch 1[1]; 2026 (583), Sch 5[5]. |
+| Appendix 4 | Am 2022 (372), Sch 1[1]–[3]; 2023 (524), Sch 1.2[2]; 2023 (554), Sch 2.33; 2026 (133), Sch 1[2]–[18]; 2026 (286), Sch 1.5[7]; 2026 (464), Sch 1[1]; 2026 (583), Sch 5[5]; 2026 (747), Sch 1[1] [2]. |
 | Appendix 5 | Am 2022 (166), cl 5(1) (2); 2022 (204), cl 4(1) (2); 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (63), Sch 1[6]; 2026 (286), Sch 1.5[8]; 2026 (583), Sch 5[6]–[17]; 2026 (621), Sch 1.4[1] [2]. |
 | Appendix 6 | Am 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (63), Sch 1[7]; 2026 (583), Sch 5[7]–[13] [18]. |
-| Appendix 7 | Am 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (584), Sch 1[2]; 2025 (692), Sch 4[1]; 2026 (286), Sch 1.5[9]; 2026 (583), Sch 5[7]–[15] [18]; 2026 (621), Sch 1.4[1] [2]. |
+| Appendix 7 | Am 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (584), Sch 1[2]; 2025 No 49, Sch 2.3[1] [2]; 2025 (692), Sch 4[1]; 2026 (286), Sch 1.5[9]; 2026 (583), Sch 5[7]–[15] [18]; 2026 (621), Sch 1.4[1] [2]. |
 | Appendix 8 | Am 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2026 (583), Sch 5[7]–[14] [18]. |
 | Appendix 9 | Am 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (63), Sch 1[7]; 2025 (692), Sch 4[2]; 2026 (286), Sch 1.5[10]; 2026 (583), Sch 5[7]–[15] [18]; 2026 (621), Sch 1.4[1] [2]. |
 | Appendix 10 | Am 2022 (835), Sch 1[28]; 2023 (524), Sch 1.2[1]; 2024 (63), Sch 1[7] [8]; 2026 (286), Sch 1.5[11]; 2026 (583), Sch 5[6]–[15] [18]; 2026 (621), Sch 1.4[1] [2]. |

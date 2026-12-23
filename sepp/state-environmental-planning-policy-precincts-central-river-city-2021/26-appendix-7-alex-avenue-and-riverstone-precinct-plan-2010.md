@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Central River City) 2021"
 document_id: epi-2021-0725
-current_from: 2026-12-07
+current_from: 2026-12-16
 ---
 
 # State Environmental Planning Policy (Precincts—Central River City) 2021
@@ -1133,11 +1133,11 @@ Bush fire hazard reduction work authorised by the *Rural Fires Act 1997* may be 
 (6) If the building will be used for the purposes of residential accommodation, the building must comply with one of the following—
 
 - (a) at least 10% of the gross floor area of the building will be used for the purposes of affordable housing that—
-  - (i) will be managed by a registered community housing provider in perpetuity, and
+  - (i) will be managed by a responsible housing manager in perpetuity, and
   - (ii) comprises dwellings with a gross floor area of at least 50m<sup>2</sup> each,
 - (b) the following requirements for affordable housing and build-to-rent housing—
   - (i) at least 15% of the gross floor area of the building will be used for the purposes of affordable housing that—
-    - (A) will be managed by a registered community housing provider for at least 15 years, and
+    - (A) will be managed by a responsible housing manager for at least 15 years, and
     - (B) comprises dwellings with a gross floor area of at least 50m<sup>2</sup> each,
   - (ii) at least 15% of the gross floor area of the building will be used for the purposes of build-to-rent housing under *State Environmental Planning Policy (Housing) 2021*, Chapter 3, Part 4 for at least 15 years.
 
@@ -1162,6 +1162,8 @@ Bush fire hazard reduction work authorised by the *Rural Fires Act 1997* may be 
 (9) In this section—
 
 ***design review panel*** means a panel of at least 3 persons established by the consent authority.
+
+***responsible housing manager*** has the same meaning as in the *Community Housing Providers (Adoption of National Law) Act 2012*, section 27A.
 
 ### Schedule 1 Additional permitted uses
 

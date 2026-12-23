@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Planning Systems) 2021"
 document_id: epi-2021-0724
-current_from: 2026-12-11
+current_from: 2026-12-18
 ---
 
 # State Environmental Planning Policy (Planning Systems) 2021
@@ -698,9 +698,9 @@ In this division—
 - (a) the impact of the advertising structure on traffic safety, and
 - (b) the Guidelines within the meaning of *State Environmental Planning Policy (Industry and Employment) 2021*, Chapter 3.
 
-(4) This section does not apply to development for which the Minister is the consent authority.
+(4) This section does not apply to development for which a Minister is the consent authority.
 
-**s 4.29:** Ins 2026 (286), Sch 1.4[1].
+**s 4.29:** Ins 2026 (286), Sch 1.4[1]. Am 2026 (818), Sch 2[1].
 
 ##### 4.30 Traffic generating development
 

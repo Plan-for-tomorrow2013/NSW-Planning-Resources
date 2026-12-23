@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Housing) 2021"
 document_id: epi-2021-0714
-current_from: 2026-10-23
+current_from: 2026-12-16
 ---
 
 # State Environmental Planning Policy (Housing) 2021
@@ -114,12 +114,10 @@ An amendment made to this policy by *State Environmental Planning Policy Amendme
 
 ### 12 Exemptions for Cherrybrook Station Precinct
 
-(1)
+(1) Sections 30, 38(2)(a), 43A and 108C do not apply in relation to development on the following land—
 
-- the Cherrybrook Station Precinct, within the meaning of *Hornsby Local Environmental Plan 2013*, Part 7,
-- (a) the Cherrybrook Station Precinct, within the meaning of *The Hills Local Environmental Plan 2019*, Part 10.
-
-Sections 30, 38(2)(a), 43A and 108C do not apply in relation to development on the following land—
+- (a) the Cherrybrook Station Precinct, within the meaning of *Hornsby Local Environmental Plan 2013*, Part 7,
+- (b) the Cherrybrook Station Precinct, within the meaning of *The Hills Local Environmental Plan 2019*, Part 10.
 
 (2) This section does not apply in relation to—
 
@@ -128,4 +126,4 @@ Sections 30, 38(2)(a), 43A and 108C do not apply in relation to development on t
 
 (3) An amendment made to this policy, section 15C by *State Environmental Planning Policy Amendment (Cherrybrook Station Precinct) 2026* does not apply in relation to a development application lodged, but not finally determined, before the commencement of the amendment.
 
-**sch 7A (previously Sch 7):** Renumbered 2022 (99), Sch 1[16]. Am 2022 (99), Sch 1[17]–[22]; 2021 (714), Sch 7A sec 4(2) (3); 2022 (348), Sch 1; 2022 (451), Sch 1[8]; 2023 (79), Sch 2[3]; 2023 (83), Sch 2.3[4]; 2023 (458), Sch 3.3[3]; 2023 (609), Sch 2.18[4] [5]; 2023 (664), Sch 1[71]; 2024 (74), Sch 1[1]–[4]; 2024 (135), Sch 1[13]; 2024 (594), Sch 2[3] [4]; 2026 (177), Sch 2[15]; 2026 (408), Sch 4[2]; 2026 (556), Sch 1[3].
+**sch 7A (previously Sch 7):** Renumbered 2022 (99), Sch 1[16]. Am 2022 (99), Sch 1[17]–[22]; 2021 (714), Sch 7A sec 4(2) (3); 2022 (348), Sch 1; 2022 (451), Sch 1[8]; 2023 (79), Sch 2[3]; 2023 (83), Sch 2.3[4]; 2023 (458), Sch 3.3[3]; 2023 (609), Sch 2.18[4] [5]; 2023 (664), Sch 1[71]; 2024 (74), Sch 1[1]–[4]; 2024 (135), Sch 1[13]; 2024 (594), Sch 2[3] [4]; 2026 (177), Sch 2[15]; 2026 (408), Sch 4[2]; 2026 (556), Sch 1[3]; 2026 (726), Sch 2[2].

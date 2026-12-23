@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Housing) 2021"
 document_id: epi-2021-0714
-current_from: 2026-10-23
+current_from: 2026-12-16
 ---
 
 # State Environmental Planning Policy (Housing) 2021
@@ -35,7 +35,11 @@ In this Part—
 
 ##### 50 Application of Part
 
-This Part applies to development for the purposes of a secondary dwelling on land in a residential zone if development for the purposes of a dwelling house is permissible on the land under another environmental planning instrument.
+(1) This Part applies to development for the purposes of a secondary dwelling on land in a residential zone if development for the purposes of a dwelling house is permissible on the land under another environmental planning instrument.
+
+(2) This part does not apply to development on land identified as “Marsden Park North” or “West Schofields” on the *Land Application Map*, within the meaning of *State Environmental Planning Policy (Precincts—Central River City) 2021*, Chapter 3.
+
+**s 50:** Am 2026 (722), Sch 3[1].
 
 ##### 51 No subdivision
 

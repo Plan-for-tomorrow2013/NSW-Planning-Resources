@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Planning Systems) 2021"
 document_id: epi-2021-0724
-current_from: 2026-12-11
+current_from: 2026-12-18
 ---
 
 # State Environmental Planning Policy (Planning Systems) 2021
@@ -158,7 +158,7 @@ Development with an estimated development cost of more than $30 million on land 
 
 ### 23 Development in Central Precinct
 
-Development on land identified as “Central Precinct” on the *State Significant Development Sites Map* if the development has a capital investment value of more than $30 million.
+Development on land identified as “Central Precinct” on the *State Significant Development Sites Map* if the development has an estimated development cost of more than $30 million.
 
 ### 24 Chatswood Dive Site
 
@@ -166,7 +166,7 @@ Development on land identified as “Chatswood Dive Site” on the *State Signif
 
 ### 25 Development in Port Kembla Land Transformation Precinct
 
-Development on land identified as “Port Kembla Land Transformation Precinct” on the *State Significant Development Sites Map* if the development has a capital investment value of more than $75 million.
+Development on land identified as “Port Kembla Land Transformation Precinct” on the *State Significant Development Sites Map* if the development has an estimated development cost of more than $75 million.
 
 ### 26 Development at Bradfield City Centre
 
@@ -241,4 +241,4 @@ Development that has an estimated development cost of more than $60 million on l
 
 Development that has an estimated development cost of more than $30 million on land identified as “Tuggerah Gateway Site” on the *State Significant Development Sites Map—Tuggerah Gateway Site*.
 
-**sch 2:** Am 2022 (827), Sch 2[2]; 2023 (523), Sch 2.2[8]; 2023 (664), Sch 2.2[5]; 2024 (584), Sch 2; 2024 (594), Sch 3; 2024 (653), Sch 1[10]; 2025 (82), Sch 2[4]–[7]; 2025 (171), Sch 2; 2025 (350), Sch 2; 2025 (403), Sch 2; 2025 (423), Sch 4[2]; 2025 (617), Sch 1; 2025 (618), Sch 1[2]; 2026 (168), Sch 1; 2026 (367), Sch 1[8]; 2026 (408), Sch 5[2]; 2026 (409), Sch 3[2]; 2026 (549), Sch 2[2]; 2026 (582), Sch 2[2]; 2026 (641), Sch 2[1]; 2026 (657), Sch 2[2]; 2026 (722), Sch 4[4]; 2026 (726), Sch 3[2] [3].
+**sch 2:** Am 2022 (827), Sch 2[2]; 2023 (523), Sch 2.2[8]; 2023 (664), Sch 2.2[5]; 2024 (584), Sch 2; 2024 (594), Sch 3; 2024 (653), Sch 1[10]; 2025 (82), Sch 2[4]–[7]; 2025 (171), Sch 2; 2025 (350), Sch 2; 2025 (403), Sch 2; 2025 (423), Sch 4[2]; 2025 (617), Sch 1; 2025 (618), Sch 1[2]; 2026 (168), Sch 1; 2026 (367), Sch 1[8]; 2026 (408), Sch 5[2]; 2026 (409), Sch 3[2]; 2026 (549), Sch 2[2]; 2026 (582), Sch 2[2]; 2026 (641), Sch 2[1]; 2026 (657), Sch 2[2]; 2026 (722), Sch 4[4]; 2026 (726), Sch 3[2] [3]; 2026 (818), Sch 2[2].

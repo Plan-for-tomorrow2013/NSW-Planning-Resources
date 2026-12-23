@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Housing) 2021"
 document_id: epi-2021-0714
-current_from: 2026-10-23
+current_from: 2026-12-16
 ---
 
 # State Environmental Planning Policy (Housing) 2021
@@ -47,6 +47,7 @@ current_from: 2026-10-23
 |  | (171) | *State Environmental Planning Policy Amendment (WestConnex Dive Site) 2025*. LW 11.4.2025. Date of commencement, on publication on LW, sec 2. |
 |  | (291) | *State Environmental Planning Policy (Housing) Amendment (Diverse Housing) 2025*. LW 20.6.2025. Date of commencement, on publication on LW, sec 2. |
 |  | (350) | *State Environmental Planning Policy (Planning Systems) Amendment (Kanwal Site) 2025*. LW 11.7.2025. Date of commencement, on publication on LW, sec 2. |
+|  | No 49 | *Community Housing Providers (Adoption of National Law) Amendment Act 2025*. Assented to 15.8.2025. Date of commencement of Sch 2, 16.12.2026, sec 2 and 2026 (729) LW 11.12.2016. |
 |  | (468) | *Liverpool Local Environmental Plan Amendment (Exempt and Complying Development Codes—Landcom Site) 2025*. LW 29.8.2025. Date of commencement, on publication on LW, sec 2. |
 |  | (512) | *State Environmental Planning Policy (Housing) Amendment (Group Homes) 2025*. LW 19.9.2025. Date of commencement, on publication on LW, sec 2. |
 |  | (597) | *Mosman Local Environmental Plan Amendment (Exempt and Complying Development Codes and Housing—Dual Occupancies) 2025*. LW 31.10.2025. Date of commencement, on publication on LW, cl 2. |
@@ -66,6 +67,9 @@ current_from: 2026-10-23
 |  | (511) | *Liverpool Local Environmental Plan Amendment (Housing) 2026*. LW 11.9.2026. Date of commencement, on publication on LW, cl 2. |
 |  | (556) | *Woollahra Local Environmental Plan Amendment (Housing) 2026*. LW 9.10.2026. Date of commencement, on publication on LW, cl 2. |
 |  | (583) | *State Environmental Planning Policy Amendment (Vegetation) 2026*. LW 23.10.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (722) | *State Environmental Planning Policy (Precincts—Central River City) Amendment (Marsden Park North and West Schofields Precincts) 2026*. LW 4.12.2026. Date of commencement, on publication on LW, sec 2. |
+|  | (726) | *Blacktown Local Environmental Plan Amendment (Housing and Planning Systems) 2026*. LW 7.12.2026. Date of commencement, on publication on LW, cl 2. |
+|  | (727) | *Sydney Local Environmental Plan Amendment (Waterloo Estate (South)—Area 1) 2026*. LW 9.12.2026. Date of commencement, on publication on LW, cl 2. |
 
 ### Table of amendments
 
@@ -82,13 +86,13 @@ current_from: 2026-10-23
 | Chapter 2, Part 2, Div 1 | Subst 2023 (664), Sch 1[8]. |
 | Sec 15A | Ins 2023 (664), Sch 1[8]. |
 | Sec 15B | Ins 2023 (664), Sch 1[8]. |
-| Sec 15C | Ins 2023 (664), Sch 1[8]. Am 2024 (135), Sch 1[1]–[3]; 2024 (334), Sch 1[1]; 2024 (594), Sch 3[1]; 2025 (82), Sch 1; 2025 (105), Sch 1[1]; 2025 (350), Sch 3; 2025 (468), Sch 2; 2025 (512), Sch 1[1]; 2026 (133), Sch 2; 2026 (336), Sch 1; 2026 (405), Sch 1[1]; 2026 (408), Sch 4[1]; 2026 (409), Sch 2. |
+| Sec 15C | Ins 2023 (664), Sch 1[8]. Am 2024 (135), Sch 1[1]–[3]; 2024 (334), Sch 1[1]; 2024 (594), Sch 3[1]; 2025 (82), Sch 1; 2025 (105), Sch 1[1]; 2025 (350), Sch 3; 2025 (468), Sch 2; 2025 (512), Sch 1[1]; 2026 (133), Sch 2; 2026 (336), Sch 1; 2026 (405), Sch 1[1]; 2026 (408), Sch 4[1]; 2026 (409), Sch 2; 2026 (726), Sch 2[1]; 2026 (727), Sch 2[1]. |
 | Sec 16 | Am 2022 (349), Sch 1[2]–[4]; 2022 (727), Sch 2[2]. Subst 2023 (664), Sch 1[8]. Am 2025 (42), Sch 1. |
 | Sec 17 | Subst 2023 (664), Sch 1[8]. Am 2025 (42), Sch 1. |
 | Sec 18 | Subst 2023 (664), Sch 1[8]. Am 2025 (42), Sch 1. |
 | Sec 19 | Subst 2023 (664), Sch 1[8]. Am 2026 (177), Sch 2[1]. |
 | Sec 20 | Subst 2023 (664), Sch 1[8]. |
-| Sec 21 | Am 2022 (349), Sch 1[3]. Subst 2023 (664), Sch 1[8]. |
+| Sec 21 | Am 2022 (349), Sch 1[3]. Subst 2023 (664), Sch 1[8]. Am 2025 No 49, Sch 2.2[1]. |
 | Sec 22 | Subst 2023 (664), Sch 1[8]. |
 | Sec 22A | Ins 2026 (177), Sch 2[2]. |
 | Sec 23 | Am 2022 (727), Sch 2[3]; 2023 (664), Sch 1[9]–[11]; 2026 (405), Sch 1[2]. |
@@ -108,14 +112,14 @@ current_from: 2026-10-23
 | Sec 37 | Am 2022 (349), Sch 1[3]. |
 | Sec 38 | Am 2022 (99), Sch 1[2] [3]. |
 | Sec 39 | Am 2022 (99), Sch 1[4]. |
-| Sec 40 | Am 2022 (349), Sch 1[3]; 2023 (664), Sch 1[20]. |
+| Sec 40 | Am 2022 (349), Sch 1[3]; 2023 (664), Sch 1[20]; 2025 No 49, Sch 2.2[1]. |
 | Sec 41 | Rep 2023 (664), Sch 1[21]. |
 | Chapter 2, Part 2, Div 6 | Subst 2023 (664), Sch 1[22]. |
 | Chapter 2, Part 2, Div 6, heading | Am 2022 (349), Sch 1[15]. Subst 2023 (664), Sch 1[22]. |
 | Sec 42 | Am 2022 (349), Sch 1[16] [17]. Subst 2023 (664), Sch 1[22]. Am 2024 (135), Sch 1[5]; 2025 (42), Sch 1; 2025 (105), Sch 1[1]; 2025 (512), Sch 1[2]; 2026 (405), Sch 1[5]. |
 | Sec 43 | Am 2022 (349), Sch 1[18] [19]; 2023 (120), Sch 4[2]. Subst 2023 (664), Sch 1[22; 2024 (334), Sch 1[2]. |
 | Sec 43A | Ins 2023 (664), Sch 1[22]. |
-| Sec 43B | Ins 2023 (664), Sch 1[22]. |
+| Sec 43B | Ins 2023 (664), Sch 1[22]. Am 2025 No 49, Sch 2.2[1]. |
 | Sec 43C | Ins 2023 (664), Sch 1[22]. |
 | Sec 44 | Am 2022 (349), Sch 1[16] [20]. Subst 2023 (664), Sch 1[22]. |
 | Sec 44A | Ins 2023 (664), Sch 1[22]. |
@@ -124,6 +128,7 @@ current_from: 2026-10-23
 | Sec 47 | Am 2023 (664), Sch 1[29]. |
 | Sec 48 | Am 2023 (664), Sch 1[29]. |
 | Sec 49 | Am 2022 (99), Sch 1[5] [6]. |
+| Sec 50 | Am 2026 (722), Sch 3[1]. |
 | Sec 53 | Am 2023 (664), Sch 1[30]. |
 | Sec 56 | Am 2023 (664), Sch 1[2]. |
 | Sec 57 | Am 2023 (83), Sch 2.3[1]; 2023 (664), Sch 1[31]. |
@@ -181,7 +186,7 @@ current_from: 2026-10-23
 | Sec 108A | Ins 2022 (99), Sch 1[14]. |
 | Sec 108B | Ins 2022 (99), Sch 1[14]. Am 2022 (349), Sch 1[35]–[38]; 2025 (684), Sch 3[5]. |
 | Sec 108C | Ins 2022 (99), Sch 1[14]. Am 2022 (349), Sch 1[39] [40]; 2023 (120), Sch 4[3]. Subst 2023 (664), Sch 1[60]. |
-| Sec 108CA | Ins 2023 (664), Sch 1[60]. |
+| Sec 108CA | Ins 2023 (664), Sch 1[60]. Am 2025 No 49, Sch 2.2[1]. |
 | Sec 108CB | Ins 2023 (664), Sch 1[60]. |
 | Sec 108D | Ins 2022 (99), Sch 1[14]. Am 2022 (349), Sch 1[41]. |
 | Sec 108E | Ins 2022 (99), Sch 1[14]. |
@@ -246,7 +251,7 @@ current_from: 2026-10-23
 | Sec 153 | Ins 2024 (135), Sch 1[12]. |
 | Sec 154 | Ins 2024 (135), Sch 1[12]. |
 | Sec 155 | Ins 2024 (135), Sch 1[12]. Am 2024 (652), Sch 1[5] [6]; 2026 (33), Sch 2[1]; 2026 (177), Sch 2[10]. |
-| Sec 156 | Ins 2024 (135), Sch 1[12]. Am 2024 (652), Sch 1[7]. |
+| Sec 156 | Ins 2024 (135), Sch 1[12]. Am 2024 (652), Sch 1[7]; 2025 No 49, Sch 2.2[1]. |
 | Sec 157 | Ins 2024 (135), Sch 1[12]. |
 | Sec 158 | Ins 2024 (135), Sch 1[12]. |
 | Sec 159 | Ins 2024 (135), Sch 1[12]. Am 2024 (652), Sch 1[7]. |
@@ -256,7 +261,7 @@ current_from: 2026-10-23
 | Chapter 6, Part 1 | Ins 2025 (81), Sch 1[3]. |
 | Sec 162 | Ins 2025 (81), Sch 1[3]. |
 | Sec 163 | Ins 2025 (81), Sch 1[3]. Am 2025 (597), Sch 11[1]; 2025 (619), Sch 2[1]; 2025 (647), Sch 1[1]; 2025 (684), Sch 3[6] [7]; 2026 (33), Sch 2[2]. |
-| Sec 164 | Ins 2025 (81), Sch 1[3]. Am 2025 (291), Sch 1[26]; 2025 (619), Sch 2[2] [3]; 2026 (33), Sch 2[3]; 2026 (177), Sch 2[11] [12]. |
+| Sec 164 | Ins 2025 (81), Sch 1[3]. Am 2025 (291), Sch 1[26]; 2025 (619), Sch 2[2] [3]; 2026 (33), Sch 2[3]; 2026 (177), Sch 2[11] [12]; 2026 (722), Sch 3[2] [3]. |
 | Sec 165 | Ins 2025 (81), Sch 1[3]. |
 | Chapter 6, Part 2 | Ins 2025 (81), Sch 1[3]. |
 | Chapter 6, Part 2, Div 1 | Ins 2025 (81), Sch 1[3]. |
@@ -295,7 +300,8 @@ current_from: 2026-10-23
 | Sch 4 | Ins 2021 (714), Sch 8, sec 1 (provisions transferred from *State Environmental Planning Policy (Housing for Seniors or People with a Disability) 2004*). Am 2023 (83), Sch 2.3[3]; 2023 (664), Sch 1[67]–[70]. |
 | Sch 6 | Am 2023 (609), Sch 2.18[3]. |
 | Sch 7, heading | Am 2022 (99), Sch 1[15]. |
-| Sch 7A (previously Sch 7) | Renumbered 2022 (99), Sch 1[16]. Am 2022 (99), Sch 1[17]–[22]; 2021 (714), Sch 7A sec 4(2) (3); 2022 (348), Sch 1; 2022 (451), Sch 1[8]; 2023 (79), Sch 2[3]; 2023 (83), Sch 2.3[4]; 2023 (458), Sch 3.3[3]; 2023 (609), Sch 2.18[4] [5]; 2023 (664), Sch 1[71]; 2024 (74), Sch 1[1]–[4]; 2024 (135), Sch 1[13]; 2024 (594), Sch 2[3] [4]; 2026 (177), Sch 2[15]; 2026 (408), Sch 4[2]; 2026 (556), Sch 1[3]. |
+| Sch 7 | Am 2025 No 49, Sch 2.2[2]. |
+| Sch 7A (previously Sch 7) | Renumbered 2022 (99), Sch 1[16]. Am 2022 (99), Sch 1[17]–[22]; 2021 (714), Sch 7A sec 4(2) (3); 2022 (348), Sch 1; 2022 (451), Sch 1[8]; 2023 (79), Sch 2[3]; 2023 (83), Sch 2.3[4]; 2023 (458), Sch 3.3[3]; 2023 (609), Sch 2.18[4] [5]; 2023 (664), Sch 1[71]; 2024 (74), Sch 1[1]–[4]; 2024 (135), Sch 1[13]; 2024 (594), Sch 2[3] [4]; 2026 (177), Sch 2[15]; 2026 (408), Sch 4[2]; 2026 (556), Sch 1[3]; 2026 (726), Sch 2[2]. |
 | Sch 8 | Rep 2021 (714), Sch 8, sec 5. Ins 2023 (664), Sch 1[72]. |
 | Sch 9 | Rep 2022 (349), Sch 1[47]. Ins 2023 (664), Sch 1[72]. |
 | Sch 10 (previously Dictionary) | Am 2022 (99), Sch 1[23] [24]; 2022 (349), Sch 1[48]; 2023 (83), Sch 2.3[5]; 2023 (609), Sch 2.18[2] [6]; 2023 (664), Sch 1[74] [75]. Renumbered 2023 (664), Sch 1[73]. Am 2024 (135), Sch 1[14] [15]; 2024 (594), Sch 2[5]; 2024 (652), Sch 1[12]; 2025 (81), Sch 1[4]; 2025 (105), Sch 1[2]; 2025 (512), Sch 1[35]; 2025 (647), Sch 1[3]; 2026 (32), Sch 2[1]; 2026 (33), Sch 2[5]; 2026 (405), Sch 1[10]. |

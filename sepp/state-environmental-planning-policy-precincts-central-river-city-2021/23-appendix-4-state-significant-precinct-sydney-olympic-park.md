@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Precincts—Central River City) 2021"
 document_id: epi-2021-0725
-current_from: 2026-12-07
+current_from: 2026-12-16
 ---
 
 # State Environmental Planning Policy (Precincts—Central River City) 2021
@@ -46,7 +46,7 @@ This Appendix applies to the land identified on the *Land Application Map*, refe
 
 ***Heritage Map*** means the *State Environmental Planning Policy (Precincts—Central River City) 2021 Sydney Olympic Park Heritage Map*.
 
-***Key Sites Map*** means the *State Environmental Planning Policy (Precincts—Central River City) 2021 Key Sites Map*.
+***Key Sites Map*** means the *State Environmental Planning Policy (Precincts—Central River City) 2021 Sydney Olympic Park Key Sites Map*.
 
 ***Land Application Map*** means the *State Environmental Planning Policy (Precincts—Central River City) 2021 Sydney Olympic Park Land Application Map*.
 
@@ -660,6 +660,8 @@ The consent authority must, before granting development consent to development i
   - (iv) mechanisms for monitoring and reviewing the effect of the development on the natural environment,
   - (v) maintaining improvements on an on-going basis in accordance with relevant ISO 14000 standards relating to management and quality control.
 
-#### 35
+#### 35 Special entertainment precinct
 
-[Repealed]
+(1) This section applies to land identified as “Special Entertainment Precinct” on the *Key Sites Map*.
+
+(2) For the *Local Government Act 1993*, section 202C(1)(b), a special entertainment precinct is established on the land.

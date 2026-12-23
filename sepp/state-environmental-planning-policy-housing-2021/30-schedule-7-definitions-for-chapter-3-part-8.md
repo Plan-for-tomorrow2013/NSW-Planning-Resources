@@ -1,7 +1,7 @@
 ---
 title: "State Environmental Planning Policy (Housing) 2021"
 document_id: epi-2021-0714
-current_from: 2026-10-23
+current_from: 2026-12-16
 ---
 
 # State Environmental Planning Policy (Housing) 2021
@@ -34,6 +34,10 @@ and includes any associated structures that form part of the dwelling.
 
 ***manufactured home estate*** means land on which manufactured homes are, or are to be, erected.
 
+***responsible housing manager*** has the same meaning as in the *Community Housing Providers (Adoption of National Law) Act 2012*, section 27A.
+
 ***Sydney region*** means the region having that name declared under section 4(6) of the Act.
 
 ***the Act*** means the *Environmental Planning and Assessment Act 1979*.
+
+**sch 7:** Am 2025 No 49, Sch 2.2[2].
