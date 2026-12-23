@@ -1,7 +1,7 @@
 ---
 title: "Bland Local Environmental Plan 2011"
 document_id: epi-2011-0639
-current_from: 2026-07-01
+current_from: 2026-12-18
 council: "Bland Shire Council"
 ---
 
@@ -12,8 +12,8 @@ council: "Bland Shire Council"
 - Instrument number: [2011-639]
 - Made: 2011-12-09
 - Gazette reference: LW 9 December 2011
-- This version valid from: 2026-07-01
-- Latest amendment included: epi-2026-0285 epi-2026-0286
+- This version valid from: 2026-12-18
+- Latest amendment included: epi-2026-0812
 
 ## Parts
 

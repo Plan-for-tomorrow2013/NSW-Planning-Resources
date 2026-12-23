@@ -4,7 +4,7 @@ council: "Bland Shire Council"
 document_type: LEP
 part: "4 — Principal development standards"
 clause: "4.2B"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [RU1]
 defined_terms: ["rural industry", "rural worker's dwelling"]
 ---

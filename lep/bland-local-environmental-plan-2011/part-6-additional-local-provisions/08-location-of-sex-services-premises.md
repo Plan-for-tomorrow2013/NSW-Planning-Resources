@@ -4,7 +4,7 @@ council: "Bland Shire Council"
 document_type: LEP
 part: "6 — Additional local provisions"
 clause: "6.9"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [R1, RE1]
 defined_terms: ["centre-based child care facility", "community facility", "place of public worship", "school", "sex services premises"]
 ---

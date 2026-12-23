@@ -4,7 +4,7 @@ council: "Bland Shire Council"
 document_type: LEP
 zone_code: C3
 zone: "Environmental Management"
-last_verified: 2026-07-01
+last_verified: 2026-12-18
 zones: [C3]
 tags: [conservation-zones, land-use-table]
 ---
