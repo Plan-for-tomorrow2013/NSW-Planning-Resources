@@ -2,7 +2,7 @@
 title: "1.8 Provision of cleaning and drying facilities, equipment and products"
 document_id: sydney-development-control-plan-2012/supporting-guides/development-guidelines-sex-industry-and-adult-ente/1-8-provision-of-cleaning-and-drying
 register_id: DCP-NSW-SYDNEY-2012
-authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/2020-07-migrated/files_g/guidelines-sexservices-adultent-dcp2012.pdf?download=true"
+authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/jssmedia/corporate/files/publications/dcp/sydney-dcp-2012-supplementary/guidelines-sexservices-adultent-dcp2012.pdf"
 ---
 ### 1.8 Provision of cleaning and drying facilities, equipment and products
 

@@ -10,7 +10,7 @@ lep: "Sydney Local Environmental Plan 2012"
 lep_id: LEP-NSW-SYDNEY-2012
 source: pdf
 source_file: "Guidelines SexServices AdultEnt DCP2012.PDF"
-authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/2020-07-migrated/files_g/guidelines-sexservices-adultent-dcp2012.pdf?download=true"
+authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/jssmedia/corporate/files/publications/dcp/sydney-dcp-2012-supplementary/guidelines-sexservices-adultent-dcp2012.pdf"
 title_in_pdf: "Sex industry and adult entertainment premises"
 source_pdf: "Guidelines SexServices AdultEnt DCP2012.PDF"
 ---

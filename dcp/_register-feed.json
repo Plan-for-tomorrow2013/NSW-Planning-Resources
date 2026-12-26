@@ -1,14 +1,14 @@
 {
  "feed_version": 1,
- "generated": "2026-12-21T12:01:20+13:00",
+ "generated": "2026-12-26T16:40:34+13:00",
  "master_folder": "00 NSW-Planning-Resources/dcp",
  "match_key": "MDPath",
- "entry_count": 933,
+ "entry_count": 935,
  "counts": {
   "DCP": 37,
   "Stand-alone plan": 3,
   "Chapter": 781,
-  "Supporting guide": 89,
+  "Supporting guide": 91,
   "Retired (replaced)": 23
  },
  "issues": [],
@@ -2029,7 +2029,7 @@
     },
     {
      "FieldName": "Sections",
-     "FieldValue": "Part A Significant habitat development application checklist → part-a-significant-habitat-development-application-checkl/\nSection 1 Introduction → section-01-introduction/\nSection 2 Locality statements → section-02-locality-statements/\nSection 3 General provisions → section-03-general-provisions/\nSection 4 Development types → section-04-development-types/\nSection 5 Specific areas → section-05-specific-areas/\nSection 6 Specific sites → section-06-specific-sites/\nAlternative natural ventilation of apartments in noisy environments: Performance pathway guideline (draft) → supporting-guides/alternative-natural-ventilation-of-apartments-in-n/\nDevelopment guidelines: Boarding houses (including student accommodation) → supporting-guides/development-guidelines-boarding-houses-including-s/\nDevelopment guidelines: Child care centres → supporting-guides/development-guidelines-child-care-centres/\nDevelopment guidelines: Sex industry and adult entertainment premises → supporting-guides/development-guidelines-sex-industry-and-adult-ente/\nLandscape code (volume 1): Single dwellings → supporting-guides/landscape-code-volume-1-single-dwellings/\nLandscape code (volume 2): All development except single dwellings → supporting-guides/landscape-code-volume-2-all-development-except-sin/\nMinimising overshadowing of neighbouring apartments: Excel data tables (draft) → supporting-guides/minimising-overshadowing-of-neighbouri-spreadsheet/\nMinimising overshadowing of neighbouring apartments: Documentation guidelines (draft) → supporting-guides/minimising-overshadowing-of-neighbouring-apartment/\nSchedules → supporting-guides/schedules/\nTable of contents and glossary of terms → table-of-contents-and-glossary-of-terms/"
+     "FieldValue": "Part A Significant habitat development application checklist → part-a-significant-habitat-development-application-checkl/\nSection 1 Introduction → section-01-introduction/\nSection 2 Locality statements → section-02-locality-statements/\nSection 3 General provisions → section-03-general-provisions/\nSection 4 Development types → section-04-development-types/\nSection 5 Specific areas → section-05-specific-areas/\nSection 6 Specific sites → section-06-specific-sites/\n3 Childcare centres → supporting-guides/3-childcare-centres/\nAlternative natural ventilation of apartments in noisy environments: Performance pathway guideline (draft) → supporting-guides/alternative-natural-ventilation-of-apartments-in-n/\nDevelopment Guidelines → supporting-guides/development-guidelines/\nDevelopment guidelines: Boarding houses (including student accommodation) → supporting-guides/development-guidelines-boarding-houses-including-s/\nDevelopment guidelines: Child care centres → supporting-guides/development-guidelines-child-care-centres/\nDevelopment guidelines: Sex industry and adult entertainment premises → supporting-guides/development-guidelines-sex-industry-and-adult-ente/\nLandscape code (volume 1): Single dwellings → supporting-guides/landscape-code-volume-1-single-dwellings/\nLandscape code (volume 2): All development except single dwellings → supporting-guides/landscape-code-volume-2-all-development-except-sin/\nMinimising overshadowing of neighbouring apartments: Excel data tables (draft) → supporting-guides/minimising-overshadowing-of-neighbouri-spreadsheet/\nMinimising overshadowing of neighbouring apartments: Documentation guidelines (draft) → supporting-guides/minimising-overshadowing-of-neighbouring-apartment/\nSchedules → supporting-guides/schedules/\nTable of contents and glossary of terms → table-of-contents-and-glossary-of-terms/"
     },
     {
      "FieldName": "LandUses",
@@ -2037,7 +2037,7 @@
     },
     {
      "FieldName": "Flow_x0020_Note",
-     "FieldValue": "from _index.md · master status: OK · 17 chapter(s) published; 3 checked by Tania."
+     "FieldValue": "from _index.md · master status: OK · 19 chapter(s) published; 3 checked by Tania."
     }
    ],
    "fill_if_blank": [
@@ -62246,6 +62246,76 @@
    ]
   },
   {
+   "MDPath": "sydney-development-control-plan-2012/supporting-guides/3-childcare-centres",
+   "Title": "DCP-NSW-SYDNEY-2012--SG-3-CHILDCARE-CENTRES",
+   "RowLevel": "Supporting guide",
+   "ParentMDPath": "sydney-development-control-plan-2012",
+   "ParentDCP": "DCP-NSW-SYDNEY-2012",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012 - 3 Childcare centres",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Supporting guide"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "3 Childcare centres"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/3-childcare-centres, 3-childcare-centres"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012/supporting-guides/3-childcare-centres"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "3.1 Introduction → 01-3-1-introduction.md\n3.2 Planning Framework → 02-3-2-planning-framework.md\n3.3 The approval process → 03-3-3-the-approval-process.md\n3.4 Information to be included → 04-3-4-information-to-be-included.md\n3.5 Designing for shade → 05-3-5-designing-for-shade.md\n3.6 Important issues → 06-3-6-important-issues.md\n3.7 Shade planning and design → 07-3-7-shade-planning-and-design.md\n3.8 Emergency evacuation → 08-3-8-emergency-evacuation.md\n3.9 Council contact details → 09-3-9-council-contact-details.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "centre-based child care"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/development-control-plans/sydney-dcp-2012"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/3-childcare-centres, 3-childcare-centres"
+    }
+   ]
+  },
+  {
    "MDPath": "sydney-development-control-plan-2012/supporting-guides/alternative-natural-ventilation-of-apartments-in-n",
    "Title": "DCP-NSW-SYDNEY-2012--SG-ALTERNATIVE-NATURAL-VENTILATION-OF-APARTMENTS-IN-N",
    "RowLevel": "Supporting guide",
@@ -62312,6 +62382,76 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/alternative-natural-ventilation-of-apartments-in-n, alternative-natural-ventilation-of-apartments-in-n"
+    }
+   ]
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012/supporting-guides/development-guidelines",
+   "Title": "DCP-NSW-SYDNEY-2012--SG-DEVELOPMENT-GUIDELINES",
+   "RowLevel": "Supporting guide",
+   "ParentMDPath": "sydney-development-control-plan-2012",
+   "ParentDCP": "DCP-NSW-SYDNEY-2012",
+   "Counci": "NSW-C-SYDNEY",
+   "LEP": "LEP-NSW-SYDNEY-2012",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Sydney Development Control Plan 2012 - Development Guidelines",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Supporting guide"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Sydney Development Control Plan 2012"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Development Guidelines"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/development-guidelines, development-guidelines"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "sydney-development-control-plan-2012/supporting-guides/development-guidelines"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.1 Introduction → 01-1-1-introduction.md\n1.2 Planning Framework → 02-1-2-planning-framework.md\n1.3 State Environmental Planning Policy (Affordable Rental Housing) 2009 → 03-1-3-state-environmental-planning-policy.md\n1.4 The Building Code of Australia → 04-1-4-the-building-code-of-australia.md\n1.5 Incentives for the retention of boarding houses → 05-1-5-incentives-for-the-retention-of-boarding.md\n1.6 Strata Subdivision → 06-1-6-strata-subdivision.md\n1.7 Operation and Management → 07-1-7-operation-and-management.md\n1.8 Information to be submitted with a development application → 08-1-8-information-to-be-submitted-with-a.md\n1.9 Council contact details → 09-1-9-council-contact-details.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "boarding houses, subdivision"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/development-control-plans/sydney-dcp-2012"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/development-guidelines, development-guidelines"
     }
    ]
   },
@@ -62509,7 +62649,7 @@
    "fill_if_blank": [
     {
      "FieldName": "AuthoritativeURL",
-     "FieldValue": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/2020-07-migrated/files_g/guidelines-sexservices-adultent-dcp2012.pdf?download=true"
+     "FieldValue": "https://www.cityofsydney.nsw.gov.au/-/jssmedia/corporate/files/publications/dcp/sydney-dcp-2012-supplementary/guidelines-sexservices-adultent-dcp2012.pdf"
     },
     {
      "FieldName": "Appliesto",
