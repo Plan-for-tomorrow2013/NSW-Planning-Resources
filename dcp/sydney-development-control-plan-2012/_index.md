@@ -9,8 +9,8 @@ lep_id: LEP-NSW-SYDNEY-2012
 authoritative_url: "https://www.cityofsydney.nsw.gov.au/development-control-plans/sydney-dcp-2012"
 current_from: 2012-12-14
 chapters: 19
-status: OK
-flow_note: "19 chapter(s) published; 3 checked by Tania."
+status: Check
+flow_note: "19 chapter(s) published, 1 PDF(s) missing; 3 checked by Tania."
 ---
 # Sydney Development Control Plan 2012
 
@@ -37,3 +37,7 @@ Contents of this DCP as converted. Each chapter is an exact copy of the council'
 | Volume 2 | [Landscape code (volume 2): All development except single dwellings](supporting-guides/landscape-code-volume-2-all-development-except-sin/_index.md) | Supporting guide |  | Landscape Code Volume 2 Web.pdf | https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/2020-07-migrated/files_l/landscape-code-volume-2-web.pdf?download=true |
 |  | [Minimising overshadowing of neighbouring apartments: Documentation guidelines (draft)](supporting-guides/minimising-overshadowing-of-neighbouring-apartment/_index.md) | Supporting guide |  | OvershadowingGuidelines 260219.pdf | https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/2020-07-migrated/files_o/overshadowingguidelines-260219.pdf?download=true |
 |  | [Minimising overshadowing of neighbouring apartments: Excel data tables (draft)](supporting-guides/minimising-overshadowing-of-neighbouri-spreadsheet/_index.md) | Supporting guide |  | Excel data tables.XLSX | https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/2020-07-migrated/files_e/excel-data-tables.xlsx?download=true |
+
+## Not converted
+
+- Development guidelines: Child care centres - PDF missing (no PDF for this manifest line was found in the folder)
