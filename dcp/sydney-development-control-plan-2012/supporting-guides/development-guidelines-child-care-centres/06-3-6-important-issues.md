@@ -2,7 +2,7 @@
 title: "3.6 Important issues"
 document_id: sydney-development-control-plan-2012/supporting-guides/development-guidelines-child-care-centres/3-6-important-issues
 register_id: DCP-NSW-SYDNEY-2012
-authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/2020-07-migrated/files_g/guidelines-childcare-centres.pdf?download=true"
+authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/jssmedia/corporate/files/publications/dcp/sydney-dcp-2012-supplementary/guidelines-childcare-centres.pdf"
 ---
 ### 3.6 Important issues
 

@@ -2,7 +2,7 @@
 title: "1.10 Relationship to Other Plans, Policies and Legislation"
 document_id: maitland-development-control-plan-2026/ch-01-00-introduction-and-administration/1-10-relationship-to-other-plans-policies-and
 register_id: DCP-NSW-MAITLAND-2026
-current_from: 2026-04-14
+current_from: 2026-12-22
 authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/documents/2026-03/MDCP%202026%20-%20Chapter%201%20Introduction%20and%20Administration_0.pdf"
 ---
 ### 1.10. Relationship to Other Plans, Policies and Legislation
@@ -25,6 +25,4 @@ This plan was prepared in accordance with the provision of the EP&A Act 1979 and
 
 • Maitland City Council’s Manual of Engineering Standards (MOES)
 
-• Any other relevant documents endorsed by MCC such as strategies, guidelines, plans, technical
-
-manuals, studies, standard drawings, or the like.
+• Any other relevant documents endorsed by MCC such as strategies, guidelines, plans, technical manuals, studies, standard drawings, or the like.

@@ -9,11 +9,11 @@ authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/document
 
 #### Objectives
 
-O.50 Detailed urban design controls are provided for signiﬁcant development sites.
+O.50 Detailed urban design controls are provided for significant development sites.
 
-![Picture on page 35](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-35-24.gif)
+![Picture on page 36](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-36-25.gif)
 
-> [Picture on page 35: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-35-24.gif, 150 dpi).]
+> [Picture on page 36: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-36-25.gif, 150 dpi).]
 > Words printed on the picture (title and legend, copied from the PDF):
 > • O.50
 

@@ -17,17 +17,9 @@ authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/document
 
 The Woodlands Estate Locality lies between the established urban areas of Metford and Thornton, the New England Highway and the North Coast Railway. The native vegetation within the Locality provides habitat for several vulnerable species under the Biodiversity Conservation Act 2016, as well as assisting with the stabilisation of soils, reducing sediment runoff into the nearby Four Mile Creek. Accordingly, the retention of native vegetation has been an integral design principle over the course of the locality’s existence, and this has been reflected in the use of the C4 Environmental Living zone for the existing residential development. This Locality Plan applies to the land indicated as the Subject Area on Figure 10-9.
 
-O.29 To assist in the retention of a high proportion of existing habitat in the locality.
+O.29 To assist in the retention of a high proportion of existing habitat in the locality. O.30 To ensure that development is sited and designed in a manner that limits its potential impact on the surrounding natural environment.
 
-O.30 To ensure that development is sited and designed in a manner that limits its potential impact on the
-
-surrounding natural environment.
-
-O.31 To protect established long term natural buffers to nearby land uses and noise generating sources.
-
-O.32 To ensure that the contaminant producing historical activities within and surrounding the locality are
-
-adequately addressed.
+O.31 To protect established long term natural buffers to nearby land uses and noise generating sources. O.32 To ensure that the contaminant producing historical activities within and surrounding the locality are adequately addressed.
 
 ![Figure 10-10: Indicative Development Envelope for Thornton (Woodlands Estate)](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-21-7.gif)
 

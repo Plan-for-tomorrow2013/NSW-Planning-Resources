@@ -8,16 +8,16 @@ council_id: NSW-C-CUMBERLAND
 lep: "Cumberland Local Environmental Plan 2021"
 lep_id: LEP-NSW-CUMBERLAND-2021
 source: pdf
-source_file: "cumberland-dcp-part-g-miscellaneous-development-controls-2021).pdf"
+source_file: "cumberland-dcp-part-g-adopted-council.pdf"
 authoritative_url: "https://www.cumberland.nsw.gov.au/sites/default/files/inline-files/cumberland-dcp-part-g-miscellaneous-development-controls-2021%29.pdf"
 title_in_pdf: "Miscellaneous Development Controls"
-source_pdf: "cumberland-dcp-part-g-miscellaneous-development-controls-2021).pdf"
+source_pdf: "cumberland-dcp-part-g-adopted-council.pdf"
 ---
 # Cumberland Development Control Plan 2021 - Part G Miscellaneous Development Controls
 
 > This chapter is split into 8 section file(s), one per sub-part heading, in the order they appear in the PDF.
 
-Source PDF: [cumberland-dcp-part-g-miscellaneous-development-controls-2021).pdf](https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/cumberland-development-control-plan-2021/part-g-miscellaneous-development-controls/cumberland-dcp-part-g-miscellaneous-development-controls-2021%29.pdf)
+Source PDF: [cumberland-dcp-part-g-adopted-council.pdf](https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/cumberland-development-control-plan-2021/part-g-miscellaneous-development-controls/cumberland-dcp-part-g-adopted-council.pdf)
 
 ### Part
 

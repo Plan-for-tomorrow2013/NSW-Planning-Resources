@@ -2,13 +2,13 @@
 title: "Schedule 11 Electronic variable content advertising structures"
 document_id: sydney-development-control-plan-2012/supporting-guides/schedules/schedule-11-electronic-variable-content-advertising
 register_id: DCP-NSW-SYDNEY-2012
-authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/publications/development-control-plans/sydney-development-control-plan-2012/schedulesdcp2012_070926.pdf?download=true"
+authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/jssmedia/corporate/files/publications/dcp/sydney-dcp-2012/schedules_dcp2012_181226.pdf"
 ---
 ### Schedule 11
 
 ### Electronic variable content advertising structures
 
-### 11.1 Guidelines for a Visual Impact Assessment report
+### 11.1	 Guidelines for a Visual Impact Assessment report
 
 A visual impact assessment report is a technical investigation of the visual impact
 
@@ -16,7 +16,7 @@ that a development will have on the public and private domain compared to
 
 existing conditions. The visual impact assessment will assist in qualifying the
 
-reasonableness of the visual impact on existing and future views. A visual impact assessment report should be prepared by a qualiﬁ ed urban
+reasonableness of the visual impact on existing and future views. A visual impact assessment report should be prepared by a qualified urban
 
 planner, urban designer, architect or landscape architect with expertise in visual
 
@@ -30,7 +30,7 @@ etc), the proposed advertising structure and its visual characteristics. This
 
 includes (but is not limited to) physical appearance, size, location, lighting,
 
-hours of operation, dwell time, transition times, display speciﬁ cations and
+hours of operation, dwell time, transition times, display specifications and
 
 other operational attributes;
 
@@ -64,11 +64,11 @@ Development Control Plan 2012 and Australian Standards;
 
 area surrounding the proposed advertising structure. This is to include (but
 
-is not limited to) speciﬁ c viewing points, view sheds and any items of visual
+is not limited to) specific viewing points, view sheds and any items of visual
 
 interest;
 
-(6) An assessment of the signiﬁ cance, visibility, impact and reasonableness
+(6) An assessment of the significance, visibility, impact and reasonableness
 
 of public, driver and private views of the proposed advertising structure in
 
@@ -104,7 +104,7 @@ professional photographer, use camera settings that best represent
 
 the human eye and have the camera location recorded by a
 
-surveyor. The speciﬁ cations for photography are to be determined
+surveyor. The specifications for photography are to be determined
 
 through consultation with the City’s Modelling Unit. Survey and MGA
 
@@ -120,7 +120,7 @@ advertising structure from each of the view assessment locations for
 
 comparison with photographs of the existing visual environment. The
 
-speciﬁ cations for photomontages are to be in accordance with the
+specifications for photomontages are to be in accordance with the
 
 guidelines prepared by the NSW Land and Environment Court;
 
@@ -138,9 +138,9 @@ assessment location (including time of day);
 
 the site in relation to:
 
-(i) Signiﬁ cance of Existing Views ‘Signiﬁ cance of Existing Views’ measures the importance of
+(i) Significance of Existing Views ‘Significance of Existing Views’ measures the importance of
 
-existing views from a view assessment location. The signiﬁ cance
+existing views from a view assessment location. The significance
 
 is to be determined by:
 
@@ -158,11 +158,11 @@ time;
 
 • the length of time that the space is used for; and
 
-• the overall quality of the built environment. ‘Signiﬁ cance of Existing Views’ is to be assessed using a scale
+• the overall quality of the built environment. ‘Significance of Existing Views’ is to be assessed using a scale
 
-ranging from ‘Negligible Signiﬁ cance’ to ‘High Signiﬁ cance’. The
+ranging from ‘Negligible Significance’ to ‘High Significance’. The
 
-criteria for determining the score is to be clearly identiﬁ ed and
+criteria for determining the score is to be clearly identified and
 
 explained.
 
@@ -206,7 +206,7 @@ as brightness, dwell time and transition time).
 
 ‘No Visibility’ to ‘High Visibility’. The criteria for determining the
 
-score is to be clearly identiﬁ ed and explained, having regard to
+score is to be clearly identified and explained, having regard to
 
 the number of potential viewers, the duration of the view and the
 
@@ -228,7 +228,7 @@ advertising structure will restrict views to key view features;
 
 advertising structure responds to the view and whether it
 
-ﬁ ts within the existing visual context;
+fits within the existing visual context;
 
 • whether the proposed advertising structure enhances or
 
@@ -248,31 +248,31 @@ content and transition times) on the character of the area.
 
 Impact’ to ‘Severe Impact’. The criteria for determining the score
 
-is to be clearly identiﬁ ed and explained.
+is to be clearly identified and explained.
 
 (iv) Acceptability of View Impact ‘Acceptability of View Impact’ assesses whether the overall
 
-‘Impact on View’ that the advertising structure has is beneﬁ cial,
+‘Impact on View’ that the advertising structure has is beneficial,
 
 acceptable or unacceptable. The ‘Acceptability of View Impact’ is to be determined having
 
 regard to (but not limited to):
 
-• the assessment of ‘Signiﬁ cance of Existing View’,
+• the assessment of ‘Significance of Existing View’, ‘Potential
 
-‘Potential Visibility’ and ‘Impact on View’ against the
+Visibility’ and ‘Impact on View’ against the existing and
 
-existing and desired character of setting where the
+desired character of setting where the advertising structure
 
-advertising structure is proposed; and
+is proposed; and
 
-• whether this satisﬁ es the relevant planning objectives for
+• whether this satisfies the relevant planning objectives for
 
 the area.
 
 The ‘Acceptability of View Impact’ is to be assessed and
 
-rated as either ‘Beneﬁ cial’, ‘Acceptable’, ‘Acceptable through
+rated as either ‘Beneficial’, ‘Acceptable’, ‘Acceptable through
 
 mitigation measures’, or ‘Unacceptable’. If the ‘Acceptability of
 
@@ -282,13 +282,13 @@ must be undertaken.
 
 Certain proposals may be required to provide additional information as
 
-identiﬁ ed by the consent authority.
+identified by the consent authority.
 
 #### ELECTRONIC VARIABLE CONTENT ADVERTISING STRUCTURES
 
 #### ELECTRONIC VARIABLE CONTENT ADVERTISING STRUCTURES
 
-(7) The ﬁ ndings and conclusions of the view impact assessment are to be
+(7) The findings and conclusions of the view impact assessment are to be
 
 presented in the report. The report is to make recommendations to ensure
 
@@ -304,7 +304,7 @@ design, reduced illumination, longer dwell times, limited hours of operation
 
 or screening.
 
-Resources: Tenacity Consulting Pty Ltd v Waringah [2004] NSWLEC 140 Rose Bay Marina Pty Ltd v Woollahra Municipal Council & Anor [2013]
+Resources:	 Tenacity Consulting Pty Ltd v Waringah [2004] NSWLEC 140 Rose Bay Marina Pty Ltd v Woollahra Municipal Council & Anor [2013]
 
 NSWLEC 1046 Landscape Institute, IEMA – Guidelines for Landscape and Visual
 
@@ -312,7 +312,7 @@ Impact Assessment (2013) Smardon, Palmer & Felleman – Foundations for Visual P
 
 (1986) Land & Environment Court Photomontage Policy (2013)
 
-### 11.2 Guidelines for a Light Impact Assessment report
+### 11.2	 Guidelines for a Light Impact Assessment report
 
 A light impact assessment report is a technical investigation into light intensity and
 
@@ -330,7 +330,7 @@ with the advertising structure will not create unacceptable glare, will not resu
 
 in a safety impact for public domain users and will not reduce the amenity of
 
-accommodation land uses, particularly at night. A light impact assessment report is to be prepared by a qualiﬁ ed lighting engineer,
+accommodation land uses, particularly at night. A light impact assessment report is to be prepared by a qualified lighting engineer,
 
 and is to address:
 
@@ -338,15 +338,15 @@ and is to address:
 
 (2) The location of the light source and any environmental conditions that
 
-will inﬂ uence its operation and performance, such as (but not limited to)
+will influence its operation and performance, such as (but not limited to)
 
 overshadowing from other development and existing vegetation;
 
-(3) The technical speciﬁ cations of the light source, including (but not limited to)
+(3) The technical specifications of the light source, including (but not limited to)
 
 size, direction, materials, maximum light output, ability to adjust brightness,
 
-light distribution, maintenance and surface reﬂ ectance;
+light distribution, maintenance and surface reflectance;
 
 (4) The impact that the illumination will have on adjoining land uses, in particular
 
@@ -370,15 +370,15 @@ compliance with this development control plan; and
 
 #### ELECTRONIC VARIABLE CONTENT ADVERTISING STRUCTURES
 
-(10) The calculation of illuminance, luminance and threshold increment is to be
+(10)	 The calculation of illuminance, luminance and threshold increment is to be
 
 determined in accordance with Section 5 of AS 4282-1997 and the following:
 
-(a) Signiﬁ cant reduction in the luminous ﬂ ux occurs during the life of the
+(a) Significant reduction in the luminous flux occurs during the life of the
 
 lamp, primarily as a result of a gradual depreciation in light output
 
-and an accumulation of dirt on the transmitting or reﬂ ecting surfaces
+and an accumulation of dirt on the transmitting or reflecting surfaces
 
 of the luminaires. In order to replicate a worst case installation, a
 
@@ -394,13 +394,13 @@ carried out on all surrounding properties.
 
 (d) Calculations of ‘Threshold Increment’ are to be a series of points in
 
-both directions of trafﬁ c and for all lanes. The calculation grids are
+both directions of traffic and for all lanes. The calculation grids are
 
 to be in the centre of the lane with maximum 5m spacing and at a
 
 minimum distance of 100m from the advertising structure.
 
-Resources: AS/NZS 1158 – Lighting for roads and public spaces AS 4282-1997 – Control of the obtrusive effects of outdoor lighting
+Resources:	 AS/NZS 1158 – Lighting for roads and public spaces AS 4282-1997 – Control of the obtrusive effects of outdoor lighting
 
 Notes: AS/NZS1158 – Lighting for roads and public spaces applies to the
 
@@ -410,7 +410,7 @@ schemes for roads, pedestrians and outdoor public spaces. The series provides re
 
 requirements for the lighting design of pedestrian and road lighting,
 
-based on anticipated trafﬁ c volume, crime rate and the importance to
+based on anticipated traffic volume, crime rate and the importance to
 
 highlight prestige.  It also details the brightness limitation of exterior
 
@@ -418,27 +418,27 @@ light sources. AS/NZS1158 is only applicable to general lighting that is providi
 
 functional/safety movement lighting to the public space and does not
 
-speciﬁ cally applying to outdoor advertising signage. However the objective of road lighting is to provide a lit environment
+specifically applying to outdoor advertising signage. However the objective of road lighting is to provide a lit environment
 
 that is conducive to the safe and comfortable movement of vehicular
 
-and pedestrian trafﬁ c at night and the discouragement of illegal acts,
+and pedestrian traffic at night and the discouragement of illegal acts,
 
 while protecting the integrity of the night time environment through
 
-control of light spill and glare. The standards do not speciﬁ cally address illuminated signs and their
+control of light spill and glare. The standards do not specifically address illuminated signs and their
 
 impact on the road users. But as care should be taken that glare
 
 to pedestrian and motorists is reduced, the Standard is applied as
 
-a best practice to conﬁ rm that an advertising sign is not providing
+a best practice to confirm that an advertising sign is not providing
 
 circulation lighting to the pathway. However the illuminance target in
 
 this series is not applicable to advertising signs. AS/NZS4282-1997 – Control of the obtrusive effects of outdoor
 
-lighting speciﬁ cally refers to the potentially adverse effects of outdoor
+lighting specifically refers to the potentially adverse effects of outdoor
 
 lighting on nearby residents (e.g. of dwellings such as houses, hotels,
 
@@ -450,7 +450,7 @@ on astronomical observations. The Standard includes recommended
 
 benchmarks for:
 
-(a) illuminance (amount of luminous ﬂ ux arriving a site boundary/
+(a) illuminance (amount of luminous flux arriving a site boundary/
 
 residential window);
 
@@ -476,29 +476,29 @@ pedestrian movement areas within public parks and garden);
 
 (b) Internally illuminated advertising signs;
 
-(c) The obtrusive effects of brightly lit surfaces, e.g. ﬂ oodlit
+(c) The obtrusive effects of brightly lit surfaces, e.g. floodlit
 
 buildings, and externally lit advertising signs.
 
-Although AS/NZS4282 speciﬁ cally excludes internally illuminated
+Although AS/NZS4282 specifically excludes internally illuminated
 
 signage (as per Section 1.1 Scope b & c of the standard), in the
 
-absence of any other speciﬁ c regulation or standard to minimise
+absence of any other specific regulation or standard to minimise
 
 impact of illuminated signs on nearby residential properties, the
 
-standard is applied as best practice to conﬁ rm compliance of a sign,
+standard is applied as best practice to confirm compliance of a sign,
 
 advertisement or advertising structure’s night time operation against
 
-the recommended brightness levels in the Standard. Table 2.1 of AS/NZS4282 recommends design benchmarks based
+the recommended brightness levels in the Standard. Table 2.1 of AS/NZS4282 recommends design benchmarks based on
 
-on the surrounding environment a building element is located
+the surrounding environment a building element is located within. An
 
-within. An assessment of the location and its context is required to
+assessment of the location and its context is required to determine
 
-determine the appropriate criteria applicable for this assessment. In addition, Threshold Increment Limits apply at all times where
+the appropriate criteria applicable for this assessment. In addition, Threshold Increment Limits apply at all times where
 
 users of transport systems are subject to a reduction in the ability
 
@@ -510,9 +510,9 @@ requirement will ensure there is no temporary visual impairment of
 
 drivers who view the signage. Table 2.1 of AS/NZS4282 notes the
 
-speciﬁ c maximum value for this assessment.
+specific maximum value for this assessment.
 
-### 11.3 Measurement of Luminance
+### 11.3	 Measurement of Luminance
 
 The measurement of luminance following commencement of the advertising
 
@@ -520,7 +520,7 @@ structure’s operation is to be undertaken as follows:
 
 (1) In order to maximise the area recording in a single reading, measurements
 
-shall be made with a luminance meter that has a ﬁ eld of view up to 10
+shall be made with a luminance meter that has a field of view up to 10
 
 degrees with an Acceptance Angle of 1 degree.
 
@@ -528,7 +528,7 @@ degrees with an Acceptance Angle of 1 degree.
 
 background area or spurious light source outside or beyond the illuminated
 
-area of the advertising structure is included in the ﬁ eld of view of the
+area of the advertising structure is included in the field of view of the
 
 luminance meter.
 
@@ -536,13 +536,11 @@ luminance meter.
 
 on the edge of the travelled way in a direct line and at a predetermined
 
-horizontal distance from the advertising structure. The horizontal distance
+horizontal distance from the advertising structure. The horizontal distance (x)
 
-(x) from an advertising structure is based on the largest axis dimension
+from an advertising structure is based on the largest axis dimension (a) of
 
-(a) of the advertising structure, and shall be determined from the following
-
-formula:
+the advertising structure, and shall be determined from the following formula:
 
 (x) = 5 multiplied by (a) metres
 
@@ -554,19 +552,21 @@ the entire sign face.
 
 (5) The luminance meter used for the measurement shall have a current
 
-certiﬁ cate of calibration.
+certificate of calibration.
 
 #### ELECTRONIC VARIABLE CONTENT ADVERTISING STRUCTURES
 
 #### ELECTRONIC VARIABLE CONTENT ADVERTISING STRUCTURES
 
-### 11.4 Times for daylight hours, twilight hours and night time hours by calendar month
+### 11.4	 Times for daylight hours, twilight hours
+
+### and night time hours by calendar month
 
 When determining daylight hours, twilight hours and night time hours for the
 
-purpose of assessing compliance with Section 3.16.7.2(4) of this DCP, the
+purpose of assessing compliance with Section 3.16.7.2(4) of this DCP, the following
 
-following times are to apply:
+times are to apply:
 
 | Month | End of Night Time Hours / Start of Twilight Hours (AM) | End of Twilight Hours (AM) / Start of Daylight Hours | End of Daylight Hours / Start of Twilight Hours (PM) | End of Twilight Hours (PM) / Start of Night Time Hours |
 |---|---|---|---|---|
@@ -585,51 +585,49 @@ following times are to apply:
 
 Source: Adapted from Time and Date AS (2015) Note: All times are inclusive of daylight saving All times are in 24-hour format
 
-### 11.5 Guidelines for a Road Safety report
+### 11.5	 Guidelines for a Road Safety report
 
 A road safety report is a technical investigation into the impacts a proposed
 
 development will have on the safety of users of an adjoining road corridor. A road
 
-safety report is to be prepared by a qualiﬁ ed transport engineer. For large format electronic advertising structures, a road safety report is to
+safety report is to be prepared by a qualified transport engineer. For large format electronic advertising structures, a road safety report is to
 
 consider the extent to which the structure is likely to obstruct the view of motorists
 
-and cyclist’s view of the road and/or trafﬁ c control devices, cause conﬂ ict with
+and cyclist’s view of the road and/or traffic control devices, cause conflict with
 
 driving tasks at intersections and other decision points, cause distraction or be a
 
-physical obstruction.
+physical obstruction. A road safety report is to consider and address:
 
-#### ELECTRONIC VARIABLE CONTENT ADVERTISING STRUCTURES
+(1) A clear description of the existing site, including (but not limited to) built form,
 
-#### ELECTRONIC VARIABLE CONTENT ADVERTISING STRUCTURES
-
-A road safety report is to consider and address:
-
-(1) A clear description of the existing site, including (but not limited to) built
-
-form, land uses and site features;
+land uses and site features;
 
 (2) A clear description of the proposed advertising structure. This includes (but
 
 is not limited to) its physical appearance, size, location, brightness, hours of
 
-operation, technical speciﬁ cations, dwell time and transition time;
+operation, technical specifications, dwell time and transition time;
+
+#### ELECTRONIC VARIABLE CONTENT ADVERTISING STRUCTURES
+
+#### ELECTRONIC VARIABLE CONTENT ADVERTISING STRUCTURES
 
 (3) The location of the structure and its visibility. This should include any
 
-environmental conditions that will inﬂ uence its visibility, including (but not
+environmental conditions that will influence its visibility, including (but not
 
-limited to) daylight, overshadowing from other development and presence
+limited to) daylight, overshadowing from other development and presence of
 
-of existing vegetation;
+existing vegetation;
 
-(4) Detailed analysis of adjoining and surrounding road network, including
+(4) Detailed analysis of adjoining and surrounding road network, including (but
 
-(but not limited to) trafﬁ c volumes, speed limits, intersections and decision
+not limited to) traffic volumes, speed limits, intersections and decision points,
 
-points, cyclist and pedestrian infrastructure and crash data;
+cyclist and pedestrian infrastructure and crash data;
 
 (5) Compliance with relevant environmental planning instruments and other
 
@@ -637,20 +635,20 @@ planning controls. This is to include relevant state environmental planning
 
 policies (such as State Environmental Planning Policy 64 and the Transport
 
-Corridor Outdoor Advertising and Signage Guidelines, including section
+Corridor Outdoor Advertising and Signage Guidelines, including section 3),
 
-3), the Sydney Local Environmental Plan 2012, the Sydney Development
+the Sydney Local Environmental Plan 2012, the Sydney Development Control
 
-Control Plan 2012 and Australian Standards; and
+Plan 2012 and Australian Standards; and
 
 (6) Recommendations and means of mitigating adverse impacts of the
 
 advertising structure on the adjoining road network. This may include
 
-changes to the siting and location, changes to dwell time and transition
+changes to the siting and location, changes to dwell time and transition time,
 
-time, changes to colours and materials, reduction in size, changes to
+changes to colours and materials, reduction in size, changes to design,
 
-design, reduced illumination, restricted hours of operation (including a
+reduced illumination, restricted hours of operation (including a curfew) and/
 
-curfew) and/or screening.
+or screening.

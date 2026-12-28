@@ -2,7 +2,7 @@
 title: "1.12 Public Notification"
 document_id: maitland-development-control-plan-2026/ch-01-00-introduction-and-administration/1-12-public-notification
 register_id: DCP-NSW-MAITLAND-2026
-current_from: 2026-04-14
+current_from: 2026-12-22
 authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/documents/2026-03/MDCP%202026%20-%20Chapter%201%20Introduction%20and%20Administration_0.pdf"
 ---
 ### 1.12. Public Notification
@@ -26,37 +26,19 @@ Formal notification of certain development applications is a requirement of legi
 
 #### Objectives
 
-O.1 To ensure that Development Applications are notiﬁed locally.
+O.1 To ensure that Development Applications are notified locally. O.2 To ensure reasonable time is given for the public to review applications and prepare submissions. O.3 To ensure that applications and supporting material are easily accessible. O.4 To ensure that adequate information is provided to the adjoining landowners so that they can understand what is proposed and how they can participate.
 
-O.2 To ensure reasonable time is given for the public to review applications and prepare submissions.
+O.5 To ensure that any adjoining owner, for the purpose of notification, is clearly defined.
 
-O.3 To ensure that applications and supporting material are easily accessible.
+O.6 To ensure that parties that are likely to be affected by larger or more intrusive impacts are notified of development.
 
-O.4 To ensure that adequate information is provided to the adjoining landowners so that they can
+O.7 To ensure that Development Applications that are amended before they are determined are advertised where changes are considered significant, and notification is in the public interest.
 
-understand what is proposed and how they can participate.
+O.8 To ensure Development Applications that are modified after the application was determined are advertised where changes are considered significant, and notification is in the public interest.
 
-O.5 To ensure that any adjoining owner, for the purpose of notiﬁcation, is clearly deﬁned.
+O.9 To ensure Development Applications modified under Sections 4.56 of the EP&A Act 1979 are advertised as required.
 
-O.6 To ensure that parties that are likely to be affected by larger or more intrusive impacts are notiﬁed of
-
-development.
-
-O.7 To ensure that Development Applications that are amended before they are determined are
-
-advertised where changes are considered signiﬁcant, and notiﬁcation is in the public interest.
-
-O.8 To ensure Development Applications that are modiﬁed after the application was determined are
-
-advertised where changes are considered signiﬁcant, and notiﬁcation is in the public interest.
-
-O.9 To ensure Development Applications modiﬁed under Sections 4.56 of the EP&A Act 1979 are
-
-advertised as required.
-
-O.10 To ensure Council will notify and/or advertise an application under Section 4.56 of the EP&A Act 1979
-
-in accordance with the requirements of the original application.
+O.10 To ensure Council will notify and/or advertise an application under Section 4.56 of the EP&A Act 1979 in accordance with the requirements of the original application.
 
 | PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS |  |
 |---|---|
@@ -79,13 +61,14 @@ in accordance with the requirements of the original application.
 
 > [Picture on page 10: a map, saved as a picture (images/ch-01-00-introduction-and-administration-page-10-1.gif, 150 dpi); the street names and other small labels are on the picture.]
 > Words printed on the picture (title and legend, copied from the PDF):
-> • Private swimming pool.
 > • O.7 • Council has notified/advertised the original application, and
 > the original application, and
 
 #### PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS
 
 • Enclosure of an existing patio or verandah within the existing roofed area.
+
+• Private swimming pool.
 
 • Detached garage or shed enclosed by walls and associated with a dwelling.
 
@@ -97,17 +80,7 @@ in accordance with the requirements of the original application.
 
 • Commercial development in a commercial zone.
 
-• Development in a Heritage Conservation Area for:
-
-o Internal and external alterations,
-
-o Single storey car ports,
-
-o Single storey garages,
-
-o Single storey additions, or
-
-o Minor demolition of ancillary, non– contributory elements.
+• Development in a Heritage Conservation Area for: o Internal and external alterations, o Single storey car ports, o Single storey garages, o Single storey additions, or o Minor demolition of ancillary, non– contributory elements.
 
 • A change of use in commercial areas. Despite the exceptions above, Council may notify the development if it considers that notification is in the public interest.
 
@@ -129,7 +102,7 @@ Where Council considers that amended plans or additional information submitted p
 
 #### PC.6
 
-Modifications to approvals under Section 4.55(1) of the EP&A Act 1979 do not require
+Modifications to approvals under Section 4.55(1) of the EP&A Act 1979 do not require notification.
 
 #### AS.4
 

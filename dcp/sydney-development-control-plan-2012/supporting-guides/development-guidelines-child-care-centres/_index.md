@@ -10,7 +10,7 @@ lep: "Sydney Local Environmental Plan 2012"
 lep_id: LEP-NSW-SYDNEY-2012
 source: pdf
 source_file: "Guidelines Childcare Centres.pdf"
-authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/2020-07-migrated/files_g/guidelines-childcare-centres.pdf?download=true"
+authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/jssmedia/corporate/files/publications/dcp/sydney-dcp-2012-supplementary/guidelines-childcare-centres.pdf"
 title_in_pdf: "Child care centres. The City of Sydney"
 source_pdf: "Guidelines Childcare Centres.pdf"
 ---

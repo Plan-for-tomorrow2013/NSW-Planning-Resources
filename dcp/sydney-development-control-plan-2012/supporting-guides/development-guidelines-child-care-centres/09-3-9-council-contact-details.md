@@ -2,7 +2,7 @@
 title: "3.9 Council contact details"
 document_id: sydney-development-control-plan-2012/supporting-guides/development-guidelines-child-care-centres/3-9-council-contact-details
 register_id: DCP-NSW-SYDNEY-2012
-authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/2020-07-migrated/files_g/guidelines-childcare-centres.pdf?download=true"
+authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/jssmedia/corporate/files/publications/dcp/sydney-dcp-2012-supplementary/guidelines-childcare-centres.pdf"
 ---
 ### 3.9 Council contact details
 

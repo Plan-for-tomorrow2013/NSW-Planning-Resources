@@ -9,13 +9,9 @@ authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/document
 
 #### Objectives
 
-O.75 Neighbourhoods are conveniently located open space areas that offer a range of recreational
+O.75 Neighbourhoods are conveniently located open space areas that offer a range of recreational opportunities for residents, accessible within walking distance from each residence.
 
-opportunities for residents, accessible within walking distance from each residence.
-
-O.76 To provide a safe and appropriate level of pedestrian and cycleway access linking new development
-
-with established urban areas, parks and public transport, including a mix of on-road and off-road cycle routes.
+O.76 To provide a safe and appropriate level of pedestrian and cycleway access linking new development with established urban areas, parks and public transport, including a mix of on-road and off-road cycle routes.
 
 #### PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS
 

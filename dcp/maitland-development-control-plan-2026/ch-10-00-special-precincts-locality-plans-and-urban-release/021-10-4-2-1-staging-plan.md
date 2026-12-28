@@ -9,9 +9,7 @@ authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/document
 
 #### Objectives
 
-O.38 To provide for the timely and efficient release of urban land making provision for necessary
-
-infrastructure and sequencing.
+O.38 To provide for the timely and efficient release of urban land making provision for necessary infrastructure and sequencing.
 
 #### PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS
 

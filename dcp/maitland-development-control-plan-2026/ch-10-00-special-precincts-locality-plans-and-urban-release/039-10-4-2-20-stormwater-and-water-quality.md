@@ -9,21 +9,15 @@ authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/document
 
 #### Objectives
 
-O.77 To provide for an integrated and sustainable approach to the design and provision of open space
+O.77 To provide for an integrated and sustainable approach to the design and provision of open space and urban water management.
 
-and urban water management.
+O.78 To protect and enhance the water quality, water quantity and habitat value of downstream waterways and environment.
 
-O.78 To protect and enhance the water quality, water quantity and habitat value of downstream
+O.79 To prevent erosion and run-off during site preparation, construction and the ongoing use of the land to minimise cumulative impact on receiving waterways.
 
-waterways and environment.
+![Picture on page 46](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-46-23.gif)
 
-O.79 To prevent erosion and run-off during site preparation, construction and the ongoing use of the land
-
-to minimise cumulative impact on receiving waterways.
-
-![Picture on page 45](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-45-46.gif)
-
-> [Picture on page 45: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-45-46.gif, 150 dpi).]
+> [Picture on page 46: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-46-23.gif, 150 dpi).]
 > Words printed on the picture (title and legend, copied from the PDF):
 > • O.77
 > • O.78
@@ -37,9 +31,7 @@ Stormwater Management facilities and trunk drainage is to be provided generally 
 
 #### Objectives
 
-O.80 Amelioration of natural and environmental hazards, including bushﬁre, ﬂooding and site
-
-contamination and, in relation to natural hazards, the safe occupation of, and the evacuation from, any land so affected is achieved.
+O.80 Amelioration of natural and environmental hazards, including bushfire, flooding and site contamination and, in relation to natural hazards, the safe occupation of, and the evacuation from, any land so affected is achieved.
 
 | PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS |  |
 |---|---|

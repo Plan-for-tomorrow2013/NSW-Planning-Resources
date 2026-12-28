@@ -2,7 +2,7 @@
 title: "3.1.1 Streets, lanes and footpaths"
 document_id: sydney-development-control-plan-2012/section-03-general-provisions/3-1-1-streets-lanes-and-footpaths
 register_id: DCP-NSW-SYDNEY-2012
-authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/publications/development-control-plans/sydney-development-control-plan-2012/section3-dcp2012_070926.pdf?download=true"
+authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/jssmedia/corporate/files/publications/dcp/sydney-dcp-2012/section3_dcp2012_181226.pdf"
 ---
 #### 3.1.1 Streets, lanes and footpaths
 

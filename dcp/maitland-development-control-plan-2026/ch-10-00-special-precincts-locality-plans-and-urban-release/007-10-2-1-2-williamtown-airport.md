@@ -11,13 +11,9 @@ The area known as RAAF Base Williamtown is declared to be a Defence Aviation Are
 
 #### Objectives
 
-O.3 To ensure that height of building restrictions are adhered to within the RAAF Base Williamtown
+O.3 To ensure that height of building restrictions are adhered to within the RAAF Base Williamtown Defence Aviation Area for buildings, temporary structures (i.e. cranes) and/or natural features.
 
-Defence Aviation Area for buildings, temporary structures (i.e. cranes) and/or natural features.
-
-O.4 To ensure that consent is not granted until referrals and concurrence under the Defence Act 1903
-
-(Cwth) have occurred.
+O.4 To ensure that consent is not granted until referrals and concurrence under the Defence Act 1903 (Cwth) have occurred.
 
 ![Picture on page 8](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-8-12.gif)
 

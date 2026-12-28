@@ -9,9 +9,7 @@ authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/document
 
 #### Objectives
 
-O.83 To encourage higher density living around transport, open space and service nodes.
-
-O.84 To ensure cost-effective and resource efficient development to promote affordable housing.
+O.83 To encourage higher density living around transport, open space and service nodes. O.84 To ensure cost-effective and resource efficient development to promote affordable housing.
 
 #### PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS
 
@@ -27,9 +25,9 @@ Higher residential densities are encouraged in high amenity areas nominated in F
 
 The following is the Precinct Plan provisions referred to in the general provisions above that applies to the South Precinct.
 
-![Picture on page 48](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-48-4.gif)
+![Picture on page 49](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-49-4.gif)
 
-> [Picture on page 48: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-48-4.gif, 150 dpi).]
+> [Picture on page 49: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-49-4.gif, 150 dpi).]
 
 #### Figure 10-22: Aberglasslyn - South Precinct and Road Hierarchy
 
@@ -45,31 +43,22 @@ No specific requirements have been made for the following matters within the Cen
 
 #### Objectives
 
-O.85 To achieve a simple and safe movement system for private vehicles, public transport, pedestrians
+O.85 To achieve a simple and safe movement system for private vehicles, public transport, pedestrians and cyclists.
 
-and cyclists.
+O.86 To provide walkable neighbourhoods with convenient access to neighbourhood shops, community facilities and other services, with less dependence on cars for travel.
 
-O.86 To provide walkable neighbourhoods with convenient access to neighbourhood shops, community
+O.87 To provide for access generally by way of an interconnected network of streets and paths which facilitate safe, efficient and pleasant walking, cycling and driving.
 
-facilities and other services, with less dependence on cars for travel.
+O.88 To facilitate new development which supports the efficiency of public transport systems, and provides safe, direct access to the system for residents.
 
-O.87 To provide for access generally by way of an interconnected network of streets and paths which
+![Picture on page 50](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-50-10.gif)
 
-facilitate safe, efficient and pleasant walking, cycling and driving.
-
-O.88 To facilitate new development which supports the efficiency of public transport systems, and
-
-provides safe, direct access to the system for residents.
-
-![Picture on page 49](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-49-10.gif)
-
-> [Picture on page 49: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-49-10.gif, 150 dpi).]
+> [Picture on page 50: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-50-10.gif, 150 dpi).]
 > Words printed on the picture (title and legend, copied from the PDF):
 > • O.85
 > • O.86
 > • O.87
 > • O.88
-> planning.
 > • O.85
 > • O.86
 > • O.87
@@ -81,6 +70,6 @@ Access to the South Precinct will be via two (2) new intersections on Aberglassl
 
 #### PC.1
 
-Road layout and street design is to be generally consistent with the adopted South Precinct and Road Hierarchy Plan in Figure 10-22, following detailed survey and subdivision
+Road layout and street design is to be generally consistent with the adopted South Precinct and Road Hierarchy Plan in Figure 10-22, following detailed survey and subdivision planning.
 
 #### PC.2

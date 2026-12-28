@@ -8,14 +8,14 @@ council_id: NSW-C-SYDNEY
 lep: "Sydney Local Environmental Plan 2012"
 lep_id: LEP-NSW-SYDNEY-2012
 source: pdf
-source_file: "TableOfContents_061126.pdf"
-authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/publications/development-control-plans/sydney-development-control-plan-2012/tableofcontents_061126.pdf?download=true"
+source_file: "TableOfContents_181226.pdf"
+authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/jssmedia/corporate/files/publications/dcp/sydney-dcp-2012/tableofcontents_181226.pdf"
 title_in_pdf: "Table of Contents"
-source_pdf: "TableOfContents_061126.pdf"
+source_pdf: "TableOfContents_181226.pdf"
 ---
 # Sydney Development Control Plan 2012 - Table of contents and glossary of terms
 
-Source PDF: [TableOfContents_061126.pdf](https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/table-of-contents-and-glossary-of-terms/TableOfContents_061126.pdf)
+Source PDF: [TableOfContents_181226.pdf](https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/table-of-contents-and-glossary-of-terms/TableOfContents_181226.pdf)
 
 ### Sydney
 
@@ -31,7 +31,7 @@ Source PDF: [TableOfContents_061126.pdf](https://planfortomorrow.sharepoint.com/
 
 ### Text
 
-### Text
+### as amended
 
 ![Picture on page 1](images/table-of-contents-and-glossary-of-terms-page-1-9.gif)
 
@@ -101,10 +101,10 @@ The following amendments to this DCP have been made:
 | Central Sydney | 26 November 2021 | 14 December 2020 | Section 2.1, Section 3.3, Section 3.16, Section 5.1 & Schedule 12 |
 | 30-62 Barcom Avenue, Darlinghurst | 22 April 2022 | 15 November 2021 | Section 6.3 |
 | Southern Enterprise Area | 16 May 2022 | 30 September 2022 | Section 2.5.4, Section 2.10, Section 5.2 & Section 5.8 |
-| Botany Road Precinct | 11 November 2022 | 27 June 2022 | Section 2.5.1, Section 2.7.1, Section 2.13.8, Section 2.13.13 & Section 5.10 |
 
 | Amendment Name | Date in force | Date approved by council | Notes |
 |---|---|---|---|
+| Botany Road Precinct | 11 November 2022 | 27 June 2022 | Section 2.5.1, Section 2.7.1, Section 2.13.8, Section 2.13.13 & Section 5.10 |
 | 2 Chifley Square, Sydney | 25 November 2022 | 22 August 2022 | Section 6.3 |
 | Oxford Street Cultural and Creative Precinct | 2 December 2022 | 11 April 2022 | Section 5.11 & Schedule 13 |
 | Night Time Economy | 9 December 2022 | 29 March 2021 | Section 4.4 |
@@ -120,17 +120,30 @@ The following amendments to this DCP have been made:
 | 232-236A & 238 Elizabeth Street, Surry Hills | 24 April 2025 | 16 December 2024 | Section 6.3 |
 | Indoor air quality in new residential development | 23 June 2025 | 23 June 2025 | Section 3.13.4 |
 | 8-24 Kippax Street, Surry Hills | 11 July 2025 | 17 February 2025 | Section 6.3 |
-| 47-51 Riley Street, Woolloomooloo | 23 June 2025 | 5 September 2025 | Section 6.3 |
-| All-Electric Development | 27 October 2025 | 27 October 2025 | Section 3.13.4 |
 
 | Amendment Name | Date in force | Date approved by council | Notes |
 |---|---|---|---|
+| 47-51 Riley Street, Woolloomooloo | 23 June 2025 | 5 September 2025 | Section 6.3 |
+| All-Electric Development | 27 October 2025 | 27 October 2025 | Section 3.13.4 |
 | 383-395A Kent Street, Sydney | 12 December 2025 | 17 March 2025 | Section 6.3 |
 | Conservation Area Review | 23 January 2026 | 25 August 2025 | Glossary of Terms & Section 3.9 |
 | Loading and Waste Collection | 7 September 2026 | 24 August 2026 | Section 3.11.13 & Schedule 7.8.1 |
 | 56-60 Pitt Street and 3 Spring Street, Sydney | 6 November 2026 | 23 June 2026 | Section 6.3 |
+| Policy and Housekeeping Amendments | 18 December 2026 | 23 June 2025 | Sections 1, 2, 3, 4, 5 and 6. Schedules 2, 5, 7, 12 and 14. |
 
-Active Frontage means street frontages where there is an active visual
+### Glossary of Terms
+
+Active Edge means a building frontage which facilitates social interaction with
+
+and passive surveillance of adjoining public space. An active edge may feature
+
+building or dwelling entrances, private or communal open space, or retail uses.
+
+Active edges serve to activate adjoining public space such as parks, through-site
+
+links and streets. An active edge cannot consist of blank walls, emergency exits,
+
+building services, vehicle entries or uses requiring visual privacy. Active Frontage means street frontages where there is an active visual
 
 engagement between those in the street and those on the ground floors of
 
@@ -138,9 +151,9 @@ buildings. Frequent building entries that face and open towards the street,
 
 transparent street frontages, quality materials and refined details, and mixed land
 
-uses will make streets more diverse and attractive for pedestrians and increase
+uses will make streets more diverse and attractive for pedestrians and increase the
 
-the perception of safety and encourage higher levels of pedestrian activity. Adaptation means changing a place to suit the existing use or a proposed use, as
+perception of safety and encourage higher levels of pedestrian activity. Adaptation means changing a place to suit the existing use or a proposed use, as
 
 defined by the Burra Charter. Alter means structural changes to a heritage item or to a building or work within a
 
@@ -186,7 +199,9 @@ used for the purposes of selling foodstuffs, personal care products, magazines,
 
 and other small daily convenience needs of the people who live or work in the
 
-local area. DCP means Sydney Development Control Plan 2012. Deep Soil is an area of natural ground with relatively natural soil profiles and it
+local area. DCP means Sydney Development Control Plan 2012.
+
+Deep Soil is an area of natural ground with relatively natural soil profiles and it
 
 excludes areas where there is a structure underneath, pools and non-permeable
 
@@ -194,9 +209,7 @@ paved areas but can include 50% of the area of any porous paving and essential
 
 accessible paths up to 1.2m wide, providing there is deep soil area to one side
 
-that is level with the footpath.
-
-Detracting building means a building and/or site that detracts from the stated
+that is level with the footpath. Detracting building means a building and/or site that detracts from the stated
 
 heritage significance of a heritage conservation area. Detracting buildings are:
 
@@ -222,33 +235,53 @@ discontinued merchandise, irregulars, cancelled orders, and the like direct to t
 
 public and often at discounted prices. It may also be a store selling a number of
 
-consolidated brands. Fine grain means a small scale, generally lower cost spaces providing for a
+consolidated brands. Fine grain refers to smaller scales (or smaller perceived scale) with increased
 
-diverse range of activities and users. The fine grain spaces include small retail
+diversity and interest. It may be used to characterise built form in a range of
 
-tenancies with street access including basement and first floor levels, as well as
+circumstances such as the size of business tenancies within a development or
 
-offices, studio spaces or other activities with access inside arcades, underground
+streetscape or the size of blocks and their permeability. Fine grain business tenancies are small scale spaces providing for a diverse
+
+range of activities and users. The fine grain spaces include small retail tenancies
+
+with street access including basement and first floor levels, as well as offices,
+
+studio spaces or other activities with access inside arcades, underground
 
 connections, through office foyers or other buildings. Fine grain spaces often
 
-front or are accessed from smaller streets or lanes, and are within lower grade
+front or are accessed from smaller streets or lanes. The fine grain spaces with
 
-office or mixed use buildings, generally in the less expensive precincts. The
+their mixed ownership and leasing patterns enable more organic changes to
 
-fine grain spaces with their mixed ownership and leasing patterns enable more
+occur throughout the City and support lower cost and start up businesses that
 
-organic changes to occur throughout the City and support lower cost and start up
+contribute to a vibrant and active City. Fine grain development patterns involve groups of small separate buildings
 
-businesses that contribute to a vibrant and active City. GFA means gross floor area as defined in Sydney Local Environmental Plan 2012. Glass Line means the inside face of windows on the external walls of a building. Green roof means a roof system designed to promote the growth of various
+interspersed by closely spaced streets, laneways and through-site links. Fine
 
-forms of vegetation on the top of buildings. Differing from a roof garden, a green
+grain development provides multiple different walking routes between and through
 
-roof can also support various forms of renewable energy and water collection
+buildings, improving pedestrian comfort with shorter, more diverse and more
 
-technology to assist in supplying power and water to the occupants of the
+interesting walking journeys. With greater foot traffic, fine grain development
 
-building. Habitable room is a bedroom, living room or kitchen, dining room, study, play
+supports the viability of business tenancies at ground, basements and first floors. GFA means gross floor area as defined in Sydney Local Environmental Plan 2012. Glass Line means the inside face of windows on the external walls of a building. Green roof means a roof system designed to promote the growth of various forms
+
+of vegetation on the top of buildings. Differing from a roof garden, a green roof can
+
+also support various forms of renewable energy and water collection technology
+
+to assist in supplying power and water to the occupants of the building. A green
+
+roof must involve vegetation covering at least 30 per cent of the available rooftop
+
+space, excluding space occupied by structures housing plant, equipment or
+
+stairway accesses.
+
+Habitable room is a bedroom, living room or kitchen, dining room, study, play
 
 room and sun room. Highly visible sites are located at the termination of a vista or on the corners of
 
@@ -256,23 +289,21 @@ prominent intersections and are to accommodate landmarks such as features or
 
 objects on a building and high quality landscaping. Landmarks can be features or
 
-objects on a building that will act as points of reference. Imminently Dangerous includes but is not restricted to obvious instability of
+objects on a building that will act as points of reference. Imminently Dangerous includes but is not restricted to obvious instability of the
 
-the root system, evidence of soil heave or cracking, loss of structural roots, root
+root system, evidence of soil heave or cracking, loss of structural roots, root decay,
 
-decay, structural defects that are imminently hazardous (for example, splitting
+structural defects that are imminently hazardous (for example, splitting branches),
 
-branches), storm damage. Industrial building/site means a building or site designed for, or used for the
+storm damage. Industrial building/site means a building or site designed for, or used for the
 
-manufacturing, repair/ servicing of equipment/machinery, storage of goods
+manufacturing, repair/ servicing of equipment/machinery, storage of goods for
 
-for commercial purposes, and warehousing. It includes, but is not limited to,
+commercial purposes, and warehousing. It includes, but is not limited to, factories,
 
-factories, electricity substations, tram and railway facilities, motor garages and
+electricity substations, tram and railway facilities, motor garages and service
 
-service stations.
-
-Infill development means a new building/s within a heritage conservation area or
+stations. Infill development means a new building/s within a heritage conservation area or
 
 other historic context. Interpretation means all the ways of presenting the heritage significance of a
 
@@ -310,9 +341,9 @@ opinion of the Council may impact on the amenity and safety of a neighbourhood
 
 resulting from its operation at night. Low impact premises may restaurants, ‘BYO’
 
-premises, cafes, theatres, karaoke venues, convenience stores and takeaway
+premises, cafes, theatres, karaoke venues, convenience stores and takeaway food
 
-food shops. Outdoor seating is included in patron capacity calculations. Maintenance means the continuous protective care of a place, and its setting. It is
+shops. Outdoor seating is included in patron capacity calculations. Maintenance means the continuous protective care of a place, and its setting. It is
 
 distinguished from repair which involves restoration or reconstruction, as defined
 
@@ -324,13 +355,15 @@ Residential development should not be introduced at ground floor on lots
 
 adjoining major roads, and all development must provide noise attenuation
 
-measures. Neutral building means a building and/or site that makes a neutral contribution to
+measures.
 
-the stated heritage significance of a heritage conservation area. These buildings
+Neutral building means a building and/or site that makes a neutral contribution to
 
-or sites may have some contributing or detracting elements. Neutral buildings or
+the stated heritage significance of a heritage conservation area. These buildings or
 
-sites are either:
+sites may have some contributing or detracting elements. Neutral buildings or sites
+
+are either:
 
 • substantially altered buildings or sites from a significant historical period,
 
@@ -342,11 +375,9 @@ not detract from the heritage significance of the heritage conservation area. Op
 
 public access, and managed exclusively for leisure, recreation and amenity. Place means a geographically defined area. It may include elements, objects,
 
-spaces and views. Place may have tangible and intangible dimensions, as defined
+spaces and views. Place may have tangible and intangible dimensions, as
 
-by the Burra Charter.
-
-Potential heritage item means a place, building, work, relic or moveable object
+defined by the Burra Charter. Potential heritage item means a place, building, work, relic or moveable object
 
 of assessed local or state heritage significance yet to be listed for the level of
 
@@ -364,11 +395,11 @@ available for any member of the public. Public domain typically includes parks,
 
 plazas, footpaths and streets. Public domain elements of the City are typically
 
-controlled by the City of Sydney. Public Transport Corridors should be the focus for future public transport
+controlled by the City of Sydney. Public Transport Corridors should be the focus for future public transport services
 
-services provided in Green Square. Mass transit services and facilities should be
+provided in Green Square. Mass transit services and facilities should be provided
 
-provided in accordance with the identified alignments for Green Square. Reconstruction means returning a place to a known earlier state and is
+in accordance with the identified alignments for Green Square. Reconstruction means returning a place to a known earlier state and is
 
 distinguished from restoration by the introduction of new material, as defined by
 
@@ -394,7 +425,9 @@ inventories on the NSW online heritage database provide a summary of the
 
 significance and significant historical period(s) of heritage conservation areas. Street alignment means the boundary between land allotments and a street or
 
-lane. Street frontage height in storeys is the vertical height of that part of the building
+lane.
+
+Street frontage height in storeys is the vertical height of that part of the building
 
 closest to the street boundary. Storey means a space within a building that is situated between one floor level
 
@@ -406,9 +439,7 @@ meter room, or a mezzanine, or an attic. Sustainability means ‘development whi
 
 compromising the ability of future generations to meet their own needs’ (Source:
 
-The Bruntland Report, 1987).
-
-Sydney LEP means Sydney Local Environmental Plan 2012. Tall buildings and towers are buildings greater than 35m in height. Through-site links provide an important function in the form of pedestrian links
+The Bruntland Report, 1987). Sydney LEP means Sydney Local Environmental Plan 2012. Tall buildings and towers are buildings greater than 35m in height. Through-site links provide an important function in the form of pedestrian links
 
 and bike links to improve pedestrian permeability, and help break up large street
 
@@ -432,11 +463,11 @@ consent authority on a site by site basis. Water Channel Open Space Links the li
 
 open space network that runs through Green Square and connects to Alexandra
 
-Canal. The channel network is to be the basis of a linear park system that
+Canal. The channel network is to be the basis of a linear park system that provides
 
-provides connectivity between activity nodes, open spaces, and the Green Square
+connectivity between activity nodes, open spaces, and the Green Square Town
 
-Town Centre (where possible). Where the channel cannot be exposed, it is to be
+Centre (where possible). Where the channel cannot be exposed, it is to be
 
 interpreted architecturally or through public art. Water Sensitive Urban Design means the integration of urban planning with
 

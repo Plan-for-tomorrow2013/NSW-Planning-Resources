@@ -19,17 +19,11 @@ This Locality Plan applies to:
 
 • Lots within the Radburn Estate at Thornton which have a property frontage to a public reserve, and
 
-• Lots within the Radburn Estate at Thornton as shown on Figure 10-11 which have a principal frontage
+• Lots within the Radburn Estate at Thornton as shown on Figure 10-11 which have a principal frontage to a public reserve.
 
-to a public reserve.
+O.33 To establish an appropriate building line for lots within the Radburn Estate at Thornton which have a property frontage to a public reserve.
 
-O.33 To establish an appropriate building line for lots within the Radburn Estate at Thornton which have a
-
-property frontage to a public reserve.
-
-O.34 To ensure the integrity of the streetscape and character of public spaces through the provision of
-
-appropriate building setbacks and the establishment of fencing guidance appropriate for the locality.
+O.34 To ensure the integrity of the streetscape and character of public spaces through the provision of appropriate building setbacks and the establishment of fencing guidance appropriate for the locality.
 
 ![Picture on page 24](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-24-6.gif)
 
@@ -48,9 +42,7 @@ Where an allotment has a principal frontage to a public reserve, the distance fr
 
 #### PC.1
 
-Note: The principal frontage of an allotment within the context of this section means the
-
-frontage of an allotment towards which the main pedestrian address of the dwelling is orientated. In the Radburn subdivision, the frontage of individual dwellings are predominantly oriented towards the pedestrian reserves. No structures such as sheds, garden sheds, garages or the like are to be constructed between the dwelling and the public reserve inside the building line setback.
+Note: The principal frontage of an allotment within the context of this section means the frontage of an allotment towards which the main pedestrian address of the dwelling is orientated. In the Radburn subdivision, the frontage of individual dwellings are predominantly oriented towards the pedestrian reserves. No structures such as sheds, garden sheds, garages or the like are to be constructed between the dwelling and the public reserve inside the building line setback.
 
 #### PC.2
 

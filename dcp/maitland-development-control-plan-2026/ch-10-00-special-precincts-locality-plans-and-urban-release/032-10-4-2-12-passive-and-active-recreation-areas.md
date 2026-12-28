@@ -9,13 +9,9 @@ authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/document
 
 #### Objectives
 
-O.59 Neighbourhoods are conveniently located close to open space areas that offer a range of
+O.59 Neighbourhoods are conveniently located close to open space areas that offer a range of recreational opportunities for residents, accessible within walking distance from each residence.
 
-recreational opportunities for residents, accessible within walking distance from each residence.
-
-O.60 To provide a safe and appropriate level of pedestrian and cycleway access linking new development
-
-with established urban areas, parks and public transport, including a mix of on-road and off-road cycle routes.
+O.60 To provide a safe and appropriate level of pedestrian and cycleway access linking new development with established urban areas, parks and public transport, including a mix of on-road and off-road cycle routes.
 
 #### PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS
 

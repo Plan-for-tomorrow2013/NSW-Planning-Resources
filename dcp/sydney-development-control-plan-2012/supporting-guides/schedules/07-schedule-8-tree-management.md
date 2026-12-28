@@ -2,21 +2,19 @@
 title: "Schedule 8 Tree management"
 document_id: sydney-development-control-plan-2012/supporting-guides/schedules/schedule-8-tree-management
 register_id: DCP-NSW-SYDNEY-2012
-authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/publications/development-control-plans/sydney-development-control-plan-2012/schedulesdcp2012_070926.pdf?download=true"
+authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/jssmedia/corporate/files/publications/dcp/sydney-dcp-2012/schedules_dcp2012_181226.pdf"
 ---
 ### Schedule 8
 
 ### Tree management
 
-### 8.1
+### 8.1 Neighbour notification
 
-### Neighbour notiﬁ cation
+(1) Notification of neighbours is required when a tree included in Council’s
 
-(1) Notiﬁ cation of neighbours is required when a tree included in Council’s
+Register of Significant Trees is proposed to be removed. Only neighbours
 
-Register of Signiﬁ cant Trees is proposed to be removed. Only neighbours
-
-adjoining the property are to be notiﬁ ed.
+adjoining the property are to be notified.
 
 ### 8.2 Arborist reports
 
@@ -30,17 +28,17 @@ where the may be impacted by the proposed works.
 
 (2) When an application is received for the pruning or removal of a tree located
 
-on private property, the Council may require a General Arborist Report to
+on private property, the Council may require a General Arborist Report to be
 
-be submitted for assessment.
+submitted for assessment.
 
 (3) Arborist Reports are to be prepared by an arborist with a minimum
 
-qualiﬁ cation of Diploma of Horticulture (Arboriculture) Australian
+qualification of Diploma of Horticulture (Arboriculture) Australian Qualification
 
-Qualiﬁ cation Framework (AQF 5) or equivalent, and with demonstrated
+Framework (AQF 5) or equivalent, and with demonstrated experience in high
 
-experience in high level tree assessment and diagnosis.
+level tree assessment and diagnosis.
 
 #### 8.2.1 Aboricultural Impact Assessment Report
 
@@ -60,7 +58,7 @@ from the tree owner is obtained; and
 
 (b) recommendations for tree removal are to be based on arboricultural
 
-ﬁ ndings only. Removals where the reason given is to permit the
+findings only. Removals where the reason given is to permit the
 
 proposed development will not be accepted.
 
@@ -70,21 +68,21 @@ proposed development will not be accepted.
 
 (a) state the name, business address, telephone number of company;
 
-(b) provide evidence of technical qualiﬁ cations and experience of the
+(b) provide evidence of technical qualifications and experience of the
 
 arborist, who undertakes the tree inspection, diagnoses and prepares
 
 the report;
-
-#### TREE MANAGEMENT
-
-#### TREE MANAGEMENT
 
 (c) identify the address of the site containing the trees;
 
 (d) identify the name of the person or company for whom the report is
 
 prepared;
+
+#### TREE MANAGEMENT
+
+#### TREE MANAGEMENT
 
 (e) establish the methods or techniques used in the inspection;
 
@@ -112,7 +110,7 @@ evidence of structural defects or damage;
 
 (iv) an estimate the remaining Safe Useful Life Expectancy of each tree;
 
-(v) an assessment ﬁ ndings in a tree schedule/table appended to the
+(v) an assessment findings in a tree schedule/table appended to the
 
 report; and
 
@@ -128,15 +126,15 @@ assessed in the report;
 
 within the report;
 
-(i) include a summary or discussion of other relevant tree and site speciﬁ c
+(i) include a summary or discussion of other relevant tree and site specific
 
 information such as soil and drainage characteristics, pests and diseases
 
 and tree hazard assessment details;
 
-(j) provide supporting evidence such as annotated colour photographs,
+(j) provide supporting evidence such as annotated colour photographs, internal
 
-internal diagnostic testing, laboratory results or aerial inspection ﬁ ndings.
+diagnostic testing, laboratory results or aerial inspection findings.
 
 (k) provide a discussion of all options available, including why tree works are
 
@@ -144,7 +142,7 @@ recommended or not recommended,
 
 (l) provide recommendations on the tree’s future management. In the event
 
-that pruning is recommended, the pruning speciﬁ cation is to be speciﬁ ed in
+that pruning is recommended, the pruning specification is to be specified in
 
 relation to Australian Standard for the Pruning of Amenity Trees (AS4373.)
 

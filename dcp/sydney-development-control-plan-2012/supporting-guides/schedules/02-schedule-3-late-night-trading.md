@@ -2,13 +2,13 @@
 title: "Schedule 3 Late Night Trading"
 document_id: sydney-development-control-plan-2012/supporting-guides/schedules/schedule-3-late-night-trading
 register_id: DCP-NSW-SYDNEY-2012
-authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/publications/development-control-plans/sydney-development-control-plan-2012/schedulesdcp2012_070926.pdf?download=true"
+authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/jssmedia/corporate/files/publications/dcp/sydney-dcp-2012/schedules_dcp2012_181226.pdf"
 ---
 ### Schedule 3
 
 ### Late Night Trading
 
-### 3.1 Late Night Trading Area Character Statements
+### 3.1	 Late Night Trading Area Character Statements
 
 The Late Night Trading Management provisions identify a hierarchy of three late
 
@@ -22,11 +22,11 @@ where a night-time entertainment character is evolving, and the area is consider
 
 to have the capacity for an increase in late night activity. There are three types of late night trading areas:
 
-• Late Night Management Areas;
+•	 Late Night Management Areas;
 
-• City Living Areas; and
+•	 City Living Areas; and
 
-• Local Centre Areas. A character statement for each is below. Late Night Trading areas are shown on
+•	 Local Centre Areas. A character statement for each is below. Late Night Trading areas are shown on
 
 the Late Night Trading Areas Map.
 
@@ -56,13 +56,13 @@ These places should be vibrant and multifunctional places where people can go
 
 out late at night in safety without affecting the amenity of nearby residents. Patrons
 
-of late night trading premises should be able to take advantage of a diverse
+of late night trading premises should be able to take advantage of a diverse range
 
-range of cultural and entertainment opportunities in close proximity to each other;
+of cultural and entertainment opportunities in close proximity to each other; without
 
-without one particular type of late night use dominating which may usurp the
+one particular type of late night use dominating which may usurp the diversity and
 
-diversity and attraction of the area. Late Night Management Areas are often regional ‘destinations’ that have
+attraction of the area. Late Night Management Areas are often regional ‘destinations’ that have
 
 accessible and frequent public transport at night and usually have their focus
 
@@ -92,17 +92,17 @@ on residential amenity.
 
 #### Buffer zones
 
-Late Night Management Areas may be of variable size and their physical
+Late Night Management Areas may be of variable size and their physical boundary
 
-boundary is defined by clear transitions in the intensity and duration of late night
+is defined by clear transitions in the intensity and duration of late night activity
 
-activity compared to lower impact late night trading areas nearby. Late Night
+compared to lower impact late night trading areas nearby. Late Night Management
 
-Management Areas often share boundaries with places where less intensive
+Areas often share boundaries with places where less intensive night-time
 
-night-time activity is evident, such as Local Centre or City Living Areas (i.e. lower
+activity is evident, such as Local Centre or City Living Areas (i.e. lower intensity
 
-intensity classifications of late night trading). These lower intensity areas act as buffer zones to the more concentrated late
+classifications of late night trading). These lower intensity areas act as buffer zones to the more concentrated late
 
 night time activity of Late Night Management Areas. Buffer zones are intended to
 
@@ -118,23 +118,23 @@ premises that trade late at night should enhance this vibrancy. The predominant
 
 night-time uses in Late Night Management Areas include:
 
-• cafes
+•	 cafes
 
-• shops
+•	 shops
 
-• businesses offering local services, for example: hairdressers and drycleaners
+•	 businesses offering local services, for example: hairdressers and drycleaners
 
-• small bars
+•	 small bars
 
-• bars
+•	 bars
 
-• licensed hotels;
+•	 licensed hotels;
 
-• theatres and performance, creative or cultural space
+•	 theatres and performance, creative or cultural space
 
-• restaurants; and
+•	 restaurants; and
 
-• other like premises. Many of these premises may trade in the early hours of the morning, particularly
+•	 other like premises. Many of these premises may trade in the early hours of the morning, particularly
 
 on weekends. The Late Night Trading Management provisions aim to achieve a mix of premises
 
@@ -164,13 +164,15 @@ performing arts and other cultural and social activities.
 
 Due to the concentration of late night trading premises in Late Night Management
 
-Areas, the cumulative noise levels, generation of pedestrian and vehicle traffic,
+Areas, the cumulative noise levels, generation of pedestrian and vehicle traffic, and
 
-and activity levels will be an issue, more so than in other late night trading areas. Whilst it is acknowledged that noise and late night activity is a key characteristic
+activity levels will be an issue, more so than in other late night trading areas.
+
+#### LATE NIGHT TRADING
 
 #### LATE NIGHT TRADING
 
-#### LATE NIGHT TRADING
+Whilst it is acknowledged that noise and late night activity is a key characteristic
 
 of these areas, it is also essential to manage the cumulative impacts of late night
 
@@ -178,11 +180,11 @@ trading premises in Late Night Management Areas and to effectively manage each
 
 individual late night premises within the area. Since Late Night Management Areas may be destinations for people that live
 
-outside the City of Sydney, particularly on weekends, it is important that this higher
+outside the City of Sydney, particularly on weekends, it is important that this
 
-visitation is managed effectively in order to minimise the impacts of late trading
+higher visitation is managed effectively in order to minimise the impacts of late
 
-premises on nearby uses. It is important that proposals for late high impact
+trading premises on nearby uses. It is important that proposals for late high impact
 
 premises such hotels and night-clubs premises are accompanied by detailed
 
@@ -212,11 +214,11 @@ management, minimising amenity and safety impacts.
 
 #### Key defining elements
 
-This area is characterised by its diversity and potential to accommodate a range
+This area is characterised by its diversity and potential to accommodate a range of
 
-of lower impact late night trading premises which can cater to the entertainment
+lower impact late night trading premises which can cater to the entertainment and
 
-and cultural needs of people that live in, work in and visit the City Centre. Late night trading premises that are desirable in the City Living Area are premises
+cultural needs of people that live in, work in and visit the City Centre. Late night trading premises that are desirable in the City Living Area are premises
 
 that reinforce the rich cultural life of the City, establish places of interest and
 
@@ -236,11 +238,11 @@ extended hours are dependent on context and impact, and in cases where
 
 impacts on residential properties cannot be effectively managed, late night trading
 
-will be limited to a narrower range of trading hours. It is desirable that premises
+will be limited to a narrower range of trading hours. It is desirable that premises do
 
-do not trade exclusively at night and also function as places that people go during
+not trade exclusively at night and also function as places that people go during the
 
-the day to create a balance of activity. Pockets of night-time activity are encouraged in streets and laneways which are
+day to create a balance of activity. Pockets of night-time activity are encouraged in streets and laneways which are
 
 underutilised at night and where impacts on residential uses (if in close proximity)
 
@@ -252,9 +254,9 @@ can be effectively managed. Late night trading in such places is only desirable 
 
 (c) public transport is frequent and accessible late at night; and
 
-(d) any adverse impacts on any nearby/surrounding residential development
+(d) any adverse impacts on any nearby/surrounding residential development are
 
-are adequately managed.
+adequately managed.
 
 #### Mix of uses and concentration
 
@@ -276,13 +278,11 @@ residential development in close proximity to existing areas of night time activ
 
 City Living Area at night and it broadly has a ‘dual identity’, with parts that contain
 
-either predominantly business or predominantly residential uses. The potential for clustering or concentration of late night trading premises is
+either predominantly business or predominantly residential uses. The potential for clustering or concentration of late night trading premises is limited
 
-limited in much of the City Living Area due to constraints arising from existing
+in much of the City Living Area due to constraints arising from existing business
 
-business and residential development that physically dominate some parts of the
-
-Area. The City Living Area can accommodate discrete night-spots that may provide
+and residential development that physically dominate some parts of the Area. The City Living Area can accommodate discrete night-spots that may provide
 
 an alternative experience to the types of late night trading premises that locate
 
@@ -336,13 +336,13 @@ subject to trial periods as is the case for all types of late night trading land
 
 addressed by Council’s Late Night Trading Management provisions. Conversely, trading hours will be shorter where the predominant surrounding
 
-character is residential. Due to the generally active character in the City Living
+character is residential. Due to the generally active character in the City Living Area
 
-Area (even within some predominantly residential areas), longer trading hours may
+(even within some predominantly residential areas), longer trading hours may be
 
-be considered more acceptable compared to Local Centre Trading Areas where
+considered more acceptable compared to Local Centre Trading Areas where the
 
-the interface between residential and non residential uses is more defined.
+interface between residential and non residential uses is more defined.
 
 #### 3.1.3 Local Centre Areas – Character Statement
 
@@ -404,21 +404,21 @@ secondary role and cultural and recreational activities become the main focus,
 
 the demand for shops and businesses to stay open later to serve the needs of
 
-the local community has increased. Ideally, in Local Centres some retail uses
+the local community has increased. Ideally, in Local Centres some retail uses will
 
-will continue to operate during late night hours and have a complementary
+continue to operate during late night hours and have a complementary relationship
 
-relationship with late night uses. These may include shops such as chemists,
+with late night uses. These may include shops such as chemists, clothing stores,
 
-clothing stores, bookshops and supermarkets or businesses that supply local
+bookshops and supermarkets or businesses that supply local services, like
 
-services, like drycleaners, hairdressers and medical centres. It is desirable that
+drycleaners, hairdressers and medical centres. It is desirable that the urban village
 
-the urban village character of Local Centre Areas is sustained at night in order to
+character of Local Centre Areas is sustained at night in order to maintain diversity.
 
-maintain diversity. Premises within Local Centre Areas that operate exclusively at
+Premises within Local Centre Areas that operate exclusively at night are not
 
-night are not encouraged.
+encouraged.
 
 #### Trading hours
 
@@ -482,13 +482,11 @@ Centre Trading Areas, low-impact proposals are expected and given their very
 
 nature will have a lesser impact.
 
-#### LA
+#### LATE NIGHT TRADING
 
 #### LATE NIGHT TRADING
 
-#### TE NIGHT TRADING
-
-### 3.2 Plan of management requirements
+### 3.2	 Plan of management requirements
 
 (1) A Plan of Management should be in the form of a separate attachment
 
@@ -548,13 +546,13 @@ provides details about the company/licensee/proprietor that includes
 
 information regarding:
 
-• the number and type of staff (including security);
+•	 the number and type of staff (including security);
 
-• other similar premises within the company’s portfolio (if relevant);
+•	 other similar premises within the company’s portfolio (if relevant);
 
-• any Liquor Licenses for the premises;
+•	 any Liquor Licenses for the premises;
 
-• a description of any actions that the proprietor/licensee has
+•	 a description of any actions that the proprietor/licensee has
 
 taken to co-operate with NSW Police, the local community and
 
@@ -562,11 +560,15 @@ incorporated resident groups regarding the management of the
 
 premises;
 
-• membership of a Licensing Accord within the City of Sydney
+•	 membership of a Licensing Accord within the City of Sydney
 
 (please refer to the City’s website for details of Licensing Accord
 
 operating within the City).
+
+#### LATE NIGHT TRADING
+
+#### LATE NIGHT TRADING
 
 (c) Hours of Operation
 
@@ -576,21 +578,17 @@ a schedule of the current trading hours showing the range for each
 
 day. For example; this should be expressed in the following format:
 
-#### LATE NIGHT TRADING
+•	 9am Friday to 2am Saturday
 
-#### LATE NIGHT TRADING
+•	 9am Saturday to 2am Sunday
 
-• 9am Friday to 2am Saturday
+•	 9am Sunday to 1am Monday
 
-• 9am Saturday to 2am Sunday
+•	 9am Monday to midnight Monday
 
-• 9am Sunday to 1am Monday
+•	 9am Tuesday to 11pm Tuesday
 
-• 9am Monday to midnight Monday
-
-• 9am Tuesday to 11pm Tuesday
-
-• 9am Wednesday to 2am Thursday
+•	 9am Wednesday to 2am Thursday
 
 (ii) A schedule of the proposed operating hours for each day of the week
 
@@ -606,7 +604,7 @@ should be noted and operational hours for the different uses detailed
 
 and
 
-(iii) If applicable, a schedule of proposed entertainment hours for each
+(iii) 	 If applicable, a schedule of proposed entertainment hours for each
 
 day of the week in the format above.
 
@@ -616,19 +614,19 @@ day of the week in the format above.
 
 with the operation of the premises. This may include such sources as:
 
-• Live entertainment and amplified sound;
+•	 Live entertainment and amplified sound;
 
-• external (outside) areas such as courtyards, rooftops, balconies
+•	 external (outside) areas such as courtyards, rooftops, balconies
 
 etc;
 
-• patrons leaving and entering the premises;
+•	 patrons leaving and entering the premises;
 
-• the operation of mechanical plant and equipment;
+•	 the operation of mechanical plant and equipment;
 
-• waste disposal, sorting and collection of bottles etc
+•	 waste disposal, sorting and collection of bottles etc
 
-• in stand-alone gyms in buildings with residential accommodation,
+•	 in stand-alone gyms in buildings with residential accommodation,
 
 background music, air conditioning and the use of exercise
 
@@ -662,39 +660,39 @@ smoking areas etc; and
 
 (vi) Details of any noise limiting devices to be installed;
 
-(di) Security and safety – may only be applicable for licensed premises or
+#### LATE NIGHT TRADING
+
+#### LATE NIGHT TRADING
+
+(e) Security and safety – may only be applicable for licensed premises or
 
 takeaway food and drink premises located close to late night licensed
 
 premises.
 
-#### LATE NIGHT TRADING
-
-#### LATE NIGHT TRADING
-
 (i) A description of any arrangements that will be made for the provision
 
 of security staff. This is to include (but is not limited to) the following:
 
-• any recommendations from Local Licensing Police regarding
+•	 any recommendations from Local Licensing Police regarding
 
 appropriate security provision and a statement outlining the extent
 
 of compliance with police recommendations;
 
-• the number of security personnel that will be patrolling inside and
+•	 the number of security personnel that will be patrolling inside and
 
 outside the premises including the frequency of security patrols;
 
-• Identification of the physical extent of any patrolled areas outside
+•	 Identification of the physical extent of any patrolled areas outside
 
 the premises;
 
-• Hours that security personnel will be on duty (including the period
+•	 Hours that security personnel will be on duty (including the period
 
 after closing time);
 
-• Staff security training, weapons detection, and other security
+•	 Staff security training, weapons detection, and other security
 
 response methods.
 
@@ -706,7 +704,7 @@ technical specifications (eg. recording capacity, frames per second
 
 etc.)
 
-(iii) Details of signage that is to be erected providing advice to patrons to
+(iii) 	 Details of signage that is to be erected providing advice to patrons to
 
 maintain quiet and order when leaving and entering the premises;
 
@@ -714,25 +712,25 @@ maintain quiet and order when leaving and entering the premises;
 
 police; and
 
-(iv) Details of any complaints associated with the operation of the
+(v) Details of any complaints associated with the operation of the
 
 premises must be recorded in a Complaints Register which includes:
 
-• Complaint date and time;
+•	 Complaint date and time;
 
-• Name, contact and address details of person(s) making the
+•	 Name, contact and address details of person(s) making the
 
 complaint;
 
-• Nature of complaint;
+•	 Nature of complaint;
 
-• Name of staff on duty;
+•	 Name of staff on duty;
 
-• Action taken by premises to resolve the complaint;
+•	 Action taken by premises to resolve the complaint;
 
-• Follow-up; and
+•	 Follow-up; and
 
-• Outcome.
+•	 Outcome.
 
 (f) Management Measures General Amenity:
 
@@ -766,21 +764,21 @@ and storage areas etc;
 
 #### LATE NIGHT TRADING
 
-(iv) Details of methods that will increase patron awareness of public
+(iv) 	 Details of methods that will increase patron awareness of public
 
 transport availability(eg. signage, availability of timetables) as well as
 
 a description of any other measures that will assist patrons in using
 
-public transport (eg. provision of a shuttle service, taxi assistance
+public transport (eg. provision of a shuttle service, taxi assistance etc.);
 
-etc.); and
+and
 
 (v) Details of methods that will increase patron awareness of responsible
 
 disposal of cigarette butts;
 
-(vi) Any other measures that will be undertaken to ensure that amenity
+(vi) 	 Any other measures that will be undertaken to ensure that amenity
 
 impacts that may arise from the operation of the premises are addressed.
 
@@ -810,45 +808,45 @@ trading premises in the locality/area to improve security at night;
 
 premises security. This could include:
 
-• emergency procedures;
+•	 emergency procedures;
 
-• crowd control;
+•	 crowd control;
 
-• search procedures;
+•	 search procedures;
 
-• maintenance of an incident register;
+•	 maintenance of an incident register;
 
-• monitoring of patron behaviour;
+•	 monitoring of patron behaviour;
 
-• monitoring of numbers of patrons within the premises;
+•	 monitoring of numbers of patrons within the premises;
 
-• recording of complaints and reporting of incidents to Police;
+•	 recording of complaints and reporting of incidents to Police;
 
-• membership of the proprietor/licensee to a Licensing Accord (see
+•	 membership of the proprietor/licensee to a Licensing Accord (see
 
 the City’s website for details of Licensing Accords operating within
 
 the City);
 
-• dress codes;
+•	 dress codes;
 
-• staff security training;
+•	 staff security training;
 
-• distinctive security attire;
+•	 distinctive security attire;
 
-• availability of cloak rooms;
+•	 availability of cloak rooms;
 
-• internal and external security patrols;
+•	 internal and external security patrols;
 
-• measures to prevent glass being carried from the premises by
+•	 measures to prevent glass being carried from the premises by
 
 patrons;
 
-• measures to ensure safe capacities (eg. electronic counting of
+•	 measures to ensure safe capacities (eg. electronic counting of
 
 patrons, occupancy limits, signage); and
 
-• actions to be taken during ‘wind down’ periods prior to closing
+•	 actions to be taken during ‘wind down’ periods prior to closing
 
 time.
 
@@ -866,7 +864,7 @@ neighbourhood and that the footpath will not be unreasonably
 
 impeded. This description may address such matters as:
 
-• A description of how and how often security guards will monitor
+•	 A description of how and how often security guards will monitor
 
 queues (e.g. security guards will monitor queues every 10 minutes
 
@@ -874,11 +872,11 @@ to identify inappropriate behaviour before patrons enter);the use of
 
 temporary ropes and bollards;
 
-• maximum queue numbers;
+•	 maximum queue numbers;
 
-• actions taken to minimise loitering; and
+•	 actions taken to minimise loitering; and
 
-• actions ensuring the fast and efficient movement of a queue.
+•	 actions ensuring the fast and efficient movement of a queue.
 
 Optional issues that may be required in relation to an application for
 
@@ -888,31 +886,31 @@ a liquor license
 
 responsible service of alcohol (RSA) requirements such as:
 
-• employee training and awareness regarding RSA and harm
+•	 employee training and awareness regarding RSA and harm
 
 minimisation;
 
-• approaches that will be used to manage intoxicated and/or
+•	 approaches that will be used to manage intoxicated and/or
 
 disorderly persons;
 
-• promotion of non-alcoholic beverages and provision of free water;
+•	 promotion of non-alcoholic beverages and provision of free water;
 
-• display of the premises’ house policy;
+•	 display of the premises’ house policy;
 
-• assisting patrons in accessing safe transportation from the
+•	 assisting patrons in accessing safe transportation from the
 
 premises (eg. arranging taxis, public transport timetable
 
 information);
 
-• encouraging responsible drinking;
+•	 encouraging responsible drinking;
 
-• number of RSA marshalls employed for each shift and details on
+•	 number of RSA marshalls employed for each shift and details on
 
 how they will monitor RSA; and
 
-• actions taken to discourage drug use and to manage drug related
+•	 actions taken to discourage drug use and to manage drug related
 
 incidents.
 

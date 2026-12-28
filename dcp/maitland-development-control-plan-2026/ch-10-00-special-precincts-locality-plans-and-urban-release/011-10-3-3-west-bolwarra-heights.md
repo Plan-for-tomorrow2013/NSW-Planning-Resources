@@ -19,20 +19,32 @@ The locality of West Bolwarra Heights is located north of the historical suburb 
 
 #### Objectives
 
-O.12 To preserve and enhance the amount of native vegetation within the locality.
+O.12 To preserve and enhance the amount of native vegetation within the locality. O.13 To ensure ongoing local pedestrian connectivity in the locality over the long term. O.14 To preserve visual amenity of prominent land features within the locality. O.15 To ensure that dwelling typologies present as a single dwelling to the streetscape. To maintain access to natural areas.
 
-O.13 To ensure ongoing local pedestrian connectivity in the locality over the long term.
+![Picture on page 15](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-15-7.gif)
 
-O.14 To preserve visual amenity of prominent land features within the locality.
+> [Picture on page 15: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-15-7.gif, 150 dpi).]
+> Words printed on the picture (title and legend, copied from the PDF):
+> • O.12
+> • O.15
+> • O.13
+> • O.14
+> • O.15
 
-O.15 To ensure that dwelling typologies present as a single dwelling to the streetscape. To maintain
+#### PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS
 
-access to natural areas.
+Clearance of native vegetation should be kept to a minimum as part of new development. Evidence is to be provided as to how development has been sited to minimise overall impact and conflict with bushland present on a site.
 
-| PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS Clearance of native vegetation should be kept to a minimum as part of new development. Evidence is to be provided as to how development has been sited to minimise overall and conflict with bushland present on a site. Existing Section 88B instruments are present in many areas of the locality to preservation of vegetation and to restrict the erection of structures within important and bush regeneration areas, including on private property. community facilities within the locality are to connect to pedestrian Oval. housing, attached dwellings, multi-dwelling housing, and the area are to provide a photomontage with 3D renders to development will appear in the streetscape. development with multiple habitable dwellings should present have only one dwelling visible from the street. |  |
-|---|---|
-| AS.1 • O.12 • O.15 impact Note: ensure the environmentally |  |
-| PC.1. | Development of any pathways to the Bolwarra |
-| • O.13 |  |
-| PC.2 Development for semi-detached • O.14 residential flat buildings within demonstrate how the new |  |
-| AS.2 Except for dual occupancies, • O.15 either as one consolidated structure or |  |
+#### AS.1
+
+Note: Existing Section 88B instruments are present in many areas of the locality to ensure the preservation of vegetation and to restrict the erection of structures within environmentally important and bush regeneration areas, including on private property.
+
+#### PC.1.
+
+Development of any community facilities within the locality are to connect to pedestrian pathways to the Bolwarra Oval.
+
+#### PC.2
+
+Development for semi-detached housing, attached dwellings, multi-dwelling housing, and residential flat buildings within the area are to provide a photomontage with 3D renders to demonstrate how the new development will appear in the streetscape. Except for dual occupancies, development with multiple habitable dwellings should present either as one consolidated structure or have only one dwelling visible from the street.
+
+#### AS.2

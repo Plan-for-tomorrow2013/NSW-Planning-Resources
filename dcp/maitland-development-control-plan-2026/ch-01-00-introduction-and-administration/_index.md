@@ -3,7 +3,7 @@ title: "Maitland Development Control Plan 2026 - Chapter 1 Introduction and Admi
 document_id: maitland-development-control-plan-2026/ch-01-00-introduction-and-administration
 register_id: DCP-NSW-MAITLAND-2026
 dcp: "Maitland Development Control Plan 2026"
-current_from: 2026-04-14
+current_from: 2026-12-22
 council: "Maitland City Council"
 council_id: NSW-C-MAITLAND
 lep: "Maitland Local Environmental Plan 2011"
@@ -26,19 +26,15 @@ Source PDF: [MDCP 2026 - Chapter 1 Introduction and Administration_0.pdf](https:
 
 ### Maitland DCP 2026
 
-## Chapter 1: Introduction
-
-### and Administration
+## Chapter 1: Introduction and Administration
 
 ### Version Amendment History
-
-![Picture on page 2](images/ch-01-00-introduction-and-administration-page-2-2.gif)
-
-> [Picture on page 2: a picture, saved as a picture (images/ch-01-00-introduction-and-administration-page-2-2.gif, 150 dpi).]
 
 | VERSION NO. | NATURE OF AMENDMENT | DATE IN FORCE |
 |---|---|---|
 | 1 | Initial adoption by Council | 14/04/2026 |
+| 2 | Anambah Urban Release Area Precinct 2 Adoption | 24/11/2026 |
+| 3 | Aberglasslyn Urban Release Area Precinct 4 Adoption | 22/12/2026 |
 
 <!-- sections -->
 ## Sections

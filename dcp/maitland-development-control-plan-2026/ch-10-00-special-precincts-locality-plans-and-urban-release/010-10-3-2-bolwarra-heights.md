@@ -21,17 +21,11 @@ connecting to the flood plain in the east. The core goal of this locality plan i
 
 #### Objectives
 
-O.8 To preserve the established local character, being that of well-vegetated large lots with large
+O.8 To preserve the established local character, being that of well-vegetated large lots with large residences.
 
-residences.
+O.9 To ensure that native vegetation on lots is considered and impacts on the Lower Hunter Spotted Gum Ironbark Forest is minimised.
 
-O.9 To ensure that native vegetation on lots is considered and impacts on the Lower Hunter Spotted
-
-Gum Ironbark Forest is minimised.
-
-O.10 To promote further revegetation and landscaping within the locality.
-
-O.11 To facilitate limited densiﬁcation that is commensurate with the established local character.
+O.10 To promote further revegetation and landscaping within the locality. O.11 To facilitate limited densification that is commensurate with the established local character.
 
 | PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS |  |
 |---|---|

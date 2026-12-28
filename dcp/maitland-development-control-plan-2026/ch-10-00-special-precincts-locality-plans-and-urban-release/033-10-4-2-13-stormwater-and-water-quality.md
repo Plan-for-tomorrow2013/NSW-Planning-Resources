@@ -9,29 +9,36 @@ authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/document
 
 #### Objectives
 
-O.61 To provide for an integrated and sustainable approach to the design and provision of open space
+O.61 To provide for an integrated and sustainable approach to the design and provision of open space and urban water management.
 
-and urban water management.
+O.62 To protect and enhance the water quality, water quantity and habitat value of downstream waterways and environment.
 
-O.62 To protect and enhance the water quality, water quantity and habitat value of downstream
+O.63 To prevent erosion and run-off during site preparation, construction and the ongoing use of the land to minimise cumulative impact on receiving waterways.
 
-waterways and environment.
+![Picture on page 41](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-41-9.gif)
 
-O.63 To prevent erosion and run-off during site preparation, construction and the ongoing use of the land
+> [Picture on page 41: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-41-9.gif, 150 dpi).]
+> Words printed on the picture (title and legend, copied from the PDF):
+> • O.61
+> • O.62
+> • O.63
+> • O.61
+> • O.62
+> • O.63
+> • O.61
+> • O.62
+> • O.63
 
-to minimise cumulative impact on receiving waterways.
+#### PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS
 
-| PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS |  |
-|---|---|
-| AS.1 | Stormwater management facilities are to be provided generally in accordance with Figure 10-17. |
-| • O.61 |  |
-| • O.62 |  |
-| • O.63 |  |
-| AS.2 | Stormwater facilities are to be generally based on the existing water bodies in accordance with Figure 10-17. |
-| • O.61 |  |
-| • O.62 |  |
-| • O.63 |  |
-| PC.1 | Reshaping and resizing of the waterbodies referred to in AS.2 will be required to provide control of both water quantity (detention) and water quality and are subject to the Maitland City Wide Contributions Plan 2016. |
-| • O.61 |  |
-| • O.62 |  |
-| • O.63 |  |
+Stormwater management facilities are to be provided generally in accordance with Figure 10-17.
+
+#### AS.1
+
+Stormwater facilities are to be generally based on the existing water bodies in accordance with Figure 10-17.
+
+#### AS.2
+
+Reshaping and resizing of the waterbodies referred to in AS.2 will be required to provide control of both water quantity (detention) and water quality and are subject to the Maitland City Wide Contributions Plan 2016.
+
+#### PC.1

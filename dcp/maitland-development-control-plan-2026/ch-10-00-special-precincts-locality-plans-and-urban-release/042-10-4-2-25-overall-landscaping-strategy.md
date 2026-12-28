@@ -9,9 +9,7 @@ authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/document
 
 #### Objectives
 
-O.89 To soften the visual impact of all built elements, creating attractive and consistent streetscapes
-
-when viewed by passing traffic and pedestrians.
+O.89 To soften the visual impact of all built elements, creating attractive and consistent streetscapes when viewed by passing traffic and pedestrians.
 
 | PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS |  |
 |---|---|

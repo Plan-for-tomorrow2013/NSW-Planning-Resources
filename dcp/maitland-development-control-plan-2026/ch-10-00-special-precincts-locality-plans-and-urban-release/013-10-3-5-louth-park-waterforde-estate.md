@@ -21,29 +21,17 @@ land including flooding, mine subsidence, buffer to the waste disposal facility,
 
 #### Objectives
 
-O.22 To ensure landscaping forms a locality that creates an ordered, open rolling landscape that
+O.22 To ensure landscaping forms a locality that creates an ordered, open rolling landscape that preserves views from surrounding properties and provides an attractive outlook from the rural-residential areas.
 
-preserves views from surrounding properties and provides an attractive outlook from the rural-residential areas.
+O.23 The ensure the perimeter of the locality provides adequate and appropriate plantings to buffer westerly winds and provide a living hedge to the development.
 
-O.23 The ensure the perimeter of the locality provides adequate and appropriate plantings to buffer
+O.24 To preserve strategic open view sections to give selective views to observers of wetlands and distant views of rolling rural-residential development.
 
-westerly winds and provide a living hedge to the development.
+O.25 To ensure that the unique constraints of the locality are considered for all development. O.26 To ensure subdivision and building design and siting reflects the large lot residential amenity of the locality and rural character of the surrounding area.
 
-O.24 To preserve strategic open view sections to give selective views to observers of wetlands and distant
+O.27 To embellish the north-western part of the locality as a wetland area that improves biodiversity and habitat opportunities for local wildlife.
 
-views of rolling rural-residential development.
-
-O.25 To ensure that the unique constraints of the locality are considered for all development.
-
-O.26 To ensure subdivision and building design and siting reﬂects the large lot residential amenity of the
-
-locality and rural character of the surrounding area.
-
-O.27 To embellish the north-western part of the locality as a wetland area that improves biodiversity and
-
-habitat opportunities for local wildlife.
-
-O.28 To ensure development is provided above known ﬂood levels.
+O.28 To ensure development is provided above known flood levels.
 
 | PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS |  |
 |---|---|

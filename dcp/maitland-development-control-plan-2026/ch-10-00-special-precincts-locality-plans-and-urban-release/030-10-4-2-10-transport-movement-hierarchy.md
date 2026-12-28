@@ -9,21 +9,13 @@ authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/document
 
 #### Objectives
 
-O.53 To achieve a simple and safe movement system for private vehicles, public transport, pedestrians
+O.53 To achieve a simple and safe movement system for private vehicles, public transport, pedestrians and cyclists.
 
-and cyclists.
+O.54 To provide walkable neighbourhoods with convenient access to neighbourhood shops, community facilities and other services, with less dependence on cars for travel.
 
-O.54 To provide walkable neighbourhoods with convenient access to neighbourhood shops, community
+O.55 To provide for access generally by way of an interconnected network of streets and paths which facilitate safe, efficient and pleasant walking, cycling and driving.
 
-facilities and other services, with less dependence on cars for travel.
-
-O.55 To provide for access generally by way of an interconnected network of streets and paths which
-
-facilitate safe, efficient and pleasant walking, cycling and driving.
-
-O.56 To facilitate new development which supports the efficiency of public transport systems, and
-
-provides safe, direct access to the system for residents.
+O.56 To facilitate new development which supports the efficiency of public transport systems, and provides safe, direct access to the system for residents.
 
 | PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS |  |
 |---|---|
@@ -44,8 +36,8 @@ provides safe, direct access to the system for residents.
 | • O.55 |  |
 | • O.56 |  |
 
-![Picture on page 38](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-38-1.gif)
+![Picture on page 39](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-39-1.gif)
 
-> [Picture on page 38: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-38-1.gif, 150 dpi).]
+> [Picture on page 39: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-39-1.gif, 150 dpi).]
 
 #### Figure 10-18: Western Precinct Road Sections

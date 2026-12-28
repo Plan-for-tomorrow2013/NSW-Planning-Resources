@@ -19,17 +19,11 @@ The Ashtonfield South Locality is comprised of an established residential estate
 
 #### Objectives
 
-O.5 To ensure that clear separations are maintained between the residential, recreational and
+O.5 To ensure that clear separations are maintained between the residential, recreational and environmental sections of the locality.
 
-environmental sections of the locality.
+O.6 To maximise tree retention in the wooded portions of the Locality and preserve the continuity and connectivity of the bushland reserve south of Magnetic Drive.
 
-O.6 To maximise tree retention in the wooded portions of the Locality and preserve the continuity and
-
-connectivity of the bushland reserve south of Magnetic Drive.
-
-O.7 To respect the proximity of the Four Mile Workshop by incorporating noise mitigation strategies for
-
-potentially affected lots.
+O.7 To respect the proximity of the Four Mile Workshop by incorporating noise mitigation strategies for potentially affected lots.
 
 ![Picture on page 11](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-11-17.gif)
 

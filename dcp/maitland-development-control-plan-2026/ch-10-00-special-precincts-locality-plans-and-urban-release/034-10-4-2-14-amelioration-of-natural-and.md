@@ -9,9 +9,7 @@ authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/document
 
 #### Objectives
 
-O.64 Amelioration of natural and environmental hazards, including bushﬁre, ﬂooding and site
-
-contamination and, in relation to natural hazards, the safe occupation of, and the evacuation from, any land so affected is achieved.
+O.64 Amelioration of natural and environmental hazards, including bushfire, flooding and site contamination and, in relation to natural hazards, the safe occupation of, and the evacuation from, any land so affected is achieved.
 
 | PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS |  |
 |---|---|

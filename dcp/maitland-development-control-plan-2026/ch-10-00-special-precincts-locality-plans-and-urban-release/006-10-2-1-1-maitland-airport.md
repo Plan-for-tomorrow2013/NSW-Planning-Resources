@@ -13,13 +13,9 @@ Maitland Airport, also known as the Royal Newcastle Aero Club, is a well-establi
 
 #### Objectives
 
-O.1 To ensure that properties exposed to high levels of aircraft noise appropriately assess its impacts
+O.1 To ensure that properties exposed to high levels of aircraft noise appropriately assess its impacts and provide appropriate mitigation measures.
 
-and provide appropriate mitigation measures.
-
-O.2 To ensure that development within the airspace corridor does not limit the ﬂight paths of the
-
-Maitland Airport.
+O.2 To ensure that development within the airspace corridor does not limit the flight paths of the Maitland Airport.
 
 ![Picture on page 5](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-5-19.gif)
 

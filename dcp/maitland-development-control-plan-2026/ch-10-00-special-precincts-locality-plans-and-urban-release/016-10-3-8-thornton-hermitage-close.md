@@ -21,26 +21,42 @@ Proposals for medium-density or dual occupancy development must take into accoun
 
 #### Objectives
 
-O.35 To maintain the established streetscape character of Hermitage Close, ensuring generous front
+O.35 To maintain the established streetscape character of Hermitage Close, ensuring generous front setbacks and cohesive visual amenity.
 
-setbacks and cohesive visual amenity.
+O.36 To maintain the large-lot, low-density character of Hermitage Close by ensuring that new development respects the precinct’s established character.
 
-O.36 To maintain the large-lot, low-density character of Hermitage Close by ensuring that new
+O.37 To ensure that any proposed re-subdivision or higher-density development is consistent with the prevailing lot sizes and large-lot residential character of the area.
 
-development respects the precinct’s established character.
+![Table 10-1: Minimum Setbacks](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-26-12.gif)
 
-O.37 To ensure that any proposed re-subdivision or higher-density development is consistent with the
+> [Picture on page 26: a map, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-26-12.gif, 150 dpi); the street names and other small labels are on the picture.]
+> Words printed on the picture (title and legend, copied from the PDF):
+> All Dwelling Types 12m
 
-prevailing lot sizes and large-lot residential character of the area.
+Table 10-1: Minimum Setbacks
 
-| PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS |  |
-|---|---|
-| PC.1 • O.35 | Setbacks for a development are to be provided in accordance with Table 10-1. Table 10-1: Minimum Setbacks DWELLING TYPE FRONT SECONDARY SETBACK SIDE REAR SETBACK (CORNER LOTS) SETBACK SETBACK All Dwelling Types 12m 5m 4m 4m |
-| PC.2 • O.35 | Development must reinforce the established streetscape character, providing generous front setbacks and open-style front fencing. |
-| PC.3 | Any re-subdivision must maintain the large-lot, low-density character, preserving the predominant lot sizes in the immediate precinct. |
-| • O.36 |  |
-| PC.4 • O.37 | Development containing multiple habitable dwellings (e.g. dual occupancy or medium- density housing) must be designed, when viewed from public spaces, to resemble a single dwelling in scale, massing, and overall appearance. |
-| PC.5 • O.35 | New developments are to be designed and sited so that its external building materials, colours, and landscaping treatments are sympathetic to the existing natural and built context of Hermitage Close. |
-| AS.1 | Re-subdivision of existing residential lots should only be undertaken where the resultant lots are consistent with the typical sizes in the surrounding streetscape. |
-| • O.37 |  |
-| AS.2 • O.35 | Where multiple habitable dwellings are proposed, building form and layout should blend with the established local character, ensuring continuity of roof forms, façade treatments, and landscaping that complements the existing streetscape. |
+#### PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS
+
+#### PC.1
+
+Setbacks for a development are to be provided in accordance with Table 10-1.
+
+#### PC.2
+
+Development must reinforce the established streetscape character, providing generous front setbacks and open-style front fencing. Any re-subdivision must maintain the large-lot, low-density character, preserving the predominant lot sizes in the immediate precinct.
+
+#### PC.3
+
+#### PC.4
+
+Development containing multiple habitable dwellings (e.g. dual occupancy or medium-density housing) must be designed, when viewed from public spaces, to resemble a single dwelling in scale, massing, and overall appearance.
+
+#### PC.5
+
+New developments are to be designed and sited so that its external building materials, colours, and landscaping treatments are sympathetic to the existing natural and built context of Hermitage Close. Re-subdivision of existing residential lots should only be undertaken where the resultant lots are consistent with the typical sizes in the surrounding streetscape.
+
+#### AS.1
+
+#### AS.2
+
+Where multiple habitable dwellings are proposed, building form and layout should blend with the established local character, ensuring continuity of roof forms, façade treatments, and landscaping that complements the existing streetscape.

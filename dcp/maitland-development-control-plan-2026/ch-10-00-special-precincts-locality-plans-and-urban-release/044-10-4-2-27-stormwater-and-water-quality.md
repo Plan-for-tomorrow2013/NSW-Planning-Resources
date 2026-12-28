@@ -9,21 +9,15 @@ authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/document
 
 #### Objectives
 
-O.92 To provide for an integrated and sustainable approach to the design and provision of open space
+O.92 To provide for an integrated and sustainable approach to the design and provision of open space and urban water management.
 
-and urban water management.
+O.93 To protect and enhance the water quality, water quantity and habitat value of downstream waterways and environment.
 
-O.93 To protect and enhance the water quality, water quantity and habitat value of downstream
+O.94 To prevent erosion and run-off during site preparation, construction and the ongoing use of the land to minimise cumulative impact on receiving waterways.
 
-waterways and environment.
+![Picture on page 51](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-51-22.gif)
 
-O.94 To prevent erosion and run-off during site preparation, construction and the ongoing use of the land
-
-to minimise cumulative impact on receiving waterways.
-
-![Picture on page 50](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-50-22.gif)
-
-> [Picture on page 50: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-50-22.gif, 150 dpi).]
+> [Picture on page 51: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-51-22.gif, 150 dpi).]
 > Words printed on the picture (title and legend, copied from the PDF):
 > • O.92
 > • O.93

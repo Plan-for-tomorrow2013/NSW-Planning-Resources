@@ -2,7 +2,7 @@
 title: "Schedule 2 Information required in a Development Application"
 document_id: sydney-development-control-plan-2012/supporting-guides/schedules/schedule-2-information-required-in-a-development
 register_id: DCP-NSW-SYDNEY-2012
-authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/publications/development-control-plans/sydney-development-control-plan-2012/schedulesdcp2012_070926.pdf?download=true"
+authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/jssmedia/corporate/files/publications/dcp/sydney-dcp-2012/schedules_dcp2012_181226.pdf"
 ---
 ### Schedule 2
 
@@ -18,13 +18,11 @@ Sydney website at www.cityofsydney.nsw.gov.au.
 
 A Statement of Environmental Effects (SEE) is required to be submitted with every
 
-development application. The purpose of the Statement of Environmental Effects
+development application. The purpose of the Statement of Environmental Effects is
 
-is to demonstrate:
+to demonstrate:
 
-(a) how the development is consistent with the principles of the locality
-
-statements;
+(a) how the development is consistent with the principles of the locality statements;
 
 (b) the impact of the development on the public domain;
 
@@ -34,9 +32,11 @@ statements;
 
 other relevant Council codes and policies.
 
-The SEE is to include an analysis of the development context and, where relevant,
+The Statement of Environmental Effects is to include an analysis of the
 
-is to include detailed reports for the following;
+development context and, where relevant, is to include detailed reports for the
+
+following;
 
 (a) Existing situation;
 
@@ -50,17 +50,17 @@ is to include detailed reports for the following;
 
 (f) Parking and access (Schedule 7);
 
-(g) Green travel plan (Schedule 7);
+(g) Transport access guide (Schedule 7);
 
-(h) Transport access guide (Schedule 7);
+(h) Delivery Service Plan (Schedule 7);
 
 (i) Tree management;
 
-(j) Reﬂ ectivity;
+(j) Reflectivity;
 
 (k) Privacy impact;
 
-(l) Floor space area and ﬂ oor space ratio calculations;
+(l) Floor space area and floor space ratio calculations;
 
 (m) Wind effects;
 
@@ -72,7 +72,7 @@ is to include detailed reports for the following;
 
 (q) Stormwater management;
 
-(r) Energy efﬁ ciency;
+(r) Energy efficiency;
 
 (s) Construction effects;
 
@@ -80,7 +80,7 @@ is to include detailed reports for the following;
 
 (u) Public art provision;
 
-(v) Response to Section 79C of the Environmental Planning and Assessment Act
+(v) Response to Section 4.15 of the Environmental Planning and Assessment Act
 
 1979; and
 

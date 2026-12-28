@@ -3,20 +3,20 @@ title: "Cumberland Development Control Plan 2021 - Cover and List of Amendments"
 document_id: cumberland-development-control-plan-2021/cover-and-list-of-amendments
 register_id: DCP-NSW-CUMBERLAND-2021
 dcp: "Cumberland Development Control Plan 2021"
-current_from: 2026-06-05
+current_from: 2026-12-09
 council: "Cumberland City Council"
 council_id: NSW-C-CUMBERLAND
 lep: "Cumberland Local Environmental Plan 2021"
 lep_id: LEP-NSW-CUMBERLAND-2021
 source: pdf
-source_file: "Cumberland DCP 2021 Cover and List of Amendments - Updated.pdf"
+source_file: "cumberland-dcp-cover and-list-amendments-updated-december-2026.pdf"
 authoritative_url: "https://www.cumberland.nsw.gov.au/sites/default/files/inline-files/Cumberland%20DCP%202021%20Cover%20and%20List%20of%20Amendments%20-%20Updated.pdf"
 title_in_pdf: "List of Amendments"
-source_pdf: "Cumberland DCP 2021 Cover and List of Amendments - Updated.pdf"
+source_pdf: "cumberland-dcp-cover and-list-amendments-updated-december-2026.pdf"
 ---
 # Cumberland Development Control Plan 2021 - Cover and List of Amendments
 
-Source PDF: [Cumberland DCP 2021 Cover and List of Amendments - Updated.pdf](https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/cumberland-development-control-plan-2021/cover-and-list-of-amendments/Cumberland%20DCP%202021%20Cover%20and%20List%20of%20Amendments%20-%20Updated.pdf)
+Source PDF: [cumberland-dcp-cover and-list-amendments-updated-december-2026.pdf](https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/cumberland-development-control-plan-2021/cover-and-list-of-amendments/cumberland-dcp-cover%20and-list-amendments-updated-december-2026.pdf)
 
 > [Picture on page 1, not reproduced as text; see the original PDF.]
 > Words on this picture, read by OCR (may contain errors): Cumberland Development Control Plan 2021
@@ -36,3 +36,4 @@ Source PDF: [Cumberland DCP 2021 Cover and List of Amendments - Updated.pdf](htt
 | 7 | 1 November 2023 | 17 May 2024 (Cumberland LEP 2021 Amendment 5) | Part F1 – Residential Site Specific (Includes new Section F1-21 for 245247 Great Western Highway, South Wentworthville) |
 | 8 | 21 August 2024 | 4 September 2024 | Part F2 – Business Site Specific (Amends Part F2- 8 Merrylands Station and McFarlane Street Precinct, and 9 Merrylands Station Precinct (East) |
 | 9 | 27 August 2025 | 5 June 2026 | Part F2 – Business Site Specific (Amends Part F2- 10 Merrylands East Precinct Key Site) and Part F4 Special Precincts (new Section Part F4 – 4 Woodville Road Corridor) |
+| 10 | 9 December 2026 | 9 December 2026 | Part G4 – Stormwater and Drainage |

@@ -9,13 +9,11 @@ authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/document
 
 #### Aberglasslyn Heritage Control Area Objectives
 
-O.65 To ensure that development does not adversely impact upon the setting and context of Aberglasslyn
+O.65 To ensure that development does not adversely impact upon the setting and context of Aberglasslyn House.
 
-House.
+![Figure 10-19 and Figure 10-20.](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-42-6.gif)
 
-![Figure 10-19 and Figure 10-20.](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-41-6.gif)
-
-> [Picture on page 41: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-41-6.gif, 150 dpi).]
+> [Picture on page 42: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-42-6.gif, 150 dpi).]
 > Words printed on the picture (title and legend, copied from the PDF):
 > • O.65
 > • O.65
@@ -31,7 +29,9 @@ Figure 10-20: West Precinct Building Envelope
 
 A Statement of Heritage Impact (SoHI) is required for subdivision that relates to land containing the Heritage Conservation Area and adjacent to Aberglasslyn House.
 
-#### PC.1 PC.2
+#### PC.1
+
+#### PC.2
 
 Existing vegetation within the Heritage Conservation Area is to be retained so as to provide a visual screen and scenic backdrop for new development. Where practicable, new dwellings should be located adjacent to, or behind established trees. Development of dwellings within the Heritage Conservation Area is to be consistent with
 

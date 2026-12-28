@@ -9,16 +9,13 @@ authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/document
 
 #### Objectives
 
-O.49 Amelioration of natural and environmental hazards, including bushﬁre, ﬂooding and site
+O.49 Amelioration of natural and environmental hazards, including bushfire, flooding and site contamination and, in relation to natural hazards, the safe occupation of, and the evacuation from, any land so affected is achieved.
 
-contamination and, in relation to natural hazards, the safe occupation of, and the evacuation from, any land so affected is achieved.
+![Picture on page 36](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-36-6.gif)
 
-![Picture on page 35](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-35-6.gif)
-
-> [Picture on page 35: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-35-6.gif, 150 dpi).]
+> [Picture on page 36: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-36-6.gif, 150 dpi).]
 > Words printed on the picture (title and legend, copied from the PDF):
 > • O.49
-> • vehicular traffic, and
 > • O.49
 > • O.49
 
@@ -30,13 +27,11 @@ Each precinct plan is to include measures to reduce impact for future residentia
 
 Land within the flood planning area is to address Clause 5.21 of the MLEP 2011.
 
-• the railway (with Development Applications to provide a Noise and Vibration Assessment
+• the railway (with Development Applications to provide a Noise and Vibration Assessment including rail noise as an assessment criteria),
 
-including rail noise as an assessment criteria),
+• vehicular traffic, and
 
-• the adjoining extractive industries along the Hunter River, in accordance with relevant
-
-State Environmental Planning Policy (Transport & Infrastructure) 2021, NSW EPA criteria and any relevant Australian Standards.
+• the adjoining extractive industries along the Hunter River, in accordance with relevant State Environmental Planning Policy (Transport & Infrastructure) 2021, NSW EPA criteria and any relevant Australian Standards.
 
 #### PC.2
 

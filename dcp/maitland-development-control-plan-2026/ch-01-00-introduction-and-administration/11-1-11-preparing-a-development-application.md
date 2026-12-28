@@ -2,7 +2,7 @@
 title: "1.11 Preparing a Development Application"
 document_id: maitland-development-control-plan-2026/ch-01-00-introduction-and-administration/1-11-preparing-a-development-application
 register_id: DCP-NSW-MAITLAND-2026
-current_from: 2026-04-14
+current_from: 2026-12-22
 authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/documents/2026-03/MDCP%202026%20-%20Chapter%201%20Introduction%20and%20Administration_0.pdf"
 ---
 ### 1.11. Preparing a Development Application
@@ -21,15 +21,11 @@ Technical Guidelines.
 
 This section of the EP&A Act 1979 specifies matters that a consent authority needs to consider in the assessment of development applications. These heads of consideration also provide an applicant with a checklist to ensure that all aspects of a development have been addressed in the preparation of an application. This section includes matters for consideration in determining a development application including:
 
-• EPIs: this section requires consideration of whether the application is consistent with any applicable
-
-EPIs (e.g. State Environmental Planning Policies and Local Environmental Plans),
+• EPIs: this section requires consideration of whether the application is consistent with any applicable EPIs (e.g. State Environmental Planning Policies and Local Environmental Plans),
 
 • Any DCP that applies to the land,
 
-• Matters prescribed by the Regulation associated with the Act – these include such matters as fire
-
-safety considerations,
+• Matters prescribed by the Regulation associated with the Act – these include such matters as fire safety considerations,
 
 • Environmental, historical, social and economic impacts,
 

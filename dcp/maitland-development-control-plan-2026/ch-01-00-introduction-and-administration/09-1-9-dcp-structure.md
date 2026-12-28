@@ -2,7 +2,7 @@
 title: "1.9 DCP Structure"
 document_id: maitland-development-control-plan-2026/ch-01-00-introduction-and-administration/1-9-dcp-structure
 register_id: DCP-NSW-MAITLAND-2026
-current_from: 2026-04-14
+current_from: 2026-12-22
 authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/documents/2026-03/MDCP%202026%20-%20Chapter%201%20Introduction%20and%20Administration_0.pdf"
 ---
 ### 1.9. DCP Structure
@@ -27,9 +27,7 @@ This Chapter provides comprehensive controls around the treatment of heritage wi
 
 ## Chapter 5: Subdivision
 
-The Subdivision Chapter provides a detailed set of controls and acceptable solutions for realising effective subdivision outcomes within the Maitland LGA. It addresses a range of matters, including utilities, landscaping, context-specific lot types, street layout, size and dimensions in relation to
-
-Residential, Rural, Industrial and Commercial Subdivisions.
+The Subdivision Chapter provides a detailed set of controls and acceptable solutions for realising effective subdivision outcomes within the Maitland LGA. It addresses a range of matters, including utilities, landscaping, context-specific lot types, street layout, size and dimensions in relation to Residential, Rural, Industrial and Commercial Subdivisions.
 
 ## Chapter 6: Residential Uses
 
@@ -55,17 +53,11 @@ The Rural and Other Land Uses Chapter covers a range of different land uses thro
 
 This Chapter contains three key elements of the DCP that provide a series of site-specific controls and acceptable solutions to particular areas of the Maitland LGA. These take a variety of forms, including:
 
-• Special Precincts around certain commercial and infrastructure assets that require
+• Special Precincts around certain commercial and infrastructure assets that require additional environmental or design considerations,
 
-additional environmental or design considerations,
+• Locality Plans associated with specific urban areas that require a degree of localised place planning, and
 
-• Locality Plans associated with specific urban areas that require a degree of localised place
-
-planning, and
-
-• Urban Release Areas that address development provisions required under Section 6.3 of the
-
-MLEP 2011.
+• Urban Release Areas that address development provisions required under Section 6.3 of the MLEP 2011.
 
 #### Appendix A: Application Requirements – Other Development
 

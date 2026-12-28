@@ -9,9 +9,7 @@ authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/document
 
 #### Objectives
 
-O.47 Neighbourhoods are conveniently located close to open space areas that offer a range of
-
-recreational opportunities for residents, accessible within walking distance from each residence.
+O.47 Neighbourhoods are conveniently located close to open space areas that offer a range of recreational opportunities for residents, accessible within walking distance from each residence.
 
 #### PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS
 

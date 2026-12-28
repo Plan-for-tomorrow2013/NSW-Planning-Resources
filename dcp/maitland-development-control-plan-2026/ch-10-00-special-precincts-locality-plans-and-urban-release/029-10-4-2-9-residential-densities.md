@@ -9,9 +9,7 @@ authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/document
 
 #### Objectives
 
-O.51 To encourage higher density living around transport, open space and service nodes.
-
-O.52 To ensure cost-effective and resource efficient development to promote affordable housing.
+O.51 To encourage higher density living around transport, open space and service nodes. O.52 To ensure cost-effective and resource efficient development to promote affordable housing.
 
 | PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS |  |
 |---|---|
@@ -21,9 +19,9 @@ O.52 To ensure cost-effective and resource efficient development to promote affo
 
 The following is the Precinct Plan provisions referred to in the general provisions above that applies to
 
-![Picture on page 36](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-36-3.gif)
+![Picture on page 37](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-37-3.gif)
 
-> [Picture on page 36: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-36-3.gif, 150 dpi).]
+> [Picture on page 37: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-37-3.gif, 150 dpi).]
 
 the West Precinct.
 

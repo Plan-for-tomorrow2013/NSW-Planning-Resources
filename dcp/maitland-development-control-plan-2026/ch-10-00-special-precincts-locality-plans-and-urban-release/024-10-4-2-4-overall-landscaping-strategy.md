@@ -9,19 +9,15 @@ authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/document
 
 #### Objectives
 
-O.44 To protect and enhance riparian areas and remnant vegetation, including visually prominent
+O.44 To protect and enhance riparian areas and remnant vegetation, including visually prominent locations.
 
-locations.
-
-O.45 To protect scenic values and signiﬁcant vegetation, particularly within, and adjacent to, the
-
-Aberglasslyn House Heritage Control Area, Aberglasslyn Road and Oakhampton Wetlands.
+O.45 To protect scenic values and significant vegetation, particularly within, and adjacent to, the Aberglasslyn House Heritage Control Area, Aberglasslyn Road and Oakhampton Wetlands.
 
 O.46 To provide detailed landscaping requirements for both the public and private domain.
 
-![Picture on page 34](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-34-16.gif)
+![Picture on page 35](images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-35-17.gif)
 
-> [Picture on page 34: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-34-16.gif, 150 dpi).]
+> [Picture on page 35: a picture, saved as a picture (images/ch-10-00-special-precincts-locality-plans-and-urban-release-page-35-17.gif, 150 dpi).]
 > Words printed on the picture (title and legend, copied from the PDF):
 > • O.44
 > • O.45

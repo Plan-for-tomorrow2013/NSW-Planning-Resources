@@ -9,13 +9,9 @@ authoritative_url: "https://www.maitland.nsw.gov.au/sites/default/files/document
 
 #### Objectives
 
-O.57 To soften the visual impact of all built elements, creating attractive and consistent streetscapes
+O.57 To soften the visual impact of all built elements, creating attractive and consistent streetscapes when viewed by passing traffic and pedestrians.
 
-when viewed by passing traffic and pedestrians.
-
-O.58 To ensure key environmental areas such as waterways, vegetation, land resources, and areas of
-
-cultural signiﬁcance and scenic value are protected.
+O.58 To ensure key environmental areas such as waterways, vegetation, land resources, and areas of cultural significance and scenic value are protected.
 
 | PRESCRIPTIVE CONTROLS AND ACCEPTABLE SOLUTIONS |  |
 |---|---|

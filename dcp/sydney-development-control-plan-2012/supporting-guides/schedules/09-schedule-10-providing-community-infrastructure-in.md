@@ -2,19 +2,19 @@
 title: "Schedule 10 Providing community infrastructure in Green Square"
 document_id: sydney-development-control-plan-2012/supporting-guides/schedules/schedule-10-providing-community-infrastructure-in
 register_id: DCP-NSW-SYDNEY-2012
-authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/publications/development-control-plans/sydney-development-control-plan-2012/schedulesdcp2012_070926.pdf?download=true"
+authoritative_url: "https://www.cityofsydney.nsw.gov.au/-/jssmedia/corporate/files/publications/dcp/sydney-dcp-2012/schedules_dcp2012_181226.pdf"
 ---
 ### Schedule 10
 
 ### Providing community infrastructure in Green Square
 
-### 10.1 Introduction
+### 10.1	 Introduction
 
 This schedule details how key community infrastructure is to be delivered in the
 
 Green Square Urban Renewal Area (Green Square) under clause 6.14 Community
 
-infrastructure ﬂ oor space at Green Square of Sydney LEP 2012 and section 5.2.3
+infrastructure floor space at Green Square of Sydney LEP 2012 and section 5.2.3
 
 Community Infrastructure of this DCP. This schedule excludes reference to the Green Square Town Centre as the Town
 
@@ -30,13 +30,13 @@ development process and planning agreements; and
 
 • outline how the value of the community infrastructure works is calculated.
 
-### 10.2 Why is community infrastructure needed in Green Square
+### 10.2	 Why is community infrastructure needed in Green Square
 
 Green Square is strategically located between the City, Sydney Airport and Port
 
 Botany, and continues to offer the opportunity for large scale regeneration of
 
-former industrial lands. This regeneration will signiﬁ cantly contribute to the City of
+former industrial lands. This regeneration will significantly contribute to the City of
 
 Sydney meeting its dwelling and job targets set by the NSW Government. Green Square is to become an attractive, vibrant and sustainable urban place
 
@@ -58,15 +58,15 @@ developer levies under the City of Sydney Section 94 Contributions Plan 2006 (th
 
 Section 94 Plan), as updated or replaced from time to time. The Section 94 Plan
 
-identiﬁ es some key works to be delivered within Green Square such as the major
+identifies some key works to be delivered within Green Square such as the major
 
 new transit corridors and public open spaces. However, the scope of the Section
 
-94 Plan is not sufﬁ cient to fund all the infrastructure necessary to support the scale
+94 Plan is not sufficient to fund all the infrastructure necessary to support the scale
 
 of redevelopment planned in Green Square. The City has additionally committed
 
-signiﬁ cant funds to deliver these works and other facilities.
+significant funds to deliver these works and other facilities.
 
 #### PROVIDING COMMUNITY INFRASTRUCTURE IN GREEN SQUARE
 
@@ -78,17 +78,15 @@ City alone, despite its access to Section 94 contributions. A partnership approa
 
 with the developer for the delivery of this infrastructure is therefore necessary,
 
-and allowing development additional ﬂ oor space where appropriate in return for
+and allowing development additional floor space where appropriate in return for
 
 the provision of additional infrastructure is key to the successful growth of Green
 
 Square.
 
-### 10.3
+### 10.3	 Defining community infrastructure
 
-### Deﬁ ning community infrastructure
-
-Community infrastructure is deﬁ ned in Sydney LEP 2012. The provisions under
+Community infrastructure is defined in Sydney LEP 2012. The provisions under
 
 section 5.2.3 of this DCP lists in more detail the works that make up community
 
@@ -96,9 +94,9 @@ infrastructure. Other provisions under section 5.2.4 Green Square of this DCP
 
 further identify the location where some of these works may be provided with
 
-development to match community infrastructure ﬂ oor space. In general, community infrastructure refers to civil infrastructure, public domain
+development to match community infrastructure floor space. In general, community infrastructure refers to civil infrastructure, public domain
 
-and physical facilities that support the built environment and beneﬁ t the
+and physical facilities that support the built environment and benefit the
 
 population within the immediate vicinity of a site as well as the wider Green
 
@@ -126,17 +124,17 @@ development application by the consent authority under Section 79C of the
 
 Environmental Planning and Assessment Act 1979.
 
-### 10.4 How is the appropriate community infrastructure identiﬁ ed
+### 10.4	 How is the appropriate community infrastructure identified
 
-The Floor Space Ratio (FSR) Map under Sydney LEP 2012 identiﬁ es the maximum
+The Floor Space Ratio (FSR) Map under Sydney LEP 2012 identifies the maximum
 
-FSR permissible for a site. Clause 6.14 of the LEP speciﬁ es the maximum
+FSR permissible for a site. Clause 6.14 of the LEP specifies the maximum
 
 additional FSR (above that shown in the FSR Map) that a site may potentially
 
 achieve if “equivalent” community infrastructure is included with the development.
 
-Clause 6.14 further deﬁ nes “equivalent” community infrastructure. The development must be acceptable in terms of environmental capacity and
+Clause 6.14 further defines “equivalent” community infrastructure. The development must be acceptable in terms of environmental capacity and
 
 compliance with development controls, must contribute to the desired character
 
@@ -166,7 +164,7 @@ If an applicant seeks to access additional FSR under clause 6.14 of Sydney LEP
 
 achievable by checking clause 4.4 Floor Space Ratio and the relevant FSR
 
-Map, and clause 6.14 Community infrastructure ﬂ oor space at Green Square
+Map, and clause 6.14 Community infrastructure floor space at Green Square
 
 of Sydney LEP 2012;
 
@@ -176,7 +174,7 @@ additional FSR by checking section 5.2 Green Square of this DCP; and
 
 • if appropriate, identify other community infrastructure that may be offered as
 
-part of the total package of public beneﬁ ts.
+part of the total package of public benefits.
 
 If there is no physical community infrastructure that may be provided within a site,
 
@@ -184,7 +182,7 @@ the additional FSR may still be potentially achieved if the applicant proposes t
 
 contribute towards the delivery of other community infrastructure off the site but
 
-within Green Square. The City may collect monetary contributions for identiﬁ able works. However, with
+within Green Square. The City may collect monetary contributions for identifiable works. However, with
 
 the exception of contributions for the Green Square Town Centre, the City will seek
 
@@ -192,9 +190,9 @@ as far as practicable that community infrastructure works (rather than monetary
 
 contributions) are undertaken. If an applicant seeks to access the additional FSR it is strongly advised that a
 
-pre-lodgement meeting be arranged with the City’s planning ofﬁ cers.
+pre-lodgement meeting be arranged with the City’s planning officers.
 
-### 10.5 How is the value of the “equivalent” community infrastructure assessed
+### 10.5	 How is the value of the “equivalent” community infrastructure assessed
 
 Clause 6.14 of Sydney LEP 2012 establishes that development, to be eligible for
 
@@ -202,28 +200,28 @@ additional FSR must include “equivalent” community infrastructure. Amongst o
 
 things, to be “equivalent”, the community infrastructure is to be of a certain cost. The City uses a dollar rate to establish the minimum cost so that it is equivalent
 
-to the additional ﬂ oor space being achieved under clause 6.14. The intent is to
+to the additional floor space being achieved under clause 6.14. The intent is to
 
-ensure an equitable and transparent assessment of the public beneﬁ ts that may
+ensure an equitable and transparent assessment of the public benefits that may
 
 be derived from the provision of community infrastructure by an applicant. The total dollar value of the community infrastructure package is calculated based
 
-on the type of use and amount of additional ﬂ oor space proposed under clause
+on the type of use and amount of additional floor space proposed under clause
 
-6.14 of Sydney LEP 2012. The dollar rates per square metre of additional ﬂ oor
+6.14 of Sydney LEP 2012. The dollar rates per square metre of additional floor
 
 space are as follows:
 
 | Residential floor space | $475 per square metres (excl. GST) |
 |---|---|
-| Retail ﬂ oor space | $275 per square metres (excl. GST) |
-| Other non-residential ﬂ oor space | $200 per square metres (excl. GST) |
+| Retail floor space | $275 per square metres (excl. GST) |
+| Other non-residential floor space | $200 per square metres (excl. GST) |
 
 Note: The City of Sydney adjusts the above rates from time to time. As part of the community infrastructure package a rate of $100 per square metres
 
 (excl. GST) is included as a monetary contribution towards the Green Square Town
 
-Centre. As the Town Centre will have ﬂ ow on beneﬁ ts for the wider Green Square,
+Centre. As the Town Centre will have flow on benefits for the wider Green Square,
 
 including improved land values, this monetary contribution is allocated towards
 
@@ -239,9 +237,9 @@ The following steps summarise the process to establish the community
 
 infrastructure package:
 
-• Step 1 – the applicant calculates the total dollar value of the additional ﬂ oor
+• Step 1 – the applicant calculates the total dollar value of the additional floor
 
-space using the above rates (excluding any design excellence ﬂ oor space)
+space using the above rates (excluding any design excellence floor space)
 
 • Step 2 – the City and the applicant identify the community infrastructure
 
@@ -249,7 +247,7 @@ works to be provided and their priority, including the monetary contribution
 
 towards the Green Square Town Centre essential infrastructure
 
-• Step 3 – the City and the applicant establish the total cost of the identiﬁ ed
+• Step 3 – the City and the applicant establish the total cost of the identified
 
 community infrastructure works to be delivered by the applicant within the
 
@@ -261,11 +259,11 @@ quantity surveyor)
 
 the Town Centre monetary contribution are deducted from the total dollar
 
-value of the additional ﬂ oor space calculated in Step 1 above, to work out
+value of the additional floor space calculated in Step 1 above, to work out
 
 the difference, if any, between the cost of works and the total value of the
 
-additional ﬂ oor space
+additional floor space
 
 • Step 5 – the City and the applicant review and adjust the scope of works to
 
@@ -273,33 +271,33 @@ prioritise the delivery of works
 
 • Step 6 – where applicable, and if the City considers appropriate, where
 
-the total cost of works identiﬁ ed in Step 3 above, is less than the value of
+the total cost of works identified in Step 3 above, is less than the value of
 
-the additional ﬂ oor space, the City may agree to a monetary contribution
+the additional floor space, the City may agree to a monetary contribution
 
 towards capital works projects being delivered by the City within Green
 
 Square
 
-Where the additional ﬂ oor space proposed is less than 100 square metres, the
+Where the additional floor space proposed is less than 100 square metres, the
 
 provision of community infrastructure may not be applied.
 
-### 10.6 How is the commitment to provide community infrastructure secured
+### 10.6	 How is the commitment to provide community infrastructure secured
 
 The legal instrument that sets out the applicant’s offer to deliver community
 
 infrastructure in association with development is the planning agreement. The
 
-offer is made voluntarily by the applicant so as to access additional ﬂ oor space
+offer is made voluntarily by the applicant so as to access additional floor space
 
 potentially achievable under clause 6.14 of Sydney LEP 2012. The Environmental
 
 Planning and Assessment Act 1979 and the Environmental Planning and
 
-Assessment Regulation 2000 deﬁ ne a planning agreement and set out how it is to
+Assessment Regulation 2000 define a planning agreement and set out how it is to
 
-be prepared and ﬁ nalised. Both the City and the applicant must come to a mutual agreement on the
+be prepared and finalised. Both the City and the applicant must come to a mutual agreement on the
 
 appropriateness of the community infrastructure package. The details of this
 
@@ -320,7 +318,7 @@ nature of the planning agreement being prepared.
 
 Before lodging a Development Application (DA), initial discussions are held between the City
 
-and the applicant/landowner on the additional ﬂ oor space available and potential community
+and the applicant/landowner on the additional floor space available and potential community
 
 infrastructure, guided by the provisions of Sydney LEP 2012 and Sydney DCP 2012.
 
@@ -339,7 +337,7 @@ Both parties negotiate the terms of the planning agreement.
 
 ## 4 Preparation of draft planning agreement
 
-The City and the applicant ﬁ nalise the draft planning agreement. The parties also agree on
+The City and the applicant finalise the draft planning agreement. The parties also agree on
 
 the details of the explanatory note to accompany the public exhibition of the draft planning
 
@@ -364,12 +362,12 @@ is exhibited for at least 28 days.
 
 The City assesses the DA and any submissions received during the exhibition period.
 
-Modiﬁ cations to the draft planning agreement may be made at this time.
+Modifications to the draft planning agreement may be made at this time.
 
 
 ## 8 Consent authority determines development application
 
-The DA and any relevant modiﬁ cations is determined by the consent authority as a “deferred
+The DA and any relevant modifications is determined by the consent authority as a “deferred
 
 commencement” consent until the planning agreement is executed.
 
