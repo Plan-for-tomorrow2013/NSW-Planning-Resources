@@ -1,14 +1,15 @@
 {
  "feed_version": 1,
- "generated": "2026-12-28T14:29:24+13:00",
+ "generated": "2026-12-28T14:46:15+13:00",
  "master_folder": "00 NSW-Planning-Resources/dcp",
  "match_key": "MDPath",
- "entry_count": 909,
+ "entry_count": 932,
  "counts": {
   "DCP": 37,
   "Stand-alone plan": 3,
   "Chapter": 780,
-  "Supporting guide": 89
+  "Supporting guide": 89,
+  "Retired (replaced)": 23
  },
  "issues": [],
  "entries": [
@@ -63433,6 +63434,604 @@
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/parramatta-development-control-plan-2023/standalone-plans/wentworth-point-precinct-development-control-plan-2014, wentworth-point-precinct-development-control-plan-2014 (parent folder – see MD Path)"
     }
    ]
+  },
+  {
+   "MDPath": "gilgandra-development-control-plan-2011/whole-plan",
+   "Title": "DCP-NSW-GILGANDRA-2011--WHOLE-PLAN",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "gilgandra-development-control-plan-2011/gilgandra-development-control-plan-2011",
+   "retired_on": "2026-10-27",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/gilgandra-development-control-plan-2011/gilgandra-development-control-plan-2011, replaced by gilgandra-development-control-plan-2011"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-10-27 - now in gilgandra-development-control-plan-2011/gilgandra-development-control-plan-2011 (old files kept in DCP-state\\old-version\\gilgandra-development-control-plan-2011\\2026-10-27\\whole-plan)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-11-01-milton-street",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-11-01-MILTON-STREET",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-11-01-149-171-milton-street-ashbury",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-11-01-149-171-milton-street-ashbury, replaced by ch-11-01-149-171-milton-street-ashbury"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-11-01-149-171-milton-street-ashbury (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-11-02-undercliffe-bridge-precinct",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-11-02-UNDERCLIFFE-BRIDGE-PRECINCT",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-11-02-undercliffe-bridge-precinct-earlwood",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-11-02-undercliffe-bridge-precinct-earlwood, replaced by ch-11-02-undercliffe-bridge-precinct-earlwood"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-11-02-undercliffe-bridge-precinct-earlwood (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-07-05-canterbury-local-centre",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-07-05-CANTERBURY-LOCAL-CENTRE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-07-05-canterbury",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-07-05-canterbury, replaced by ch-07-05-canterbury"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-07-05-canterbury (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-10-01-child-care-centres",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-10-01-CHILD-CARE-CENTRES",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-10-01-child-care-facilities",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-10-01-child-care-facilities, replaced by ch-10-01-child-care-facilities"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-10-01-child-care-facilities (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-11-12-445-canterbury-road",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-11-12-445-CANTERBURY-ROAD",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-11-12-445-canterbury-road-campsie",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-11-12-445-canterbury-road-campsie, replaced by ch-11-12-445-canterbury-road-campsie"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-11-12-445-canterbury-road-campsie (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-11-07-auburn-road",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-11-07-AUBURN-ROAD",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-11-07-30-46-auburn-road-regents-park",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-11-07-30-46-auburn-road-regents-park, replaced by ch-11-07-30-46-auburn-road-regents-park"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-11-07-30-46-auburn-road-regents-park (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-11-08-boorea",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-11-08-BOOREA",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-11-08-20-21-boorea-avenue-lakemba",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-11-08-20-21-boorea-avenue-lakemba, replaced by ch-11-08-20-21-boorea-avenue-lakemba"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-11-08-20-21-boorea-avenue-lakemba (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-10-04-non-residential-land-uses",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-10-04-NON-RESIDENTIAL-LAND-USES",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-10-04-non-residential-land-uses-in-residential-zones",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-10-04-non-residential-land-uses-in-residential-zones, replaced by ch-10-04-non-residential-land-uses-in-residential-zones"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-10-04-non-residential-land-uses-in-residential-zones (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-10-03-home-businesses",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-10-03-HOME-BUSINESSES",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-10-03-home-businesses-and-home-industries",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-10-03-home-businesses-and-home-industries, replaced by ch-10-03-home-businesses-and-home-industries"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-10-03-home-businesses-and-home-industries (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-07-03-city-east",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-07-03-CITY-EAST",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-07-03-city-east-belfield-canterbury",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-07-03-city-east-belfield-canterbury, replaced by ch-07-03-city-east-belfield-canterbury"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-07-03-city-east-belfield-canterbury (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-11-11-brighton-avenue",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-11-11-BRIGHTON-AVENUE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-11-11-15-33-brighton-avenue-croydon-park",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-11-11-15-33-brighton-avenue-croydon-park, replaced by ch-11-11-15-33-brighton-avenue-croydon-park"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-11-11-15-33-brighton-avenue-croydon-park (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-08-03-hume-highway",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-08-03-HUME-HIGHWAY",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-08-03-hume-highway-enterprise-corridor",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-08-03-hume-highway-enterprise-corridor, replaced by ch-08-03-hume-highway-enterprise-corridor"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-08-03-hume-highway-enterprise-corridor (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-11-15-marco-avenue",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-11-15-MARCO-AVENUE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-11-15-75a-75b-75c-marco-avenue-revesby",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-11-15-75a-75b-75c-marco-avenue-revesby, replaced by ch-11-15-75a-75b-75c-marco-avenue-revesby"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-11-15-75a-75b-75c-marco-avenue-revesby (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-11-04-croydon-street-precinct",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-11-04-CROYDON-STREET-PRECINCT",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-11-04-croydon-street-precinct-lakemba",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-11-04-croydon-street-precinct-lakemba, replaced by ch-11-04-croydon-street-precinct-lakemba"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-11-04-croydon-street-precinct-lakemba (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-11-09-revesby-hospital",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-11-09-REVESBY-HOSPITAL",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-11-09-297-299-canterbury-road-revesby",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-11-09-297-299-canterbury-road-revesby, replaced by ch-11-09-297-299-canterbury-road-revesby"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-11-09-297-299-canterbury-road-revesby (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-11-05-riverlands",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-11-05-RIVERLANDS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-11-05-former-riverlands-golf-course-site-milperra",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-11-05-former-riverlands-golf-course-site-milperra, replaced by ch-11-05-former-riverlands-golf-course-site-milperra"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-11-05-former-riverlands-golf-course-site-milperra (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-11-03-roberts-road",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-11-03-ROBERTS-ROAD",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-11-03-52-60-roberts-road-greenacre",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-11-03-52-60-roberts-road-greenacre, replaced by ch-11-03-52-60-roberts-road-greenacre"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-11-03-52-60-roberts-road-greenacre (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-11-06-potts-hill",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-11-06-POTTS-HILL",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-11-06-former-potts-hill-reservoirs-site",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-11-06-former-potts-hill-reservoirs-site, replaced by ch-11-06-former-potts-hill-reservoirs-site"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-11-06-former-potts-hill-reservoirs-site (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-04-04-vicinity-of-places-of-heritage-significa",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-04-04-VICINITY-OF-PLACES-OF-HERITAGE-SIGNIFICA",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-04-04-development-in-the-vicinity-of-places-of-heritage",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-04-04-development-in-the-vicinity-of-places-of-heritage, replaced by ch-04-04-development-in-the-vicinity-of-places-of-heritage"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-04-04-development-in-the-vicinity-of-places-of-heritage (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-11-10-chullora-marketplace",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-11-10-CHULLORA-MARKETPLACE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-11-10-chullora-marketplace-greenacre",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-11-10-chullora-marketplace-greenacre, replaced by ch-11-10-chullora-marketplace-greenacre"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-11-10-chullora-marketplace-greenacre (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-08-02-canterbury-road",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-08-02-CANTERBURY-ROAD",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-08-02-canterbury-road-enterprise-corridor",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-08-02-canterbury-road-enterprise-corridor, replaced by ch-08-02-canterbury-road-enterprise-corridor"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-08-02-canterbury-road-enterprise-corridor (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "canterbury-bankstown-development-control-plan-2023/ch-07-02-city-west",
+   "Title": "DCP-NSW-CANTERBURY-BANKSTOWN-2023--CH-07-02-CITY-WEST",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "canterbury-bankstown-development-control-plan-2023/ch-07-02-city-west-bass-hill-birrong",
+   "retired_on": "2026-11-01",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/canterbury-bankstown-development-control-plan-2023/ch-07-02-city-west-bass-hill-birrong, replaced by ch-07-02-city-west-bass-hill-birrong"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-07-02-city-west-bass-hill-birrong (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
   }
  ]
 }
