@@ -16,7 +16,11 @@ This section of the DCP aims to encourage the provision of high quality boarding
 
 This section applies to
 
-development of new boarding house and/ or co-living housing, change of use of existing buildings to boarding house or co-living housing, and alterations and additions to existing boarding house developments.
+• development of new boarding house and/ or co-living housing,
+
+• change of use of existing buildings to boarding house or co-living housing, and
+
+• alterations and additions to existing boarding house developments.
 
 Reference should also be made to Area-based controls and Heritage provisions under other sections of this DCP where applicable.
 
@@ -32,7 +36,13 @@ O4. Ensure that boarding house and co-living housing developments deliver an acc
 
 #### 5.4.1 Site Planning Objectives
 
-O5. Ensure the site is of sufficient width and area so is capable to accommodate practical vehicular access and car manoeuvring, provide open space with satisfactory level of amenity, and provide reasonable separation from the adjoining properties.
+O5. Ensure the site is of sufficient width and area so is capable to
+
+▪ accommodate practical vehicular access and car manoeuvring,
+
+▪ provide open space with satisfactory level of amenity, and
+
+▪ provide reasonable separation from the adjoining properties.
 
 O6. Ensure the site is of a sufficient dimension to accommodate high quality development.
 

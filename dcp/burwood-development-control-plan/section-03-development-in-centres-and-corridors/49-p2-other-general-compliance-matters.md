@@ -14,4 +14,6 @@ A loading dock and servicing facilities for developments must be provided as req
 
 Where parking is provided for development that includes Retail premises and Business premises, and all of the required parking is provided on-site (i.e. the development has not made a substantial voluntary contribution for parking in lieu of on-site provision), the following additional requirements apply:
 
-the parking area must be open for public use within the normal trading and operating hours of the site the parking area must be accessible with appropriate directional signage, and must be clearly marked and signposted as public parking
+▪ the parking area must be open for public use within the normal trading and operating hours of the site
+
+▪ the parking area must be accessible with appropriate directional signage, and must be clearly marked and signposted as public parking

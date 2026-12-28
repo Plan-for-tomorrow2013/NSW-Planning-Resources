@@ -14,7 +14,9 @@ P35 The design and materials of fences and walls must be sympathetic to the stre
 
 P36 The height (as measured from the public footpath side) of the front fencing must be:
 
-Not higher than 1.2 metres above ground level (existing), and with a maximum solid base component of 0.9 metres high. Not higher than 1.5 metres above ground level (existing) if the fence follows a sloping site and is stepped to accommodate the fall in the land), and with a maximum solid base component of 1 metres high.
+▪ Not higher than 1.2 metres above ground level (existing), and with a maximum solid base component of 0.9 metres high.
+
+▪ Not higher than 1.5 metres above ground level (existing) if the fence follows a sloping site and is stepped to accommodate the fall in the land), and with a maximum solid base component of 1 metres high.
 
 P37 The side fence and any internal fences behind the building line are to have a maximum height of 1.8 metres.
 

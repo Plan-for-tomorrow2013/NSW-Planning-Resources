@@ -14,4 +14,16 @@ A reference to ‘single dwelling’ herein means a dwelling house, or one dwell
 
 #### Aims
 
-Ensure that new development within the Burwood LGA adopts good urban design principles. Ensure the maintenance of a safe locality and pleasant environment for the long-term benefit of all residents in Burwood. Provide attractive streetscapes by ensuring that the proposed building work integrates with surrounding development. Ensure that new building work is visually compatible with the existing or identified future character of the locality. Provide for the privacy and boundary definition of individual properties whilst maintaining the open landscaped appearance of streets in the area. Ensure that garage and carport design is compatible with the streetscape and the development on site. Ensure that fencing is sympathetic to the scale and character of the street as well as the existing development on site.
+▪ Ensure that new development within the Burwood LGA adopts good urban design principles.
+
+▪ Ensure the maintenance of a safe locality and pleasant environment for the long-term benefit of all residents in Burwood.
+
+▪ Provide attractive streetscapes by ensuring that the proposed building work integrates with surrounding development.
+
+▪ Ensure that new building work is visually compatible with the existing or identified future character of the locality.
+
+▪ Provide for the privacy and boundary definition of individual properties whilst maintaining the open landscaped appearance of streets in the area.
+
+▪ Ensure that garage and carport design is compatible with the streetscape and the development on site.
+
+▪ Ensure that fencing is sympathetic to the scale and character of the street as well as the existing development on site.

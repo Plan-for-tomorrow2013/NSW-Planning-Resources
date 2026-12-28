@@ -16,7 +16,9 @@ A reference to ‘heritage property’ herein means a property containing a heri
 
 A reference to a ‘contributory item’ herein, means a heritage property within a Conservation Area which is:
 
-A heritage item; or A property which contributes positively to the heritage setting and character of the conservation area, based on its architectural style, character and/or time period.
+▪ A heritage item; or
+
+▪ A property which contributes positively to the heritage setting and character of the conservation area, based on its architectural style, character and/or time period.
 
 The property may be highly intact, have sympathetic layers of alteration, or alterations which are reasonably reversible or which do not detract from the setting. In general, where the broad form of the original design remains legible, the property will be considered contributory.
 

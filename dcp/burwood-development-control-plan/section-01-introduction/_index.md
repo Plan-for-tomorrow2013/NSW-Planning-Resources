@@ -3,7 +3,7 @@ title: "Burwood Development Control Plan - Section 1 Introduction"
 document_id: burwood-development-control-plan/section-01-introduction
 register_id: DCP-NSW-BURWOOD
 dcp: "Burwood Development Control Plan"
-current_from: 2013-02-12
+current_from: 2013-03-01
 council: "Burwood Council"
 council_id: NSW-C-BURWOOD
 lep: "Burwood Local Environmental Plan 2012"

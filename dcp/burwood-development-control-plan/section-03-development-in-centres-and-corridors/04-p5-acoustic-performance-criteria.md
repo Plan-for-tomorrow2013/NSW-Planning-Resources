@@ -10,16 +10,20 @@ The consent authority must not grant development consent unless it is satisfied 
 
 #### Bedrooms of residential accommodation or tourist and visitor accommodation
 
-LAeq35dB(A)Leq(1hr) at any time between 7.00am and midnight LAeq 30dB(A)Leq(1hr) at any time between midnight and 7.00am
+• LAeq35dB(A)Leq(1hr) at any time between 7.00am and midnight
+
+• LAeq 30dB(A)Leq(1hr) at any time between midnight and 7.00am
 
 #### Other habitable rooms of residential accommodation or tourist and visitor
 
 accommodation (excluding garages, kitchens, bathrooms and hallways):
 
-LAeq 35dB(A)Leq(1hr) at any tome between 7.00am and midnight LAeq30dB(A)Leq(1hr) at any time between midnight and 7.00am
+• LAeq 35dB(A)Leq(1hr) at any tome between 7.00am and midnight
+
+• LAeq30dB(A)Leq(1hr) at any time between midnight and 7.00am
 
 Any area of a place of public worship, hospital, medical centre, respite day care centre, educational establishment or centre-based child care facility (excluding garages, kitchens, bathrooms and hallways):
 
-LAeq35dB(A)Leq(1hr) at any time
+• LAeq35dB(A)Leq(1hr) at any time
 
 The noise levels referred to in this section are to be achieved with the windows closed and air condition equipment turned off.

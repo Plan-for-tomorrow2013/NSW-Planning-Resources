@@ -31,7 +31,15 @@ The aims of this section are: To reinforce and support the different identities,
 
 O1 To ensure that new buildings:
 
-Represent architectural and urban design excellence. Provide cohesive and visually interesting building appearance. Respond to surrounding notable buildings and enhances the streetscape. Integrate roof design with the building character and enhances the skyline. Encourage rooftop gardens and planting on structures that enhance the quality and amenity of open space.
+▪ Represent architectural and urban design excellence.
+
+▪ Provide cohesive and visually interesting building appearance.
+
+▪ Respond to surrounding notable buildings and enhances the streetscape.
+
+▪ Integrate roof design with the building character and enhances the skyline.
+
+▪ Encourage rooftop gardens and planting on structures that enhance the quality and amenity of open space.
 
 General Guidelines
 
@@ -39,7 +47,11 @@ General Guidelines
 
 P1 Architectural design excellence is to be achieved in the following ways:
 
-The form and external appearance of any development should significantly improve the quality and amenity of the public domain. Cohesive design and visual interest should be provided by articulation, modulation and fenestration as well as textures, materials and colours. The development should respond positively to its context, environment and function.
+▪ The form and external appearance of any development should significantly improve the quality and amenity of the public domain.
+
+▪ Cohesive design and visual interest should be provided by articulation, modulation and fenestration as well as textures, materials and colours.
+
+▪ The development should respond positively to its context, environment and function.
 
 P2 New facades should complement the predominant scale, proportion and rhythm of the existing streetscape.
 
@@ -69,7 +81,11 @@ P7 In infill developments, façade modulation/ articulation should reflect the k
 
 P8 New developments on corner sites should orient to both street frontages.  Also they should accentuate the corner’s unique location with architectural features that actively engage the public realm and create a visual presence at the corner, such as:
 
-Chamfered or rounded corners Different material and colours Recessed balconies or windows
+▪ Chamfered or rounded corners
+
+▪ Different material and colours
+
+▪ Recessed balconies or windows
 
 ![Picture on page 4](images/section-03-development-in-centres-and-corridors-page-4-1.gif)
 
@@ -193,7 +209,15 @@ P42 All planting areas on structures must be designed by a suitably qualified en
 
 #### 3.2.2 Materials and Finishes Objectives
 
-O1 To ensure that the use of superior quality external materials and finishes: Contributes to architectural and urban design excellence. Provides cohesive and visually interesting building appearance. Responds to surrounding notable buildings and enhances the streetscape. Provides longevity in external materials and finishes that are of superior quality.
+O1 To ensure that the use of superior quality external materials and finishes:
+
+▪ Contributes to architectural and urban design excellence.
+
+▪ Provides cohesive and visually interesting building appearance.
+
+▪ Responds to surrounding notable buildings and enhances the streetscape.
+
+▪ Provides longevity in external materials and finishes that are of superior quality.
 
 #### Provisions
 
@@ -257,7 +281,11 @@ P5 Low maintenance and graffiti resistant materials must be used wherever possib
 
 #### 3.2.3 Lighting and Signage Objectives
 
-O1 To ensure that that building lighting and signage: Contribute to architectural and urban design excellence. Provide cohesive and visually interesting building appearance.
+O1 To ensure that that building lighting and signage:
+
+▪ Contribute to architectural and urban design excellence.
+
+▪ Provide cohesive and visually interesting building appearance.
 
 #### Provisions
 
@@ -291,15 +319,25 @@ O2 To promote street front activities, especially along streets of high pedestri
 
 O3 To create building entrances that are safe and contribute positively to the streetscape and building façade design.
 
-O4 To further strengthen activity along classified roads in centres such as Burwood Road, Liverpool Road, Georges River Road and Parramatta Road.
+O4 To further strengthen activity along classified roads in centres such as Burwood Road, Liverpool Road, Georges River Road and Parramatta Road. ▪
 
 #### Provisions
 
 P1 Where, as a result of the nature of the development, there are specific security requirements, security measures must form an integral part of the building design. Roller shutters are not permitted but retractable open security grilles may be considered.
 
-P2 Ground floor level development must: Promote quality non-residential activities in accordance with the zone. Minimise the number of service doors.
+P2 Ground floor level development must:
 
-Encourage visual interest on service doors with displays etc. Provide access points to and from the public domain at not more than 20 metre intervals. Provide at-grade access at entry points. Incorporate visually interesting streetscape frontages at ground level with attractive entries, clear glazed windows and window displays, artworks, articulated architecture and facade modulation.
+▪ Promote quality non-residential activities in accordance with the zone.
+
+▪ Minimise the number of service doors.
+
+▪ Encourage visual interest on service doors with displays etc.
+
+▪ Provide access points to and from the public domain at not more than 20 metre intervals.
+
+▪ Provide at-grade access at entry points.
+
+▪ Incorporate visually interesting streetscape frontages at ground level with attractive entries, clear glazed windows and window displays, artworks, articulated architecture and facade modulation.
 
 P3 Separate and clearly identifiable entrances must be provided from the street for pedestrians and cars, and different uses (residential and non-residential).
 
@@ -428,7 +466,13 @@ P1 Residential development in excess of 20 dwellings must provide a mix of dwell
 
 P2 All residential developments must provide the following minimum apartment sizes:
 
-Studio apartments - 40 square metres. One bedroom apartments - 50 square metres. Two bedroom apartments - 70 square metres. Three or more bedroom apartments - 95 square metres.
+▪ Studio apartments - 40 square metres.
+
+▪ One bedroom apartments - 50 square metres.
+
+▪ Two bedroom apartments - 70 square metres.
+
+▪ Three or more bedroom apartments - 95 square metres.
 
 P3 Calculation of the apartment size must be the net area and is exclusive of the apartment’s perimeter walls, balconies and excessive internal circulation of the dwellings. The storage areas required to be provided within each dwelling by Section 3.2.16 of this DCP section may be included in the calculation of the net area.
 
@@ -444,7 +488,13 @@ O1 To ensure sites are capable of accommodating development.
 
 P1 Any development with a height over 10m is generally required to have a minimum site area of 500sqm.
 
-P2 Council will only consider a development with a minimum site area below 500 sqm where the Council is satisfied that: The development demonstrates design excellence. The development provides a good response to the streetscape and surrounding development (in terms of both existing and future development). The development provides full compliance with parking requirements without the use of automated or mechanical car parking systems.
+P2 Council will only consider a development with a minimum site area below 500 sqm where the Council is satisfied that:
+
+▪ The development demonstrates design excellence.
+
+▪ The development provides a good response to the streetscape and surrounding development (in terms of both existing and future development).
+
+▪ The development provides full compliance with parking requirements without the use of automated or mechanical car parking systems.
 
 #### 3.2.10  Building Depth Objectives
 
@@ -462,7 +512,13 @@ O2 To allow for future mix of uses and contribute to flexibility of use.
 
 #### Provisions
 
-P1 Development must provide the following minimum ceiling heights. Dimensions are expressed from finished floor levels to finished ceiling levels: Ground level of all development (commercial and residential): 3.3 metres. Non-residential floors above ground level: 3.0 metres. Residential floors above ground level: 2.7 metres for habitable rooms and 2.4 metres for non-habitable rooms.
+P1 Development must provide the following minimum ceiling heights. Dimensions are expressed from finished floor levels to finished ceiling levels:
+
+▪ Ground level of all development (commercial and residential): 3.3 metres.
+
+▪ Non-residential floors above ground level: 3.0 metres.
+
+▪ Residential floors above ground level: 2.7 metres for habitable rooms and 2.4 metres for non-habitable rooms.
 
 P2 In developments where 50% or more units on a level do not receive a minimum of 2 hours of direct sunlight to habitable spaces in midwinter (balconies excluded) the floor to ceiling height must be a minimum of 3 metres for the entire floor (approx. 3.3 metres floor to floor).
 
@@ -504,6 +560,24 @@ O3 To enable the delivery of housing in mixed use areas that include entertainme
 
 #### Provisions
 
-P1        Development must be located and orientated to maximise visual privacy between development on the site and adjacent development by: Providing adequate rear and side setbacks. Utilising the site layout to increase building separation. For example, orientation of buildings on narrow sites to the front and rear of the lot, thereby utilising the street width and rear garden depth to increase the apparent building separation distance.
+P1        Development must be located and orientated to maximise visual privacy between development on the site and adjacent development by:
 
-P2 Detailed site and building design elements may be incorporated to increase privacy without compromising access to light and air. Design detailing may include: Solid or semi-solid balustrades to balconies. Offset windows of dwellings. Recessed balconies and/or vertical fins. Louvres or screen panels to windows and/or balconies. Fencing. Vegetation as a screen between spaces. Pergolas or shading devices to limit overlooking.
+▪ Providing adequate rear and side setbacks.
+
+▪ Utilising the site layout to increase building separation. For example, orientation of buildings on narrow sites to the front and rear of the lot, thereby utilising the street width and rear garden depth to increase the apparent building separation distance.
+
+P2 Detailed site and building design elements may be incorporated to increase privacy without compromising access to light and air. Design detailing may include:
+
+▪ Solid or semi-solid balustrades to balconies.
+
+▪ Offset windows of dwellings.
+
+▪ Recessed balconies and/or vertical fins.
+
+▪ Louvres or screen panels to windows and/or balconies.
+
+▪ Fencing.
+
+▪ Vegetation as a screen between spaces.
+
+▪ Pergolas or shading devices to limit overlooking.

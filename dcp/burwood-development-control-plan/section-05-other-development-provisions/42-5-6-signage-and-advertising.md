@@ -40,4 +40,12 @@ P10 The sign is to be located wholly within the property, and should appear as a
 
 P11 Signage types in Residential zones will generally be limited to the following:
 
-Under awning sign. Fascia sign. Flush wall sign. Top hamper sign. Window sign.
+▪ Under awning sign.
+
+▪ Fascia sign.
+
+▪ Flush wall sign.
+
+▪ Top hamper sign.
+
+▪ Window sign.

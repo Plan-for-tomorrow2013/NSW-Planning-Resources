@@ -34,7 +34,13 @@ O8 To ensure that signage is consistent with community ethics and values.
 
 Development Applications for signage and advertising must include:
 
-Statement of Environmental Effects outlining how the requirements of this policy have been addressed. Scale drawings of the proposed signage including a site plan and elevations, which specify the materials, colours and content (i.e. wording and graphics) of the sign, as well as the size and shape of the sign, and details of any reflectivity or lighting of the sign. In some cases, Council may require perspective drawings and/or a photomontage. Coloured photographs and/or drawings may be submitted with a signage application, but only in addition to scale plans and elevations. The construction details of the sign including means of attachment to the building, structural support or fixing. Details of any existing signs on the building and adjacent buildings which are proposed to be retained.
+▪ Statement of Environmental Effects outlining how the requirements of this policy have been addressed.
+
+▪ Scale drawings of the proposed signage including a site plan and elevations, which specify the materials, colours and content (i.e. wording and graphics) of the sign, as well as the size and shape of the sign, and details of any reflectivity or lighting of the sign. In some cases, Council may require perspective drawings and/or a photomontage. Coloured photographs and/or drawings may be submitted with a signage application, but only in addition to scale plans and elevations.
+
+▪ The construction details of the sign including means of attachment to the building, structural support or fixing.
+
+▪ Details of any existing signs on the building and adjacent buildings which are proposed to be retained.
 
 #### 5.6.2 Specific Provisions by Signage Type
 

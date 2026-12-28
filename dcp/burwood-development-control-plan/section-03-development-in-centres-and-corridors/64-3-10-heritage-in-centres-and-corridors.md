@@ -10,7 +10,9 @@ authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9
 
 P10 Where a larger development proposes to incorporate a heritage item or significant place, the design must include appropriate measures to:
 
-Retain an appropriate setting to allow for the continued appreciation and integrity of the heritage item. Ensure the heritage item is not visually obscured or adversely altered, particularly regarding sight lines from the public domain.
+▪ Retain an appropriate setting to allow for the continued appreciation and integrity of the heritage item.
+
+▪ Ensure the heritage item is not visually obscured or adversely altered, particularly regarding sight lines from the public domain.
 
 P11 Where a development involves subdivision, Council will generally require that repair or restorative work to the heritage property is undertaken prior to the subdivision. This approach seeks to ensure that the conservation of the heritage property is integral to the redevelopment.
 

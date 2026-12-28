@@ -14,7 +14,17 @@ Operational Controls
 
 P17 A management plan is to be developed and maintained and be accessible to Council as requested. The management plan shall address the following operational aspects of the backpackers’ accommodation:
 
-Fees for residency. Kitchen usage, the provision of meals or resident provision of meals. Use of communal space and facilities. Parking for cars. Cleanliness and maintenance of the property and grounds. House rules, e.g. guest behaviour, activities and noise, visitor policy, operating hours of outdoor common areas, use of alcohol and/or drugs.
+▪ Fees for residency.
+
+▪ Kitchen usage, the provision of meals or resident provision of meals.
+
+▪ Use of communal space and facilities.
+
+▪ Parking for cars.
+
+▪ Cleanliness and maintenance of the property and grounds.
+
+▪ House rules, e.g. guest behaviour, activities and noise, visitor policy, operating hours of outdoor common areas, use of alcohol and/or drugs.
 
 P18 An operational Management Plan is to be submitted with each DA for a backpackers’ accommodation (including new and existing boarding house) to ensure that the proposed premises operate in a manner that maintains a high level of amenity.
 

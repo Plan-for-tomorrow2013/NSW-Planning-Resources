@@ -20,7 +20,11 @@ P10  Any development with a height over 9 metres is generally required to have a
 
 P11 Council will only consider a development with a minimum site area below 500 square metres where the Council is satisfied that:
 
-The development demonstrates design excellence. The development provides a good response to the streetscape and surrounding development (in terms of both existing and future development). The development provides full compliance with parking requirements without the use of automated or mechanical car parking systems.
+▪ The development demonstrates design excellence.
+
+▪ The development provides a good response to the streetscape and surrounding development (in terms of both existing and future development).
+
+▪ The development provides full compliance with parking requirements without the use of automated or mechanical car parking systems.
 
 Site Isolation
 

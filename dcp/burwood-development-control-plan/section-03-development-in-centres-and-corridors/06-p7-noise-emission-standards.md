@@ -22,7 +22,13 @@ P1 All dwellings must have direct access to one primary open space from the main
 
 P2 The primary open space must be dimensioned to promote indoor/outdoor living. A dining table and two chairs (small apartment, i.e. 1 bedroom) or four chairs (large apartment, i.e. 2 or more bedrooms) should fit on the primary open space. The following minimum dimensions, clear of balustrades, must be achieved:
 
-Minimum depth - 2 metres (up to one bedroom). Minimum depth - 2.5 metres (two or more bedrooms). Minimum area - 8 sq metres (one and two bedrooms). Minimum area - 10 sq metres (three bedrooms or larger).
+▪ Minimum depth - 2 metres (up to one bedroom).
+
+▪ Minimum depth - 2.5 metres (two or more bedrooms).
+
+▪ Minimum area - 8 sq metres (one and two bedrooms).
+
+▪ Minimum area - 10 sq metres (three bedrooms or larger).
 
 P3 Private open space must respond to site conditions including sun, noise, wind and privacy. Sun screens, pergolas, shutters and openable walls are to be used to increase amenity where appropriate.
 
@@ -84,11 +90,23 @@ P4 Facades at ground level must be activated by locating after hours uses so the
 
 P5 Development access must be controlled by:
 
-Restricting access from balconies, roofs and windows of neighbouring development. Providing separate access from public and common areas. Providing separate access for residents in mixed-use developments. Providing an audio or video intercom system at the pedestrian or vehicular entrance or in the lobby for visitors to communicate with residents. Providing secure keyed or electronic access for residents.
+▪ Restricting access from balconies, roofs and windows of neighbouring development.
+
+▪ Providing separate access from public and common areas.
+
+▪ Providing separate access for residents in mixed-use developments.
+
+▪ Providing an audio or video intercom system at the pedestrian or vehicular entrance or in the lobby for visitors to communicate with residents.
+
+▪ Providing secure keyed or electronic access for residents.
 
 P6 Concealment opportunities must be minimised from development by:
 
-Eliminating blind or dark alcoves near lifts and stairwells. Providing clear sight lines and well lit routes throughout the development. Providing appropriate levels of illumination for all common areas.
+▪ Eliminating blind or dark alcoves near lifts and stairwells.
+
+▪ Providing clear sight lines and well lit routes throughout the development.
+
+▪ Providing appropriate levels of illumination for all common areas.
 
 P7 Residential development must be oriented so that primary windows and private open space address the street and publicly accessible areas.
 
@@ -290,7 +308,11 @@ O2 To maintain a harmonious and consistent public domain with minimal visual clu
 
 P1 There are three types of awning extensions:
 
-straight drop extensions, retractable extensions and permanent extensions.
+▪ straight drop extensions,
+
+▪ retractable extensions and
+
+▪ permanent extensions.
 
 P2 Awning extensions must be positioned a minimum of 1 metre away from the centreline of any tree, parallel to the edge of the kerb.
 
@@ -323,8 +345,6 @@ P13 Display of any advertising text or signs on the straight drop extension is n
 ![Picture on page 34](images/section-03-development-in-centres-and-corridors-page-34-3.gif)
 
 > [Picture on page 34: a picture, saved as a picture (images/section-03-development-in-centres-and-corridors-page-34-3.gif, 150 dpi).]
-
-
 
 #### Figure 10. Straight Drop Awning Extensions
 
@@ -496,19 +516,15 @@ P4 Straight drop and retractable awning extensions are identified for use in str
 
 P5 Sections of street with wider footpaths are identified for use with free standing umbrellas or shade structures. The map in Figure 15 also indicates the preferred locations of free standing shade structures Style 2, umbrellas with a central post (Style 1) or fixed free standing shade structures (Styles 3 and 4).
 
-Burwood Road Burwood,
+![Figure 15. Appropriate Locations for Specific Awning Types](images/section-03-development-in-centres-and-corridors-page-42-1.gif)
 
-#### Parramatta Road to Victoria Street
+> [Picture on page 42: a picture, saved as a picture (images/section-03-development-in-centres-and-corridors-page-42-1.gif, 150 dpi).]
+> Words printed on the picture (title and legend, copied from the PDF):
+> Burwood Road Burwood,
+> Parramatta Road to Victoria Street
+> Burwood Road Burwood,
+> Victoria Street to Woodside Avenue
 
-![Picture on page 42](images/section-03-development-in-centres-and-corridors-page-42-3.gif)
-
-> [Picture on page 42: a picture, saved as a picture (images/section-03-development-in-centres-and-corridors-page-42-3.gif, 150 dpi).]
-
-Burwood Road Burwood,
-
-#### Victoria Street to Woodside Avenue
-
-
-#### Figure 15. Appropriate Locations for Specific Awning Types
+Figure 15. Appropriate Locations for Specific Awning Types
 
 3.3 Area Based Controls – Burwood Town Centre and Burwood Road North

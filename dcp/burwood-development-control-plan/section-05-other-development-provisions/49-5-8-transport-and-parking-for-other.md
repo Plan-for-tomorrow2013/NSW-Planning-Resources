@@ -14,7 +14,15 @@ Most of the transport and parking requirements for “other” developments cove
 
 In addition, the transport and parking requirements for the five land uses/developments permitted only in the IN2 Light Industrial, RE1 Public Recreation and RE2 Private Recreation zones (that are likely to generate travel and parking demand if implemented) are also outlined in this section. These are:
 
-Boat building and repair facilities Depots Research stations Environmental facilities Recreation facilities (outdoor)
+▪ Boat building and repair facilities
+
+▪ Depots
+
+▪ Research stations
+
+▪ Environmental facilities
+
+▪ Recreation facilities (outdoor)
 
 #### Objectives
 

@@ -2,7 +2,7 @@
 title: "7 Development Process Matters"
 document_id: burwood-development-control-plan/section-01-introduction/7-development-process-matters
 register_id: DCP-NSW-BURWOOD
-current_from: 2013-02-12
+current_from: 2013-03-01
 authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9/planning-and-building/burwood-development-control-plan-dcp.pdf"
 ---
 ## Part 7 Development Process Matters

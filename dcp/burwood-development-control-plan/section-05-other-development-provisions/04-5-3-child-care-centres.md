@@ -16,7 +16,15 @@ This BDCP section provides guidance for development of child care centres by the
 
 The overall aims are:
 
-To promote excellence and best practice in the design and operation of child care centres. To promote the establishment of child care centres that meet the needs of the community. To ensure that proposals for new or enlarged child care centres respond positively to their context and setting, have minimal environmental impact are compatible with neighbouring land uses and integrate into existing residential environments. To provide child care centres that will support the effective implementation of an early childhood teaching program and assist staff in providing essential support, supervision, care and education of young children. To encourage the development of child care centres that maximise the health, safety and well-being of children and staff in child care centres.
+▪ To promote excellence and best practice in the design and operation of child care centres.
+
+▪ To promote the establishment of child care centres that meet the needs of the community.
+
+▪ To ensure that proposals for new or enlarged child care centres respond positively to their context and setting, have minimal environmental impact are compatible with neighbouring land uses and integrate into existing residential environments.
+
+▪ To provide child care centres that will support the effective implementation of an early childhood teaching program and assist staff in providing essential support, supervision, care and education of young children.
+
+▪ To encourage the development of child care centres that maximise the health, safety and well-being of children and staff in child care centres.
 
 #### 5.3.3 Relationship with other Legislation, Plans and Policies
 

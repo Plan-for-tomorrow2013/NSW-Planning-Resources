@@ -16,7 +16,11 @@ Opportunities for Modern Signage
 
 P3 Modern signs can, at times, also be accommodated as follows:
 
-Under awning signs. Window signs. Low level sign (below ground floor window sill level).
+▪ Under awning signs.
+
+▪ Window signs.
+
+▪ Low level sign (below ground floor window sill level).
 
 Guidelines
 

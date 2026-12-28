@@ -16,7 +16,13 @@ Council allocates street address numbers to new lots created by way of subdivisi
 
 Street addressing and numbering is essential to the community for delivery of services and public safety, particularly when it comes to emergency response times. Governments rely on it for infrastructure delivery that serves the economy and improves people’s lives.
 
-The following public interest objectives provide the main guidance in Council’s street addressing and numbering practices: clarity of numbering for emergency services, postage, public safety and utility authorities to locate and identify premises the consistency of the numbering system clarity of numbering for the public to locate and identify premises.
+The following public interest objectives provide the main guidance in Council’s street addressing and numbering practices:
+
+▪ clarity of numbering for emergency services, postage, public safety and utility authorities to locate and identify premises
+
+▪ the consistency of the numbering system
+
+▪ clarity of numbering for the public to locate and identify premises.
 
 #### Provisions
 

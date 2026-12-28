@@ -20,7 +20,11 @@ P33. The siting of windows and other openings and communal or gathering spaces a
 
 P34. Bedrooms within boarding house and co-living housing developments must be designed to locate bedrooms away from significant internal and external noise sources.
 
-P35. Consideration of the design of the development should aim to minimise the impact of noise internally and to the adjoining development. The design of the development should consider: the location of openings relevant to adjoining uses and neighbouring properties, locating similar building uses (such as bathrooms) back to back
+P35. Consideration of the design of the development should aim to minimise the impact of noise internally and to the adjoining development. The design of the development should consider:
+
+▪ the location of openings relevant to adjoining uses and neighbouring properties,
+
+▪ locating similar building uses (such as bathrooms) back to back
 
 P36. Noise mitigation treatments and design considerations for developments adjoining busy roads or rail corridors, that satisfy the requirements for habitable rooms in accordance with Department of Planning, Industry and Environment’s ‘Development Near Rail Corridors and Busy Roads – Interim Guideline’ and the requirements of Clause 2.120 of SEPP (Transport and Infrastructure) 2021 must be addressed, where appropriate. Details are to be included with the documentation submitted with the development application.
 

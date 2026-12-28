@@ -6,7 +6,10 @@ authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9
 ---
 ### 5.5 Backpackers’ Accommodation
 
-The use of acoustic barriers as a noise buffer to external noise sources from surrounding land uses and/or passive design considerations within the building to minimise noise intrusion The incorporation of double glazing of windows or use of glass blocks (for light penetration but not suitable where natural ventilation is also required) Locate similar building uses (such as bedrooms to bathrooms) back to back internally within the building, to minimise internal noise transmission.
+| ▪ | The use of acoustic barriers as a noise |
+|---|---|
+| ▪ | buffer to external noise sources from surrounding land uses and/or passive design considerations within the building to minimise noise intrusion The incorporation of double glazing of |
+| ▪ | windows or use of glass blocks (for light penetration but not suitable where natural ventilation is also required) Locate similar building uses (such as bedrooms to bathrooms) back to back internally within the building, to minimise internal noise transmission. |
 
 5.5A Serviced Apartments
 
@@ -46,7 +49,17 @@ P3 The Management Plan must provide satisfactory details on the following matter
 
 5.5A Serviced Apartments
 
-Provision of a manager or an agent of the manager within the serviced apartment premises, the hours of the manager’s availability and contact details 24 hours per day, 7 days a week. Details of the Emergency Management and Evacuation Plan for the premises The on-site management is responsible for operation, administration, cleanliness and fire safety of the premises including compliance with the Management Plan and Emergency Management and Evacuation Plan Provision of a “front desk” where keys are made available to clients and that also deals with other relevant matters such as the provision of information on the use of common areas and facilities, car parking and house rules. Details of the regular servicing and cleaning of the serviced apartments, and details of the permanent furnishing of the apartments. Details of the letting arrangements, with a provision to be included that limits the stay of tenant(s) to a maximum of three months.
+▪ Provision of a manager or an agent of the manager within the serviced apartment premises, the hours of the manager’s availability and contact details 24 hours per day, 7 days a week.
+
+▪ Details of the Emergency Management and Evacuation Plan for the premises
+
+▪ The on-site management is responsible for operation, administration, cleanliness and fire safety of the premises including compliance with the Management Plan and Emergency Management and Evacuation Plan
+
+▪ Provision of a “front desk” where keys are made available to clients and that also deals with other relevant matters such as the provision of information on the use of common areas and facilities, car parking and house rules.
+
+▪ Details of the regular servicing and cleaning of the serviced apartments, and details of the permanent furnishing of the apartments.
+
+▪ Details of the letting arrangements, with a provision to be included that limits the stay of tenant(s) to a maximum of three months.
 
 P4 A clearly visible sign with the name and telephone number of the on-site manager must be displayed externally at the front entrance of the serviced apartments.
 

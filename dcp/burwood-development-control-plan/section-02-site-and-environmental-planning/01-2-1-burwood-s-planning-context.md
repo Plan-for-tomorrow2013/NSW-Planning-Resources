@@ -24,4 +24,20 @@ According to the Burwood Local Strategic Planning Statement, Burwood’s estimat
 
 Burwood’s residents, workers and visitors enjoy a high quality urban environment with many attractive streetscapes and substantial parks. Burwood’s main environmental challenges are associated with its location in the Sydney, including traffic congestion, air quality, ecological sustainability, and the potential impacts of global warming.
 
-The planning context for the Burwood LGA therefore has the following key features that are supported by this DCP: Housing availability and diversity. Excellent accessibility with good transport connections. Availability of major shopping facilities, business services and community facilities. High quality urban environment and public domains of residential and commercial areas. Heritage conservation and healthy communities. Economic development and local employment opportunities. Sustainable development and environmental protection. Protection of Burwood’s high quality residential areas.
+The planning context for the Burwood LGA therefore has the following key features that are supported by this DCP:
+
+▪ Housing availability and diversity.
+
+▪ Excellent accessibility with good transport connections.
+
+▪ Availability of major shopping facilities, business services and community facilities.
+
+▪ High quality urban environment and public domains of residential and commercial areas.
+
+▪ Heritage conservation and healthy communities.
+
+▪ Economic development and local employment opportunities.
+
+▪ Sustainable development and environmental protection.
+
+▪ Protection of Burwood’s high quality residential areas.

@@ -50,4 +50,6 @@ Inappropriate Signage Types and Maintenance Provisions
 
 P1 Council generally does not support the following types of signage:
 
-Roof signs. Above awning signs.
+▪ Roof signs.
+
+▪ Above awning signs.

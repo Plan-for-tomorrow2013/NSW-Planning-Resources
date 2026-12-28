@@ -18,11 +18,43 @@ Specific categories of signage and advertising may not require development conse
 
 Council’s Exempt Development provisions are set out in Clause 3.1 and Schedule 2 of the BLEP 2012. The following categories of signage and advertising are included in Schedule 2:
 
-Business identification signs. Real estate signs (advertising premises/land for sale or rent). Existing under-awning signs. Non-illuminated signs behind glass frontage of shops. Temporary signs. Top hamper signs (non-illuminated).
+▪ Business identification signs.
+
+▪ Real estate signs (advertising premises/land for sale or rent).
+
+▪ Existing under-awning signs.
+
+▪ Non-illuminated signs behind glass frontage of shops.
+
+▪ Temporary signs.
+
+▪ Top hamper signs (non-illuminated).
 
 The State Government’s Exempt Development provisions are provided within State Environmental Planning Policy (Exempt and Complying Development Codes) 2008. Division 2 Advertising and Signage Exempt Development Code provides the requirements for:
 
-Building identification signs. Wall signs. Fascia signs. Under awning signs. Top hamper signs. Window signs. Replacement of identification signs. Internal signs. Community notice and public information signs. Temporary event signs. Real estate signs. Election signs.
+▪ Building identification signs.
+
+▪ Wall signs.
+
+▪ Fascia signs.
+
+▪ Under awning signs.
+
+▪ Top hamper signs.
+
+▪ Window signs.
+
+▪ Replacement of identification signs.
+
+▪ Internal signs.
+
+▪ Community notice and public information signs.
+
+▪ Temporary event signs.
+
+▪ Real estate signs.
+
+▪ Election signs.
 
 #### State Environmental Planning Policy No. 64 – Advertising and Signage
 

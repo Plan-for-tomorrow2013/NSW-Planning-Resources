@@ -32,11 +32,25 @@ Carport Forward of the Building Line
 
 P3 Carports may be permitted between the building line and the street alignment provided:
 
-The driveway to the rear of the site is less than 2.4m wide. The driveway width to the rear of the site is between 2.4m and 2.6m, but it is not feasible to provide parking in the rear yard. Where a side boundary fence exists or is proposed, the carport must stand clear of such a fence (i.e. it must not be attached to the fence) and there must be a clear space between the underside of the roof structure and any fence.
+▪ The driveway to the rear of the site is less than 2.4m wide.
+
+▪ The driveway width to the rear of the site is between 2.4m and 2.6m, but it is not feasible to provide parking in the rear yard.
+
+▪ Where a side boundary fence exists or is proposed, the carport must stand clear of such a fence (i.e. it must not be attached to the fence) and there must be a clear space between the underside of the roof structure and any fence.
 
 4.5 Dwelling Houses, Attached Dwellings, Semi-Detached Dwellings, Ancillary Structures
 
-There is no interference or obstruction to the natural lighting or ventilation of the subject and adjoining single dwellings. There is no interference or obstruction to users of the roadway or pedestrians. The carport must not be enclosed. Any gates must not open onto the footpath. The carport must be compatible with the streetscape. The carport must not adversely affect the style and character of the front façade of the building.
+▪ There is no interference or obstruction to the natural lighting or ventilation of the subject and adjoining single dwellings.
+
+▪ There is no interference or obstruction to users of the roadway or pedestrians.
+
+▪ The carport must not be enclosed.
+
+▪ Any gates must not open onto the footpath.
+
+▪ The carport must be compatible with the streetscape.
+
+▪ The carport must not adversely affect the style and character of the front façade of the building.
 
 #### Advisory Note:
 

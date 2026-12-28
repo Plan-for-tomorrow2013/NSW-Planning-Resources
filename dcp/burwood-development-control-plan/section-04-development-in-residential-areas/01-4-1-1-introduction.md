@@ -20,4 +20,10 @@ Some shop top housing (defined as one or more dwellings located above ground flo
 
 Appendix 3 of the ADG specifies the submission requirements that Council will apply for residential flat buildings. A Registered Architect must design a residential flat building. Before determining an application, Council may obtain independent advice on the design quality of the residential flat building relative to the principles outlined in SEPP 65, and also the provisions within the ADG and this section of the DCP.
 
-The provisions within this section of the DCP address the three key aspects of planning and design for residential flat development and shop top housing being: Site Planning – how buildings responds to the site, neighbours and streetscape with provisions creating a basic building envelope. Building Design–the aesthetic and functionality of building facades with provisions refining the building envelope. Site and Building Amenity–provisions for internal and external building amenity with provisions addressing the finer details of the building.
+The provisions within this section of the DCP address the three key aspects of planning and design for residential flat development and shop top housing being:
+
+▪ Site Planning – how buildings responds to the site, neighbours and streetscape with provisions creating a basic building envelope.
+
+▪ Building Design–the aesthetic and functionality of building facades with provisions refining the building envelope.
+
+▪ Site and Building Amenity–provisions for internal and external building amenity with provisions addressing the finer details of the building.

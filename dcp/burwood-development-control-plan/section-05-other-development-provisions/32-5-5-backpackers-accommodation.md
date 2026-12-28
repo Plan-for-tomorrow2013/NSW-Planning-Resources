@@ -34,8 +34,12 @@ Acoustic Impact Minimisation
 
 P34 The following noise abatement provisions should be complied with:
 
-Location of windows in respect to the
+▪ Location of windows in respect to the
 
 Design considerations for noise abatement include consideration of the:
 
-location of windows in neighbouring properties. Sensitive location of communal outdoor areas away from main living area or bedroom windows of any adjoining dwelling. The use of screen fencing or planting as a noise buffer for external noise sources or in terms of transferral of noise from communal areas to surrounding land uses.
+location of windows in neighbouring properties.
+
+▪ Sensitive location of communal outdoor areas away from main living area or bedroom windows of any adjoining dwelling.
+
+▪ The use of screen fencing or planting as a noise buffer for external noise sources or in terms of transferral of noise from communal areas to surrounding land uses.

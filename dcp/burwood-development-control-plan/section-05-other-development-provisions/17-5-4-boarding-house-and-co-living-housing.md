@@ -20,9 +20,9 @@ P4. The development application is to be supported by a statement and detailed s
 
 The statement must include the following:
 
-a description of the existing character in terms of elements that contribute to the overall character of the local area (comprising streetscape and visual catchment area),
+▪ a description of the existing character in terms of elements that contribute to the overall character of the local area (comprising streetscape and visual catchment area),
 
-any design responses for the following characteristic elements, as a minimum:
+▪ any design responses for the following characteristic elements, as a minimum:
 
 i. predominant building type,
 
@@ -38,8 +38,8 @@ vi. the architectural form (built form, massing and proportions and roof form an
 
 vii. predominant parking arrangements on sites within the area (location, structures), including the location of vehicular crossings and driveway entry.
 
-an explanation of how the design of the proposed development has regard to the site analysis provisions in accordance with Section 2.2 of the BDCP, and
+▪ an explanation of how the design of the proposed development has regard to the site analysis provisions in accordance with Section 2.2 of the BDCP, and
 
-an explanation of how the design of the proposed development has regard to the design excellence provisions in P6 and P7.
+▪ an explanation of how the design of the proposed development has regard to the design excellence provisions in P6 and P7.
 
 P5. Boarding house and co-living housing developments located in the vicinity of a heritage item or within a Heritage Conservation Area must be designed to sympathetically address the significance of the heritage item or the Heritage Conservation Area. The development application is to be supported by a statement that demonstrates compatibility of the design of the development with the character of the local area. The statement must address at least the following:

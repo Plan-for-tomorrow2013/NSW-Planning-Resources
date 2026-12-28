@@ -16,13 +16,13 @@ authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9
 
 The aims for this DCP section are:
 
-To support change and improvement in the character and quality of the corridor, its land uses, amenity and local environment.
+• To support change and improvement in the character and quality of the corridor, its land uses, amenity and local environment.
 
-To ensure that the impacts of land uses are contained within the corridor with no or minimal overflow to adjoining residential areas.
+• To ensure that the impacts of land uses are contained within the corridor with no or minimal overflow to adjoining residential areas.
 
-To provide appropriate protection through the design and location of buildings in the corridor to the amenity, solar access and privacy of adjoining low density residential land to the south.
+• To provide appropriate protection through the design and location of buildings in the corridor to the amenity, solar access and privacy of adjoining low density residential land to the south.
 
-To encourage an active street character through building setbacks, location and design, the inclusion of residential development and the location of parking underground or behind buildings.
+• To encourage an active street character through building setbacks, location and design, the inclusion of residential development and the location of parking underground or behind buildings.
 
 #### Parramatta Road Street Front Setbacks Objectives
 

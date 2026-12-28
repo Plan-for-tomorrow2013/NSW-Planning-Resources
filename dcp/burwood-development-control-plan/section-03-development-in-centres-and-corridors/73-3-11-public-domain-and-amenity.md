@@ -6,13 +6,13 @@ authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9
 ---
 ### 3.11 Public Domain and Amenity
 
-Be activated by entrances to retail, office and residential uses.
+▪ Be activated by entrances to retail, office and residential uses.
 
-Minimise barriers to mobility through the link including through compliance with AS 1428.1-2009 – Design for access and mobility - General requirements for access - New building work.
+▪ Minimise barriers to mobility through the link including through compliance with AS 1428.1-2009 – Design for access and mobility - General requirements for access - New building work.
 
-Have clearly identifiable access points that interact with the active edges of retail and business uses at ground level.
+▪ Have clearly identifiable access points that interact with the active edges of retail and business uses at ground level.
 
-Be landscaped in accordance with Council’s Public Domain Plans as amended, and be of species selected from Council’s Street Tree Management Strategy.
+▪ Be landscaped in accordance with Council’s Public Domain Plans as amended, and be of species selected from Council’s Street Tree Management Strategy.
 
 P6 Passive surveillance from the upper levels of balconies and living areas must be provided.
 

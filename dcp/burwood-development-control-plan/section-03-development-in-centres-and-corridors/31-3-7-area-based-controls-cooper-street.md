@@ -12,7 +12,13 @@ The Cooper Street Precinct, Strathfield is located in close proximity to a varie
 
 The precinct is:
 
-located 150 metres from Strathfield Railway Station less than a 400 metre walk from the Strathfield Town Centre close to education, health and recreation facilities within 5-minute walking distance of the Parramatta Road Corridor
+▪ located 150 metres from Strathfield Railway Station
+
+▪ less than a 400 metre walk from the Strathfield Town Centre
+
+▪ close to education, health and recreation facilities
+
+▪ within 5-minute walking distance of the Parramatta Road Corridor
 
 The precinct was the subject of an applicant led Planning Proposal and the Department of Planning, Industry and Environment considered the site suitable for medium and high density development and approved the rezoning in 2019. The Cooper Street Precinct, Strathfield is situated in a locality with a level topography, which facilitates very walkable distances to a major transport node.
 
@@ -40,4 +46,8 @@ P3  Proposed massing and overall built form will need to be designed and articul
 
 P4 Development consent shall not be issued unless the applicant has clearly demonstrated that the proposal has considered and responded to:
 
-the surrounding context of the precinct, the area’s contributory elements (physical and environmental). the heritage values of the HCA to the north and surrounding heritage items
+▪ the surrounding context of the precinct,
+
+▪ the area’s contributory elements (physical and environmental).
+
+▪ the heritage values of the HCA to the north and surrounding heritage items

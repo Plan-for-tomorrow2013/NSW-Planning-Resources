@@ -6,7 +6,7 @@ authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9
 ---
 ### 4.8 Special Residential Precincts
 
-windows types shall be appropriate to the existing detailing of the dwelling house
+▪ windows types shall be appropriate to the existing detailing of the dwelling house
 
 P31 A feature of the majority of the original dwellings is a lack of side window to the front rooms and, as such, this feature should be retained.
 
@@ -32,7 +32,9 @@ P38 Basic materials of construction, including colours and finishes, for garages
 
 P39 Metal roller garage doors are not suitable for garages that face the street. It is preferred that garages incorporate either:
 
-timber bi-fold or swing doors, or appropriately styled timber faced tilt doors of which such doors should be of a dark heritage colour, where appropriate.
+▪ timber bi-fold or swing doors, or
+
+▪ appropriately styled timber faced tilt doors of which such doors should be of a dark heritage colour, where appropriate.
 
 P40 Timber-posted carports with pitched roofs should be designed to be as discrete as possible and positioned singly and behind the adjacent main building external wall or added to an existing single garage,
 

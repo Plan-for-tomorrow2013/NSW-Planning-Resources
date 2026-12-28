@@ -6,7 +6,7 @@ authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9
 ---
 ### 3.4 Area Based Controls – Strathfield Town Centre
 
-Tibouchina grandulosa ‘Alstonville’
+▪ Tibouchina grandulosa ‘Alstonville’
 
 P9 Development that provides a front set back area greater than 6 metres from the street front boundary and a rear setback of 4m is to include deep soil zones and provide trees planted as selected from Council’s Street Tree Management Strategy (STMS).
 

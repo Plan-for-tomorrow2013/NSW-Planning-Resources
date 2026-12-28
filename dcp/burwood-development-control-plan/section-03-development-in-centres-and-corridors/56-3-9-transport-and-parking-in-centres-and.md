@@ -43,11 +43,11 @@ requirements
 | Land Use | Car Parking Rates Applying Where the Land Use is Permitted in the Zone | Notes and other requirements |
 |---|---|---|
 | Residential Accommodation Category and Related |  |  |
-| Dwelling houses, attached dwellings, | 1 space per dwelling. |  |
+| Dwelling houses, attached dwellings, | ▪ 1 space per dwelling. |  |
 | semi-detached |  |  |
 | dwellings, secondary |  |  |
 | dwellings, dual |  |  |
 | occupancies |  |  |
-| Residential flat buildings Shop top housing | Parking for residents O.5 spaces per studio or bed-sitter unit. 1 space per I and 2 bedroom unit. 1.5 spaces per 3 bedroom unit. Parking for visitors to residents of the | For the purposes of calculating visitors parking, a studio or bedsitter unit is counted as half a unit. See P2 in Section |
+| Residential flat buildings Shop top housing | Parking for residents ▪ O.5 spaces per studio or bed-sitter unit. ▪ 1 space per I and 2 bedroom unit. ▪ 1.5 spaces per 3 bedroom unit. Parking for visitors to residents of the | ▪ For the purposes of calculating visitors parking, a studio or bedsitter unit is counted as half a unit. ▪ See P2 in Section |
 |  | development (Visitors Parking) | 3.9.2 in relation to |
-| Multi dwelling housing | 1 space per 5 units. | Visitors Parking in the B4 Mixed Use zone. |
+| Multi dwelling housing | ▪ 1 space per 5 units. | Visitors Parking in the B4 Mixed Use zone. |

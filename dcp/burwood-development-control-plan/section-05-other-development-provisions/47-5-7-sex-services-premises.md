@@ -32,8 +32,16 @@ Noise
 
 P11 The use of the sex services premises shall not give rise to:
 
-Transmission of vibration to any place of different occupancy, or A sound level at any point on the boundary of a site any greater than the background levels specified in Australian Standard 1055, “Acoustic – Description and Measurement of Environmental Noise”, or An “offensive noise” as defined in the Protection of the Environment Operations Act, 1997.
+▪ Transmission of vibration to any place of different occupancy, or
+
+▪ A sound level at any point on the boundary of a site any greater than the background levels specified in Australian Standard 1055, “Acoustic – Description and Measurement of Environmental Noise”, or
+
+▪ An “offensive noise” as defined in the Protection of the Environment Operations Act, 1997.
 
 Signage
 
-P12 Council aims to ensure that advertising of premises is discreet and does not cause offence to the general public and the following requirements apply: Only one discreetly located external sign will be permitted on premises having a maximum area of 0.5 sqm. Wording must be limited to the name of the business operated and the address. Signs may not display words or images that Council considers to be sexually explicit, provocative, or otherwise offensive. A clearly identifiable street number must be displayed.
+P12 Council aims to ensure that advertising of premises is discreet and does not cause offence to the general public and the following requirements apply:
+
+▪ Only one discreetly located external sign will be permitted on premises having a maximum area of 0.5 sqm. Wording must be limited to the name of the business operated and the address. Signs may not display words or images that Council considers to be sexually explicit, provocative, or otherwise offensive.
+
+▪ A clearly identifiable street number must be displayed.

@@ -18,7 +18,15 @@ Verandah Details
 
 P22 New verandahs, simple or elaborate in decoration, should match existing in original detail. Appropriate details include:
 
-Verandahs supported by turned timber columns. Wide edges, generally finished with slate or marble slabs. Enclosed with low brick walls and/or timber balustrades. Verandah brickwork forming a plinth for the timber supports, either capped, with brick on edge or stone. Mosaic or tessellated tiling for the verandah floor surface.
+▪ Verandahs supported by turned timber columns.
+
+▪ Wide edges, generally finished with slate or marble slabs.
+
+▪ Enclosed with low brick walls and/or timber balustrades.
+
+▪ Verandah brickwork forming a plinth for the timber supports, either capped, with brick on edge or stone.
+
+▪ Mosaic or tessellated tiling for the verandah floor surface.
 
 P23 Columns, decorative timber brackets and valance boards (span column tops) should be retained and restored/reconstructed to remain as important elements for defining, by their position and spacing, particular features (entries, windows, verandah corners and gables).
 
@@ -30,7 +38,13 @@ Window and Sunhood Details
 
 P25 New windows for a dwelling are to match and complement original windows and should incorporate the following details:
 
-Vertical modules, either single and grouped in banks divided only by timber sashes and mullions The proportions of an opening rectangular window shall generally be a third as wide as it is tall (for a single window), with banking in these proportions for larger openings and for bay windows Window frames should be in wood and painted to match original paintwork Window types should respond to the existing detailing of the dwelling house.
+▪ Vertical modules, either single and grouped in banks divided only by timber sashes and mullions
+
+▪ The proportions of an opening rectangular window shall generally be a third as wide as it is tall (for a single window), with banking in these proportions for larger openings and for bay windows
+
+▪ Window frames should be in wood and painted to match original paintwork
+
+▪ Window types should respond to the existing detailing of the dwelling house.
 
 P26 Aluminium framed windows will not be permitted. Original sunhoods should be retained, repaired or reinstated where necessary.
 

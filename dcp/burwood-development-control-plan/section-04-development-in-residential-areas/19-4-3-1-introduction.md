@@ -18,4 +18,10 @@ Three or more dwellings attached to a Neighbourhood shop in the R1 or R3 zones w
 
 Under the BLEP 2012 the development standards applying in the R3 zone will constrain the scale of all permitted development including multi dwelling housing. In the R1 zone applicable development standards will mostly allow for more intensive development, and the scale of multi dwelling housing is likely to be constrained by the requirement for ground level access to each dwelling.
 
-The provisions within this section of the DCP address the three key aspects of planning and design for multi dwelling housing being: Site Planning – how buildings responds to the site, neighbours and streetscape with provisions creating a basic building envelope. Building Design – the aesthetic and functionality of building facades with provisions refining the building envelope. Site and Building Amenity – provisions for internal and external building amenity with provisions addressing the finer details of the building.
+The provisions within this section of the DCP address the three key aspects of planning and design for multi dwelling housing being:
+
+▪ Site Planning – how buildings responds to the site, neighbours and streetscape with provisions creating a basic building envelope.
+
+▪ Building Design – the aesthetic and functionality of building facades with provisions refining the building envelope.
+
+▪ Site and Building Amenity – provisions for internal and external building amenity with provisions addressing the finer details of the building.

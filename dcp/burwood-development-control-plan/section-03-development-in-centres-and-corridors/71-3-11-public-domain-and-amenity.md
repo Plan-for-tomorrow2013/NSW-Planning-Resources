@@ -26,14 +26,14 @@ P3 Existing and new pedestrian links should complement and link with each other 
 
 P4 Any pedestrian link must:
 
-Have interactive uses and provide casual visual surveillance.
+▪ Have interactive uses and provide casual visual surveillance.
 
-Be obvious and direct through-ways for pedestrians.
+▪ Be obvious and direct through-ways for pedestrians.
 
-Minimise barriers to mobility through the link.
+▪ Minimise barriers to mobility through the link.
 
-In the case of an arcade, provide public access from at least 6am to 10pm daily. If it is a pathway, provide and maintain uncontrolled (no gates, doors or the like) public access at all times (24 hours a day, 7 days a week).
+▪ In the case of an arcade, provide public access from at least 6am to 10pm daily. If it is a pathway, provide and maintain uncontrolled (no gates, doors or the like) public access at all times (24 hours a day, 7 days a week).
 
-Have a minimum width of 4.5 metres, clear of all obstructions and where possible a width of 6 metres (except for the pedestrian link between Hornsey Street and Clarendon Place).
+▪ Have a minimum width of 4.5 metres, clear of all obstructions and where possible a width of 6 metres (except for the pedestrian link between Hornsey Street and Clarendon Place).
 
-Have signage at the street entries indicating public accessibility and the name of the street to which the connection links.
+▪ Have signage at the street entries indicating public accessibility and the name of the street to which the connection links.

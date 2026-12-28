@@ -16,26 +16,25 @@ All Development Applications should prepare and submit a site analysis, except D
 
 #### Table 1. Site Analysis Details
 
-#### Identifying Information:
-
-| Scale and north point. |
-|---|
-| Date. |
-| Property Details: |
-| Site dimensions, property boundaries and site area. |
-| Easements for drainage, services and rights of carriageway. |
-| Landform and Vegetation: |
-| Spot levels and contours. |
-| Differences in ground levels on site as well as between the site and adjoining properties. |
-| Existing vegetation on/or affecting the site, location, height, canopy cover and species types. |
-| Important views - from the site and from adjoining land. |
-| Identification of any contaminated soils on the site and extent of any known landfill. |
-| Landscape features - rock outcrops, embankments, retaining walls. |
-| Soil type and depth. |
-| Flood liable land, existing means of stormwater drainage, existing stormwater detention systems, flow paths, drainage easements and watercourses and channels etc. |
-| Sun and shade characteristics. |
-| Prevailing winds. |
-| Access: |
-| Vehicle and pedestrian access to and from the site. |
-| Public roads, laneways and pathways. |
-| On corner sites, the provision of a splay corner if required by Council. |
+| Identifying Information: |  |
+|---|---|
+| ▪ | Scale and north point. |
+| ▪ | Date. |
+| Property Details: |  |
+| ▪ | Site dimensions, property boundaries and site area. |
+| ▪ | Easements for drainage, services and rights of carriageway. |
+| Landform and Vegetation: |  |
+| ▪ | Spot levels and contours. |
+| ▪ | Differences in ground levels on site as well as between the site and adjoining properties. |
+| ▪ | Existing vegetation on/or affecting the site, location, height, canopy cover and species types. |
+| ▪ | Important views - from the site and from adjoining land. |
+| ▪ | Identification of any contaminated soils on the site and extent of any known landfill. |
+| ▪ | Landscape features - rock outcrops, embankments, retaining walls. |
+| ▪ | Soil type and depth. |
+| ▪ | Flood liable land, existing means of stormwater drainage, existing stormwater detention systems, flow paths, drainage easements and watercourses and channels etc. |
+| ▪ | Sun and shade characteristics. |
+| ▪ | Prevailing winds. |
+| Access: |  |
+| ▪ | Vehicle and pedestrian access to and from the site. |
+| ▪ | Public roads, laneways and pathways. |
+| ▪ | On corner sites, the provision of a splay corner if required by Council. |

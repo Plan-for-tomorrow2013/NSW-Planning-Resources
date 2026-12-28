@@ -6,7 +6,9 @@ authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9
 ---
 ### 5.3 Child Care Centres
 
-The whole of the Playground. Child Accessible Areas within a Building.
+▪ The whole of the Playground.
+
+▪ Child Accessible Areas within a Building.
 
 P6 A continuous path of travel must be provided to allow access for people with a disability to the street frontage, car parking and main entrance of the building and should extend to all facilities and useable open spaces within the site. Applicants must refer to Australian Standard AS/NZS 1428.4:2009: Design for access and mobility to assist the orientation of people with vision impairment for details of the applicable standards to meet this control.
 
@@ -34,6 +36,10 @@ Heritage Assessment
 
 P6 Where a child care centre is proposed on a site:
 
-On which a heritage item is situated; or is Adjacent to or within the vicinity of land on which a heritage item is situated; or is Within a heritage conservation area,
+▪ On which a heritage item is situated; or is
+
+▪ Adjacent to or within the vicinity of land on which a heritage item is situated; or is
+
+▪ Within a heritage conservation area,
 
 a heritage impact statement (HIS) must be submitted with the DA to enable Council to take into consideration the extent to which the carrying out of the proposed development would affect the heritage significance of the heritage item and its setting or the heritage significance of the conservation area.

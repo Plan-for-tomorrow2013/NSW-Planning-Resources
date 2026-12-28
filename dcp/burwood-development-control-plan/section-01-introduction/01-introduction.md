@@ -2,7 +2,7 @@
 title: "1 Introduction"
 document_id: burwood-development-control-plan/section-01-introduction/introduction
 register_id: DCP-NSW-BURWOOD
-current_from: 2013-02-12
+current_from: 2013-03-01
 authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9/planning-and-building/burwood-development-control-plan-dcp.pdf"
 ---
 #### 1         Introduction
@@ -11,7 +11,21 @@ authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9
 
 In accordance with Section 4.15 of the Environmental Planning and Assessment (EP&A) Act 1979, Burwood Council as the consent authority is required to take into consideration the relevant provisions of any Development Control Plan (DCP) in determining an application for development that requires consent in the Burwood Local Government Area (LGA) as established in an applicable environmental planning instrument. In most cases this will be the Burwood Local Environmental Plan (BLEP) 2012 but also may be a State Environmental Planning Policy (SEPP).
 
-This DCP has been prepared in accordance with Section 3.43 of the EP&A Act and clauses 16 – 21 of the EP&A Regulation 2000. Its purposes are: To make more detailed provisions on matters that may be prescribed by a DCP that help achieve the purpose and aims of the BLEP 2012. To identify additional requirements for Development Applications to be advertised or notified. To provide for other things permitted by the EP&A Act to be prescribed by a development control plan. The aims of this DCP are: To provide a clear framework of detailed provisions to be complied with or taken into account in development assessment for the assistance of the community and the development industry. To help maintain and enhance the quality of the natural and built environments in the Burwood LGA through the development assessment process. To improve the environmental and social sustainability of development. To increase the participation of the community in development assessment decisions.
+This DCP has been prepared in accordance with Section 3.43 of the EP&A Act and clauses 16 – 21 of the EP&A Regulation 2000. Its purposes are: To make more detailed provisions on matters that may be prescribed by a DCP that help achieve the purpose and aims of the BLEP 2012.
+
+▪ To identify additional requirements for Development Applications to be advertised or notified.
+
+▪ To provide for other things permitted by the EP&A Act to be prescribed by a development control plan.
+
+▪ The aims of this DCP are:
+
+▪ To provide a clear framework of detailed provisions to be complied with or taken into account in development assessment for the assistance of the community and the development industry.
+
+▪ To help maintain and enhance the quality of the natural and built environments in the Burwood LGA through the development assessment process.
+
+▪ To improve the environmental and social sustainability of development.
+
+▪ To increase the participation of the community in development assessment decisions.
 
 ### 1.2 Citation
 
@@ -51,12 +65,17 @@ Chapter 1 Introduction
 | Amendment No. 12 to Section 6.1 (Preservation of Trees and Vegetation) | 28 October 2025 | 3 November 2025 |
 | Amendment No. 13 to Parts 3 and 4 to include Acoustic Attenuation Requirements | 28 October 2025 | 3 November 2025 |
 | Amendment No. 14 to Parts 3 and 4 to include Liveability Improvements to Apartment Developments | 17 February 2026 | 3 March 2026 |
+| Amendment No. 15 to Part 5 to include provisions for developments within the Special Entertainment Precincts (SEP). | 18 December 2026 | 23 December 2026 |
 
 ### 1.6 Relationship to Other Plans and Policies
 
 On its commencement the BDCP repeals and replaces any preceding DCP or DCP Part adopted by Council. The preceding documents will cease to have any effect.
 
-The BDCP sits under and should be read in conjunction with the BLEP 2012. In accordance with the EP&A Act, a provision of a DCP has no effect to the extent that: it is the same or substantially the same as the provision of an Environmental Planning Instrument applying to the same land, or; it is inconsistent with a provision of any such instrument or its application prevents compliance with a provision of any such instrument.
+The BDCP sits under and should be read in conjunction with the BLEP 2012. In accordance with the EP&A Act, a provision of a DCP has no effect to the extent that:
+
+▪ it is the same or substantially the same as the provision of an Environmental Planning Instrument applying to the same land, or;
+
+▪ it is inconsistent with a provision of any such instrument or its application prevents compliance with a provision of any such instrument.
 
 Therefore, if there is any inconsistency between the BDCP and the BLEP 2012, the BLEP will prevail.
 

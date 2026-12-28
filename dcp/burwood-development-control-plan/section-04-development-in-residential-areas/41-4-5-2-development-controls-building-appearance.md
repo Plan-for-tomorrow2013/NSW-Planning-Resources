@@ -263,8 +263,23 @@ P1 Single dwellings must comply with the minimum setback requirements as set out
 ![Picture on page 42](images/section-04-development-in-residential-areas-page-42-3.gif)
 
 > [Picture on page 42: a map, saved as a picture (images/section-04-development-in-residential-areas-page-42-3.gif, 150 dpi); the street names and other small labels are on the picture.]
-> Labels printed on the map (copied from the PDF, in no particular order):
-> Front Setback · 9m · (i)  Two storey · (second storey · component of the · dwelling only) · (ii)  Single storey Average of localised existing building line · Side Setback · 1.5m · (i)  Two storey · (second storey · component of the · dwelling only) · (ii)  Single storey 900mm · Except for the common wall of an attached dwelling or semi- · detached dwelling · Rear Setback · 6m · (i)  Two storey · (second storey · component of the · dwelling only) · (ii)  Single storey 3m · Corner Property Setbacks · (i)  Main Street · Setback · As per front setback for street to which · property is rated, or the street with the · narrower frontage. · (ii)  Side Street As per side setback · Setback · (iii) Other two (2) As per side and rear setback · boundaries
+> Words printed on the picture (title and legend, copied from the PDF):
+> (i)  Two storey
+> component of the
+> (ii)  Single storey Average of localised existing building line
+> (i)  Two storey
+> component of the
+> (ii)  Single storey 900mm
+> Except for the common wall of an attached dwelling or semi-
+> (i)  Two storey
+> component of the
+> (ii)  Single storey 3m
+> Corner Property Setbacks
+> (i)  Main Street
+> As per front setback for street to which
+> property is rated, or the street with the
+> (ii)  Side Street As per side setback
+> (iii) Other two (2) As per side and rear setback
 
 P2 All single dwellings must provide an eave overhang. The minimum width of the eave including the gutter must be 450mm.
 

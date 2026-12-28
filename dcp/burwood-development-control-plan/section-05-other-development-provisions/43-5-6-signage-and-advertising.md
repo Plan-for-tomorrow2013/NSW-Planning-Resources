@@ -36,4 +36,14 @@ Traditional Signage Opportunities
 
 P2 Generally, sign panels can be determined by dividing a building into a grid and identifying locations on:
 
-A solid parapet above a cornice. The horizontal panel below a cornice. Verandah or awning fascia. Notice boards or plaques on ground floor piers/beside entrance doors. Small signs on individual architectural elements such as rendered blocks. Side walls/party walls able to be viewed above adjacent buildings.
+▪ A solid parapet above a cornice.
+
+▪ The horizontal panel below a cornice.
+
+▪ Verandah or awning fascia.
+
+▪ Notice boards or plaques on ground floor piers/beside entrance doors.
+
+▪ Small signs on individual architectural elements such as rendered blocks.
+
+▪ Side walls/party walls able to be viewed above adjacent buildings.

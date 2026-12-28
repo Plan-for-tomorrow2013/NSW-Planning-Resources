@@ -6,7 +6,9 @@ authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9
 ---
 ### 4.4 Dual Occupancies and Secondary Dwellings
 
-should preferably be situated between that dwelling and the rear property boundary. Landscaped as to maximise the visual amenity of the development and the privacy of adjoining developments.
+should preferably be situated between that dwelling and the rear property boundary.
+
+▪ Landscaped as to maximise the visual amenity of the development and the privacy of adjoining developments.
 
 Orientation of Buildings
 

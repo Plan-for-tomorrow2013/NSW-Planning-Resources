@@ -6,11 +6,11 @@ authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9
 ---
 ### 3.9 Transport and Parking in Centres and Corridors
 
-Locating some spaces in consolidated public car parks that have extended opening hours, higher turnover and safe and secure access will provide better, more useable parking facilities being available to the general public.
+▪ Locating some spaces in consolidated public car parks that have extended opening hours, higher turnover and safe and secure access will provide better, more useable parking facilities being available to the general public.
 
-Locating some spaces in consolidated public parking areas means better use of resources and value for money for developers and the community.
+▪ Locating some spaces in consolidated public parking areas means better use of resources and value for money for developers and the community.
 
-Locating some spaces in consolidated public parking areas supports greener and cleaner outcomes for the community. Business centres need adequate parking supply to meet the needs of users and to compete with other centres, balanced with encouragement of public transport use, walking and cycling that can help reduce on-street traffic congestion, and improve a centre’s amenity and attractiveness to visitors.
+▪ Locating some spaces in consolidated public parking areas supports greener and cleaner outcomes for the community. Business centres need adequate parking supply to meet the needs of users and to compete with other centres, balanced with encouragement of public transport use, walking and cycling that can help reduce on-street traffic congestion, and improve a centre’s amenity and attractiveness to visitors.
 
 The circumstances in which Council may consider and accept an offer for Visitors Parking are:
 

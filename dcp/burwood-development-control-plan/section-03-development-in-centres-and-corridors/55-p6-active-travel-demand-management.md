@@ -10,7 +10,9 @@ authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9
 
 Travel demand management initiatives should be employed in new developments in centres and corridors with the aim of reducing car based travel and encouraging greater use of public transport, cycling, walking, and car sharing for commuting and work related journeys. Major developments are encouraged to assess their impacts on travel demand and incorporate measures to encourage more sustainable travel.
 
-Development that comprises Major Development must include a Travel Demand Management section in the Transport, Traffic and Parking Impact Report and Management Plan to accompany the DA. Major Development is as defined in P4 above. Examples of initiatives to be considered in the section include:
+▪ Development that comprises Major Development must include a Travel Demand Management section in the Transport, Traffic and Parking Impact Report and Management Plan to accompany the DA. Major Development is as defined in P4 above.
+
+▪ Examples of initiatives to be considered in the section include:
 
 - Distributing brochures to occupants about public transport options available in the BTC
 

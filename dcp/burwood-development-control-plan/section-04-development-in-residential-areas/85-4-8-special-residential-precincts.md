@@ -28,4 +28,12 @@ P20 Decoration and detail of new roofs should, where appropriate, be designed an
 
 P21 The following list includes typical roof details:
 
-Terracotta ridge cappings and ornaments (crests, finials) are appropriate for tile and slate roofs. Original gable ends may accommodate shingles (oiled or painted) or rendered brickwork, either stucco and roughcast patterns. Rafter ends to roof caves are to be exposed, but shall maintain a minimal overhang. Guttering shall be of half-round or ogee profile, with downpipes to be round in profile. Skillion roofs at the rear of dwellings should be clad in corrugated iron/Custom Orb.
+▪ Terracotta ridge cappings and ornaments (crests, finials) are appropriate for tile and slate roofs.
+
+▪ Original gable ends may accommodate shingles (oiled or painted) or rendered brickwork, either stucco and roughcast patterns.
+
+▪ Rafter ends to roof caves are to be exposed, but shall maintain a minimal overhang.
+
+▪ Guttering shall be of half-round or ogee profile, with downpipes to be round in profile.
+
+▪ Skillion roofs at the rear of dwellings should be clad in corrugated iron/Custom Orb.

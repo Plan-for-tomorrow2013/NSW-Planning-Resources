@@ -12,7 +12,13 @@ Public art when integrated into development can enhance a sense of place and act
 
 #### Objectives
 
-Enhance the sense of place through the provision of public art. Ensure that public art is an integrated and cohesive part of new development and provides opportunities for creativity in built form outcomes Recognise and promote cultural diversity through creative and innovative and interpretative art projects Celebrate the culture of the Wangal People of the Eora Nation, the Traditional Custodians of the Land
+▪ Enhance the sense of place through the provision of public art.
+
+▪ Ensure that public art is an integrated and cohesive part of new development and provides opportunities for creativity in built form outcomes
+
+▪ Recognise and promote cultural diversity through creative and innovative and interpretative art projects
+
+▪ Celebrate the culture of the Wangal People of the Eora Nation, the Traditional Custodians of the Land
 
 #### Provisions
 

@@ -14,21 +14,21 @@ In each of Burwood’s centres and corridors, Council aims to develop high quali
 
 #### Aims
 
-To establish positive public images for the centres and corridors
+▪ To establish positive public images for the centres and corridors
 
-To integrate the residential and commercial characters of the Town and Local Centres
+▪ To integrate the residential and commercial characters of the Town and Local Centres
 
-To encourage active streets within the centre’s main shopping and business precincts
+▪ To encourage active streets within the centre’s main shopping and business precincts
 
-To integrate building street front setback areas with the function and character of streets
+▪ To integrate building street front setback areas with the function and character of streets
 
-To provide safe and pedestrian friendly environments in streets and laneways including for people with a mobility impairment
+▪ To provide safe and pedestrian friendly environments in streets and laneways including for people with a mobility impairment
 
-To improve pedestrian linkages, and create meeting places and focal points for community activities in the Town Centres
+▪ To improve pedestrian linkages, and create meeting places and focal points for community activities in the Town Centres
 
-To enhance the pedestrian and visual amenity of the streetscapes
+▪ To enhance the pedestrian and visual amenity of the streetscapes
 
-To maximise solar access to major public open space.
+▪ To maximise solar access to major public open space.
 
 #### 3.11.1 Public Domain – Burwood Town Centre
 

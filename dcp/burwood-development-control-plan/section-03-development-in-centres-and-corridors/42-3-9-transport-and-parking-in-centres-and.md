@@ -24,6 +24,12 @@ Example: (8.2 X [insert current rate from table of fees and charges]) X 0.8 = $[
 
 P3 Other parking not provided on site: In the B4 zone in the Burwood and Strathfield Town Centres, and along Burwood Road North, if an applicant for development is unable to provide the on-site parking spaces as determined under P1 from the Table (other than Visitors Parking spaces agreed in accordance with P2 above) because it is a difficult site, Council may consider an offer of a monetary contribution in lieu of the on-site provision of the parking spaces. Such an offer is voluntary and will be accepted solely at Council’s discretion. If approved by Council, it will be administered through a Voluntary Planning Agreement under the Environmental Planning and Assessment Act 1979.
 
-The characteristics that Council will take into account in determining if it is a difficult site include: The site is very small, i.e. less than the minimum subdivision lot size for the area in the BLEP 2012,and isolated with no opportunities for amalgamation or The site is small, i.e. less than 600 sqm and there are limited options for on-site parking provision, e.g. the site is mostly occupied by existing buildings and involves only a change of use or Vehicular access is severely constrained, e.g. the site only has frontage to Classified road.
+The characteristics that Council will take into account in determining if it is a difficult site include:
+
+▪ The site is very small, i.e. less than the minimum subdivision lot size for the area in the BLEP 2012,and isolated with no opportunities for amalgamation or
+
+▪ The site is small, i.e. less than 600 sqm and there are limited options for on-site parking provision, e.g. the site is mostly occupied by existing buildings and involves only a change of use or
+
+▪ Vehicular access is severely constrained, e.g. the site only has frontage to Classified road.
 
 It is the responsibility of the applicant to demonstrate that one or more of the above features applies and that redevelopment or the change of use is unlikely to be viable economically if parking requirements are applied strictly.

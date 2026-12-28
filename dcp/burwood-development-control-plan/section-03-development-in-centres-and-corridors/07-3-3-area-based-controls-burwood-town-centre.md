@@ -6,11 +6,11 @@ authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9
 ---
 ### 3.3 Area Based Controls – Burwood Town Centre and Burwood Road North
 
-![Figure 16. Burwood Town Centre and Burwood Road North Areas](images/section-03-development-in-centres-and-corridors-page-43-3.gif)
+![Picture on page 43](images/section-03-development-in-centres-and-corridors-page-43-3.gif)
 
 > [Picture on page 43: a picture, saved as a picture (images/section-03-development-in-centres-and-corridors-page-43-3.gif, 150 dpi).]
 
-Figure 16. Burwood Town Centre and Burwood Road North Areas
+#### Figure 16. Burwood Town Centre and Burwood Road North Areas
 
 3.3 Area Based Controls – Burwood Town Centre and Burwood Road North
 
@@ -18,11 +18,15 @@ Figure 16. Burwood Town Centre and Burwood Road North Areas
 
 The aims for the BTC and the contiguous Burwood Road North area are:
 
-To provide for a vibrant centre with a level of amenity that reflects its Major Centre status. To provide for a built form that supports appropriate urban design outcomes To ensure a building scale that complements existing heritage items and human-scale streetscape environments.
+▪ To provide for a vibrant centre with a level of amenity that reflects its Major Centre status.
 
-To deliver a high standard of acoustic measures for residents within the Burwood Town Centre, High and Medium Density Areas, and Active Precincts – Zones R1. R3. E1 and MU1.
+▪ To provide for a built form that supports appropriate urban design outcomes
 
-To enable the delivery of housing in mixed use areas that include entertainment and other noise generating activities
+▪ To ensure a building scale that complements existing heritage items and human-scale streetscape environments.
+
+▪ To deliver a high standard of acoustic measures for residents within the Burwood Town Centre, High and Medium Density Areas, and Active Precincts – Zones R1. R3. E1 and MU1.
+
+▪ To enable the delivery of housing in mixed use areas that include entertainment and other noise generating activities
 
 #### 3.3.1 Burwood Town Centre Building Height Plane Overview
 
@@ -88,6 +92,9 @@ The Building Height Plane established under the Building Height Plane Map in the
 
 #### Figure 21. Building Height Plane Section C: C
 
+![Picture on page 48](images/section-03-development-in-centres-and-corridors-page-48-4.gif)
+
+> [Picture on page 48: a picture, saved as a picture (images/section-03-development-in-centres-and-corridors-page-48-4.gif, 150 dpi).]
 
 #### Figure 22. Building Height Plane Section D: D
 
@@ -189,7 +196,11 @@ P5 All development on Burwood Road that is located on a corner site must be buil
 
 P6 Notwithstanding P4 and P5 above, for the construction of a new building, substantial redevelopment, or substantial refurbishment of an existing building on sites 121-125 Burwood Road and 168 Burwood Road, Burwood, a unique urban design response must be prepared to achieve the following outcomes:
 
-Enhance the heritage view of the former Burwood Post Office. Facilitate and establish a public plaza along the Burwood Road frontage. Improve pedestrian safety, access, and movement to and around the site.
+• Enhance the heritage view of the former Burwood Post Office.
+
+• Facilitate and establish a public plaza along the Burwood Road frontage.
+
+• Improve pedestrian safety, access, and movement to and around the site.
 
 To achieve these outcomes:
 
@@ -205,11 +216,19 @@ To achieve these outcomes:
 
 Substantial redevelopment refers to any building modification that results in any one or a combination of the following:
 
-Modifies the floor layout of the building’s existing gross floor area by 51% or more. Increases the building’s gross floor area by 51% or more. Intensifies patronage at the site by 51% or more.
+• Modifies the floor layout of the building’s existing gross floor area by 51% or more.
+
+• Increases the building’s gross floor area by 51% or more.
+
+• Intensifies patronage at the site by 51% or more.
 
 Substantial refurbishment refers to any building modification that results in any one or a combination of the following:
 
-Modifies the floor layout of the building’s existing gross floor area by 15% to 50%. Increases the building’s existing gross floor area by 15% to 50%. Intensifies patronage at the site by 15% to 50%.
+• Modifies the floor layout of the building’s existing gross floor area by 15% to 50%.
+
+• Increases the building’s existing gross floor area by 15% to 50%.
+
+• Intensifies patronage at the site by 15% to 50%.
 
 #### Secondary Setbacks Objectives
 
@@ -367,11 +386,11 @@ P6 Setback areas must be free of any projections or encroachments, except for ap
 
 3.3 Area Based Controls – Burwood Town Centre and Burwood Road North
 
-![Figure 32. Perimeter and Transition Areas: Street Front Setbacks](images/section-03-development-in-centres-and-corridors-page-61-2.gif)
+![Picture on page 61](images/section-03-development-in-centres-and-corridors-page-61-2.gif)
 
 > [Picture on page 61: a picture, saved as a picture (images/section-03-development-in-centres-and-corridors-page-61-2.gif, 150 dpi).]
 
-Figure 32. Perimeter and Transition Areas: Street Front Setbacks
+#### Figure 32. Perimeter and Transition Areas: Street Front Setbacks
 
 3.3 Area Based Controls – Burwood Town Centre and Burwood Road North
 
@@ -459,7 +478,33 @@ P8 Development which requires a minimum 6 metre setback from  the  street  front
 
 P9 Development which requires a setback from the street front boundary, in  a landscaped front setting, that is less than 6 metres, are to plant trees from the following list:
 
-Callistemon viminalis ‘Hannah Ray’. Callistemon ‘Kings Park Special’. Callistemon citrinus. Buckinghamia celsissima. Bauhinia variegate. Albizia julibrissin. Backhousia citriodora. Lagerstroemia indica. Leptospermum petersonii. Gordonia axillaris. Melaleuca ‘Revolution Green’. Tristaniopsis laurina. Photinia x fraseri. Tibouchina grandulosa ‘Alstonville’.
+▪ Callistemon viminalis ‘Hannah Ray’.
+
+▪ Callistemon ‘Kings Park Special’.
+
+▪ Callistemon citrinus.
+
+▪ Buckinghamia celsissima.
+
+▪ Bauhinia variegate.
+
+▪ Albizia julibrissin.
+
+▪ Backhousia citriodora.
+
+▪ Lagerstroemia indica.
+
+▪ Leptospermum petersonii.
+
+▪ Gordonia axillaris.
+
+▪ Melaleuca ‘Revolution Green’.
+
+▪ Tristaniopsis laurina.
+
+▪ Photinia x fraseri.
+
+▪ Tibouchina grandulosa ‘Alstonville’.
 
 3.3 Area Based Controls – Burwood Town Centre and Burwood Road North
 

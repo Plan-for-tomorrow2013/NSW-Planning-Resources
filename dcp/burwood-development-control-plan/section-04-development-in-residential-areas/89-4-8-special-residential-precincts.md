@@ -18,7 +18,15 @@ P43 Garages and carports on corner sites should be located at the rear of the re
 
 Fence and Gate Details
 
-P44 The style and height of front and side return fencing should reflect the original details and characteristics within the Malvern Hill Estate, such as: timber picket low brick with or without metal pipes or wrought iron work low brick with stone capping and base post and rail with cyclone wire infill for side return fencing.
+P44 The style and height of front and side return fencing should reflect the original details and characteristics within the Malvern Hill Estate, such as:
+
+▪ timber picket
+
+▪ low brick with or without metal pipes or wrought iron work
+
+▪ low brick with stone capping and base
+
+▪ post and rail with cyclone wire infill for side return fencing.
 
 P45 Gates, letterboxes, lighting and other street furniture or site facilities, visible from the street are to be appropriately styled to reflect original details and characteristics relevant to the Malvern Hill Estate.
 

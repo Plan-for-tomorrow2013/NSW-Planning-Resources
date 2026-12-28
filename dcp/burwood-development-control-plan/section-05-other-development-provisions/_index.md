@@ -14,7 +14,7 @@ source_pdf: "Burwood-development-control-plan-DCP - Section 5 Other Development 
 ---
 # Burwood Development Control Plan - Section 5 Other Development Provisions
 
-> This chapter is split into 60 section file(s), one per numbered heading, in the order they appear in the PDF.
+> This chapter is split into 68 section file(s), one per numbered heading, in the order they appear in the PDF.
 
 Source PDF: [Burwood-development-control-plan-DCP - Section 5 Other Development Provisions.pdf](https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/burwood-development-control-plan/section-05-other-development-provisions/Burwood-development-control-plan-DCP%20-%20Section%205%20Other%20Development%20Provisions.pdf)
 
@@ -81,3 +81,11 @@ Source PDF: [Burwood-development-control-plan-DCP - Section 5 Other Development 
 58. [5.9 Exempt and Complying Development](58-5-9-exempt-and-complying-development.md)
 59. [5.10 Street Addressing and Numbering](59-5-10-street-addressing-and-numbering.md)
 60. [5.11 Public Art in Private Developments](60-5-11-public-art-in-private-developments.md)
+61. [5.12 Special Entertainment Precincts (SEP) Aims](61-5-12-special-entertainment-precincts-sep-aims.md)
+62. [5.12 Special Entrainment Precincts (SEP)](62-5-12-special-entrainment-precincts-sep.md)
+63. [5.12 Special Entrainment Precincts (SEP)](63-5-12-special-entrainment-precincts-sep.md)
+64. [5.12 Special Entrainment Precincts (SEP)](64-5-12-special-entrainment-precincts-sep.md)
+65. [5.12 Special Entrainment Precincts (SEP)](65-5-12-special-entrainment-precincts-sep.md)
+66. [5.12 Special Entrainment Precincts (SEP)](66-5-12-special-entrainment-precincts-sep.md)
+67. [5.12 Special Entrainment Precincts (SEP)](67-5-12-special-entrainment-precincts-sep.md)
+68. [5.12 Special Entrainment Precincts (SEP)](68-5-12-special-entrainment-precincts-sep.md)

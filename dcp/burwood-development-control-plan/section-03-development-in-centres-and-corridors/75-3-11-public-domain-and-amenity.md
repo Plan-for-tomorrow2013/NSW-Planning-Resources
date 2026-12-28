@@ -18,9 +18,9 @@ P1 In the Commercial Core and Middle Ring Areas, where a street front setback of
 
 P2 In the Perimeter and Transition Areas, where a street front setback is required in Figure 32:
 
-Where the development is wholly for residential purposes, the setback area remains part of the common property of the residential development and is to be landscaped and maintained accordingly.
+▪ Where the development is wholly for residential purposes, the setback area remains part of the common property of the residential development and is to be landscaped and maintained accordingly.
 
-Where the development is for mixed use or non-residential purposes at street level, and the setback is 3m or more, the setback area is to be treated and upgraded in a manner consistent with the requirements for the public domain immediately in front of the development. A right of pedestrian and vehicle movement by way of an easement in Council’s favour in accordance with a Section 88B Instrument under the Conveyancing Act 1919 over the setback area is to be placed on the title of the land.
+▪ Where the development is for mixed use or non-residential purposes at street level, and the setback is 3m or more, the setback area is to be treated and upgraded in a manner consistent with the requirements for the public domain immediately in front of the development. A right of pedestrian and vehicle movement by way of an easement in Council’s favour in accordance with a Section 88B Instrument under the Conveyancing Act 1919 over the setback area is to be placed on the title of the land.
 
 P3 Where a street front setback is required and the development is for non-residential purposes at ground level, the provision of cantilevered awnings over the setback area is encouraged.
 

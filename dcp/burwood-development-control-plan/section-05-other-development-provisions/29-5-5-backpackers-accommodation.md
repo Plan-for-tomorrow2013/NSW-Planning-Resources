@@ -12,11 +12,19 @@ Backpackers’ accommodation is permissible in all the Business Zones under the 
 
 Backpackers’ accommodation as defined in the Standard Instrument means a building or place that provides:
 
-Temporary or short term accommodation on a commercial basis, and Shared facilities, such as a communal bathroom, kitchen or laundry, and Accommodation on a bed or dormitory-style basis (rather than by room)
+▪ Temporary or short term accommodation on a commercial basis, and
+
+▪ Shared facilities, such as a communal bathroom, kitchen or laundry, and
+
+▪ Accommodation on a bed or dormitory-style basis (rather than by room)
 
 The planning provisions aim to improve the amenity of occupants of backpackers’ accommodation, and minimise negative impacts on the amenity of neighbouring development. The provisions apply to DAs seeking to:
 
-Erect or construct a new backpackers’ accommodation Convert or adapt existing buildings Additions to, refurbish or upgrading of existing backpackers’ accommodation
+▪ Erect or construct a new backpackers’ accommodation
+
+▪ Convert or adapt existing buildings
+
+▪ Additions to, refurbish or upgrading of existing backpackers’ accommodation
 
 #### Objectives
 
@@ -32,7 +40,11 @@ O4 Ensure the appropriate level of fire safety within all backpackers’ accommo
 
 #### Definitions
 
-The key terms in this DCP section include: Short term accommodation is defined as accommodation which is provided for short term residents or tourists staying less than three months. Temporary means the provision of short term accommodation on a nightly, weekly or monthly basis, with a person staying in the premises for not more than two months.
+The key terms in this DCP section include:
+
+▪ Short term accommodation is defined as accommodation which is provided for short term residents or tourists staying less than three months.
+
+▪ Temporary means the provision of short term accommodation on a nightly, weekly or monthly basis, with a person staying in the premises for not more than two months.
 
 #### Provisions
 

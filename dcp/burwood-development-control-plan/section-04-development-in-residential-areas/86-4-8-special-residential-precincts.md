@@ -18,7 +18,15 @@ Verandah Details
 
 P25 New verandahs, both simple and elaborate in decoration, should match existing feature in original detail as well as be appropriate to the architectural style of the dwelling. Appropriate details include:
 
-verandahs supported by turned timber column supports full open edges, generally finished with slate or marble slabs for Federation style dwellings partial enclosure with low brick walls and/or timber balustrades or stone/ brick verandah brickwork forming a plinth for the timber supports, either capped, with brick on edge or stone, and/or mosaic or tessellated tiling for the verandah floor surface.
+▪ verandahs supported by turned timber column supports
+
+▪ full open edges, generally finished with slate or marble slabs for Federation style dwellings
+
+▪ partial enclosure with low brick walls and/or timber balustrades or stone/ brick
+
+▪ verandah brickwork forming a plinth for the timber supports, either capped, with brick on edge or stone, and/or
+
+▪ mosaic or tessellated tiling for the verandah floor surface.
 
 P26 Columns, decorative timber brackets and valance boards (spanning column tops) should be retained and restored/ reconstructed, to remain as important elements for defining, by their position and spacing, particular features (entries, windows, verandah corners and gables).
 

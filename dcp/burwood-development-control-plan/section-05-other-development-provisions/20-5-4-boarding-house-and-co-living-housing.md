@@ -17,7 +17,11 @@ P12. For new boarding house or co-living housing development that has less than 
 
 Any new boarding house or co-living housing development that has at least 3 storeys, the building will comply with the minimum building separation distances specified in the Apartment Design Guide as required by Section 25 and Section 69 of the State Environmental Planning Policy (Housing) 2021.
 
-P13. In a residential zone, where a side or rear boundary of the development is contiguous with a heritage item, the required minimum setback is: 5m for any part of the building at or above ground level, and 4m for any underground excavation, irrespective of the setback of the heritage building from its boundary or landscaping of that setback.
+P13. In a residential zone, where a side or rear boundary of the development is contiguous with a heritage item, the required minimum setback is:
+
+▪ 5m for any part of the building at or above ground level, and
+
+▪ 4m for any underground excavation, irrespective of the setback of the heritage building from its boundary or landscaping of that setback.
 
 P14. The fire stairs, pump rooms or similar structures must not detract from the overall visual amenity of, and should not be located within the setback area.
 

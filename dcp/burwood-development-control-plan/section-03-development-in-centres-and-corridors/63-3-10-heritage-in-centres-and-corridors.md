@@ -16,9 +16,23 @@ P4 Major re-development of a heritage property shall have regard to the NSW Heri
 
 P5 Development of a heritage property must:
 
-Provide a use that is compatible with its heritage significance. Be sympathetic in terms of its design, bulk, scale and character. Adopt materials/finishes, form, proportions and detailing that responds to the traditional style of the heritage property. Provide adequate setbacks around the heritage property to ensure the maintenance of its historic setting and facilitate interpretation.
+▪ Provide a use that is compatible with its heritage significance.
 
-P6 Development in the vicinity of a heritage property must be designed to have regard to the heritage property’s: Scale and character. Form and proportions. Materials, colours and finishes. Street alignment and established setbacks in the surrounding area.
+▪ Be sympathetic in terms of its design, bulk, scale and character.
+
+▪ Adopt materials/finishes, form, proportions and detailing that responds to the traditional style of the heritage property.
+
+▪ Provide adequate setbacks around the heritage property to ensure the maintenance of its historic setting and facilitate interpretation.
+
+P6 Development in the vicinity of a heritage property must be designed to have regard to the heritage property’s:
+
+▪ Scale and character.
+
+▪ Form and proportions.
+
+▪ Materials, colours and finishes.
+
+▪ Street alignment and established setbacks in the surrounding area.
 
 P7 Where a heritage property features a freestanding, heritage-significant building (e.g. house, church, terrace row), any development having three storeys or more which is contiguous to that heritage property will generally be expected to observe a 5 metre minimum setback from the heritage property’s boundary (and 4 metre minimum setback for any below-ground excavation/basement).
 

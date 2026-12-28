@@ -32,6 +32,14 @@ O3 To acquire the land for this purpose through negotiation with the land owner 
 
 P1 The following parcels of land that are indicated by designation on Figure 30 are part of an acquisition strategy by Council for the purpose indicated:
 
-A, being part of Lot C in DP 411585 (47-47A Burwood Road) - road widening. C, being part of Lot 1 in DP 198 (118-120 Burwood Road) - road widening. F, being Lot 1 in DP 102952 (currently pedestrian walkway) - road widening. G, being Lot 1 in DP 330221 and Lot 1 in DP 71397 (49-51 Burwood Road) -road widening. H, being Lot 2 in DP 222750 (168 Burwood Road) - local public open space.
+▪ A, being part of Lot C in DP 411585 (47-47A Burwood Road) - road widening.
+
+▪ C, being part of Lot 1 in DP 198 (118-120 Burwood Road) - road widening.
+
+▪ F, being Lot 1 in DP 102952 (currently pedestrian walkway) - road widening.
+
+▪ G, being Lot 1 in DP 330221 and Lot 1 in DP 71397 (49-51 Burwood Road) -road widening.
+
+▪ H, being Lot 2 in DP 222750 (168 Burwood Road) - local public open space.
 
 P2 The land parcels will be acquired at an opportune time agreed by both the landowner and Council, such as purchase by Council when a property is placed on the market, or via an agreement for dedication of the land to Council as part of a redevelopment application.

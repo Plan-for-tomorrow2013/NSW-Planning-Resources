@@ -21,9 +21,21 @@ P39. Deep soil zones are to be provided to meet the following minimum requiremen
 | 800m2 – 1,500m2 | 3m | 10% |
 | Greater than 1,500m2 | 6m |  |
 
-P40. Deep soil zones should be located to retain existing significant trees and to allow for the development of healthy root systems, providing anchorage and stability for mature trees. Design solutions may include: basement and sub-basement car park design that is consolidated beneath building footprints, use of increased front and side setbacks, adequate clearance around trees to ensure long term health, and co-location with other deep soil areas on adjacent sites to create larger contiguous areas of deep soil.
+P40. Deep soil zones should be located to retain existing significant trees and to allow for the development of healthy root systems, providing anchorage and stability for mature trees. Design solutions may include:
 
-P41. Alternative forms of planting should be provided, such as planting on structures while ensuring appropriate stormwater management is achieved where: the location and building typology have limited or no space for deep soil at ground level (e.g. central business district, constrained sites, high density areas, or in centres), or there is 100% site coverage or non-residential uses at ground floor level.
+▪ basement and sub-basement car park design that is consolidated beneath building footprints,
+
+▪ use of increased front and side setbacks,
+
+▪ adequate clearance around trees to ensure long term health, and
+
+▪ co-location with other deep soil areas on adjacent sites to create larger contiguous areas of deep soil.
+
+P41. Alternative forms of planting should be provided, such as planting on structures while ensuring appropriate stormwater management is achieved where:
+
+▪ the location and building typology have limited or no space for deep soil at ground level (e.g. central business district, constrained sites, high density areas, or in centres), or
+
+▪ there is 100% site coverage or non-residential uses at ground floor level.
 
 P42. Planting in deep soil areas is to include trees that achieve a minimum mature height of 6m.
 
@@ -31,4 +43,8 @@ P43. Structures in a landscaped area need to be reinforced for additional satura
 
 P44. Where development is proposed in an established residential zone, the front setback area must be landscaped to be compatible with the existing streetscape.
 
-P45. Landscaped areas should take advantage of existing site conditions when responding to features such as: Changes of level, Views, and
+P45. Landscaped areas should take advantage of existing site conditions when responding to features such as:
+
+▪ Changes of level,
+
+▪ Views, and

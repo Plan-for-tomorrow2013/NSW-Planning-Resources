@@ -20,7 +20,11 @@ P2 Parking for visitors to Centres: There are no arrangements for Visitors Parki
 
 P3 Other parking not provided on site: In the B1 zone, if an applicant for development is unable to provide or chooses not to provide the on-site parking spaces as determined from the Table, because it is a difficult site, Council may consider an offer of a monetary contribution in lieu of the on-site provision of the parking spaces. Such an offer is voluntary and will be accepted solely at Council’s discretion. If approved by Council, it will be administered through a Voluntary Planning Agreement under the Environmental Planning and Assessment Act 1979.
 
-The characteristics that Council will take into account in determining if a site is a difficult site include: The site is very small, i.e. less than the minimum subdivision lot size for the area in the BLEP 2012, and isolated with no opportunities for amalgamation, or Vehicular access is severely constrained and there are limited options for on-site parking provision, e.g. the site is mostly occupied by existing buildings and involves only a change of use.
+The characteristics that Council will take into account in determining if a site is a difficult site include:
+
+▪ The site is very small, i.e. less than the minimum subdivision lot size for the area in the BLEP 2012, and isolated with no opportunities for amalgamation, or
+
+▪ Vehicular access is severely constrained and there are limited options for on-site parking provision, e.g. the site is mostly occupied by existing buildings and involves only a change of use.
 
 It is the responsibility of the applicant to demonstrate that one or more of the above features applies and that redevelopment or the change of use is unlikely to be viable economically if parking requirements are applied strictly.
 

@@ -10,7 +10,13 @@ P68 Preservation, reinstatement and maintenance of original façades and shopfro
 
 P69 To achieve appropriate development to the original façades and shopfronts within The Strand, proposals shall satisfy the following aims:
 
-Preserve and maintain original parapets, with existing detailing, unpainted and free of hoarding and signs. Restore and maintain original upper level windows, with alternatives, being sympathetic in scale and proportion. Replacement downpipe and guttering to be circular in section. Retention of continuous awning at unified heights and fascia to each shop.
+▪ Preserve and maintain original parapets, with existing detailing, unpainted and free of hoarding and signs.
+
+▪ Restore and maintain original upper level windows, with alternatives, being sympathetic in scale and proportion.
+
+▪ Replacement downpipe and guttering to be circular in section.
+
+▪ Retention of continuous awning at unified heights and fascia to each shop.
 
 P70 First floor balconies should remain open, as important functional and architectural elements of the front façade. Enclosure of balconies will only be permitted if compatibility with original window types can be demonstrated.
 

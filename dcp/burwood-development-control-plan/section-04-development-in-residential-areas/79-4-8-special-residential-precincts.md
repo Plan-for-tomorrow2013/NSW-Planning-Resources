@@ -26,7 +26,15 @@ Landscaping/Garden Details
 
 P47 A semi-formal design is generally appropriate for front and side gardens viewed from the street, with landscape plans to demonstrate:
 
-Well defined boundaries. Trimmed lawns (buffalo or couch). Edges and planting in neat beds. Shrubs and nominated shade trees located to complement the house. Appropriate plant material reflecting the species commonly available between 1900 and 1920 in the area.
+▪ Well defined boundaries.
+
+▪ Trimmed lawns (buffalo or couch).
+
+▪ Edges and planting in neat beds.
+
+▪ Shrubs and nominated shade trees located to complement the house.
+
+▪ Appropriate plant material reflecting the species commonly available between 1900 and 1920 in the area.
 
 P48 Pathways may divide the lawn area, lined with flowerbeds that should also line inside the front fence.
 

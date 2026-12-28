@@ -22,7 +22,13 @@ The Burwood Livingstone Street and Sym Avenue Precinct is located in close proxi
 
 The subject Precinct is:
 
-less than a 400 metre walk from Burwood Railway Station adjacent to the southern boundary of the Burwood Town Centre close to retail and commercial premises close to education, health and recreational facilities
+▪ less than a 400 metre walk from Burwood Railway Station
+
+▪ adjacent to the southern boundary of the Burwood Town Centre
+
+▪ close to retail and commercial premises
+
+▪ close to education, health and recreational facilities
 
 Council prepared a Planning Proposal to rezone the Precinct from R2 Low Density Residential to partly R1 General Residential and partly R3 Medium Density Residential, in order to increase the housing supply. The Department of Planning, Industry and Environment has issued a Gateway Determination for this Planning Proposal.
 
@@ -52,7 +58,11 @@ P3  Proposed massing and overall built form will need to be designed and articul
 
 P4 Development consent shall not be issued unless the applicant has clearly demonstrated that the proposal has considered and responded to:
 
-the surrounding context of the precinct, the area’s contributory elements (physical and environmental). the heritage values of the heritage items within and surrounding the precinct
+▪ the surrounding context of the precinct,
+
+▪ the area’s contributory elements (physical and environmental).
+
+▪ the heritage values of the heritage items within and surrounding the precinct
 
 Height of Building and Floor Space Ratio
 
@@ -90,11 +100,11 @@ O3  To establish appropriate footprints that can accommodate vehicle entries wit
 
 P1 The street frontage of any development fronting Livingstone Street  and/or Sym Avenue shall comply with Figure 52 below and the Minimum Site Frontage provisions stipulated in the BLEP 2012.
 
-![Figure 52. Minimum Street Frontage](images/section-03-development-in-centres-and-corridors-page-101-13.gif)
+![Picture on page 101](images/section-03-development-in-centres-and-corridors-page-101-13.gif)
 
 > [Picture on page 101: a picture, saved as a picture (images/section-03-development-in-centres-and-corridors-page-101-13.gif, 150 dpi).]
 
-Figure 52. Minimum Street Frontage
+#### Figure 52. Minimum Street Frontage
 
 Street Wall Heights
 

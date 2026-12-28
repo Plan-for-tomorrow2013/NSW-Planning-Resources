@@ -14,7 +14,11 @@ Building Separation
 
 P5 The requirements for the separation of buildings on a site are shown in Figure 86:
 
-A minimum of 12 metres between buildings within the development site where habitable rooms face other habitable rooms A minimum of 9m between buildings within the development site where habitable rooms face non-habitable rooms or blank walls A minimum of 3m metres between buildings within the development site where non-habitable rooms face other non-habitable rooms or blank walls
+▪ A minimum of 12 metres between buildings within the development site where habitable rooms face other habitable rooms
+
+▪ A minimum of 9m between buildings within the development site where habitable rooms face non-habitable rooms or blank walls
+
+▪ A minimum of 3m metres between buildings within the development site where non-habitable rooms face other non-habitable rooms or blank walls
 
 ![Picture on page 17](images/section-04-development-in-residential-areas-page-17-13.gif)
 

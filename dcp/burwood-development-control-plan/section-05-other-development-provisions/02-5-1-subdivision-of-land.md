@@ -12,7 +12,13 @@ In calculating lot size, the access handle for hatchet-shaped allotments is excl
 
 The following controls apply in the R1, R2 and R3 Residential zones:
 
-All lots must have frontage to a street frontage to a lane alone is not accepted. The minimum width of a lot at the street frontage is 12m, or in the case of a hatchet-shaped lot, the minimum width of the main body of a lot (excluding the access handle) is 12m. The access handle of hatchet-shaped lots must have a minimum width of 2.5m. Lots should generally be regular in shape (i.e. rectangular). Boundaries that kink or dogleg around structures, or result in impractical spaces, shall be avoided.
+▪ All lots must have frontage to a street frontage to a lane alone is not accepted.
+
+▪ The minimum width of a lot at the street frontage is 12m, or in the case of a hatchet-shaped lot, the minimum width of the main body of a lot (excluding the access handle) is 12m.
+
+▪ The access handle of hatchet-shaped lots must have a minimum width of 2.5m.
+
+▪ Lots should generally be regular in shape (i.e. rectangular). Boundaries that kink or dogleg around structures, or result in impractical spaces, shall be avoided.
 
 #### Advisory Note:
 

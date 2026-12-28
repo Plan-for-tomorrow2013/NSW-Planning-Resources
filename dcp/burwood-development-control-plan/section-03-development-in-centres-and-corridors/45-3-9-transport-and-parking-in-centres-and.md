@@ -6,7 +6,7 @@ authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9
 ---
 ### 3.9 Transport and Parking in Centres and Corridors
 
-Vehicular access is severely constrained, e.g. the site only has frontage to Classified road.
+▪ Vehicular access is severely constrained, e.g. the site only has frontage to Classified road.
 
 It is the responsibility of the applicant to demonstrate that one or more of the above features applies and that redevelopment or the change of use is unlikely to be viable economically if parking requirements are applied strictly.
 

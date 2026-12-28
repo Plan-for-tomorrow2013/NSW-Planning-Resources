@@ -34,4 +34,8 @@ Fences and Walls
 
 P28 The design and materials of fences and walls must be sympathetic to the streetscape, visually attractive and complement landscape elements.
 
-P29 The height (as measured from the public footpath side) of the front fencing must be: Not higher than 1.2 metres above ground level (existing), and with a maximum solid base component of 0.9 metres high. Not higher than 1.5 metres above ground level (existing) if the fence follows a sloping site and is stepped to accommodate the fall in the land, and with a maximum solid base component of 1m high.
+P29 The height (as measured from the public footpath side) of the front fencing must be:
+
+▪ Not higher than 1.2 metres above ground level (existing), and with a maximum solid base component of 0.9 metres high.
+
+▪ Not higher than 1.5 metres above ground level (existing) if the fence follows a sloping site and is stepped to accommodate the fall in the land, and with a maximum solid base component of 1m high.

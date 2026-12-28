@@ -34,4 +34,28 @@ P7 Canopy trees must be provided at the rate of 1 per 30 sq metres of landscaped
 
 P8 Development which requires a setback from the street front boundary, in a landscaped front setting, that is less than 6 metres, are to plant trees from the following list:
 
-Callistemon viminalis ‘Hannah Ray’ Callistemon ‘Kings Park Special’ Callistemon citrinus Buckinghamia celsissima Bauhinia variegate Albizia julibrissin Backhousia citriodora Lagerstroemia indica Leptospermum petersonii Gordonia axillaris Melaleuca ‘Revolution Green’ Tristaniopsis laurina Photinia x fraseri
+▪ Callistemon viminalis ‘Hannah Ray’
+
+▪ Callistemon ‘Kings Park Special’
+
+▪ Callistemon citrinus
+
+▪ Buckinghamia celsissima
+
+▪ Bauhinia variegate
+
+▪ Albizia julibrissin
+
+▪ Backhousia citriodora
+
+▪ Lagerstroemia indica
+
+▪ Leptospermum petersonii
+
+▪ Gordonia axillaris
+
+▪ Melaleuca ‘Revolution Green’
+
+▪ Tristaniopsis laurina
+
+▪ Photinia x fraseri

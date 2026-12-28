@@ -36,6 +36,8 @@ P1 Basic parking requirement: Development in the R1, R2 and R3 zones must provid
 
 P2 Compliance with Australian Standards: The design and construction of on-site:
 
-Parking areas and parking spaces Service and loading/unloading areas Access to, from and within these facilities
+▪ Parking areas and parking spaces
 
-are to comply with the applicable Australian Standards. These Standards cover a range of technical requirements including design elements, dimensions, gradients,
+▪ Service and loading/unloading areas
+
+▪ Access to, from and within these facilities are to comply with the applicable Australian Standards. These Standards cover a range of technical requirements including design elements, dimensions, gradients,

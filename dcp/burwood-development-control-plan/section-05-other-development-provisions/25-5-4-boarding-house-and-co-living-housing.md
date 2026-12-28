@@ -6,7 +6,7 @@ authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9
 ---
 ### 5.4 Boarding House and Co-Living Housing
 
-Significant landscape features including trees and rock outcrops
+▪ Significant landscape features including trees and rock outcrops
 
 #### Private Open Space
 

@@ -2,7 +2,7 @@
 title: "4 Development Provisions for Residential Areas"
 document_id: burwood-development-control-plan/section-01-introduction/4-development-provisions-for-residential
 register_id: DCP-NSW-BURWOOD
-current_from: 2013-02-12
+current_from: 2013-03-01
 authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9/planning-and-building/burwood-development-control-plan-dcp.pdf"
 ---
 ## Part 4  Development Provisions for Residential Areas

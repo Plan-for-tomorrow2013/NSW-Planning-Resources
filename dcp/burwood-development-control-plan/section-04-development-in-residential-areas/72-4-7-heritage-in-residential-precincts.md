@@ -16,20 +16,12 @@ P21 Elaborate lych gates are uncommon features in Burwood and will generally onl
 
 #### Victorian Cast Iron Pickets and Gate
 
-![Picture on page 73](images/section-04-development-in-residential-areas-page-73-11.gif)
-
-> [Picture on page 73: a picture, saved as a picture (images/section-04-development-in-residential-areas-page-73-11.gif, 150 dpi).]
-
 #### Federation Bungalow Timber Palings and Gate
 
 #### Inter-War Bungalow Timber Paling Fence and Gate
 
 #### Examples of Fence and Gate Styles
 
-![Picture on page 73](images/section-04-development-in-residential-areas-page-73-15.gif)
+![Picture on page 73](images/section-04-development-in-residential-areas-page-73-14.gif)
 
-> [Picture on page 73: a picture, saved as a picture (images/section-04-development-in-residential-areas-page-73-15.gif, 150 dpi).]
-
-![Picture on page 73](images/section-04-development-in-residential-areas-page-73-16.gif)
-
-> [Picture on page 73: a picture, saved as a picture (images/section-04-development-in-residential-areas-page-73-16.gif, 150 dpi).]
+> [Picture on page 73: a picture, saved as a picture (images/section-04-development-in-residential-areas-page-73-14.gif, 150 dpi).]

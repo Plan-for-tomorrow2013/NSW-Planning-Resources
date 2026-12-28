@@ -16,6 +16,6 @@ Pedestrian Link between Hornsey Street and Clarendon Place
 
 P5 This pedestrian link must:
 
-Have a minimum width of 9 metres
+▪ Have a minimum width of 9 metres
 
-Be unobstructed by buildings and open to the sky for all of its width except where consent is given to the provision of awnings cantilevered from buildings located on land fronting the pedestrian link, and such awnings must not encroach on the width by more than 30%.
+▪ Be unobstructed by buildings and open to the sky for all of its width except where consent is given to the provision of awnings cantilevered from buildings located on land fronting the pedestrian link, and such awnings must not encroach on the width by more than 30%.

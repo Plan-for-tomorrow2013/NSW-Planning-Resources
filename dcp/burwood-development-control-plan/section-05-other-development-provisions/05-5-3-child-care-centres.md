@@ -22,7 +22,13 @@ Child care centres require both development consent from Council, and a licence 
 
 The steps in obtaining approval are as follows:
 
-Consultation with Council to determine requirements and community needs before selecting and purchasing a site or preparing plans. Applicants to consult with the applicable State Government agency to determine licensing requirements before selecting a site or preparing plans. At all times, the applicant is to refer to the specific controls and requirements of the Care and Protection Act and Regulation. Site selection, site analysis and plan preparation. Consider pre-lodgement meeting with Council prior to submitting DA. Submit a Development Application to Council, including the requirements identified in Section 5.3.6 – 5.3.7.
+▪ Consultation with Council to determine requirements and community needs before selecting and purchasing a site or preparing plans.
+
+▪ Applicants to consult with the applicable State Government agency to determine licensing requirements before selecting a site or preparing plans. At all times, the applicant is to refer to the specific controls and requirements of the Care and Protection Act and Regulation.
+
+▪ Site selection, site analysis and plan preparation. Consider pre-lodgement meeting with Council prior to submitting DA.
+
+▪ Submit a Development Application to Council, including the requirements identified in Section 5.3.6 – 5.3.7.
 
 #### State Government Licensing Requirements
 

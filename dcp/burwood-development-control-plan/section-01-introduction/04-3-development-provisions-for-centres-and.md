@@ -2,7 +2,7 @@
 title: "3 Development Provisions for Centres and Corridors"
 document_id: burwood-development-control-plan/section-01-introduction/3-development-provisions-for-centres-and
 register_id: DCP-NSW-BURWOOD
-current_from: 2013-02-12
+current_from: 2013-03-01
 authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9/planning-and-building/burwood-development-control-plan-dcp.pdf"
 ---
 ## Part 3  Development Provisions for Centres and Corridors

@@ -16,10 +16,20 @@ P5 Development within Residential Accommodation comprising more than 60 dwelling
 
 P6 When provided, breakout areas must ensure they:
 
-Are accessible to all residents; Incorporate natural light and ventilation; Provide appropriate furnishings, power outlets, and digital connectivity; and Are located to minimise noise conflicts with adjoining dwellings.
+• Are accessible to all residents;
+
+• Incorporate natural light and ventilation;
+
+• Provide appropriate furnishings, power outlets, and digital connectivity; and
+
+• Are located to minimise noise conflicts with adjoining dwellings.
 
 P7 Development within Residential Accommodation comprising more than 60 dwellings is encouraged to provide on-site exercise facilities such as gyms, fitness studios, or active recreation spaces.
 
 P8 When provided, exercise facilities must ensure they:
 
-Are designed with appropriate acoustic treatment to prevent noise transfer; Provide adequate ventilation and natural light; and Are accessible to all residents
+• Are designed with appropriate acoustic treatment to prevent noise transfer;
+
+• Provide adequate ventilation and natural light; and
+
+• Are accessible to all residents

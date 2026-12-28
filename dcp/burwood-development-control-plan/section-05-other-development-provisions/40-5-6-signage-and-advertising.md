@@ -6,7 +6,21 @@ authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9
 ---
 ### 5.6 Signage and Advertising
 
-Signage on awning extensions. Signage on window blinds or shutters. Fly or bill posters on public property. Large advertising balloons. Flashing, moving or running signs. Advertising on parked vehicles, trailers, shipping containers, whether or not registered, where the principal purpose is for advertising. Corporate colour schemes, comprising the painting of all, or large parts, of the building’s exterior, as such schemes generally obscure architectural features of the building. Signage with multiple contrasting colours or rainbow colours.
+▪ Signage on awning extensions.
+
+▪ Signage on window blinds or shutters.
+
+▪ Fly or bill posters on public property.
+
+▪ Large advertising balloons.
+
+▪ Flashing, moving or running signs.
+
+▪ Advertising on parked vehicles, trailers, shipping containers, whether or not registered, where the principal purpose is for advertising.
+
+▪ Corporate colour schemes, comprising the painting of all, or large parts, of the building’s exterior, as such schemes generally obscure architectural features of the building.
+
+▪ Signage with multiple contrasting colours or rainbow colours.
 
 P2 Signage should be of limited contrasting colours and proportional to the building and awning.
 

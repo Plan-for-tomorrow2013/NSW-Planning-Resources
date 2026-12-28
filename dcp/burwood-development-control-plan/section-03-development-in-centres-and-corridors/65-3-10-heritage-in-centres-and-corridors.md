@@ -10,11 +10,11 @@ authoritative_url: "https://www.burwood.nsw.gov.au/files/sharedassets/public/v/9
 
 P13 Development of a heritage property, or development in its vicinity, must:
 
-Provide an adequate area of land around the development to allow interpretation of the significant building or place.
+▪ Provide an adequate area of land around the development to allow interpretation of the significant building or place.
 
-Not detract from the setting of the heritage property.
+▪ Not detract from the setting of the heritage property.
 
-Retain and respect significant views/vistas from the public domain to a heritage property, as well as the views/vistas originating from the heritage property itself.
+▪ Retain and respect significant views/vistas from the public domain to a heritage property, as well as the views/vistas originating from the heritage property itself.
 
 #### Terrace Buildings
 

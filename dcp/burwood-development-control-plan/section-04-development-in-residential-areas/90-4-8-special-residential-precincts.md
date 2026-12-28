@@ -10,7 +10,13 @@ Landscaping/Gardens Details
 
 P49 A formal design is appropriate for front and side gardens viewed from the street, with landscape plans to demonstrate:
 
-well defined boundaries trimmed lawns (preferably buffalo or couch) edges and planting in neat beds shrubs and shade trees, as features, located to complement the setting of the dwelling house.
+▪ well defined boundaries
+
+▪ trimmed lawns (preferably buffalo or couch)
+
+▪ edges and planting in neat beds
+
+▪ shrubs and shade trees, as features, located to complement the setting of the dwelling house.
 
 ![Picture on page 91](images/section-04-development-in-residential-areas-page-91-10.gif)
 

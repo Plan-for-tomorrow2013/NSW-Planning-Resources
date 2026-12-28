@@ -30,6 +30,14 @@ P16 New roofs should be sympathetic to the design and details of the existing ho
 
 P17 The following are typical roof details:
 
-Slate and unglazed terracotta tiles. Terracotta ridge cappings and ornaments (crests, finials) replicating the originals for tile and slate roofs. Original gable ends may accommodate shingles or rendered brickwork, either stucco or roughcast patterns. Rafter ends to roof eaves should be exposed. Guttering of half-round or ogee profile, with round downpipes.
+▪ Slate and unglazed terracotta tiles.
+
+▪ Terracotta ridge cappings and ornaments (crests, finials) replicating the originals for tile and slate roofs.
+
+▪ Original gable ends may accommodate shingles or rendered brickwork, either stucco or roughcast patterns.
+
+▪ Rafter ends to roof eaves should be exposed.
+
+▪ Guttering of half-round or ogee profile, with round downpipes.
 
 P18 Skylights are not permitted to the main roof areas except on rear elevations where only one skylight per roof plane is permissible.
