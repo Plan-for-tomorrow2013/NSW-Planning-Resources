@@ -1,14 +1,14 @@
 {
  "feed_version": 1,
- "generated": "2026-12-28T16:07:37+13:00",
+ "generated": "2026-12-28T21:17:07+13:00",
  "master_folder": "00 NSW-Planning-Resources/dcp",
  "match_key": "MDPath",
- "entry_count": 932,
+ "entry_count": 969,
  "counts": {
-  "DCP": 37,
+  "DCP": 38,
   "Stand-alone plan": 3,
-  "Chapter": 780,
-  "Supporting guide": 89,
+  "Chapter": 815,
+  "Supporting guide": 90,
   "Retired (replaced)": 23
  },
  "issues": [],
@@ -1858,6 +1858,72 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/parramatta-development-control-plan-2023, parramatta-development-control-plan-2023"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014",
+   "Title": "DCP-NSW-PENRITH-2014",
+   "RowLevel": "DCP",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "DCP"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014, penrith-development-control-plan-2014"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "Part A Introduction and DCP Principles → part-a-introduction-and-dcp-principles/\nPart B1 Site Planning and Design → part-b1-site-planning-and-design/\nPart B10 Advertising and Signage → part-b10-advertising-and-signage/\nPart B11 Accessibility and Adaptability → part-b11-accessibility-and-adaptability/\nPart B2 Infrastructure → part-b2-infrastructure/\nPart B3 Subdivision → part-b3-subdivision/\nPart B4 Heritage and Archaeology → part-b4-heritage-and-archaeology/\nPart B5 Environmental Management → part-b5-environmental-management/\nPart B6 Waste Management → part-b6-waste-management/\nPart B7 Transport, Access and Parking → part-b7-transport-access-and-parking/\nPart B8 Public Domain → part-b8-public-domain/\nPart B9 Safety and Security → part-b9-safety-and-security/\nPart C1 Rural Land Uses → part-c1-rural-land-uses/\nPart C2 Residential Development → part-c2-residential-development/\nPart C3 Employment and non-residential uses → part-c3-employment-and-non-residential-uses/\nPart C4 Child care, Educational Establishments and Places of Public Worship → part-c4-child-care-educational-establishments-and-places-o/\nPart D1 Caddens → part-d1-caddens/\nPart D10 Orchard Hills → part-d10-orchard-hills/\nPart D11 Penrith → part-d11-penrith/\nPart D12 Penrith Health and Education Precinct → part-d12-penrith-health-and-education-precinct/\nPart D13 Riverlink Precinct → part-d13-riverlink-precinct/\nPart D14 St Clair → part-d14-st-clair/\nPart D15 St Marys → part-d15-st-marys/\nPart D17 Orchard Hills North → part-d17-orchard-hills-north/\nPart D2 Claremont Meadows Stage 2 → part-d2-claremont-meadows-stage-2/\nPart D3 Cranebrook → part-d3-cranebrook/\nPart D4 Emu Heights – Blue Mountains Eastern Escarpment → part-d4-emu-heights-blue-mountains-eastern-escarpment/\nPart D5 Emu Plains → part-d5-emu-plains/\nPart D6 Erskine Business Park → part-d6-erskine-business-park/\nPart D7 Glenmore Park – Part A Glenmore Park Stage 1 → part-d7-glenmore-park-part-a-glenmore-park-stage-1/\nPart D7 Glenmore Park – Part B Glenmore Park Stage 2 → part-d7-glenmore-park-part-b-glenmore-park-stage-2/\nPart D7 Glenmore Park – Part C Glenmore Park Stage 3 → part-d7-glenmore-park-part-c-glenmore-park-stage-3/\nPart D8 Kingswood → part-d8-kingswood/\nPart D9 Mulgoa Valley → part-d9-mulgoa-valley/\nPart E1 Appendices → part-e1-appendices/\nGuidelines for Waste Infrastructure → supporting-guides/guidelines-for-waste-infrastructure/"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · master status: Check · current_from '2026-10' not a full date · 36 chapter(s) published, 1 waiting for check."
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/building-development/planning-zoning/planning-controls/development-control-plans"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014, penrith-development-control-plan-2014"
     }
    ]
   },
@@ -44246,6 +44312,2456 @@
    ]
   },
   {
+   "MDPath": "penrith-development-control-plan-2014/part-a-introduction-and-dcp-principles",
+   "Title": "DCP-NSW-PENRITH-2014--PART-A-INTRODUCTION-AND-DCP-PRINCIPLES",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part A Introduction and DCP Principles",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part A Introduction and DCP Principles"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-a-introduction-and-dcp-principles, part-a-introduction-and-dcp-principles"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-a-introduction-and-dcp-principles"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2015-04-17"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 What is the name of this document? → 01-what-is-the-name-of-this-document.md\n2 What does Penrith DCP seek to achieve? → 02-what-does-penrith-dcp-seek-to-achieve.md\n3 Where does Penrith DCP apply? → 03-where-does-penrith-dcp-apply.md\n4 Relationship of the Penrith DCP to the LEP and other plans and policies → 04-relationship-of-the-penrith-dcp-to-the.md\n5 Repeal of plans → 05-repeal-of-plans.md\n6 How is the Penrith DCP structured? → 06-how-is-the-penrith-dcp-structured.md\n7 Where do I find the relevant controls? → 07-where-do-i-find-the-relevant-controls.md\n8 What is the date of commencement for Penrith DCP? → 08-what-is-the-date-of-commencement-for.md\n9 Background → 09-background.md\n10 Principles → 10-principles.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/part_a_-_introduction.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-a-introduction-and-dcp-principles, part-a-introduction-and-dcp-principles"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-b1-site-planning-and-design",
+   "Title": "DCP-NSW-PENRITH-2014--PART-B1-SITE-PLANNING-AND-DESIGN",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part B1 Site Planning and Design",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part B1 Site Planning and Design"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b1-site-planning-and-design, part-b1-site-planning-and-design"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-b1-site-planning-and-design"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "B1 Site planning and design → 01-b1-site-planning-and-design.md\n1 Introduction → 02-1-introduction.md\n2 Site planning → 03-2-site-planning.md\n2.1 Site analysis → 04-2-1-site-analysis.md\n2.2 Key areas with scenic and landscape values → 05-2-2-key-areas-with-scenic-and-landscape.md\n3 Design principles → 06-3-design-principles.md\n3.1 Building form – height, bulk and scale → 07-3-1-building-form-height-bulk-and-scale.md\n3.2 Responding to the site’s topography and landform → 08-3-2-responding-to-the-site-s-topography-and.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/b01_-_site_planning_and_design.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b1-site-planning-and-design, part-b1-site-planning-and-design"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-b10-advertising-and-signage",
+   "Title": "DCP-NSW-PENRITH-2014--PART-B10-ADVERTISING-AND-SIGNAGE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part B10 Advertising and Signage",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part B10 Advertising and Signage"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b10-advertising-and-signage, part-b10-advertising-and-signage"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-b10-advertising-and-signage"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "B10 Advertising and Signage → 01-b10-advertising-and-signage.md\n1 Introduction → 02-1-introduction.md\n2 General requirements for signs → 03-2-general-requirements-for-signs.md\n3 Signs in the vicinity of heritage items → 04-3-signs-in-the-vicinity-of-heritage-items.md\n4 Residential, Rural and Environmental Zones (C3 and C4) → 05-4-residential-rural-and-environmental.md\n5 Commercial, mixed use and industrial zones → 06-5-commercial-mixed-use-and-industrial.md\n6 Open space zones (public and private recreation) → 07-6-open-space-zones-public-and-private.md\n7 Special event advertising → 08-7-special-event-advertising.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "mixed use development, commercial premises, industries, signage, rural land uses, heritage items and conservation areas"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/b10_-_advertising_and_signage.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b10-advertising-and-signage, part-b10-advertising-and-signage"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-b11-accessibility-and-adaptability",
+   "Title": "DCP-NSW-PENRITH-2014--PART-B11-ACCESSIBILITY-AND-ADAPTABILITY",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part B11 Accessibility and Adaptability",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part B11 Accessibility and Adaptability"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b11-accessibility-and-adaptability, part-b11-accessibility-and-adaptability"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-b11-accessibility-and-adaptability"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "B11 Accessibility and adaptability → 01-b11-accessibility-and-adaptability.md\n1 Maximising accessibility and adaptability → 02-1-maximising-accessibility-and.md\n2 Adult change facilities → 03-2-adult-change-facilities.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/b11_-_accessibility_and_adaptability.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b11-accessibility-and-adaptability, part-b11-accessibility-and-adaptability"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-b2-infrastructure",
+   "Title": "DCP-NSW-PENRITH-2014--PART-B2-INFRASTRUCTURE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part B2 Infrastructure",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part B2 Infrastructure"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b2-infrastructure, part-b2-infrastructure"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-b2-infrastructure"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "B2 Infrastructure → 01-b2-infrastructure.md\n1 Introduction and background → 02-1-introduction-and-background.md\n2 Location of easements for infrastructure → 03-2-location-of-easements-for-infrastructure.md\n3 Utilities and service provision → 04-3-utilities-and-service-provision.md\n4 On site sewage management → 05-4-on-site-sewage-management.md\n5 Engineering works and construction standards → 06-5-engineering-works-and-construction.md\n6 Development adjacent to the WaterNSW controlled areas – the Warragamba Pipelines → 07-6-development-adjacent-to-the-waternsw.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/b02_-_infrastructure.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b2-infrastructure, part-b2-infrastructure"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-b3-subdivision",
+   "Title": "DCP-NSW-PENRITH-2014--PART-B3-SUBDIVISION",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part B3 Subdivision",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part B3 Subdivision"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b3-subdivision, part-b3-subdivision"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-b3-subdivision"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "B3 Subdivision → 01-b3-subdivision.md\n1 Background → 02-1-background.md\n2 General subdivision requirements → 03-2-general-subdivision-requirements.md\n3 Rural subdivision → 04-3-rural-subdivision.md\n4 Residential subdivision → 05-4-residential-subdivision.md\n4.1 Allotment orientation → 06-4-1-allotment-orientation.md\n4.2 Site frontage → 07-4-2-site-frontage.md\n4.3 Allotment dimensions → 08-4-3-allotment-dimensions.md\n4.4 Road network → 09-4-4-road-network.md\n4.5 Road design and construction → 10-4-5-road-design-and-construction.md\n4.6 Landscaping and site design → 11-4-6-landscaping-and-site-design.md\n4.7 Services → 12-4-7-services.md\n4.8 Drainage → 13-4-8-drainage.md\n4.9 Public open space → 14-4-9-public-open-space.md\n4.10 Environmental site management → 15-4-10-environmental-site-management.md\n5 Industrial subdivision → 16-5-industrial-subdivision.md\n5.1 Subdivision – lot standards → 17-5-1-subdivision-lot-standards.md\n5.2 Subdivision – access roads → 18-5-2-subdivision-access-roads.md\n5.3 Subdivision – other requirements → 19-5-3-subdivision-other-requirements.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "industries, rural land uses, subdivision, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/b03_-_subdivision.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b3-subdivision, part-b3-subdivision"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-b4-heritage-and-archaeology",
+   "Title": "DCP-NSW-PENRITH-2014--PART-B4-HERITAGE-AND-ARCHAEOLOGY",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part B4 Heritage and Archaeology",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part B4 Heritage and Archaeology"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b4-heritage-and-archaeology, part-b4-heritage-and-archaeology"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-b4-heritage-and-archaeology"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "B4 Heritage and archaeology → 01-b4-heritage-and-archaeology.md\n1 Introduction → 02-1-introduction.md\n2 European heritage → 03-2-european-heritage.md\n2.1 Determining the impact of heritage significance → 04-2-1-determining-the-impact-of-heritage.md\n2.2 Heritage items → 05-2-2-heritage-items.md\n2.3 Heritage conservation areas → 06-2-3-heritage-conservation-areas.md\n2.4 Design guidelines → 07-2-4-design-guidelines.md\n2.5 Development in the vicinity of a Heritage item or conservation area → 08-2-5-development-in-the-vicinity-of-a.md\n2.6 Archaeological sites → 09-2-6-archaeological-sites.md\n2.7 Potential heritage items → 10-2-7-potential-heritage-items.md\n2.8 Demolition → 11-2-8-demolition.md\n2.9 Archival recording → 12-2-9-archival-recording.md\n2.10 Business, office and retail buildings → 13-2-10-business-office-and-retail-buildings.md\n2.11 Conservation incentives and fee concessions → 14-2-11-conservation-incentives-and-fee.md\n3 Aboriginal culture and heritage → 15-3-aboriginal-culture-and-heritage.md\n4 Significant trees and gardens → 16-4-significant-trees-and-gardens.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "retail premises, office premises, business premises, heritage items and conservation areas, demolition, trees"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/b04_-_heritage_and_archaeology.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b4-heritage-and-archaeology, part-b4-heritage-and-archaeology"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-b5-environmental-management",
+   "Title": "DCP-NSW-PENRITH-2014--PART-B5-ENVIRONMENTAL-MANAGEMENT",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part B5 Environmental Management",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part B5 Environmental Management"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b5-environmental-management, part-b5-environmental-management"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-b5-environmental-management"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "B5 Environmental → 01-b5-environmental.md\n1.1 Preservation of trees and vegetation Introduction → 02-1-1-preservation-of-trees-and-vegetation.md\n1.2 Biodiversity corridors and areas of remnant native vegetation in non-urban areas → 03-1-2-biodiversity-corridors-and-areas-of.md\n1.3 Bushfire management → 04-1-3-bushfire-management.md\n2 Water management → 05-2-water-management.md\n2.1 The water cycle/water conservation → 06-2-1-the-water-cycle-water-conservation.md\n2.2 Catchment management and water quality → 07-2-2-catchment-management-and-water-quality.md\n2.2.1 Water conservation → 08-2-2-1-water-conservation.md\n2.2.2 Stormwater Quality → 09-2-2-2-stormwater-quality.md\n2.2.3 Stormwater quantity – Stream forming flows → 10-2-2-3-stormwater-quantity-stream-forming-flows.md\n2.3 Watercourses, wetlands and riparian corridors → 11-2-3-watercourses-wetlands-and-riparian.md\n2.4 Groundwater → 12-2-4-groundwater.md\n2.5 Flood planning → 13-2-5-flood-planning.md\n2.6 Stormwater management and drainage → 14-2-6-stormwater-management-and-drainage.md\n2.6 Water retention basins/dams → 15-2-6-water-retention-basins-dams.md\n2.7 Rainwater/storage tanks → 16-2-7-rainwater-storage-tanks.md\n3 Land management → 17-3-land-management.md\n3.1 Site stability and earthworks → 18-3-1-site-stability-and-earthworks.md\n3.2 Landfill → 19-3-2-landfill.md\n3.3 Erosion and sedimentation → 20-3-3-erosion-and-sedimentation.md\n3.4 Contaminated lands → 21-3-4-contaminated-lands.md\n3.4.1 Preventing contamination → 22-3-4-1-preventing-contamination.md\n3.4.2 Triggers for contamination investigation → 23-3-4-2-triggers-for-contamination-investigation.md\n3.4.3 Stages of contamination investigation → 24-3-4-3-stages-of-contamination-investigation.md\n3.4.4 Site audit → 25-3-4-4-site-audit.md\n3.4.5 Remediation procedures → 26-3-4-5-remediation-procedures.md\n3.4.6 Clean up notices → 27-3-4-6-clean-up-notices.md\n3.4.7 Council records and community information → 28-3-4-7-council-records-and-community.md\n3.5 Salinity → 29-3-5-salinity.md\n4 Noise and vibration → 30-4-noise-and-vibration.md\n4.1 Road traffic noise → 31-4-1-road-traffic-noise.md\n4.2 Rail traffic noise and vibration → 32-4-2-rail-traffic-noise-and-vibration.md\n4.3 Aircraft noise → 33-4-3-aircraft-noise.md\n4.4 Industrial and commercial development → 34-4-4-industrial-and-commercial-development.md\n4.5 Rural development → 35-4-5-rural-development.md\n4.6 Open air entertainment → 36-4-6-open-air-entertainment.md\n4.6 Vibration and blasting → 37-4-6-vibration-and-blasting.md\n5 Urban heat management → 38-5-urban-heat-management.md\n5.1.1 Landscape Design → 39-5-1-1-landscape-design.md\n5.1.2 Green roofs and walls → 40-5-1-2-green-roofs-and-walls.md\n5.1.3 Soil volumes → 41-5-1-3-soil-volumes.md\n5.1.4 Tree planting specifications → 42-5-1-4-tree-planting-specifications.md\n5.1.5 Irrigation → 43-5-1-5-irrigation.md\n5.1.6 Cooling with water → 44-5-1-6-cooling-with-water.md\n5.1.7 Street trees → 45-5-1-7-street-trees.md\n5.2 Cool colours and materials → 46-5-2-cool-colours-and-materials.md\n5.3 Cooling through building design → 47-5-3-cooling-through-building-design.md\n5.4 Optimising mechanical heating and cooling → 48-5-4-optimising-mechanical-heating-and.md\n6 Landscape design → 49-6-landscape-design.md\n6.1 Development Process → 50-6-1-development-process.md\n6.2 Protection of the environment → 51-6-2-protection-of-the-environment.md\n6.3 Neighbourhood amenity and character → 52-6-3-neighbourhood-amenity-and-character.md\n6.4 Site amenity → 53-6-4-site-amenity.md\n6.5 Construction → 54-6-5-construction.md\n7 Application of certification systems and energy efficient design → 55-7-application-of-certification-systems-and.md\n7.1 Built Form - Energy Efficiency and Conservation → 56-7-1-built-form-energy-efficiency-and.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "commercial premises, industries, rural land uses, landscaping, trees, stormwater, flood-prone land, bushfire-prone land, contaminated land, landfill, noise"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/b05_-_environmental.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b5-environmental-management, part-b5-environmental-management"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-b6-waste-management",
+   "Title": "DCP-NSW-PENRITH-2014--PART-B6-WASTE-MANAGEMENT",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part B6 Waste Management",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part B6 Waste Management"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b6-waste-management, part-b6-waste-management"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-b6-waste-management"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "B6 Waste management → 01-b6-waste-management.md\n1 Background → 02-1-background.md\n2 Waste Management Plan → 03-2-waste-management-plan.md\n3 Residential development → 04-3-residential-development.md\n4 Mixed use development → 05-4-mixed-use-development.md\n5 Industrial, commercial and non-residential → 06-5-industrial-commercial-and-non.md\n6 General Controls → 07-6-general-controls.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "mixed use development, commercial premises, industries, waste management"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/b06_-_waste_management.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b6-waste-management, part-b6-waste-management"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-b7-transport-access-and-parking",
+   "Title": "DCP-NSW-PENRITH-2014--PART-B7-TRANSPORT-ACCESS-AND-PARKING",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part B7 Transport, Access and Parking",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part B7 Transport, Access and Parking"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b7-transport-access-and-parking, part-b7-transport-access-and-parking"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-b7-transport-access-and-parking"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "B7 Transport, Access and Parking → 01-b7-transport-access-and-parking.md\n1 Introduction → 02-1-introduction.md\n2 Transport and land use → 03-2-transport-and-land-use.md\n3 Traffic management and safety → 04-3-traffic-management-and-safety.md\n4 Key transport corridors → 05-4-key-transport-corridors.md\n5 Roads → 06-5-roads.md\n6.1 Parking → 07-6-1-parking.md\n6.2 Access and driveways → 08-6-2-access-and-driveways.md\n7 Pedestrian connections → 09-7-pedestrian-connections.md\n8 Bicycle facilities → 10-8-bicycle-facilities.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "car parking"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/b07_-_transport_access_and_parking.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b7-transport-access-and-parking, part-b7-transport-access-and-parking"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-b8-public-domain",
+   "Title": "DCP-NSW-PENRITH-2014--PART-B8-PUBLIC-DOMAIN",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part B8 Public Domain",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part B8 Public Domain"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b8-public-domain, part-b8-public-domain"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-b8-public-domain"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "B8 Public domain → 01-b8-public-domain.md\n1 Introduction → 02-1-introduction.md\n2 Pedestrian amenity → 03-2-pedestrian-amenity.md\n2.1 Active Street Frontage and Address → 04-2-1-active-street-frontage-and-address.md\n2.2 Permeability → 05-2-2-permeability.md\n2.3 Awnings → 06-2-3-awnings.md\n2.4 Landscape in the public domain and street tree planting → 07-2-4-landscape-in-the-public-domain-and.md\n3 Street furniture → 08-3-street-furniture.md\n4 Lighting → 09-4-lighting.md\n5 Outdoor dining and trading areas → 10-5-outdoor-dining-and-trading-areas.md\n5.1 Outdoor dining or trading area → 11-5-1-outdoor-dining-or-trading-area.md\n5.2 Outdoor dining areas → 12-5-2-outdoor-dining-areas.md\n5.3 Outdoor trading areas → 13-5-3-outdoor-trading-areas.md\n6 Public Art → 14-6-public-art.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "outdoor dining, landscaping, trees"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/b08_-_public_domain.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b8-public-domain, part-b8-public-domain"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-b9-safety-and-security",
+   "Title": "DCP-NSW-PENRITH-2014--PART-B9-SAFETY-AND-SECURITY",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part B9 Safety and Security",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part B9 Safety and Security"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b9-safety-and-security, part-b9-safety-and-security"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-b9-safety-and-security"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "B9 Safety and Security → 01-b9-safety-and-security.md\n1 Introduction → 02-1-introduction.md\n2 Principles → 03-2-principles.md\n3.1 Lighting → 04-3-1-lighting.md\n3.2 Fencing → 05-3-2-fencing.md\n3.3 Car parking → 06-3-3-car-parking.md\n3.4 Entrapment spots and blind corners → 07-3-4-entrapment-spots-and-blind-corners.md\n3.5 Landscaping → 08-3-5-landscaping.md\n3.6 Communal/public areas → 09-3-6-communal-public-areas.md\n3.7 Movement predictors → 10-3-7-movement-predictors.md\n3.8 Entrances → 11-3-8-entrances.md\n3.9 Site building and layout → 12-3-9-site-building-and-layout.md\n3.10 Business identification → 13-3-10-business-identification.md\n3.11 Security → 14-3-11-security.md\n3.12 Ownership and space management → 15-3-12-ownership-and-space-management.md\n3.13 Way finding / finding help → 16-3-13-way-finding-finding-help.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "business premises, car parks, car parking, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/b09_-_safety_and_security.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-b9-safety-and-security, part-b9-safety-and-security"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-c1-rural-land-uses",
+   "Title": "DCP-NSW-PENRITH-2014--PART-C1-RURAL-LAND-USES",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part C1 Rural Land Uses",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part C1 Rural Land Uses"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-c1-rural-land-uses, part-c1-rural-land-uses"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-c1-rural-land-uses"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "C1 Rural Land Uses → 01-c1-rural-land-uses.md\n1 Introduction → 02-1-introduction.md\n2 Rural Character → 03-2-rural-character.md\n3 Rural dwellings and outbuildings → 04-3-rural-dwellings-and-outbuildings.md\n3.1 Siting and orientation of dwellings and outbuildings → 05-3-1-siting-and-orientation-of-dwellings-and.md\n3.2 Setbacks and building separations → 06-3-2-setbacks-and-building-separations.md\n3.3 Site coverage, bulk and massing → 07-3-3-site-coverage-bulk-and-massing.md\n3.4 Height, scale and design → 08-3-4-height-scale-and-design.md\n3.5 Dual occupancy dwellings → 09-3-5-dual-occupancy-dwellings.md\n3.6 Secondary dwellings → 10-3-6-secondary-dwellings.md\n3.7 Materials and colours → 11-3-7-materials-and-colours.md\n3.8 Land in the vicinity of second Sydney Airport → 12-3-8-land-in-the-vicinity-of-second-sydney.md\n4 Farm buildings → 13-4-farm-buildings.md\n4.1 Siting and orientation → 14-4-1-siting-and-orientation.md\n4.2 Floor space, height and design → 15-4-2-floor-space-height-and-design.md\n4.3 Materials and colours → 16-4-3-materials-and-colours.md\n5 Agricultural Development → 17-5-agricultural-development.md\n5.1 General objectives → 18-5-1-general-objectives.md\n5.2 Extensive agriculture → 19-5-2-extensive-agriculture.md\n5.3 Intensive livestock agriculture → 20-5-3-intensive-livestock-agriculture.md\n5.4 Poultry farms, piggeries, feedlots and dairies → 21-5-4-poultry-farms-piggeries-feedlots-and.md\n5.5 Animal Boarding or Training Establishments → 22-5-5-animal-boarding-or-training.md\n5.6 Aquaculture → 23-5-6-aquaculture.md\n5.7 Horticulture → 24-5-7-horticulture.md\n6 Non-Agricultural Development → 25-6-non-agricultural-development.md\n6.1 Rural Amenity and Design → 26-6-1-rural-amenity-and-design.md\n6.2 Home Businesses and Home Industries → 27-6-2-home-businesses-and-home-industries.md\n6.3 Tourist and Visitor Accommodation → 28-6-3-tourist-and-visitor-accommodation.md\n6.4 Rural Industries → 29-6-4-rural-industries.md\n6.5 Retail Premises → 30-6-5-retail-premises.md\n6.6 Truck Parking Areas → 31-6-6-truck-parking-areas.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "secondary dwellings, dual occupancies, home businesses, home industries, tourist and visitor accommodation, retail premises, business premises, car parking, animal boarding or training establishments, agriculture, rural land uses"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/c1_rural_land_uses.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-c1-rural-land-uses, part-c1-rural-land-uses"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-c2-residential-development",
+   "Title": "DCP-NSW-PENRITH-2014--PART-C2-RESIDENTIAL-DEVELOPMENT",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part C2 Residential Development",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part C2 Residential Development"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-c2-residential-development, part-c2-residential-development"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-c2-residential-development"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Single dwellings → 01-single-dwellings.md\n1.1 Residential character → 02-1-1-residential-character.md\n1.2 Setbacks and building envelope → 03-1-2-setbacks-and-building-envelope.md\n1.3 Development on sloping land → 04-1-3-development-on-sloping-land.md\n1.4 Landscaped area → 05-1-4-landscaped-area.md\n1.5 Building design/site works → 06-1-5-building-design-site-works.md\n1.6 Solar planning → 07-1-6-solar-planning.md\n1.7 Garden design and fences → 08-1-7-garden-design-and-fences.md\n1.8 Significant landscapes → 09-1-8-significant-landscapes.md\n1.9 Significant townscape → 10-1-9-significant-townscape.md\n2 Dual occupancies → 11-2-dual-occupancies.md\n2.1 Residential character → 12-2-1-residential-character.md\n2.2 Preferred configuration for dual occupancy development → 13-2-2-preferred-configuration-for-dual.md\n2.3 Alternative configuration for dual occupancy development → 14-2-3-alternative-configuration-for-dual.md\n2.4 Urban form → 15-2-4-urban-form.md\n2.5 Front and rear setbacks → 16-2-5-front-and-rear-setbacks.md\n2.6 Building envelope and side setbacks → 17-2-6-building-envelope-and-side-setbacks.md\n2.7 Driveways and parking areas → 18-2-7-driveways-and-parking-areas.md\n2.8 Landscape area → 19-2-8-landscape-area.md\n2.9 Solar planning → 20-2-9-solar-planning.md\n2.10 Significant landscape and townscapes → 21-2-10-significant-landscape-and-townscapes.md\n2.11 Corner sites and park frontages → 22-2-11-corner-sites-and-park-frontages.md\n2.12 Building design → 23-2-12-building-design.md\n2.13 Energy efficiency → 24-2-13-energy-efficiency.md\n2.14 Design of dwellings and private courtyards → 25-2-14-design-of-dwellings-and-private.md\n2.15 Garage design → 26-2-15-garage-design.md\n2.16 Garden design → 27-2-16-garden-design.md\n2.17 Paving design → 28-2-17-paving-design.md\n2.18 Fences and retaining walls → 29-2-18-fences-and-retaining-walls.md\n2.19 Visual and acoustic privacy and outlook → 30-2-19-visual-and-acoustic-privacy-and-outlook.md\n2.20 Safety and Security → 31-2-20-safety-and-security.md\n2.21 Access and Adaptability → 32-2-21-access-and-adaptability.md\n2.22 Storage and Services → 33-2-22-storage-and-services.md\n3 Secondary dwellings → 34-3-secondary-dwellings.md\n3.1 General → 35-3-1-general.md\n3.2 Site coverage → 36-3-2-site-coverage.md\n3.3 Siting and design → 37-3-3-siting-and-design.md\n3.4 Private open space → 38-3-4-private-open-space.md\n3.5 Design and materials → 39-3-5-design-and-materials.md\n3.6 Facilities → 40-3-6-facilities.md\n4 Multi dwelling housing → 41-4-multi-dwelling-housing.md\n4.1 Residential character → 42-4-1-residential-character.md\n4.2 Preferred configuration of new dwellings → 43-4-2-preferred-configuration-of-new-dwellings.md\n4.3 Development site → 44-4-3-development-site.md\n4.4 Urban form → 45-4-4-urban-form.md\n4.5 Front and rear setbacks → 46-4-5-front-and-rear-setbacks.md\n4.6 Building envelope and side setbacks → 47-4-6-building-envelope-and-side-setbacks.md\n4.7 Driveways and parking areas → 48-4-7-driveways-and-parking-areas.md\n4.8 Landscaped area → 49-4-8-landscaped-area.md\n4.9 Solar Planning → 50-4-9-solar-planning.md\n4.10 Significant townscapes and landscapes → 51-4-10-significant-townscapes-and-landscapes.md\n4.11 Corner sites and park frontages → 52-4-11-corner-sites-and-park-frontages.md\n4.12 Building design → 53-4-12-building-design.md\n4.13 Energy efficiency → 54-4-13-energy-efficiency.md\n4.14 Design of dwellings and private courtyards → 55-4-14-design-of-dwellings-and-private.md\n4.15 Garage design → 56-4-15-garage-design.md\n4.16 Garden design → 57-4-16-garden-design.md\n4.17 Paving design → 58-4-17-paving-design.md\n4.18 Fences and retaining walls → 59-4-18-fences-and-retaining-walls.md\n4.19 Visual and acoustic privacy and outlook → 60-4-19-visual-and-acoustic-privacy-and-outlook.md\n4.20 Safety and security → 61-4-20-safety-and-security.md\n4.21 Accessibility and adaptability → 62-4-21-accessibility-and-adaptability.md\n4.22 Storage and services → 63-4-22-storage-and-services.md\n5 Residential flat buildings → 64-5-residential-flat-buildings.md\n5.1 Residential Character → 65-5-1-residential-character.md\n5.2 Preferred configuration for residential flat buildings → 66-5-2-preferred-configuration-for-residential.md\n5.3 The development site → 67-5-3-the-development-site.md\n5.4 Urban form → 68-5-4-urban-form.md\n5.5 Landscaped area → 69-5-5-landscaped-area.md\n5.6 Front and rear setbacks → 70-5-6-front-and-rear-setbacks.md\n5.7 Side setbacks → 71-5-7-side-setbacks.md\n5.8 Visual and acoustic privacy and outlook → 72-5-8-visual-and-acoustic-privacy-and-outlook.md\n5.9 Solar planning → 73-5-9-solar-planning.md\n5.10 Significant townscapes and landscapes → 74-5-10-significant-townscapes-and-landscapes.md\n5.11 Corner sites and park frontages → 75-5-11-corner-sites-and-park-frontages.md\n5.12 Building design → 76-5-12-building-design.md\n5.13 Energy efficiency → 77-5-13-energy-efficiency.md\n5.14 Design of dwellings and private courtyards → 78-5-14-design-of-dwellings-and-private.md\n5.15 Garages → 79-5-15-garages.md\n5.16 Garden design → 80-5-16-garden-design.md\n5.17 Paving design → 81-5-17-paving-design.md\n5.18 Fences and retaining walls → 82-5-18-fences-and-retaining-walls.md\n5.19 Safety and security → 83-5-19-safety-and-security.md\n5.20 Accessibility and adaptability → 84-5-20-accessibility-and-adaptability.md\n5.21 Storage and services → 85-5-21-storage-and-services.md\n6 Boarding houses → 86-6-boarding-houses.md\n6.1 Local Character → 87-6-1-local-character.md\n6.2 Built form, street impact and appearance → 88-6-2-built-form-street-impact-and-appearance.md\n6.3 Compatibility with street in the front setback → 89-6-3-compatibility-with-street-in-the-front.md\n6.4 Tenant amenity, safety and privacy → 90-6-4-tenant-amenity-safety-and-privacy.md\n6.5 Visual and acoustic amenity impacts → 91-6-5-visual-and-acoustic-amenity-impacts.md\n6.6 Location → 92-6-6-location.md\n6.7 Plan of management → 93-6-7-plan-of-management.md\n7 Non-residential development → 94-7-non-residential-development.md\n8 Proposed road pattern designs → 95-8-proposed-road-pattern-designs.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "secondary dwellings, dual occupancies, multi dwelling housing, residential flat buildings, boarding houses, car parking, fences, landscaping, noise"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/c2_-_residential_development.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-c2-residential-development, part-c2-residential-development"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-c3-employment-and-non-residential-uses",
+   "Title": "DCP-NSW-PENRITH-2014--PART-C3-EMPLOYMENT-AND-NON-RESIDENTIAL-USES",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part C3 Employment and non-residential uses",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part C3 Employment and non-residential uses"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-c3-employment-and-non-residential-uses, part-c3-employment-and-non-residential-uses"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-c3-employment-and-non-residential-uses"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Bulky goods retailing → 01-bulky-goods-retailing.md\n2 Sex services premises → 02-sex-services-premises.md\n3 Restricted premises → 03-restricted-premises.md\n4 Industrial development → 04-industrial-development.md\n4.1 Key precincts → 05-4-1-key-precincts.md\n4.2 Building height → 06-4-2-building-height.md\n4.3 Building setbacks and landscape → 07-4-3-building-setbacks-and-landscape.md\n4.4 Building design → 08-4-4-building-design.md\n4.5 Storage of materials and chemicals → 09-4-5-storage-of-materials-and-chemicals.md\n4.6 Accessing and servicing the site → 10-4-6-accessing-and-servicing-the-site.md\n4.7 Fencing → 11-4-7-fencing.md\n4.8 Lighting → 12-4-8-lighting.md\n5 Health consulting rooms → 13-5-health-consulting-rooms.md\n6 Parent friendly amenities → 14-6-parent-friendly-amenities.md\n7 Vehicle repair stations → 15-7-vehicle-repair-stations.md\n8 Cemeteries, crematoria and funeral homes → 16-8-cemeteries-crematoria-and-funeral-homes.md\n9 Extractive industries → 17-9-extractive-industries.md\n10 Telecommunication facilities → 18-10-telecommunication-facilities.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "retail premises, industries, vehicle sales/repair, telecommunications facilities, health services facilities, sex services premises, extractive industries, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/c3_-_employment_and_non-residential_uses.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-c3-employment-and-non-residential-uses, part-c3-employment-and-non-residential-uses"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-c4-child-care-educational-establishments-and-places-o",
+   "Title": "DCP-NSW-PENRITH-2014--PART-C4-CHILD-CARE-EDUCATIONAL-ESTABLISHMENTS-AND-PLACES-O",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part C4 Child care, Educational Establishments and Places of Public Worship",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part C4 Child care, Educational Establishments and Places of Public Worship"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-c4-child-care-educational-establishments-and-places-o, part-c4-child-care-educational-establishments-and-places-o"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-c4-child-care-educational-establishments-and-places-o"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Child care centres → 01-child-care-centres.md\n1.1 Employment and Mixed Use zones → 02-1-1-employment-and-mixed-use-zones.md\n1.2 R5 Large Lot Residential and E4 Environmental Living zones → 03-1-2-r5-large-lot-residential-and-e4.md\n1.3 All other residential areas → 04-1-3-all-other-residential-areas.md\n1.4 Requirements for an additional private dwelling → 05-1-4-requirements-for-an-additional-private.md\n1.5 Out-of-School-Hours Care (OOSH) → 06-1-5-out-of-school-hours-care-oosh.md\n1.6 Lifting the Bar → 07-1-6-lifting-the-bar.md\n1.7 Consent and licensing requirements → 08-1-7-consent-and-licensing-requirements.md\n2 Educational Establishments → 09-2-educational-establishments.md\n2.1 Penrith Anglican College → 10-2-1-penrith-anglican-college.md\n3 Places of Public Worship → 11-3-places-of-public-worship.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "mixed use development, centre-based child care, educational establishments, schools, places of public worship"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/c5_-_child_care_educational_establishments_and_places_of_public_worship.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-c4-child-care-educational-establishments-and-places-o, part-c4-child-care-educational-establishments-and-places-o"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-d1-caddens",
+   "Title": "DCP-NSW-PENRITH-2014--PART-D1-CADDENS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part D1 Caddens",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part D1 Caddens"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d1-caddens, part-d1-caddens"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-d1-caddens"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "D1 Caddens → 01-d1-caddens.md\n1.1 Land to which this chapter applies → 02-1-1-land-to-which-this-chapter-applies.md\n1.2 Aims of this chapter → 03-1-2-aims-of-this-chapter.md\n1.3 General objectives → 04-1-3-general-objectives.md\n1.4 Other relevant parts of this DCP → 05-1-4-other-relevant-parts-of-this-dcp.md\n1.5 Other relevant sources of information → 06-1-5-other-relevant-sources-of-information.md\n1.6 Concept plans → 07-1-6-concept-plans.md\n2.1 Urban structure → 08-2-1-urban-structure.md\n2.2 Character area design principles → 09-2-2-character-area-design-principles.md\n2.3 Dwelling yield and diversity → 10-2-3-dwelling-yield-and-diversity.md\n3.1 Street network and design → 11-3-1-street-network-and-design.md\n3.2 Street furniture and public art → 12-3-2-street-furniture-and-public-art.md\n3.3 Pedestrian and cycle network → 13-3-3-pedestrian-and-cycle-network.md\n3.4 Public transport → 14-3-4-public-transport.md\n3.5 Open space, environmental conservation and landscape network → 15-3-5-open-space-environmental-conservation.md\n3.6 Biodiversity → 16-3-6-biodiversity.md\n3.7 Aboriginal and European heritage → 17-3-7-aboriginal-and-european-heritage.md\n3.8 Bushfire hazard management → 18-3-8-bushfire-hazard-management.md\n3.9 Water cycle management → 19-3-9-water-cycle-management.md\n3.10 Contamination management → 20-3-10-contamination-management.md\n3.11 Salinity management → 21-3-11-salinity-management.md\n4.1 Subdivision and neighbourhood design → 22-4-1-subdivision-and-neighbourhood-design.md\n4.2 Streetscape, feature elements and roof design → 23-4-2-streetscape-feature-elements-and-roof.md\n4.3 Dwelling height, massing and siting → 24-4-3-dwelling-height-massing-and-siting.md\n4.4 Building setbacks → 25-4-4-building-setbacks.md\n4.5 Development forms → 26-4-5-development-forms.md\n4.5 Private open space → 27-4-5-private-open-space.md\n4.6 Site cover and landscaped areas → 28-4-6-site-cover-and-landscaped-areas.md\n4.7 Fencing → 29-4-7-fencing.md\n4.8 Garages and access → 30-4-8-garages-and-access.md\n3.1 Visual privacy and acoustic amenity → 31-3-1-visual-privacy-and-acoustic-amenity.md\n3.2 Safety and surveillance → 32-3-2-safety-and-surveillance.md\n3.3 Sustainable building design → 33-3-3-sustainable-building-design.md\n4 The Precinct Centre → 34-4-the-precinct-centre.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "subdivision, heritage items and conservation areas, landscaping, bushfire-prone land, contaminated land, noise"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/d01_-_caddens_final.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d1-caddens, part-d1-caddens"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-d10-orchard-hills",
+   "Title": "DCP-NSW-PENRITH-2014--PART-D10-ORCHARD-HILLS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part D10 Orchard Hills",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part D10 Orchard Hills"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d10-orchard-hills, part-d10-orchard-hills"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-d10-orchard-hills"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "D10 Orchard Hills → 01-d10-orchard-hills.md\nD10 Orchard Hills → 02-d10-orchard-hills.md\n1 Siting and built form controls → 03-1-siting-and-built-form-controls.md\n2 Other relevant information → 04-2-other-relevant-information.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/d10_-_orchard_hills.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d10-orchard-hills, part-d10-orchard-hills"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-d11-penrith",
+   "Title": "DCP-NSW-PENRITH-2014--PART-D11-PENRITH",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part D11 Penrith",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part D11 Penrith"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d11-penrith, part-d11-penrith"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-d11-penrith"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "D11 Penrith → 01-d11-penrith.md\n1 Preliminary → 02-1-preliminary.md\n2 Building form → 03-2-building-form.md\n3 Pedestrian amenity → 04-3-pedestrian-amenity.md\n4 Access, parking and servicing → 05-4-access-parking-and-servicing.md\n5 Sustainable development → 06-5-sustainable-development.md\n6 Controls for residential development → 07-6-controls-for-residential-development.md\n7 Controls for special areas → 08-7-controls-for-special-areas.md\n8 Preliminary → 09-8-preliminary.md\n9 Concept plan → 10-9-concept-plan.md\n10 Residential development → 11-10-residential-development.md\n11 The village centre → 12-11-the-village-centre.md\n12 Thornton hall → 13-12-thornton-hall.md\n13 Industrial Development → 14-13-industrial-development.md\n14 Site analysis and local context → 15-14-site-analysis-and-local-context.md\n15 Structure plan → 16-15-structure-plan.md\n16 The public domain → 17-16-the-public-domain.md\n17 Residential development → 18-17-residential-development.md\n18 Environmental and residential amenity → 19-18-environmental-and-residential-amenity.md\n19 Access, parking and servicing → 20-19-access-parking-and-servicing.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "industries, car parking"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/d11_-_penrith.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d11-penrith, part-d11-penrith"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-d12-penrith-health-and-education-precinct",
+   "Title": "DCP-NSW-PENRITH-2014--PART-D12-PENRITH-HEALTH-AND-EDUCATION-PRECINCT",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part D12 Penrith Health and Education Precinct",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part D12 Penrith Health and Education Precinct"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d12-penrith-health-and-education-precinct, part-d12-penrith-health-and-education-precinct"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-d12-penrith-health-and-education-precinct"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "D12 Penrith Health and Education Precinct → 01-d12-penrith-health-and-education-precinct.md\n1 Background → 02-1-background.md\n2 Land use controls → 03-2-land-use-controls.md\n3 Built form controls → 04-3-built-form-controls.md\n4 Other controls → 05-4-other-controls.md\n5 Other information → 06-5-other-information.md\n6 Introduction → 07-6-introduction.md\n7 Built form controls → 08-7-built-form-controls.md\n8 Preliminary → 09-8-preliminary.md\n9 Structure plan → 10-9-structure-plan.md\n10 Public domain → 11-10-public-domain.md\n11 Private domain → 12-11-private-domain.md\n12 Residential development forms → 13-12-residential-development-forms.md\n13 Development for employment purposes → 14-13-development-for-employment-purposes.md\n14 Preliminary → 15-14-preliminary.md\n15 Concept plans → 16-15-concept-plans.md\n16 Urban design → 17-16-urban-design.md\n17 Sustainability → 18-17-sustainability.md\n18 Public transport → 19-18-public-transport.md\n19 Site features → 20-19-site-features.md\n20 Infrastructure services → 21-20-infrastructure-services.md\n21 Residential development → 22-21-residential-development.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "health services facilities"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/d12_-_penrith_health_and_education_precinct.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Penrith Health and Education Precinct"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d12-penrith-health-and-education-precinct, part-d12-penrith-health-and-education-precinct"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-d13-riverlink-precinct",
+   "Title": "DCP-NSW-PENRITH-2014--PART-D13-RIVERLINK-PRECINCT",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part D13 Riverlink Precinct",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part D13 Riverlink Precinct"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d13-riverlink-precinct, part-d13-riverlink-precinct"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-d13-riverlink-precinct"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "D13 Riverlink Precinct → 01-d13-riverlink-precinct.md\n1 Urban framework → 02-1-urban-framework.md\n1.1 Landscape structure → 03-1-1-landscape-structure.md\n2 Connectivity → 04-2-connectivity.md\n2.1 Permeability → 05-2-1-permeability.md\n2.2 Pedestrian and cycle network → 06-2-2-pedestrian-and-cycle-network.md\n3 Built form → 07-3-built-form.md\n3.1 Street alignment and setbacks → 08-3-1-street-alignment-and-setbacks.md\n3.2 Active street frontages → 09-3-2-active-street-frontages.md\n4 Future character strategy for sub precincts → 10-4-future-character-strategy-for-sub.md\n4.1 River gateway → 11-4-1-river-gateway.md\n4.2 Tourism and recreation precinct → 12-4-2-tourism-and-recreation-precinct.md\n5 Tench Avenue, Jamisontown → 13-5-tench-avenue-jamisontown.md\n5.1 Design excellence → 14-5-1-design-excellence.md\n5.2.1 Indicative building envelope → 15-5-2-1-indicative-building-envelope.md\n5.2.2 Building design and articulation → 16-5-2-2-building-design-and-articulation.md\n5.2.3 Landscape and public domain design → 17-5-2-3-landscape-and-public-domain-design.md\n5.3 Views and visual impact → 18-5-3-views-and-visual-impact.md\n5.4.1 Environmental performance → 19-5-4-1-environmental-performance.md\n5.4.2 Reflectivity → 20-5-4-2-reflectivity.md\n5.5 Amenity of surrounding properties → 21-5-5-amenity-of-surrounding-properties.md\n5.6 Traffic, parking and site access → 22-5-6-traffic-parking-and-site-access.md\n5.7 Flooding and drainage → 23-5-7-flooding-and-drainage.md\n6 Panthers Penrith site → 24-6-panthers-penrith-site.md\n6.1 Riverlink precinct plan → 25-6-1-riverlink-precinct-plan.md\n7 Panthers Penrith precinct vision → 26-7-panthers-penrith-precinct-vision.md\n8.1 Structure plan → 27-8-1-structure-plan.md\n8.2 Landscape structure → 28-8-2-landscape-structure.md\n8.3 Sub precincts → 29-8-3-sub-precincts.md\n8.4 Views → 30-8-4-views.md\n8.5 Public Art Strategy → 31-8-5-public-art-strategy.md\n9.1 Street design and character → 32-9-1-street-design-and-character.md\n9.2 Pedestrian and cycle network → 33-9-2-pedestrian-and-cycle-network.md\n9.3 Public transport → 34-9-3-public-transport.md\n9.4 Traffic, parking and site access → 35-9-4-traffic-parking-and-site-access.md\n10.1 Street alignment, wall height and setbacks → 36-10-1-street-alignment-wall-height-and.md\n10.2 Active street frontages → 37-10-2-active-street-frontages.md\n10.3 Awnings → 38-10-3-awnings.md\n10.4 Building depth and bulk → 39-10-4-building-depth-and-bulk.md\n10.5 Building articulation → 40-10-5-building-articulation.md\n10.6 Architectural excellence → 41-10-6-architectural-excellence.md\n11 Delivery → 42-11-delivery.md\n11.1 Flooding and drainage → 43-11-1-flooding-and-drainage.md\n11.2 Utilities → 44-11-2-utilities.md\n11.3 Bushfire risk management → 45-11-3-bushfire-risk-management.md\n11.4 Staging → 46-11-4-staging.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "car parking, landscaping, flood-prone land, bushfire-prone land"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/d13_-_riverlink_precinct.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Riverlink Precinct"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d13-riverlink-precinct, part-d13-riverlink-precinct"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-d14-st-clair",
+   "Title": "DCP-NSW-PENRITH-2014--PART-D14-ST-CLAIR",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part D14 St Clair",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part D14 St Clair"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d14-st-clair, part-d14-st-clair"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-d14-st-clair"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "D14 St Clair → 01-d14-st-clair.md\n1 Land at Banks Drive and Mamre Road → 02-1-land-at-banks-drive-and-mamre-road.md\n2 Land at Cook Parade → 03-2-land-at-cook-parade.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/d14_-_st_clair.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d14-st-clair, part-d14-st-clair"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-d15-st-marys",
+   "Title": "DCP-NSW-PENRITH-2014--PART-D15-ST-MARYS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part D15 St Marys",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part D15 St Marys"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d15-st-marys, part-d15-st-marys"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-d15-st-marys"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.1 Land to which this chapter applies → 01-1-1-land-to-which-this-chapter-applies.md\n1.2 Aim of this chapter → 02-1-2-aim-of-this-chapter.md\n1.3 General objectives → 03-1-3-general-objectives.md\n1.4 Relationship with other plans → 04-1-4-relationship-with-other-plans.md\n1.5 Supporting studies → 05-1-5-supporting-studies.md\n2 Spatial framework → 06-2-spatial-framework.md\n2.1 St Marys Town Centre Master Plan → 07-2-1-st-marys-town-centre-master-plan.md\n2.2 Key precincts and planned future character → 08-2-2-key-precincts-and-planned-future.md\n3 Public open space → 09-3-public-open-space.md\n4 Landscape and environment → 10-4-landscape-and-environment.md\n5 Water management → 11-5-water-management.md\n6 Access and movement → 12-6-access-and-movement.md\n6.1 Active Transport → 13-6-1-active-transport.md\n6.2 Pedestrian connections and through-site links → 14-6-2-pedestrian-connections-and-through-site.md\n6.3 Street network and design → 15-6-3-street-network-and-design.md\n6.4 Indicative street cross sections → 16-6-4-indicative-street-cross-sections.md\n6.5 Indicative Street cross-sections - figures → 17-6-5-indicative-street-cross-sections-figures.md\n7 Mixed use and commercial development → 18-7-mixed-use-and-commercial-development.md\n7.1 Development site and setbacks → 19-7-1-development-site-and-setbacks.md\n7.2 Building heights in storeys and dwelling mix → 20-7-2-building-heights-in-storeys-and-dwelling.md\n7.3 Building depth, bulk and separation → 21-7-3-building-depth-bulk-and-separation.md\n7.4 Site coverage and deep soil zones → 22-7-4-site-coverage-and-deep-soil-zones.md\n7.5 Commercial development in the Commercial Core Precinct → 23-7-5-commercial-development-in-the-commercial.md\n7.6 Active street frontages, building entries, awnings and outdoor dining → 24-7-6-active-street-frontages-building-entries.md\n7.7 Night-time economy → 25-7-7-night-time-economy.md\n8 Streetscape → 26-8-streetscape.md\n9 Residential development → 27-9-residential-development.md\n9.1 Setbacks → 28-9-1-setbacks.md\n9.2 Building design, bulk and scale → 29-9-2-building-design-bulk-and-scale.md\n9.3 Landscaping and deep soil planting zones → 30-9-3-landscaping-and-deep-soil-planting-zones.md\n9.4 Apartment mix (Residential flat buildings and Shop top housing) → 31-9-4-apartment-mix-residential-flat-buildings.md\n9.5 Building height and separation → 32-9-5-building-height-and-separation.md\n9.6 Private and communal open space → 33-9-6-private-and-communal-open-space.md\n10 Parking, access and servicing → 34-10-parking-access-and-servicing.md\n10.1 Public parking → 35-10-1-public-parking.md\n10.2 On-site parking → 36-10-2-on-site-parking.md\n10.3 On-site bicycle parking and end of trip facilities → 37-10-3-on-site-bicycle-parking-and-end-of-trip.md\n10.4 Access, vehicular driveways and servicing → 38-10-4-access-vehicular-driveways-and-servicing.md\n11 Key precinct and site controls → 39-11-key-precinct-and-site-controls.md\n11.1 Commercial Core Precinct → 40-11-1-commercial-core-precinct.md\n11.2 Gateway Living Precinct Application → 41-11-2-gateway-living-precinct-application.md\n11.3 Town Centre Core - Civic Heart Precinct → 42-11-3-town-centre-core-civic-heart-precinct.md\n11.4 Green Spine Precinct Application → 43-11-4-green-spine-precinct-application.md\n11.5 Co-Working and Creative Industry Precinct Application → 44-11-5-co-working-and-creative-industry.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "residential flat buildings, shop top housing, mixed use development, outdoor dining, shops, commercial premises, car parking, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/d15_-_st_marys_town_centre.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d15-st-marys, part-d15-st-marys"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-d17-orchard-hills-north",
+   "Title": "DCP-NSW-PENRITH-2014--PART-D17-ORCHARD-HILLS-NORTH",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part D17 Orchard Hills North",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part D17 Orchard Hills North"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d17-orchard-hills-north, part-d17-orchard-hills-north"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-d17-orchard-hills-north"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "D17 Orchard Hills North → 01-d17-orchard-hills-north.md\nD17 Orchard Hills North → 02-d17-orchard-hills-north.md\n1 Land to which this Chapter applies → 03-1-land-to-which-this-chapter-applies.md\n1.1 Aims of this chapter → 04-1-1-aims-of-this-chapter.md\n1.2 Relationship to other parts of Penrith DCP → 05-1-2-relationship-to-other-parts-of-penrith.md\n2.1 Vision → 06-2-1-vision.md\n2.2 General objectives → 07-2-2-general-objectives.md\n2.3 Character areas → 08-2-3-character-areas.md\n3.1 Street network → 09-3-1-street-network.md\n3.2 Caddens Road → 10-3-2-caddens-road.md\n3.3 North-South road corridor → 11-3-3-north-south-road-corridor.md\n3.4 East-West Road corridor → 12-3-4-east-west-road-corridor.md\n3.5 Intersection treatments → 13-3-5-intersection-treatments.md\n3.6 Existing roads – Castle Road, Ulm Road, Kingswood Road → 14-3-6-existing-roads-castle-road-ulm-road.md\n3.7 Pedestrian and cycle network → 15-3-7-pedestrian-and-cycle-network.md\n3.8 Public transport → 16-3-8-public-transport.md\n4.1 Public realm → 17-4-1-public-realm.md\n4.2 Active local open space → 18-4-2-active-local-open-space.md\n4.3 Passive local open space → 19-4-3-passive-local-open-space.md\n4.4 Bushland open space → 20-4-4-bushland-open-space.md\n4.5 Riparian corridor open space → 21-4-5-riparian-corridor-open-space.md\n4.6 Biodiversity → 22-4-6-biodiversity.md\n4.7 Street furniture and public art → 23-4-7-street-furniture-and-public-art.md\n4.8 Street landscaping → 24-4-8-street-landscaping.md\n4.9 Rural Fire Service facility → 25-4-9-rural-fire-service-facility.md\n4.10 Canopy cover → 26-4-10-canopy-cover.md\n5 Residential development → 27-5-residential-development.md\n5.1 Subdivision and neighbourhood design → 28-5-1-subdivision-and-neighbourhood-design.md\n5.2 Site grading, earthworks and retaining walls → 29-5-2-site-grading-earthworks-and-retaining.md\n5.3 Developing on sloping land → 30-5-3-developing-on-sloping-land.md\n5.4 General residential built form design → 31-5-4-general-residential-built-form-design.md\n5.5 Residential typology and built form → 32-5-5-residential-typology-and-built-form.md\n5.6 Shop top housing → 33-5-6-shop-top-housing.md\n5.7 Dwellings located in Precinct 6 → 34-5-7-dwellings-located-in-precinct-6.md\n5.8 Secondary dwellings → 35-5-8-secondary-dwellings.md\n5.9 Dual occupancy → 36-5-9-dual-occupancy.md\n5.10 Multi dwelling housing → 37-5-10-multi-dwelling-housing.md\n5.11 Private open space → 38-5-11-private-open-space.md\n5.12 Landscape design → 39-5-12-landscape-design.md\n5.13 Fencing → 40-5-13-fencing.md\n5.14 Garages, driveways, parking and access → 41-5-14-garages-driveways-parking-and-access.md\n5.15 Shared driveways → 42-5-15-shared-driveways.md\n5.16 Residential amenity → 43-5-16-residential-amenity.md\n5.17 Safety and surveillance → 44-5-17-safety-and-surveillance.md\n5.18 Road traffic noise → 45-5-18-road-traffic-noise.md\n6 Village centre → 46-6-village-centre.md\n6.1 Urban layout context → 47-6-1-urban-layout-context.md\n6.2 Land use and built form → 48-6-2-land-use-and-built-form.md\n7.1 Urban heat island → 49-7-1-urban-heat-island.md\n7.2 Water cycle management, basins and flooding → 50-7-2-water-cycle-management-basins-and.md\n7.3 Contaminated land management → 51-7-3-contaminated-land-management.md\n7.4 Development staging → 52-7-4-development-staging.md\n8 References → 53-8-references.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "secondary dwellings, dual occupancies, multi dwelling housing, shop top housing, shops, car parking, rural land uses, subdivision, landscaping, flood-prone land, contaminated land, noise"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/d17_-_orchard_hills_north.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d17-orchard-hills-north, part-d17-orchard-hills-north"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-d2-claremont-meadows-stage-2",
+   "Title": "DCP-NSW-PENRITH-2014--PART-D2-CLAREMONT-MEADOWS-STAGE-2",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part D2 Claremont Meadows Stage 2",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part D2 Claremont Meadows Stage 2"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d2-claremont-meadows-stage-2, part-d2-claremont-meadows-stage-2"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-d2-claremont-meadows-stage-2"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "D2 Claremont Meadows Stage 2 → 01-d2-claremont-meadows-stage-2.md\n1 Introduction → 02-1-introduction.md\n2 Residential Development → 03-2-residential-development.md\n3 Areas of ecological sensitivity → 04-3-areas-of-ecological-sensitivity.md\n4 Community services and recreation → 05-4-community-services-and-recreation.md\n5 Recognition of surrounding land uses → 06-5-recognition-of-surrounding-land-uses.md\n6 Public domain → 07-6-public-domain.md\n7 Infrastructure → 08-7-infrastructure.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/d02_-_claremont_meadows_stage_2.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d2-claremont-meadows-stage-2, part-d2-claremont-meadows-stage-2"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-d3-cranebrook",
+   "Title": "DCP-NSW-PENRITH-2014--PART-D3-CRANEBROOK",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part D3 Cranebrook",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part D3 Cranebrook"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d3-cranebrook, part-d3-cranebrook"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-d3-cranebrook"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "D3 Cranebrook Part A Waterside → 01-d3-cranebrook-part-a-waterside.md\nD3 Cranebrook Part B – Neighbourhood Centre → 02-d3-cranebrook-part-b-neighbourhood-centre.md\nD3 Cranebrook Part C Rural Residential Development → 03-d3-cranebrook-part-c-rural-residential.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "rural land uses"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/d03_-_cranebrook_final.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d3-cranebrook, part-d3-cranebrook"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-d4-emu-heights-blue-mountains-eastern-escarpment",
+   "Title": "DCP-NSW-PENRITH-2014--PART-D4-EMU-HEIGHTS-BLUE-MOUNTAINS-EASTERN-ESCARPMENT",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part D4 Emu Heights – Blue Mountains Eastern Escarpment",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part D4 Emu Heights – Blue Mountains Eastern Escarpment"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d4-emu-heights-blue-mountains-eastern-escarpment, part-d4-emu-heights-blue-mountains-eastern-escarpment"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-d4-emu-heights-blue-mountains-eastern-escarpment"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "D4 Emu Heights – Blue Mountains Eastern Escarpment → 01-d4-emu-heights-blue-mountains-eastern.md\n1 Introduction → 02-1-introduction.md\n2 Siting → 03-2-siting.md\n3 Construction and earthworks → 04-3-construction-and-earthworks.md\n4 Building Design → 05-4-building-design.md\n5 Building Materials → 06-5-building-materials.md\n6 Building Colours → 07-6-building-colours.md\n7 Services → 08-7-services.md\n8 Access → 09-8-access.md\n9 Landscaping → 10-9-landscaping.md\n10 Bushfire Hazard → 11-10-bushfire-hazard.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "landscaping, bushfire-prone land"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/d04-_emu_heights-bmtns_eastern_escarpment.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d4-emu-heights-blue-mountains-eastern-escarpment, part-d4-emu-heights-blue-mountains-eastern-escarpment"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-d5-emu-plains",
+   "Title": "DCP-NSW-PENRITH-2014--PART-D5-EMU-PLAINS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part D5 Emu Plains",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part D5 Emu Plains"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d5-emu-plains, part-d5-emu-plains"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-d5-emu-plains"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "D5 Emu Plains → 01-d5-emu-plains.md\n1 Introduction → 02-1-introduction.md\n2 Controls → 03-2-controls.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/d05_-_emu_plains.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d5-emu-plains, part-d5-emu-plains"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-d6-erskine-business-park",
+   "Title": "DCP-NSW-PENRITH-2014--PART-D6-ERSKINE-BUSINESS-PARK",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part D6 Erskine Business Park",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part D6 Erskine Business Park"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d6-erskine-business-park, part-d6-erskine-business-park"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-d6-erskine-business-park"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "D6 Erskine Business Park → 01-d6-erskine-business-park.md\n1 Preliminary → 02-1-preliminary.md\n2 Subdivision → 03-2-subdivision.md\n3 Site development and urban design → 04-3-site-development-and-urban-design.md\n4 Environmental quality → 05-4-environmental-quality.md\n5 Drainage → 06-5-drainage.md\n6 Transport Network → 07-6-transport-network.md\n7 Biodiversity → 08-7-biodiversity.md\n8 Landscaping → 09-8-landscaping.md\n9 Landscape areas → 10-9-landscape-areas.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "business premises, subdivision, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/d06_-_erskine_park.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d6-erskine-business-park, part-d6-erskine-business-park"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-d7-glenmore-park-part-a-glenmore-park-stage-1",
+   "Title": "DCP-NSW-PENRITH-2014--PART-D7-GLENMORE-PARK-PART-A-GLENMORE-PARK-STAGE-1",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part D7 Glenmore Park – Part A Glenmore Park Stage 1",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part D7 Glenmore Park – Part A Glenmore Park Stage 1"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d7-glenmore-park-part-a-glenmore-park-stage-1, part-d7-glenmore-park-part-a-glenmore-park-stage-1"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-d7-glenmore-park-part-a-glenmore-park-stage-1"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2 Glenmore Park Town Centre → 02-glenmore-park-town-centre.md\n3 Glenmore Park major land use → 03-glenmore-park-major-land-use.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/d07_-_part_a_glenmore_park_stage_1.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d7-glenmore-park-part-a-glenmore-park-stage-1, part-d7-glenmore-park-part-a-glenmore-park-stage-1"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-d7-glenmore-park-part-b-glenmore-park-stage-2",
+   "Title": "DCP-NSW-PENRITH-2014--PART-D7-GLENMORE-PARK-PART-B-GLENMORE-PARK-STAGE-2",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part D7 Glenmore Park – Part B Glenmore Park Stage 2",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part D7 Glenmore Park – Part B Glenmore Park Stage 2"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d7-glenmore-park-part-b-glenmore-park-stage-2, part-d7-glenmore-park-part-b-glenmore-park-stage-2"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-d7-glenmore-park-part-b-glenmore-park-stage-2"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n2 Structure Plan → 02-structure-plan.md\n3 Public Domain → 03-public-domain.md\n4 Private Domain → 04-private-domain.md\n5 Typical development forms → 05-typical-development-forms.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/d07-_part_b_glenmore_park_stage_2.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d7-glenmore-park-part-b-glenmore-park-stage-2, part-d7-glenmore-park-part-b-glenmore-park-stage-2"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-d7-glenmore-park-part-c-glenmore-park-stage-3",
+   "Title": "DCP-NSW-PENRITH-2014--PART-D7-GLENMORE-PARK-PART-C-GLENMORE-PARK-STAGE-3",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part D7 Glenmore Park – Part C Glenmore Park Stage 3",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part D7 Glenmore Park – Part C Glenmore Park Stage 3"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d7-glenmore-park-part-c-glenmore-park-stage-3, part-d7-glenmore-park-part-c-glenmore-park-stage-3"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-d7-glenmore-park-part-c-glenmore-park-stage-3"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Preliminary → 01-preliminary.md\n1.1 Land to Which This Part Applies → 02-1-1-land-to-which-this-part-applies.md\n1.2 Relationship to other plans and documents → 03-1-2-relationship-to-other-plans-and.md\n1.3 Supporting studies → 04-1-3-supporting-studies.md\n1.4 How to use this chapter → 05-1-4-how-to-use-this-chapter.md\n2.1 Introduction → 06-2-1-introduction.md\n2.2 Urban Structure → 07-2-2-urban-structure.md\n2.3 Dwelling yield → 08-2-3-dwelling-yield.md\n3.1.1 Corridors → 09-3-1-1-corridors.md\n3.1.2 Bushfire hazard management → 10-3-1-2-bushfire-hazard-management.md\n3.1.3 Water management → 11-3-1-3-water-management.md\n3.1.4 Flood management → 12-3-1-4-flood-management.md\n3.1.5 Trees → 13-3-1-5-trees.md\n3.2.1 Urban Structure → 14-3-2-1-urban-structure.md\n3.2.2 Vehicular Movement → 15-3-2-2-vehicular-movement.md\n3.2.3 Public Transport → 16-3-2-3-public-transport.md\n3.2.4 Pedestrians and cyclists → 17-3-2-4-pedestrians-and-cyclists.md\n3.3.1 Landscape Character → 18-3-3-1-landscape-character.md\n3.3.2 Street furniture and public art → 19-3-3-2-street-furniture-and-public-art.md\n3.3.3 Road sections → 20-3-3-3-road-sections.md\n3.4 Open Spaces → 21-3-4-open-spaces.md\n3.4.1 Open spaces – district parks → 22-3-4-1-open-spaces-district-parks.md\n3.4.2 Open Spaces - Local (Neighbourhood) Parks → 23-3-4-2-open-spaces-local-neighbourhood-parks.md\n3.4.3 Linear (Riparian Corridor Edge) parks → 24-3-4-3-linear-riparian-corridor-edge-parks.md\n3.5 Neighbourhood Precinct → 25-3-5-neighbourhood-precinct.md\n3.5.1 Urban Structure Performance measures → 26-3-5-1-urban-structure-performance-measures.md\n3.5.2 Urban Character Performance measures → 27-3-5-2-urban-character-performance-measures.md\n3.5.3 Retail built forms Performance measures → 28-3-5-3-retail-built-forms-performance-measures.md\n3.5.4 Primary School Performance measures → 29-3-5-4-primary-school-performance-measures.md\n4.1 Subdivision → 30-4-1-subdivision.md\n4.2 Dwelling diversity → 31-4-2-dwelling-diversity.md\nR2 Low Density Residential → 32-r2-low-density-residential.md\nR3 Medium Density Residential → 33-r3-medium-density-residential.md\nC4 Environmental Living → 34-c4-environmental-living.md\n4.3 Shared driveways → 35-4-3-shared-driveways.md\n4.4.1 Principal private open space → 36-4-4-1-principal-private-open-space.md\n4.4.2 Garages and parking → 37-4-4-2-garages-and-parking.md\n4.4.3 Building Footprints → 38-4-4-3-building-footprints.md\n4.5 Solar Planning → 39-4-5-solar-planning.md\n4.6 Dwelling design → 40-4-6-dwelling-design.md\n4.7 Visual and Acoustic Privacy → 41-4-7-visual-and-acoustic-privacy.md\n4.8 Defining Boundaries → 42-4-8-defining-boundaries.md\n4.9 Site Facilities → 43-4-9-site-facilities.md\n5 Typical Development Forms → 44-5-typical-development-forms.md\n5.1 Dwellings on R2 Low Density Residential Lots Performance measures → 45-5-1-dwellings-on-r2-low-density-residential.md\n5.2 Dwellings on R3 Medium Density Residential Lots Performance measures → 46-5-2-dwellings-on-r3-medium-density.md\n5.3 Studios Performance Measures → 47-5-3-studios-performance-measures.md\n5.4 Dwellings on C4 Environmental Living Lots Performance measures → 48-5-4-dwellings-on-c4-environmental-living.md\n1 The Northern Road Interface Frontage Lots → 49-1-the-northern-road-interface-frontage.md\n2 Chain-O-Ponds Road Interface Frontage Lots → 50-2-chain-o-ponds-road-interface-frontage.md\n3 Lots Adjacent to: Mulgoa Nature Reserve, C2 Environmental Conservation Zoned Land or C3 Environmental Management Zoned Land → 51-3-lots-adjacent-to-mulgoa-nature-reserve.md\n5.5 Non-Residential Development Performance measures → 52-5-5-non-residential-development-performance.md\n6 Lot development, grading and earthworks → 53-6-lot-development-grading-and-earthworks.md\n7 Development staging → 54-7-development-staging.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "schools, retail premises, car parking, subdivision, landscaping, trees, flood-prone land, bushfire-prone land, noise"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/d07_-_part_c_glenmore_park_stage_3.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d7-glenmore-park-part-c-glenmore-park-stage-3, part-d7-glenmore-park-part-c-glenmore-park-stage-3"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-d8-kingswood",
+   "Title": "DCP-NSW-PENRITH-2014--PART-D8-KINGSWOOD",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part D8 Kingswood",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part D8 Kingswood"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d8-kingswood, part-d8-kingswood"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-d8-kingswood"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "D8 Kingswood → 01-d8-kingswood.md\nD8 Kingswood → 02-d8-kingswood.md\n1.1 Land to which this section applies → 03-1-1-land-to-which-this-section-applies.md\n1.2 Aims and objectives → 04-1-2-aims-and-objectives.md\n2 Development Controls → 05-2-development-controls.md\n3.1 Land to which this part applies → 06-3-1-land-to-which-this-part-applies.md\n3.2 Structure Plan → 07-3-2-structure-plan.md\n3.3 The Public Domain → 08-3-3-the-public-domain.md\n3.4 Residential development → 09-3-4-residential-development.md\n3.5 Environmental and residential amenity → 10-3-5-environmental-and-residential-amenity.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/d08_-_kingswood.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d8-kingswood, part-d8-kingswood"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-d9-mulgoa-valley",
+   "Title": "DCP-NSW-PENRITH-2014--PART-D9-MULGOA-VALLEY",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part D9 Mulgoa Valley",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part D9 Mulgoa Valley"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d9-mulgoa-valley, part-d9-mulgoa-valley"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-d9-mulgoa-valley"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "D9 Mulgoa Valley → 01-d9-mulgoa-valley.md\nD9 Mulgoa Valley → 02-d9-mulgoa-valley.md\n1 Siting and built form controls → 03-1-siting-and-built-form-controls.md\n2 Other controls → 04-2-other-controls.md\n3 Other relevant information → 05-3-other-relevant-information.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/d09_-_mulgoa_valley.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-d9-mulgoa-valley, part-d9-mulgoa-valley"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/part-e1-appendices",
+   "Title": "DCP-NSW-PENRITH-2014--PART-E1-APPENDICES",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Part E1 Appendices",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part E1 Appendices"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-e1-appendices, part-e1-appendices"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/part-e1-appendices"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "E1 Appendices → 01-e1-appendices.md\n1 Definitions → 02-1-definitions.md\n2 Development process → 03-2-development-process.md\n1 Slab-On-Ground Construction → 04-1-slab-on-ground-construction.md\n2 Timber Floored Dwellings → 05-2-timber-floored-dwellings.md\n3 Slab-On-Ground Construction/Timber Floored Dwellings → 06-3-slab-on-ground-construction-timber.md\n4 Swimming Pools Above-ground pools → 07-4-swimming-pools-above-ground-pools.md\n1 Final Occupation Certificate → 08-1-final-occupation-certificate.md\n2 Interim Occupation Certificate → 09-2-interim-occupation-certificate.md\n3 DA Submission Requirements → 10-3-da-submission-requirements.md\nAppendix A - An assessment of relevant planning controls → 11-appendix-a-an-assessment-of-relevant-planning.md\n4 Technical Information → 12-4-technical-information.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "swimming pools"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/e1_appendices.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/part-e1-appendices, part-e1-appendices"
+    }
+   ]
+  },
+  {
    "MDPath": "randwick-development-control-plan/part-a1-welcome",
    "Title": "DCP-NSW-RANDWICK--PART-A1-WELCOME",
    "RowLevel": "Chapter",
@@ -62172,6 +64688,76 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/parramatta-development-control-plan-2023/standalone-plans/wentworth-point-precinct-development-control-plan-2014, wentworth-point-precinct-development-control-plan-2014"
+    }
+   ]
+  },
+  {
+   "MDPath": "penrith-development-control-plan-2014/supporting-guides/guidelines-for-waste-infrastructure",
+   "Title": "DCP-NSW-PENRITH-2014--SG-GUIDELINES-FOR-WASTE-INFRASTRUCTURE",
+   "RowLevel": "Supporting guide",
+   "ParentMDPath": "penrith-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-PENRITH-2014",
+   "Counci": "NSW-C-PENRITH",
+   "LEP": "LEP-NSW-PENRITH-2010",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Penrith Development Control Plan 2014 - Guidelines for Waste Infrastructure",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Supporting guide"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Penrith Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Guidelines for Waste Infrastructure"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/supporting-guides/guidelines-for-waste-infrastructure, guidelines-for-waste-infrastructure"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "penrith-development-control-plan-2014/supporting-guides/guidelines-for-waste-infrastructure"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Introduction → 01-introduction.md\n1 Introduction: Design Principles → 02-1-introduction-design-principles.md\n2 Service Classification → 03-2-service-classification.md\n3 Council’s Sustainable Service → 04-3-council-s-sustainable-service.md\n4 Integrated Waste Infrastructure → 05-4-integrated-waste-infrastructure.md\n5 Waste Collection Vehicle → 06-5-waste-collection-vehicle.md\n1 Introduction: Design Principles → 07-1-introduction-design-principles.md\n2 Service Classification → 08-2-service-classification.md\n3 Council’s Collect and Return Services → 09-3-council-s-collect-and-return-services.md\n4 Bin Allocation → 10-4-bin-allocation.md\n5 Waste Collection Infrastructure → 11-5-waste-collection-infrastructure.md\n6 Abloy Key System → 12-6-abloy-key-system.md\n7 Indemnity Agreement → 13-7-indemnity-agreement.md\n8 Waste Collection Vehicles → 14-8-waste-collection-vehicles.md\n9 Larger Multi-Unit Developments → 15-9-larger-multi-unit-developments.md\n1 Introduction: Design Principles → 16-1-introduction-design-principles.md\n2 Service Classification → 17-2-service-classification.md\n3 Council’s Collect and Return Service → 18-3-council-s-collect-and-return-service.md\n4 Integrated On-site Service Provisions → 19-4-integrated-on-site-service-provisions.md\n5 Service Infrastructure → 20-5-service-infrastructure.md\n6 Integrated Waste Collection Infrastructure on Residential Levels → 21-6-integrated-waste-collection.md\n7 Integrated Waste Infrastructure in Basement → 22-7-integrated-waste-infrastructure-in.md\n8 Waste Collection → 23-8-waste-collection.md\n9 Caretaker Storage → 24-9-caretaker-storage.md\n10 Service Lifts → 25-10-service-lifts.md\n11 Bin Transportation → 26-11-bin-transportation.md\n12 Integrated Auger Compactors → 27-12-integrated-auger-compactors.md\n13 Waste Collection Vehicles → 28-13-waste-collection-vehicles.md\n14 Turntables → 29-14-turntables.md\n15 Automated Waste Collection Systems → 30-15-automated-waste-collection-systems.md\n16 Indemnity Agreement → 31-16-indemnity-agreement.md\n1 Introduction: Design Principles → 32-1-introduction-design-principles.md\n2 Integrated On-Site Service Provisions → 33-2-integrated-on-site-service-provisions.md\n3 Service Infrastructure → 34-3-service-infrastructure.md\n4 Model Waste Generation Rates → 35-4-model-waste-generation-rates.md\n5 Integrated Waste Collection Infrastructure → 36-5-integrated-waste-collection.md\n6 Waste Collection Vehicles → 37-6-waste-collection-vehicles.md\n1 Background → 38-1-background.md\n2 System Overview → 39-2-system-overview.md\n3 System Benefits → 40-3-system-benefits.md\n4 Technical Considerations → 41-4-technical-considerations.md\n5 System Suitability → 42-5-system-suitability.md\n6 Further Information → 43-6-further-information.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "vehicle sales/repair, waste management"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from '2026-10' not a full date"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.penrithcity.nsw.gov.au/images/documents/building-development/planning-zoning/planning-controls/dcp_2014/guidelines_for_waste_infrastructure_october_2026.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/penrith-development-control-plan-2014/supporting-guides/guidelines-for-waste-infrastructure, guidelines-for-waste-infrastructure"
     }
    ]
   },
