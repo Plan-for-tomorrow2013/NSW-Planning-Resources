@@ -1,14 +1,14 @@
 {
  "feed_version": 1,
- "generated": "2026-12-29T17:03:15+13:00",
+ "generated": "2026-12-29T19:53:51+13:00",
  "master_folder": "00 NSW-Planning-Resources/dcp",
  "match_key": "MDPath",
- "entry_count": 1078,
+ "entry_count": 1117,
  "counts": {
-  "DCP": 39,
+  "DCP": 40,
   "Stand-alone plan": 3,
-  "Chapter": 876,
-  "Supporting guide": 137,
+  "Chapter": 911,
+  "Supporting guide": 140,
   "Retired (replaced)": 23
  },
  "issues": [],
@@ -934,6 +934,72 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/cessnock-development-control-plan-2010, cessnock-development-control-plan-2010"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014",
+   "RowLevel": "DCP",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "DCP"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014, city-of-ryde-development-control-plan-2014"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2015-06-03"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "Part 1 1.0: Introduction → part-01-1-0-introduction/\nPart 3 3.1: Brothels → part-03-3-1-brothels/\nPart 3 3.2: Child Care Centres → part-03-3-2-child-care-centres/\nPart 3 3.3: Dwelling Houses and Dual Occupancy → part-03-3-3-dwelling-houses-and-dual-occupancy/\nPart 3 3.4: Multi Dwelling Housing → part-03-3-4-multi-dwelling-housing/\nPart 3 3.5: Boarding Houses → part-03-3-5-boarding-houses/\nPart 4 4.1: Eastwood Town Centre → part-04-4-1-eastwood-town-centre/\nPart 4 4.2: Shepherd's Bay, Meadowbank → part-04-4-2-shepherd-s-bay-meadowbank/\nPart 4 4.3: West Ryde Town Centre → part-04-4-3-west-ryde-town-centre/\nPart 4 4.4: Ryde Town Centre → part-04-4-4-ryde-town-centre/\nPart 4 4.5: Macquarie Park Corridor → part-04-4-5-macquarie-park-corridor/\nPart 4 4.6: Gladesville Town Centre and Victoria Road Corridor → part-04-4-6-gladesville-town-centre-and-victoria-road-corr/\nPart 5 5.1: Coronation Avenue and Trelawney Street, Eastwood Character Area → part-05-5-1-coronation-avenue-and-trelawney-street-eastwoo/\nPart 5 5.2: Eastwood House Estate Heritage Conservation Area → part-05-5-2-eastwood-house-estate-heritage-conservation-ar/\nPart 5 5.3: Tyrell Street, Gladesville, Character Area → part-05-5-3-tyrell-street-gladesville-character-area/\nPart 5 5.4: Blenheim Road Small Centre → part-05-5-4-blenheim-road-small-centre/\nPart 6 6.1: Blaxland Road → part-06-6-1-blaxland-road/\nPart 6 6.2: Pennant Avenue → part-06-6-2-pennant-avenue/\nPart 6 6.3 Second Avenue → part-06-6-3-second-avenue/\nPart 6 6.4: Blaxland Road → part-06-6-4-blaxland-road/\nPart 6 6.5: Victoria Road, Gladesville → part-06-6-5-victoria-road-gladesville/\nPart 6 6.6: 127-133 Ryedale Road & 4-14 Terry Road, Denistone → part-06-6-6-127-133-ryedale-road-4-14-terry-road-denistone/\nPart 7 7.1: Energy Smart, Water Wise → part-07-7-1-energy-smart-water-wise/\nPart 7 7.2: Waste Minimisation and Management → part-07-7-2-waste-minimisation-and-management/\nPart 8 8.1: Construction Activities → part-08-8-1-construction-activities/\nPart 8 8.2: Stormwater and Floodplain Management → part-08-8-2-stormwater-and-floodplain-management/\nPart 8 8.3: Driveways → part-08-8-3-driveways/\nPart 8 8.4: Title Encumbrances → part-08-8-4-title-encumbrances/\nPart 8 8.5: Public Civil Works → part-08-8-5-public-civil-works/\nPart 9 9.1: Signage → part-09-9-1-signage/\nPart 9 9.2: Access for People with Disabilities → part-09-9-2-access-for-people-with-disabilities/\nPart 9 9.3: Parking Controls → part-09-9-3-parking-controls/\nPart 9 9.4: Installation of Satellite Dishes and MDS-Microwave Antennae → part-09-9-4-installation-of-satellite-dishes-and-mds-micro/\nPart 9 9.5: Tree Preservation → part-09-9-5-tree-preservation/\nPart 10 10: Dictionary → part-10-10-dictionary/\nNorth Ryde Station Precinct → supporting-guides/north-ryde-station-precinct/\nTree Management Technical Manual → supporting-guides/tree-management-technical-manual/\nWater Sensitive Urban Design Guidelines → supporting-guides/water-sensitive-urban-design-guidelines/"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · master status: Check · 37 chapter(s) published, 2 waiting for check, 1 PDF(s) missing."
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/Planning-and-Development/Planning-Controls/Development-Control-Plan"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014, city-of-ryde-development-control-plan-2014"
     }
    ]
   },
@@ -23794,6 +23860,2456 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/cessnock-development-control-plan-2010/part-f5-rosehill-millfield, part-f5-rosehill-millfield"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-01-1-0-introduction",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-01-1-0-INTRODUCTION",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 1 1.0: Introduction",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 1 1.0: Introduction"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-01-1-0-introduction, part-01-1-0-introduction"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-01-1-0-introduction"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "Introduction → 01-introduction.md\n1.1 Name of this Plan → 02-1-1-name-of-this-plan.md\n1.2 Commencement of this Plan → 03-1-2-commencement-of-this-plan.md\n1.3 Land to which this Plan applies → 04-1-3-land-to-which-this-plan-applies.md\n1.4 Purpose of this Plan → 05-1-4-purpose-of-this-plan.md\n1.5 Objectives of this Plan → 06-1-5-objectives-of-this-plan.md\n1.6 Relationship to Environmental Planning Instruments → 07-1-6-relationship-to-environmental-planning.md\n1.7 Meaning of Words → 08-1-7-meaning-of-words.md\n1.8 Structure of this Plan → 09-1-8-structure-of-this-plan.md\n1.9 Lodging a Development Application → 10-1-9-lodging-a-development-application.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-1.0-introduction.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-01-1-0-introduction, part-01-1-0-introduction"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-03-3-1-brothels",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-03-3-1-BROTHELS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 3 3.1: Brothels",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 3 3.1: Brothels"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-03-3-1-brothels, part-03-3-1-brothels"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-03-3-1-brothels"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 OVERVIEW → 01-1-0-overview.md\n2.0 PLANNING REQUIREMENTS FOR BROTHELS → 02-2-0-planning-requirements-for-brothels.md\n3.0 APPLICATION DETAILS → 03-3-0-application-details.md\n4.0 INFORMATION RELATING TO DEVELOPMENT CONTROLS ISSUED → 04-4-0-information-relating-to-development.md\nSchedule 1 - Health Requirements → 05-schedule-1-health-requirements.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "health services facilities, sex services premises"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-3.1-brothels-sex-service-premises.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-03-3-1-brothels, part-03-3-1-brothels"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-03-3-2-child-care-centres",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-03-3-2-CHILD-CARE-CENTRES",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 3 3.2: Child Care Centres",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 3 3.2: Child Care Centres"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-03-3-2-child-care-centres, part-03-3-2-child-care-centres"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-03-3-2-child-care-centres"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n1.1 Roles of State Government and of Council → 02-1-1-roles-of-state-government-and-of-council.md\n1.2 Development covered by this Part → 03-1-2-development-covered-by-this-part.md\n1.3 Children’s services not covered by this DCP → 04-1-3-children-s-services-not-covered-by-this.md\n1.4 Purpose of this Part → 05-1-4-purpose-of-this-part.md\n1.5 Objectives of this Part → 06-1-5-objectives-of-this-part.md\n1.6 How to use this Part → 07-1-6-how-to-use-this-part.md\n1.7 Child Care Centre Design → 08-1-7-child-care-centre-design.md\n1.8 Technical Assessment Requirements → 09-1-8-technical-assessment-requirements.md\n2.0 SIZE, LOCATION AND SITE SELECTION → 10-2-0-size-location-and-site-selection.md\n2.1 Suitability of Location and Site for Child Care → 11-2-1-suitability-of-location-and-site-for.md\n2.1.1 Preferred Locations → 12-2-1-1-preferred-locations.md\n2.1.2 Environmental Risks/Hazards → 13-2-1-2-environmental-risks-hazards.md\n2.2 Assessing Child Care Needs and Size of Facility → 14-2-2-assessing-child-care-needs-and-size-of.md\n2.3 Site Analysis → 15-2-3-site-analysis.md\n3.0 DESIGN AND CHARACTER → 16-3-0-design-and-character.md\n3.1 All Child Care Centres → 17-3-1-all-child-care-centres.md\n3.2 Detached Centres and Centres in Residential Areas → 18-3-2-detached-centres-and-centres-in.md\n3.3 Combined Dwelling /Child Care Centre → 19-3-3-combined-dwelling-child-care-centre.md\n3.4 Centres in Mixed Use Developments and in Non-residential areas → 20-3-4-centres-in-mixed-use-developments-and-in.md\n3.5 Fencing, Gates and Security → 21-3-5-fencing-gates-and-security.md\n4.0 Privacy → 22-4-0-privacy.md\n4.1 Acoustic Privacy – for children in the centre → 23-4-1-acoustic-privacy-for-children-in-the.md\n4.2 Acoustic Privacy – for adjoining residents → 24-4-2-acoustic-privacy-for-adjoining-residents.md\n4.3 Visual Privacy – for children in the centre → 25-4-3-visual-privacy-for-children-in-the.md\n4.4 Visual Privacy – for adjoining residents → 26-4-4-visual-privacy-for-adjoining-residents.md\n5.1 Car Parking → 27-5-1-car-parking.md\n5.2 On Site Manoeuvrability → 28-5-2-on-site-manoeuvrability.md\n5.3 Impact on Traffic Flow → 29-5-3-impact-on-traffic-flow.md\n5.4 Pedestrian Safety → 30-5-4-pedestrian-safety.md\n5.5 Accessibility → 31-5-5-accessibility.md\n6.0 Landscape Design and Play Spaces → 32-6-0-landscape-design-and-play-spaces.md\n6.1 General Landscape Design Requirement → 33-6-1-general-landscape-design-requirement.md\n6.2 Play Spaces → 34-6-2-play-spaces.md\n6.2.1 Size and Functionality of Play Spaces → 35-6-2-1-size-and-functionality-of-play-spaces.md\n6.2.2 Outdoor Play Spaces → 36-6-2-2-outdoor-play-spaces.md\n6.2.3 Indoor Play Spaces → 37-6-2-3-indoor-play-spaces.md\n6.2.4 Transition Areas → 38-6-2-4-transition-areas.md\n6.3 Swimming Pools and Water Hazards → 39-6-3-swimming-pools-and-water-hazards.md\n7.1 Centre Facilities → 40-7-1-centre-facilities.md\n7.2 Signage → 41-7-2-signage.md\n7.3 Exterior Lighting → 42-7-3-exterior-lighting.md\n7.4 Waste Storage and Management → 43-7-4-waste-storage-and-management.md\n7.5 Emergency Evacuation → 44-7-5-emergency-evacuation.md\n8.0 Out of School Hours Care → 45-8-0-out-of-school-hours-care.md\nSchedule 1 - Child Care Centre Development Application Checklist → 46-schedule-1-child-care-centre-development.md\nSchedule 2 - City of Ryde Road Hierarchy Information → 47-schedule-2-city-of-ryde-road-hierarchy-information.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "mixed use development, centre-based child care, schools, car parks, car parking, signage, swimming pools, landscaping, waste management, noise"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-3.2-child-care-centres.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-03-3-2-child-care-centres, part-03-3-2-child-care-centres"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-03-3-3-dwelling-houses-and-dual-occupancy",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-03-3-3-DWELLING-HOUSES-AND-DUAL-OCCUPANCY",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 3 3.3: Dwelling Houses and Dual Occupancy",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 3 3.3: Dwelling Houses and Dual Occupancy"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-03-3-3-dwelling-houses-and-dual-occupancy, part-03-3-3-dwelling-houses-and-dual-occupancy"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-03-3-3-dwelling-houses-and-dual-occupancy"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.1 Land to which this Part applies → 01-1-1-land-to-which-this-part-applies.md\n1.2 Development covered by this Part → 02-1-2-development-covered-by-this-part.md\n1.3 Purpose of this Part → 03-1-3-purpose-of-this-part.md\n1.4 Objectives of this Part → 04-1-4-objectives-of-this-part.md\n1.5 How to use this Part → 05-1-5-how-to-use-this-part.md\n2 Section 2 General Controls → 06-2-section-2-general-controls.md\n3 Section 3 Character Areas → 07-3-section-3-character-areas.md\n1.6 Site Analysis → 08-1-6-site-analysis.md\n2.1 Desired Future Character → 09-2-1-desired-future-character.md\n2.2 Dwelling Houses → 10-2-2-dwelling-houses.md\n2.3 Dual Occupancy (attached) → 11-2-3-dual-occupancy-attached.md\n2.4 Subdivision → 12-2-4-subdivision.md\n2.5 Public Domain Amenity → 13-2-5-public-domain-amenity.md\n2.6 Site Configuration → 14-2-6-site-configuration.md\n2.7 Floor Space Ratio (FSR) → 15-2-7-floor-space-ratio-fsr.md\n2.8 Height → 16-2-8-height.md\n2.9 Setbacks → 17-2-9-setbacks.md\n2.10 Outbuildings → 18-2-10-outbuildings.md\n2.11 Car Parking and Access → 19-2-11-car-parking-and-access.md\n2.12 Swimming Pools and Spas → 20-2-12-swimming-pools-and-spas.md\n2.13 Landscaping → 21-2-13-landscaping.md\n2.14 Dwelling Amenity → 22-2-14-dwelling-amenity.md\n2.15 External Building Elements → 23-2-15-external-building-elements.md\n2.16 Fences → 24-2-16-fences.md\n3.1 West Ryde Special Development Area → 25-3-1-west-ryde-special-development-area.md\n3.2 Denistone Character Area → 26-3-2-denistone-character-area.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "dwelling houses, dual occupancies, car parks, car parking, subdivision, swimming pools, fences, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-3.3-dwelling-houses-and-dual-occupancy.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-03-3-3-dwelling-houses-and-dual-occupancy, part-03-3-3-dwelling-houses-and-dual-occupancy"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-03-3-4-multi-dwelling-housing",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-03-3-4-MULTI-DWELLING-HOUSING",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 3 3.4: Multi Dwelling Housing",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 3 3.4: Multi Dwelling Housing"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-03-3-4-multi-dwelling-housing, part-03-3-4-multi-dwelling-housing"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-03-3-4-multi-dwelling-housing"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "2.0 SITE ANALYSIS, LOCATION, NUMBER AND TYPE OF DWELLING → 01-2-0-site-analysis-location-number-and-type.md\n3.0 SITE PLANNING → 02-3-0-site-planning.md\n4.0 BUILDING FORM → 03-4-0-building-form.md\n5.0 ENGINEERING → 04-5-0-engineering.md\n6.0 PUBLIC FACILITIES → 05-6-0-public-facilities.md\nSchedule 1 – Site Analysis → 06-schedule-1-site-analysis.md\nSchedule 2 – Non Preferred Locations → 07-schedule-2-non-preferred-locations.md\nSchedule 3 – Waste Bin Storage Area Enclosures → 08-schedule-3-waste-bin-storage-area-enclosures.md\nSchedule 4 – Designing for a Slope → 09-schedule-4-designing-for-a-slope.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "multi dwelling housing, waste management"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/2/development/dcp/dcp-2014-3.4-multi-dwelling-housing-for-low-density-residential-zone.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-03-3-4-multi-dwelling-housing, part-03-3-4-multi-dwelling-housing"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-03-3-5-boarding-houses",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-03-3-5-BOARDING-HOUSES",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 3 3.5: Boarding Houses",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 3 3.5: Boarding Houses"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-03-3-5-boarding-houses, part-03-3-5-boarding-houses"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-03-3-5-boarding-houses"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "2.0 LOCATION AND CHARACTER → 01-2-0-location-and-character.md\n3.0 OTHER DESIGN REQUIREMENTS → 02-3-0-other-design-requirements.md\n4.0 MANAGEMENT → 03-4-0-management.md\nSchedule 1 – Guidelines for Local Area Character Assessment → 04-schedule-1-guidelines-for-local-area-character.md\nSchedule 2 – Template for Plan of Management → 05-schedule-2-template-for-plan-of-management.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "boarding houses"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-3.5-boarding-houses.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-03-3-5-boarding-houses, part-03-3-5-boarding-houses"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-04-4-1-eastwood-town-centre",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-04-4-1-EASTWOOD-TOWN-CENTRE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 4 4.1: Eastwood Town Centre",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 4 4.1: Eastwood Town Centre"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-04-4-1-eastwood-town-centre, part-04-4-1-eastwood-town-centre"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-04-4-1-eastwood-town-centre"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "2.0 PLANNING PRINCIPLES → 01-2-0-planning-principles.md\n1 Regional Role → 02-1-regional-role.md\n2 Integrated Planning and Development → 03-2-integrated-planning-and-development.md\n3 Public domain → 04-3-public-domain.md\n4 Urban Form → 05-4-urban-form.md\n5 Land use Mix → 06-5-land-use-mix.md\n6 Transport and Access → 07-6-transport-and-access.md\n7 Environmental Performance → 08-7-environmental-performance.md\n3.0 DEVELOPMENT CONTROLS - EASTWOOD URBAN VILLAGE PRECINCT → 09-3-0-development-controls-eastwood-urban.md\n4.0 DEVELOPMENT CONTROLS - GLEN STREET AND LAKESIDE ROAD PRECINCT → 10-4-0-development-controls-glen-street-and.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-4.1-eastwood-town-centre.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "4.1: Eastwood Town Centre"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-04-4-1-eastwood-town-centre, part-04-4-1-eastwood-town-centre"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-04-4-2-shepherd-s-bay-meadowbank",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-04-4-2-SHEPHERD-S-BAY-MEADOWBANK",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 4 4.2: Shepherd's Bay, Meadowbank",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 4 4.2: Shepherd's Bay, Meadowbank"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-04-4-2-shepherd-s-bay-meadowbank, part-04-4-2-shepherd-s-bay-meadowbank"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-04-4-2-shepherd-s-bay-meadowbank"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n2.0 DESIRED CHARACTER → 02-2-0-desired-character.md\n3.0 DESIGN EXCELLENCE PROVISIONS → 03-3-0-design-excellence-provisions.md\n4.0 GENERAL DEVELOPMENT CONTROLS → 04-4-0-general-development-controls.md\n5.0 PRECINCT SPECIFIC DEVELOPMENT CONTROLS → 05-5-0-precinct-specific-development-controls.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-4.2-shepherds-bay-meadowbank.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-04-4-2-shepherd-s-bay-meadowbank, part-04-4-2-shepherd-s-bay-meadowbank"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-04-4-3-west-ryde-town-centre",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-04-4-3-WEST-RYDE-TOWN-CENTRE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 4 4.3: West Ryde Town Centre",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 4 4.3: West Ryde Town Centre"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-04-4-3-west-ryde-town-centre, part-04-4-3-west-ryde-town-centre"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-04-4-3-west-ryde-town-centre"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n1.1 The Purpose of this Part → 02-1-1-the-purpose-of-this-part.md\n1.2 Land to which this Plan Applies → 03-1-2-land-to-which-this-plan-applies.md\n2.0 VISION → 04-2-0-vision.md\n2.1 Objectives → 05-2-1-objectives.md\n2.2 West Ryde Town Centre Master Plan → 06-2-2-west-ryde-town-centre-master-plan.md\n2.3 West Ryde Town Centre Vision → 07-2-3-west-ryde-town-centre-vision.md\n2.4 Town Centre Precincts → 08-2-4-town-centre-precincts.md\n2.5 Key Town Centre Principles → 09-2-5-key-town-centre-principles.md\n3.0 GENERAL DEVELOPMENT CONTROLS → 10-3-0-general-development-controls.md\n3.1 Built Form → 11-3-1-built-form.md\n3.2 Traffic, Access and Pedestrian Amenity → 12-3-2-traffic-access-and-pedestrian-amenity.md\n3.3 Environmental Controls → 13-3-3-environmental-controls.md\n3.4 Public Domain → 14-3-4-public-domain.md\n4.0 PRECINCT DEVELOPMENT CONTROLS → 15-4-0-precinct-development-controls.md\n4.1 Victoria Road West → 16-4-1-victoria-road-west.md\n4.2 Retail Core → 17-4-2-retail-core.md\n4.3 Ryedale Road → 18-4-3-ryedale-road.md\n4.4 Anzac Park → 19-4-4-anzac-park.md\n4.5 Victoria Road Mixed Use → 20-4-5-victoria-road-mixed-use.md\n4.6 Victoria Road Enterprise Corridor → 21-4-6-victoria-road-enterprise-corridor.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "mixed use development, retail premises"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-4.3-west-ryde-town-centre.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "4.3: West Ryde Town Centre"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-04-4-3-west-ryde-town-centre, part-04-4-3-west-ryde-town-centre"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-04-4-4-ryde-town-centre",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-04-4-4-RYDE-TOWN-CENTRE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 4 4.4: Ryde Town Centre",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 4 4.4: Ryde Town Centre"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-04-4-4-ryde-town-centre, part-04-4-4-ryde-town-centre"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-04-4-4-ryde-town-centre"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n2.0 OBJECTIVES → 02-2-0-objectives.md\n3.0 PUBLIC DOMAIN → 03-3-0-public-domain.md\n4.0 ARCHITECTURE AND URBAN FORM → 04-4-0-architecture-and-urban-form.md\n5.0 HERITAGE → 05-5-0-heritage.md\n6.0 SUSTAINABLE DEVELOPMENT → 06-6-0-sustainable-development.md\n7.0 RESIDENTIAL AMENITY → 07-7-0-residential-amenity.md\n8.0 PRECINCTS → 08-8-0-precincts.md\n10 Low Density Residential Precinct that adjoins Ryde Park and Ryde Public → 09-10-low-density-residential-precinct-that.md\n7 PARKING → 10-7-parking.md\n3 Precinct 1 - Civic / Mixed Use → 11-3-precinct-1-civic-mixed-use.md\n3 Site Boundary Road Upgrades Entry Points Entry Points (underground) Exit Points Preferred Shareway → 12-3-site-boundary-road-upgrades-entry-points.md\n1 Public Domain → 13-1-public-domain.md\n3 Site Boundary Pedestrian Linkages Existing Pedestrian Overpass Weather Protection Zone → 14-3-site-boundary-pedestrian-linkages.md\n3 c.\t Buildings of 4-6 storeys are encouraged along Devlin Street and Parkes Street. A minimum 4 → 15-3-c-buildings-of-4-6-storeys-are.md\n12 By 1919, Blaxland Road (then Parkes Street) was a thriving main street with at least two banks, the School of Arts, a cluster of shops and the Town Hall (before relocation to the Civic Centre in 1964). Trams ran along both Blaxland Road and Church Street and as the village expanded, shops were naturally located along the tram route in Church Street. The Blaxland Road and Church Street are now characterised by two storey retail and commercial buildings, many dating from the early twentieth century. While the building stock and public domain is run down, the streetscape architectural charm is derived from the uniform scale and → 16-12-by-1919-blaxland-road-then-parkes-street.md\n3 Note: This plan indicates the built form layout of the → 17-3-note-this-plan-indicates-the-built-form.md\n6 Future Character → 18-6-future-character.md\n12 Note: This plan indicates the built form layout of the precinct. Uncoloured portions of the precinct are developed as residential flat buildings → 19-12-note-this-plan-indicates-the-built-form.md\n11 CENTRE → 20-11-centre.md\n3 Royal Hotel → 21-3-royal-hotel.md\n12 8.10.1\t Future Character → 22-12-8-10-1-future-character.md\n11 CENTRE → 23-11-centre.md\n7 PARKING → 24-7-parking.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "residential flat buildings, mixed use development, schools, hotel or motel accommodation, retail premises, shops, commercial premises, car parking, heritage items and conservation areas"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-4.4-ryde-town-centre.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "4.4: Ryde Town Centre"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-04-4-4-ryde-town-centre, part-04-4-4-ryde-town-centre"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-04-4-5-macquarie-park-corridor",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-04-4-5-MACQUARIE-PARK-CORRIDOR",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 4 4.5: Macquarie Park Corridor",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 4 4.5: Macquarie Park Corridor"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-04-4-5-macquarie-park-corridor, part-04-4-5-macquarie-park-corridor"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-04-4-5-macquarie-park-corridor"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.1 Introduction → 01-1-1-introduction.md\n1.2 Citation → 02-1-2-citation.md\n1.3 Land Covered by this Part → 03-1-3-land-covered-by-this-part.md\n1.4 Relationship with other Plans and Policies → 04-1-4-relationship-with-other-plans-and.md\n1.5 Aims and Purpose of this Part → 05-1-5-aims-and-purpose-of-this-part.md\n1.6 How to us this Plan → 06-1-6-how-to-us-this-plan.md\n2.0 VISION → 07-2-0-vision.md\n3.1 Introduction → 08-3-1-introduction.md\n3.2 Urban Structure Plan → 09-3-2-urban-structure-plan.md\n4.0 ACCESS NETWORK → 10-4-0-access-network.md\n4.1 Streets → 11-4-1-streets.md\n4.2 Pedestrian Connections → 12-4-2-pedestrian-connections.md\n3 Smiths Creek Bridge → 13-3-smiths-creek-bridge.md\n4.3 Bicycle Network → 14-4-3-bicycle-network.md\n4.4 Sustainable Transport → 15-4-4-sustainable-transport.md\n5.1 Open Space Network → 16-5-1-open-space-network.md\n5.2 New open space → 17-5-2-new-open-space.md\n5.3 Central Park → 18-5-3-central-park.md\n1 Figure 5.3.4 Night markets Hyde Park → 19-1-figure-5-3-4-night-markets-hyde-park.md\n5.4 Shrimptons Creek Park → 20-5-4-shrimptons-creek-park.md\n5.5 Riverside Park → 21-5-5-riverside-park.md\n5.6 Thomas Holt Drive Park → 22-5-6-thomas-holt-drive-park.md\n5.7 Rail Station Plazas → 23-5-7-rail-station-plazas.md\n5.8 Street Trees, Front Setback Tree Planting, and Significant Trees → 24-5-8-street-trees-front-setback-tree-planting.md\n5.9 Community Facilities → 25-5-9-community-facilities.md\n5.10 Art in Publicly Accessible Places → 26-5-10-art-in-publicly-accessible-places.md\n6.0 IMPLEMENTATION – INFRASTRUCTURE, FACILITIES AND PUBLIC DOMAIN IMPROVEMENTS → 27-6-0-implementation-infrastructure-facilities.md\n7.0 BUILT FORM → 28-7-0-built-form.md\n7.1 Site Planning and Staging → 29-7-1-site-planning-and-staging.md\n7.2 Activity Centres → 30-7-2-activity-centres.md\n7.3 Active frontage → 31-7-3-active-frontage.md\n7.4 Setbacks and Build-to Lines → 32-7-4-setbacks-and-build-to-lines.md\n7.5 Awnings and Canopies → 33-7-5-awnings-and-canopies.md\n7.6 Rear and Side Setbacks → 34-7-6-rear-and-side-setbacks.md\n7.7 Building Separation → 35-7-7-building-separation.md\n7.8 Building Bulk and Design → 36-7-8-building-bulk-and-design.md\n8.1 Site Planning and Staging → 37-8-1-site-planning-and-staging.md\n8.2 Site Coverage, Deep Soil Areas and private open space → 38-8-2-site-coverage-deep-soil-areas-and.md\n8.3 Planting on Structures → 39-8-3-planting-on-structures.md\n8.4 Topography and Building Interface → 40-8-4-topography-and-building-interface.md\n8.5 Site Facilities → 41-8-5-site-facilities.md\n8.6 Vehicular Access → 42-8-6-vehicular-access.md\n8.7 On-site Parking → 43-8-7-on-site-parking.md\n8.8 Fencing → 44-8-8-fencing.md\n9.0 ENVIRONMENTAL PERFORMANCE → 45-9-0-environmental-performance.md\n9.1 Wind Impact → 46-9-1-wind-impact.md\n9.2 Noise and Vibration → 47-9-2-noise-and-vibration.md\n9.3 Bushfire Management → 48-9-3-bushfire-management.md\n9.4 Soil Management → 49-9-4-soil-management.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "car parking, trees, bushfire-prone land, noise"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014_4.5-macquarie-park-corridor.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-04-4-5-macquarie-park-corridor, part-04-4-5-macquarie-park-corridor"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-04-4-6-gladesville-town-centre-and-victoria-road-corr",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-04-4-6-GLADESVILLE-TOWN-CENTRE-AND-VICTORIA-ROAD-CORR",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 4 4.6: Gladesville Town Centre and Victoria Road Corridor",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 4 4.6: Gladesville Town Centre and Victoria Road Corridor"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-04-4-6-gladesville-town-centre-and-victoria-road-corr, part-04-4-6-gladesville-town-centre-and-victoria-road-corr"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-04-4-6-gladesville-town-centre-and-victoria-road-corr"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.1 Introduction → 01-1-1-introduction.md\n1.2 Purpose of this Part → 02-1-2-purpose-of-this-part.md\n1.3 Land affected by this Part → 03-1-3-land-affected-by-this-part.md\n1.4 Relationship of this Part to other Plans and Policies → 04-1-4-relationship-of-this-part-to-other-plans.md\n1.5 Interpretation → 05-1-5-interpretation.md\n1.6 Structure of this Part → 06-1-6-structure-of-this-part.md\n2.1 Vision Statement → 07-2-1-vision-statement.md\n2.2 Vision Statement - Precincts → 08-2-2-vision-statement-precincts.md\n2.3 Public Domain → 09-2-3-public-domain.md\n3.1 Built Form → 10-3-1-built-form.md\n2 SETBACK D 4 → 11-2-setback-d-4.md\n3.2 Access → 12-3-2-access.md\n3.3 Public Domain → 13-3-3-public-domain.md\nIntroduction → 14-introduction.md\n4.1 Key Sites Introduction → 15-4-1-key-sites-introduction.md\n4.2 Key Sites Plan → 16-4-2-key-sites-plan.md\n4.3 Key Sites Built Form and Public Domain Controls → 17-4-3-key-sites-built-form-and-public-domain.md\n4 Building Setbacks → 18-4-building-setbacks.md\n4 no change in FSR 2.6:1 → 19-4-no-change-in-fsr-2-6-1.md\n2 WESTERN CRESCENT 6 → 20-2-western-crescent-6.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-4.6-gladesville-town-centre-and-victoria-road-corr.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "4.6: Gladesville Town Centre and Victoria Road Corridor"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-04-4-6-gladesville-town-centre-and-victoria-road-corr, part-04-4-6-gladesville-town-centre-and-victoria-road-corr"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-05-5-1-coronation-avenue-and-trelawney-street-eastwoo",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-05-5-1-CORONATION-AVENUE-AND-TRELAWNEY-STREET-EASTWOO",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 5 5.1: Coronation Avenue and Trelawney Street, Eastwood Character Area",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 5 5.1: Coronation Avenue and Trelawney Street, Eastwood Character Area"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-05-5-1-coronation-avenue-and-trelawney-street-eastwoo, part-05-5-1-coronation-avenue-and-trelawney-street-eastwoo"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-05-5-1-coronation-avenue-and-trelawney-street-eastwoo"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n2.0 THE PLACE → 02-2-0-the-place.md\n3.0 STRATEGY AND DEVELOPMENT CONTROLS → 03-3-0-strategy-and-development-controls.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-5.1-coronation-avenue-and-trelawney.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "5.1: Coronation Avenue and Trelawney Street, Eastwood Character Area"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-05-5-1-coronation-avenue-and-trelawney-street-eastwoo, part-05-5-1-coronation-avenue-and-trelawney-street-eastwoo"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-05-5-2-eastwood-house-estate-heritage-conservation-ar",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-05-5-2-EASTWOOD-HOUSE-ESTATE-HERITAGE-CONSERVATION-AR",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 5 5.2: Eastwood House Estate Heritage Conservation Area",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 5 5.2: Eastwood House Estate Heritage Conservation Area"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-05-5-2-eastwood-house-estate-heritage-conservation-ar, part-05-5-2-eastwood-house-estate-heritage-conservation-ar"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-05-5-2-eastwood-house-estate-heritage-conservation-ar"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n2.0 THE PLACE → 02-2-0-the-place.md\n3.0 DEVELOPMENT OF CONTRIBUTORY ITEMS → 03-3-0-development-of-contributory-items.md\n4.0 DEVELOPMENT OF NON-CONTRIBUTORY ITEMS AND NEUTRAL ITEMS → 04-4-0-development-of-non-contributory-items.md\n5.0 THINGS TO AVOID → 05-5-0-things-to-avoid.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "heritage items and conservation areas"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-5.2-eastwood-house-estate-heritage-conservation.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "5.2: Eastwood House Estate Heritage Conservation Area"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-05-5-2-eastwood-house-estate-heritage-conservation-ar, part-05-5-2-eastwood-house-estate-heritage-conservation-ar"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-05-5-3-tyrell-street-gladesville-character-area",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-05-5-3-TYRELL-STREET-GLADESVILLE-CHARACTER-AREA",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 5 5.3: Tyrell Street, Gladesville, Character Area",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 5 5.3: Tyrell Street, Gladesville, Character Area"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-05-5-3-tyrell-street-gladesville-character-area, part-05-5-3-tyrell-street-gladesville-character-area"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-05-5-3-tyrell-street-gladesville-character-area"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n1 Introduction → 02-1-introduction.md\n2.0 tyrell street - the place → 03-2-0-tyrell-street-the-place.md\n3.0 Strategy and development controls → 04-3-0-strategy-and-development-controls.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-5.3-tyrell-street-gladesville.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "5.3: Tyrell Street, Gladesville, Character Area"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-05-5-3-tyrell-street-gladesville-character-area, part-05-5-3-tyrell-street-gladesville-character-area"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-05-5-4-blenheim-road-small-centre",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-05-5-4-BLENHEIM-ROAD-SMALL-CENTRE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 5 5.4: Blenheim Road Small Centre",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 5 5.4: Blenheim Road Small Centre"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-05-5-4-blenheim-road-small-centre, part-05-5-4-blenheim-road-small-centre"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-05-5-4-blenheim-road-small-centre"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 PRELIMINARY → 01-1-0-preliminary.md\n2.0 VISION → 02-2-0-vision.md\n3.0 OBJECTIVES AND CONTROLS → 03-3-0-objectives-and-controls.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-5.4-blenheim-road-small-centre.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "5.4: Blenheim Road Small Centre"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-05-5-4-blenheim-road-small-centre, part-05-5-4-blenheim-road-small-centre"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-06-6-1-blaxland-road",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-06-6-1-BLAXLAND-ROAD",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 6 6.1: Blaxland Road",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 6 6.1: Blaxland Road"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-06-6-1-blaxland-road, part-06-6-1-blaxland-road"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-06-6-1-blaxland-road"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n2.0 CONTROLS → 02-2-0-controls.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-6.1-blaxland-road-601-607-eastwood.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "6.1: Blaxland Road"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-06-6-1-blaxland-road, part-06-6-1-blaxland-road"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-06-6-2-pennant-avenue",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-06-6-2-PENNANT-AVENUE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 6 6.2: Pennant Avenue",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 6 6.2: Pennant Avenue"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-06-6-2-pennant-avenue, part-06-6-2-pennant-avenue"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-06-6-2-pennant-avenue"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n2.0 DEVELOPMENT CONTROLS → 02-2-0-development-controls.md\nSchedule 1 - Maps → 03-schedule-1-maps.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-6.2-pennant-avenue-1-13-denistone.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "6.2: Pennant Avenue"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-06-6-2-pennant-avenue, part-06-6-2-pennant-avenue"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-06-6-3-second-avenue",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-06-6-3-SECOND-AVENUE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 6 6.3 Second Avenue",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 6 6.3 Second Avenue"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-06-6-3-second-avenue, part-06-6-3-second-avenue"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-06-6-3-second-avenue"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n2.0 DEVELOPMENT CONTROLS → 02-2-0-development-controls.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-6.3-second-avenue-9-19-eastwood.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "6.3 Second Avenue"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-06-6-3-second-avenue, part-06-6-3-second-avenue"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-06-6-4-blaxland-road",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-06-6-4-BLAXLAND-ROAD",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 6 6.4: Blaxland Road",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 6 6.4: Blaxland Road"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-06-6-4-blaxland-road, part-06-6-4-blaxland-road"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-06-6-4-blaxland-road"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n2.0 DEVELOPMENT CONTROLS → 02-2-0-development-controls.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-6.4-blaxland-road-283-289-ryde.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "6.4: Blaxland Road"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-06-6-4-blaxland-road, part-06-6-4-blaxland-road"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-06-6-5-victoria-road-gladesville",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-06-6-5-VICTORIA-ROAD-GLADESVILLE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 6 6.5: Victoria Road, Gladesville",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 6 6.5: Victoria Road, Gladesville"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-06-6-5-victoria-road-gladesville, part-06-6-5-victoria-road-gladesville"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-06-6-5-victoria-road-gladesville"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 Introduction → 01-1-0-introduction.md\n2.0 DESIGN QUALITY → 02-2-0-design-quality.md\n3.0 PUBLIC DOMAIN → 03-3-0-public-domain.md\n4.0 TRAFFIC, ACCESS AND PARKING → 04-4-0-traffic-access-and-parking.md\n5.0 SITE SERVICES → 05-5-0-site-services.md\n2 CIV 09 → 06-2-civ-09.md\n2 CIV 12-1 → 07-2-civ-12-1.md\n2 SWD 02 → 08-2-swd-02.md\n2 SWD 05 → 09-2-swd-05.md\n2 SWD 08-1 → 10-2-swd-08-1.md\n2 SWD 09 → 11-2-swd-09.md\n2 SWD 12-1 → 12-2-swd-12-1.md\n2 SWD 13-2 → 13-2-swd-13-2.md\n6 SECTION → 14-6-section.md\n8 SECTION → 15-8-section.md\n2 ESC - 01 → 16-2-esc-01.md\n2 ESC-02-1 → 17-2-esc-02-1.md\n2 ESC-02-2 → 18-2-esc-02-2.md\n2 ESC-04-1 → 19-2-esc-04-1.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "car parking"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-6.5-victoria-road-461-495-gladesville.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "6.5: Victoria Road, Gladesville"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-06-6-5-victoria-road-gladesville, part-06-6-5-victoria-road-gladesville"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-06-6-6-127-133-ryedale-road-4-14-terry-road-denistone",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-06-6-6-127-133-RYEDALE-ROAD-4-14-TERRY-ROAD-DENISTONE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 6 6.6: 127-133 Ryedale Road & 4-14 Terry Road, Denistone",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 6 6.6: 127-133 Ryedale Road & 4-14 Terry Road, Denistone"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-06-6-6-127-133-ryedale-road-4-14-terry-road-denistone, part-06-6-6-127-133-ryedale-road-4-14-terry-road-denistone"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-06-6-6-127-133-ryedale-road-4-14-terry-road-denistone"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n2.0 GENERAL DEVELOPMENT CONTROLS → 02-2-0-general-development-controls.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/part-6.6-site-specific-dcp-for-127-133-ryedale-road-4-14-terry-road-denistone_final.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "6.6: 127-133 Ryedale Road & 4-14 Terry Road, Denistone"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-06-6-6-127-133-ryedale-road-4-14-terry-road-denistone, part-06-6-6-127-133-ryedale-road-4-14-terry-road-denistone"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-07-7-1-energy-smart-water-wise",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-07-7-1-ENERGY-SMART-WATER-WISE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 7 7.1: Energy Smart, Water Wise",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 7 7.1: Energy Smart, Water Wise"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-07-7-1-energy-smart-water-wise, part-07-7-1-energy-smart-water-wise"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-07-7-1-energy-smart-water-wise"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n2.0 DEVELOPMENT POLICIES → 02-2-0-development-policies.md\n3.0 THE INFORMATION GUIDE → 03-3-0-the-information-guide.md\nSchedule 1 - Further Information → 04-schedule-1-further-information.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-7.1-energy-smart-water-wise.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-07-7-1-energy-smart-water-wise, part-07-7-1-energy-smart-water-wise"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-07-7-2-waste-minimisation-and-management",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-07-7-2-WASTE-MINIMISATION-AND-MANAGEMENT",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 7 7.2: Waste Minimisation and Management",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 7 7.2: Waste Minimisation and Management"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-07-7-2-waste-minimisation-and-management, part-07-7-2-waste-minimisation-and-management"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-07-7-2-waste-minimisation-and-management"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n2.0 DEVELOPMENT CONTROLS → 02-2-0-development-controls.md\nSchedule 1 INDICATIVE BIN SIZES AND DIMENSIONS → 03-schedule-1-indicative-bin-sizes-and-dimensions.md\nSchedule 2 STANDARD WASTE AND RECYCLING BINS FOR RESIDENTIAL DEVELOPMENTS → 04-schedule-2-standard-waste-and-recycling-bins-for.md\nSchedule 3 COMMERCIAL WASTE / RECYCLING GENERATION RATES → 05-schedule-3-commercial-waste-recycling-generation.md\nSchedule 4 DESIGN REQUIREMENTS → 06-schedule-4-design-requirements.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "commercial premises, waste management"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-7.2-waste-minimisation-and-management.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-07-7-2-waste-minimisation-and-management, part-07-7-2-waste-minimisation-and-management"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-08-8-1-construction-activities",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-08-8-1-CONSTRUCTION-ACTIVITIES",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 8 8.1: Construction Activities",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 8 8.1: Construction Activities"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-08-8-1-construction-activities, part-08-8-1-construction-activities"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-08-8-1-construction-activities"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n2.0 SITE WORK PRACTICES → 02-2-0-site-work-practices.md\n3.0 DAMAGES IN THE ROAD AND FOOTWAY → 03-3-0-damages-in-the-road-and-footway.md\n4.0 SAFETY AND AMENITY → 04-4-0-safety-and-amenity.md\n5.0 NOTIFICATION OF AFFECTED PROPERTY USERS → 05-5-0-notification-of-affected-property-users.md\n6.0 INSPECTIONS → 06-6-0-inspections.md\n7.0 WORKS AS EXECUTED DRAWINGS → 07-7-0-works-as-executed-drawings.md\n8.0 STANDARDS NOT MET → 08-8-0-standards-not-met.md\n9.0 IMPORTANT COMMON LAW OBLIGATIONS → 09-9-0-important-common-law-obligations.md\nSchedule 2 - Certification form for installation of Sediment and Erosion → 10-schedule-2-certification-form-for-installation-of.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-8.1-construction-activities.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-08-8-1-construction-activities, part-08-8-1-construction-activities"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-08-8-2-stormwater-and-floodplain-management",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-08-8-2-STORMWATER-AND-FLOODPLAIN-MANAGEMENT",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 8 8.2: Stormwater and Floodplain Management",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 8 8.2: Stormwater and Floodplain Management"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-08-8-2-stormwater-and-floodplain-management, part-08-8-2-stormwater-and-floodplain-management"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-08-8-2-stormwater-and-floodplain-management"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 Introduction → 01-1-0-introduction.md\n2.0 STORMWATER DRAINAGE → 02-2-0-stormwater-drainage.md\n3.0 WATER SENSITIVE URBAN DESIGN → 03-3-0-water-sensitive-urban-design.md\n4.0 FLOODING AND OVERLAND FLOW → 04-4-0-flooding-and-overland-flow.md\nSchedule 1 Overview of Preferred Discharge points → 05-schedule-1-overview-of-preferred-discharge-points.md\nSchedule 2 – Flooding and Overland Flow Development Categories → 06-schedule-2-flooding-and-overland-flow-development.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "stormwater, flood-prone land, water sensitive urban design"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-8.2-stormwater-management.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-08-8-2-stormwater-and-floodplain-management, part-08-8-2-stormwater-and-floodplain-management"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-08-8-3-driveways",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-08-8-3-DRIVEWAYS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 8 8.3: Driveways",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 8 8.3: Driveways"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-08-8-3-driveways, part-08-8-3-driveways"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-08-8-3-driveways"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n2.0 DESIGN STANDARDS → 02-2-0-design-standards.md\n3.0 EXISTING FOOTWAY CROSSINGS → 03-3-0-existing-footway-crossings.md\n4.0 DESIGNING INTERNAL ACCESS ROADS  AND PARKING SPACES → 04-4-0-designing-internal-access-roads-and.md\n5.0 CONSTRUCTION STANDARDS → 05-5-0-construction-standards.md\n6.0 STANDARDS ENFORCEMENT → 06-6-0-standards-enforcement.md\nS1.0 Objectives → 07-s1-0-objectives.md\nS2.0 Design Standards → 08-s2-0-design-standards.md\nS3.0 Existing Footway Crossings → 09-s3-0-existing-footway-crossings.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "car parking"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-8.3-driveways.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-08-8-3-driveways, part-08-8-3-driveways"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-08-8-4-title-encumbrances",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-08-8-4-TITLE-ENCUMBRANCES",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 8 8.4: Title Encumbrances",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 8 8.4: Title Encumbrances"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-08-8-4-title-encumbrances, part-08-8-4-title-encumbrances"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-08-8-4-title-encumbrances"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 GENERAL INFORMATION → 01-1-0-general-information.md\n2.0 STORMWATER DRAINAGE → 02-2-0-stormwater-drainage.md\n3.0 RESTRICTIONS ON USE OF LAND → 03-3-0-restrictions-on-use-of-land.md\n4.0 POSITIVE COVENANTS → 04-4-0-positive-covenants.md\n5.0 SERVICES → 05-5-0-services.md\n6.0 ACCESS → 06-6-0-access.md\n7.0 LAND DEDICATIONS → 07-7-0-land-dedications.md\nS1.0 General Information → 08-s1-0-general-information.md\nS2.0 Stormwater Drainage → 09-s2-0-stormwater-drainage.md\nS3.0 Restrictions on Use of Land → 10-s3-0-restrictions-on-use-of-land.md\nS4.0 Positive Covenants → 11-s4-0-positive-covenants.md\nS5.0 Services → 12-s5-0-services.md\nS6.0 Access → 13-s6-0-access.md\nS7.0 Land Dedications → 14-s7-0-land-dedications.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "stormwater"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/2/development/dcp/dcp-2014-8.4-title-encumbrances.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-08-8-4-title-encumbrances, part-08-8-4-title-encumbrances"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-08-8-5-public-civil-works",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-08-8-5-PUBLIC-CIVIL-WORKS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 8 8.5: Public Civil Works",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 8 8.5: Public Civil Works"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-08-8-5-public-civil-works, part-08-8-5-public-civil-works"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-08-8-5-public-civil-works"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "2.0 DESIGN & CONSTRUCTION STANDARDS → 01-2-0-design-and-construction-standards.md\n3.0 ANCILLARY ITEMS → 02-3-0-ancillary-items.md\n4.0 STORMWATER DRAINAGE → 03-4-0-stormwater-drainage.md\n5.0 STANDARDS ENFORCEMENT → 04-5-0-standards-enforcement.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "stormwater"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-8.5-public-civil-works.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-08-8-5-public-civil-works, part-08-8-5-public-civil-works"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-09-9-1-signage",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-09-9-1-SIGNAGE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 9 9.1: Signage",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 9 9.1: Signage"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-09-9-1-signage, part-09-9-1-signage"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-09-9-1-signage"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "2.0 GENERAL REQUIREMENTS FOR ALL SIGNAGE → 01-2-0-general-requirements-for-all-signage.md\n3.0 SIGNAGE REQUIREMENTS BY TYPE OF ZONE AND LOCATION → 02-3-0-signage-requirements-by-type-of-zone-and.md\n3 Information about → 03-information-about.md\n4.0 DEFINITIONS AND REQUIREMENTS FOR DIFFERENT TYPES OF SIGNAGE → 04-4-0-definitions-and-requirements-for.md\n5.0 ASSESSMENT CRITERIA → 05-5-0-assessment-criteria.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "signage"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-9.1-signage.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-09-9-1-signage, part-09-9-1-signage"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-09-9-2-access-for-people-with-disabilities",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-09-9-2-ACCESS-FOR-PEOPLE-WITH-DISABILITIES",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 9 9.2: Access for People with Disabilities",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 9 9.2: Access for People with Disabilities"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-09-9-2-access-for-people-with-disabilities, part-09-9-2-access-for-people-with-disabilities"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-09-9-2-access-for-people-with-disabilities"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2011-05-01"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n2.0 BACKGROUND → 02-2-0-background.md\n3.0 LEGISLATION → 03-3-0-legislation.md\n4.0 APPLICATION OF THIS PART → 04-4-0-application-of-this-part.md\n5.0 DESIGN REQUIREMENTS → 05-5-0-design-requirements.md\n6.0 ADAPTABLE HOUSING → 06-6-0-adaptable-housing.md\n7.0 UNJUSTIFIABLE HARDSHIP → 07-7-0-unjustifiable-hardship.md\n8.0 OTHER RELEVANT INFORMATION → 08-8-0-other-relevant-information.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-9.2-access-for-people-with-disabilities.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-09-9-2-access-for-people-with-disabilities, part-09-9-2-access-for-people-with-disabilities"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-09-9-3-parking-controls",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-09-9-3-PARKING-CONTROLS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 9 9.3: Parking Controls",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 9 9.3: Parking Controls"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-09-9-3-parking-controls, part-09-9-3-parking-controls"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-09-9-3-parking-controls"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n2.0 PARKING REQUIRED IN RESPECT OF SPECIFIC USES → 02-2-0-parking-required-in-respect-of-specific.md\n3.0 OTHER REQUIREMENTS → 03-3-0-other-requirements.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "car parking"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-9.3-parking-controls.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-09-9-3-parking-controls, part-09-9-3-parking-controls"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-09-9-4-installation-of-satellite-dishes-and-mds-micro",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-09-9-4-INSTALLATION-OF-SATELLITE-DISHES-AND-MDS-MICRO",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 9 9.4: Installation of Satellite Dishes and MDS-Microwave Antennae",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 9 9.4: Installation of Satellite Dishes and MDS-Microwave Antennae"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-09-9-4-installation-of-satellite-dishes-and-mds-micro, part-09-9-4-installation-of-satellite-dishes-and-mds-micro"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-09-9-4-installation-of-satellite-dishes-and-mds-micro"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n2.0 PLANNING CONTROLS AND GUIDELINES → 02-2-0-planning-controls-and-guidelines.md\n3.0 INFORMATION TO BE SUBMITTED WITH DEVELOPMENT APPLICATION → 03-3-0-information-to-be-submitted-with.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-9.4-installation-of-satellite-dishes-and-mds.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-09-9-4-installation-of-satellite-dishes-and-mds-micro, part-09-9-4-installation-of-satellite-dishes-and-mds-micro"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-09-9-5-tree-preservation",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-09-9-5-TREE-PRESERVATION",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 9 9.5: Tree Preservation",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 9 9.5: Tree Preservation"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-09-9-5-tree-preservation, part-09-9-5-tree-preservation"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-09-9-5-tree-preservation"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n2.0 DECLARATION OF PRESCRIBED TREES AND VEGETATION → 02-2-0-declaration-of-prescribed-trees-and.md\n3.0 APPROVAL PATHWAYS → 03-3-0-approval-pathways.md\n4.0 EXEMPT TREES AND VEGETATION WORKS → 04-4-0-exempt-trees-and-vegetation-works.md\n5.0 EXCLUSIONS FROM EXEMPTIONS → 05-5-0-exclusions-from-exemptions.md\n6.0 OBTAINING A PERMIT OR DEVELOPMENT CONSENT → 06-6-0-obtaining-a-permit-or-development.md\n7.0 BEST PRACTICE TREE WORKS ON DEVELOPMENT SITES → 07-7-0-best-practice-tree-works-on-development.md\n8.0 TREE MANAGEMENT TECHNICAL MANUAL (TMTM) → 08-8-0-tree-management-technical-manual-tmtm.md\n9.0 DEFINITIONS → 09-9-0-definitions.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "trees"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/Planning-and-Development/Planning-Controls/Development-Control-Plan"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-09-9-5-tree-preservation, part-09-9-5-tree-preservation"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/part-10-10-dictionary",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--PART-10-10-DICTIONARY",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Part 10 10: Dictionary",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 10 10: Dictionary"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-10-10-dictionary, part-10-10-dictionary"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/part-10-10-dictionary"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "City of Ryde\nDevelopment Control Plan 2014\nPart: 10\nDictionary\n1 Devlin Street Ryde NSW 2112 www.ryde.nsw.gov.au"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/Planning-and-Development/Planning-Controls/Development-Control-Plan"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-10-10-dictionary, part-10-10-dictionary"
     }
    ]
   },
@@ -68336,6 +70852,216 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/cessnock-development-control-plan-2010/supporting-guides/waste-management-guideline-tourist-and-visitor-acc, waste-management-guideline-tourist-and-visitor-acc"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/supporting-guides/north-ryde-station-precinct",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--SG-NORTH-RYDE-STATION-PRECINCT",
+   "RowLevel": "Supporting guide",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - North Ryde Station Precinct",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Supporting guide"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "North Ryde Station Precinct"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/supporting-guides/north-ryde-station-precinct, north-ryde-station-precinct"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/supporting-guides/north-ryde-station-precinct"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2013-12-04"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Introduction → 01-introduction.md\nIntroduction → 02-introduction.md\n2 Vision for North Ryde Station Precinct → 03-2-vision-for-north-ryde-station-precinct.md\n3 Urban Structure → 04-3-urban-structure.md\n4 Public Domain → 05-4-public-domain.md\n5 Built Form → 06-5-built-form.md\n6 Pedestrian Amenity → 07-6-pedestrian-amenity.md\n7 Access, Parking and Servicing → 08-7-access-parking-and-servicing.md\n8 Environmental Management → 09-8-environmental-management.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "car parking"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/north-ryde-station-precinct-dcp.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/supporting-guides/north-ryde-station-precinct, north-ryde-station-precinct"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/supporting-guides/tree-management-technical-manual",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--SG-TREE-MANAGEMENT-TECHNICAL-MANUAL",
+   "RowLevel": "Supporting guide",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Tree Management Technical Manual",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Supporting guide"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Tree Management Technical Manual"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/supporting-guides/tree-management-technical-manual, tree-management-technical-manual"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/supporting-guides/tree-management-technical-manual"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2012-08-21"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 Introduction → 01-introduction.md\n2 Trees on development sites → 02-trees-on-development-sites.md\n3 Tree Protection Zones → 03-tree-protection-zones.md\n1 Calculate the DBH (Diameter at Breast → 04-1-calculate-the-dbh-diameter-at-breast.md\n2 Calculate the TPZ → 05-2-calculate-the-tpz.md\n3 Measure the TPZ → 06-3-measure-the-tpz.md\n4 Arborists → 07-4-arborists.md\n5 Pruning → 08-5-pruning.md\n6 Replacement planting → 09-6-replacement-planting.md\n7 References → 10-7-references.md\n8 Glossary → 11-8-glossary.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "trees"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/publications/environment/tree-management-technical-manual.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/supporting-guides/tree-management-technical-manual, tree-management-technical-manual"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/supporting-guides/water-sensitive-urban-design-guidelines",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--SG-WATER-SENSITIVE-URBAN-DESIGN-GUIDELINES",
+   "RowLevel": "Supporting guide",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City Of Ryde Development Control Plan 2014 - Water Sensitive Urban Design Guidelines",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Supporting guide"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City Of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Water Sensitive Urban Design Guidelines"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/supporting-guides/water-sensitive-urban-design-guidelines, water-sensitive-urban-design-guidelines"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/supporting-guides/water-sensitive-urban-design-guidelines"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2015-06-03"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 INTRODUCTION → 01-introduction.md\n2 PREPARATION OF A WSUD STRATEGY → 02-preparation-of-a-wsud-strategy.md\n3 SITE ASSESSMENT → 03-site-assessment.md\n4 INITIATIVES FOR POTABLE WATER CONSERVATION → 04-initiatives-for-potable-water.md\n5 INITIATIVES FOR STORMWATER QUALITY MANAGEMENT → 05-initiatives-for-stormwater-quality.md\n6 VEGETATION GUIDE → 06-vegetation-guide.md\n7 REFERENCES → 07-references.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "stormwater, water sensitive urban design"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-8.2-wsud-guidelines.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/supporting-guides/water-sensitive-urban-design-guidelines, water-sensitive-urban-design-guidelines"
     }
    ]
   },

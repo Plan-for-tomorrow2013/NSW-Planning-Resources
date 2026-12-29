@@ -1,0 +1,9 @@
+---
+title: "1.8 Technical Assessment Requirements"
+document_id: city-of-ryde-development-control-plan-2014/part-03-3-2-child-care-centres/1-8-technical-assessment-requirements
+register_id: DCP-NSW-CITY-OF-RYDE-2014
+authoritative_url: "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-3.2-child-care-centres.pdf"
+---
+### 1.8 Technical Assessment Requirements
+
+In addition to the requirements for submission of development applications (refer City of Ryde Development Application package at www.ryde.nsw.gov.au) there are particular requirements stated in this Part of relevance to child care centre developments.  In this regard additional supporting technical assessments may also be required to be prepared and submitted with the development application, or while the development application is under assessment, to demonstrate support for the proposal and compliance with this DCP.  In many cases this will involve the use of qualified professionals (for example traffic engineer, recognized acoustic consultant). Depending on the location of the proposal (site and its context), and the design with respect to the requirements under this Part, technical documentation may include one or more, but may not be limited to, the following:  Traffic Impact Assessment;  Road Safety Audit;  Acoustic Report/Noise Impact Assessment;  Microclimate Assessment;  Preliminary Geotechnical Contamination Report;  Air Quality Assessment;  Environmental Health Assessment;  Social Impact Assessment;  Heritage Impact Assessment;  Fire Safety and Evacuation Plan;  Market Analysis – Supply and Demand;  Overland Flow Study; and  Bush Fire Risk Management Plan. Further details on the requirements for technical assessment are included in the following sections of this Part, and are included in the Checklist attached to this Part as Schedule 1.
