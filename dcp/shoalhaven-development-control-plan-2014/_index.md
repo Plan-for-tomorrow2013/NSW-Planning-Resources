@@ -10,7 +10,7 @@ authoritative_url: "https://www.shoalhaven.nsw.gov.au/Development-and-business/B
 current_from: 2026-04-01
 chapters: 108
 status: Check
-flow_note: "108 chapter(s) published, 22 waiting for check, 1 not converted."
+flow_note: "108 chapter(s) published, 24 waiting for check, 1 not converted."
 ---
 # Shoalhaven Development Control Plan 2014
 
@@ -121,8 +121,10 @@ Contents of this DCP as converted. Each chapter is an exact copy of the council'
 |  | [Supporting Document 1 - Integrated Water Cycle Assessment](supporting-guides/supporting-document-1-integrated-water-cycle-asses/_index.md) | Supporting guide |  | chapter-nb4-support-doc-1-integrated-water-cycle-assessment.pdf | https://www.shoalhaven.nsw.gov.au/files/assets/public/v/1/documents/dcp/area-specific-chapters/north-bomaderry-uras/chapter-nb4-support-doc-1-integrated-water-cycle-assessment.pdf |
 |  | [Supporting Document 2 - Landscape Specifications](supporting-guides/supporting-document-2-landscape-specifications/_index.md) | Supporting guide |  | chapter-nb4-support-doc-2-landscape-specifications.pdf | https://www.shoalhaven.nsw.gov.au/files/assets/public/v/1/documents/dcp/area-specific-chapters/north-bomaderry-uras/chapter-nb4-support-doc-2-landscape-specifications.pdf |
 | Chapter N1 | [Kangaroo Valley - Supporting Map](supporting-guides/kangaroo-valley-supporting-map/_index.md) | Supporting guide |  | chapter-n1-support-map-1.pdf | https://www.shoalhaven.nsw.gov.au/files/assets/public/v/1/documents/dcp/area-specific-chapters/north-shoalhaven/chapter-n1-support-map-1.pdf |
+|  | Supporting Map 1 - *waiting for check* | Supporting guide |  | chapter-n2-support-map-1.pdf | https://www.shoalhaven.nsw.gov.au/files/assets/public/v/2/documents/dcp/area-specific-chapters/north-shoalhaven/chapter-n2-support-map-1.pdf |
 |  | [Supporting Map 2](supporting-guides/supporting-map-2/_index.md) | Supporting guide | 2025-11 | chapter-n2-support-map-2.pdf | https://www.shoalhaven.nsw.gov.au/files/assets/public/v/1/documents/dcp/area-specific-chapters/north-shoalhaven/chapter-n2-support-map-2.pdf |
 | Chapter N4 | Shoalhaven Heads Village Centre - Map 1 - *waiting for check* | Supporting guide |  | chapter-n4-support-map-1.pdf | https://www.shoalhaven.nsw.gov.au/files/assets/public/v/1/documents/dcp/area-specific-chapters/north-shoalhaven/chapter-n4-support-map-1.pdf |
+| Chapter N6 | Map 1 - *waiting for check* | Supporting guide |  | chapter-n6-support-map-1.pdf | https://www.shoalhaven.nsw.gov.au/files/assets/public/v/1/documents/dcp/area-specific-chapters/north-shoalhaven/chapter-n6-support-map-1.pdf |
 | Chapter N7 | Maps 1-3 - *waiting for check* | Supporting guide |  | chapter-n7-support-maps-1-3.pdf | https://www.shoalhaven.nsw.gov.au/files/assets/public/v/1/documents/dcp/area-specific-chapters/north-shoalhaven/chapter-n7-support-maps-1-3.pdf |
 |  | Supporting Map 1 - Worrigee Residential Area - *waiting for check* | Supporting guide |  | chapter-n10-support-map-1.pdf | https://www.shoalhaven.nsw.gov.au/files/assets/public/v/1/documents/dcp/area-specific-chapters/north-shoalhaven/chapter-n10-support-map-1.pdf |
 | Chapter N11 | Map 1 - *waiting for check* | Supporting guide |  | chapter-n11-support-map-1.pdf | https://www.shoalhaven.nsw.gov.au/files/assets/public/v/1/documents/dcp/area-specific-chapters/north-shoalhaven/chapter-n11-support-map-1.pdf |

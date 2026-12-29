@@ -8,9 +8,9 @@ lep: "Woollahra Local Environmental Plan 2014"
 lep_id: LEP-NSW-WOOLLAHRA-2014
 authoritative_url: "https://www.woollahra.nsw.gov.au/Building-and-development/Development-Rules"
 current_from: 2026-02-24
-chapters: 38
-status: Check
-flow_note: "38 chapter(s) published, 3 waiting for check."
+chapters: 41
+status: OK
+flow_note: "41 chapter(s) published; 3 checked by Tania."
 ---
 # Woollahra Development Control Plan 2015
 
@@ -18,13 +18,13 @@ Contents of this DCP as converted. Each chapter is an exact copy of the council'
 
 | Chapter | Title | Type | Current from | Source | Authoritative URL |
 |---|---|---|---|---|---|
-| Chapter A1 | Introduction - *waiting for check* | Chapter | 2026-02-24 | woollahra-development-control-plan-2015-chapter-a1-introduction.pdf | https://www.woollahra.nsw.gov.au/files/assets/public/v/14/plans-policies-publications/development-control-plans/woollahra-development-control-plan-2015-approved-version-amendment-36-chapter-a1-introduction.pdf |
+| Chapter A1 | [Introduction](chapter-a1-introduction/_index.md) | Chapter | 2026-02-24 | woollahra-development-control-plan-2015-chapter-a1-introduction.pdf | https://www.woollahra.nsw.gov.au/files/assets/public/v/14/plans-policies-publications/development-control-plans/woollahra-development-control-plan-2015-approved-version-amendment-36-chapter-a1-introduction.pdf |
 | Chapter A3 | [Definitions](chapter-a3-definitions/_index.md) | Definitions | 2025-05-23 | chapter-a3-definitions-23may2025.pdf | https://www.woollahra.nsw.gov.au/files/assets/public/v/3/plans-policies-publications/development-control-plans/chapter-a3-definitions-23may2025.pdf |
 | Chapter B1 | [Residential Precincts](chapter-b1-residential-precincts/_index.md) | Chapter | 2021-08-30 | chapter-b1-residential-precincts.pdf | https://www.woollahra.nsw.gov.au/files/assets/public/v/1/plans-policies-publications/development-control-plans/chapter-b1-residential-precincts.pdf |
-| Chapter B2 | Neighbourhood Heritage Conservation Areas - *waiting for check* | Chapter | 2023-12-22 | chapter-b2-neighbourhood-hcas.pdf | https://www.woollahra.nsw.gov.au/files/assets/public/v/2/plans-policies-publications/development-control-plans/chapter-b2-neighbourhood-hcas.pdf |
+| Chapter B2 | [Neighbourhood Heritage Conservation Areas](chapter-b2-neighbourhood-heritage-conservation-areas/_index.md) | Chapter | 2023-12-22 | chapter-b2-neighbourhood-hcas.pdf | https://www.woollahra.nsw.gov.au/files/assets/public/v/2/plans-policies-publications/development-control-plans/chapter-b2-neighbourhood-hcas.pdf |
 | Chapter B3 | [General Development Controls](chapter-b3-general-development-controls/_index.md) | Chapter | 2024-12-02 | chapter-b3-general-development.pdf | https://www.woollahra.nsw.gov.au/files/assets/public/v/7/plans-policies-publications/development-control-plans/woollahra-development-control-plan-2015-approved-version-amendment-36-chapter-b3-general-development.pdf |
 | Chapter B4 | [Housing in accessible areas](chapter-b4-housing-in-accessible-areas/_index.md) | Chapter | 2026-02-24 | chapter-b4-housing-in-accessible-areas_2.pdf | https://www.woollahra.nsw.gov.au/files/assets/public/v/2/building-and-development/documents/chapter-b4-housing-in-accessible-areas.pdf |
-| Chapter C1 | Paddington Heritage Conservation Area - *waiting for check* | Chapter | 2024-05-31 | chapter-c1-paddington-hca.pdf | https://www.woollahra.nsw.gov.au/files/assets/public/v/3/plans-policies-publications/development-control-plans/chapter-c1-paddington-hca.pdf |
+| Chapter C1 | [Paddington Heritage Conservation Area](chapter-c1-paddington-heritage-conservation-area/_index.md) | Chapter | 2024-05-31 | chapter-c1-paddington-hca.pdf | https://www.woollahra.nsw.gov.au/files/assets/public/v/3/plans-policies-publications/development-control-plans/chapter-c1-paddington-hca.pdf |
 | Chapter C2 | [Woollahra Heritage Conservation Area](chapter-c2-woollahra-heritage-conservation-area/_index.md) | Chapter | 2023-12-22 | chapter-c2-woollahra-hca.pdf | https://www.woollahra.nsw.gov.au/files/assets/public/v/3/plans-policies-publications/development-control-plans/chapter-c2-woollahra-hca.pdf |
 | Chapter C3 | [Watsons Bay Heritage Conservation Area](chapter-c3-watsons-bay-heritage-conservation-area/_index.md) | Chapter | 2023-12-22 | chapter-c3-watsons-bay-hca.pdf | https://www.woollahra.nsw.gov.au/files/assets/public/v/3/plans-policies-publications/development-control-plans/chapter-c3-watsons-bay-hca.pdf |
 | Chapter D1 | [Neighbourhood Centres](chapter-d1-neighbourhood-centres/_index.md) | Chapter | 2024-05-31 | chapter-d1-neighbourhood-centres.pdf | https://www.woollahra.nsw.gov.au/files/assets/public/v/5/plans-policies-publications/development-control-plans/chapter-d1-neighbourhood-centres.pdf |

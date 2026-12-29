@@ -1,13 +1,13 @@
 {
  "feed_version": 1,
- "generated": "2026-12-29T21:40:31+13:00",
+ "generated": "2026-12-29T22:17:20+13:00",
  "master_folder": "00 NSW-Planning-Resources/dcp",
  "match_key": "MDPath",
- "entry_count": 1118,
+ "entry_count": 1121,
  "counts": {
   "DCP": 40,
   "Stand-alone plan": 3,
-  "Chapter": 912,
+  "Chapter": 915,
   "Supporting guide": 140,
   "Retired (replaced)": 23
  },
@@ -2169,7 +2169,7 @@
     },
     {
      "FieldName": "Flow_x0020_Note",
-     "FieldValue": "from _index.md · master status: Check · 108 chapter(s) published, 22 waiting for check, 1 not converted."
+     "FieldValue": "from _index.md · master status: Check · 108 chapter(s) published, 24 waiting for check, 1 not converted."
     }
    ],
    "fill_if_blank": [
@@ -2623,7 +2623,7 @@
     },
     {
      "FieldName": "Sections",
-     "FieldValue": "Chapter A3 Definitions → chapter-a3-definitions/\nChapter B1 Residential Precincts → chapter-b1-residential-precincts/\nChapter B3 General Development Controls → chapter-b3-general-development-controls/\nChapter B4 Housing in accessible areas → chapter-b4-housing-in-accessible-areas/\nChapter C2 Woollahra Heritage Conservation Area → chapter-c2-woollahra-heritage-conservation-area/\nChapter C3 Watsons Bay Heritage Conservation Area → chapter-c3-watsons-bay-heritage-conservation-area/\nChapter D1 Neighbourhood Centres → chapter-d1-neighbourhood-centres/\nChapter D2 Mixed Use Centres → chapter-d2-mixed-use-centres/\nChapter D3 General Controls for Neighbourhood and Mixed Use Centres → chapter-d3-general-controls-for-neighbourhood-and-mixed-use-c/\nChapter D4 Edgecliff Centre → chapter-d4-edgecliff-centre/\nChapter D5 Double Bay Centre → chapter-d5-double-bay-centre/\nChapter D6 Rose Bay Centre → chapter-d6-rose-bay-centre/\nChapter E1 Parking and Access → chapter-e1-parking-and-access/\nChapter E2 Stormwater, Flood and Geotechnical Risk Management → chapter-e2-stormwater-flood-and-geotechnical-risk-management/\nChapter E3 Tree Management → chapter-e3-tree-management/\nChapter E4 Contaminated Land → chapter-e4-contaminated-land/\nChapter E5 Waste Management → chapter-e5-waste-management/\nChapter E6 Sustainability → chapter-e6-sustainability/\nChapter E7 Signage → chapter-e7-signage/\nChapter E8 Adaptable Housing → chapter-e8-adaptable-housing/\nChapter F1 Child Care Centres → chapter-f1-child-care-centres/\nChapter F2 Educational Establishments → chapter-f2-educational-establishments/\nChapter F3 Licensed Premises → chapter-f3-licensed-premises/\nChapter F4 Telecommunications → chapter-f4-telecommunications/\nChapter G1 Babworth House, Darling Point → chapter-g1-babworth-house-darling-point/\nChapter G10 136-148 New South Head Road, Edgecliff → chapter-g10-136-148-new-south-head-road-edgecliff/\nChapter G2 Kilmory, 6 Wentworth Street, Point Piper → chapter-g2-kilmory-6-wentworth-street-point-piper/\nChapter G3 Hawthornden, 6-12 Roslyndale Avenue, Woollahra → chapter-g3-hawthornden-6-12-roslyndale-avenue-woollahra/\nChapter G4 9A Cooper Park Road, Bellevue Hill → chapter-g4-9a-cooper-park-road-bellevue-hill/\nChapter G5 3-9 Sisters Lane, Edgecliff → chapter-g5-3-9-sisters-lane-edgecliff/\nChapter G6 4A Nelson Street and 118 Wallis Street, Woollahra → chapter-g6-4a-nelson-street-and-118-wallis-street-woollahra/\nChapter G7 Former Royal Women’s Hospital, Paddington → chapter-g7-former-royal-women-s-hospital-paddington/\nChapter G8 252-254 New South Head Road, Double Bay → chapter-g8-252-254-new-south-head-road-double-bay/\nChapter G9 488-492 Old South Head Road and 30 Albemarle Avenue Rose Bay → chapter-g9-488-492-old-south-head-road-and-30-albemarle-avenu/\nDouble Bay Centre Public Improvements Plan → supporting-guides/double-bay-centre-public-improvements-plan/\nOn site detention (OSD) of stormwater exemption area map → supporting-guides/on-site-detention-osd-of-stormwater-exemption-area/\nPublic Domain Lighting Strategy → supporting-guides/public-domain-lighting-strategy/\nPublic Domain Strategy → supporting-guides/public-domain-strategy/"
+     "FieldValue": "Chapter A1 Introduction → chapter-a1-introduction/\nChapter A3 Definitions → chapter-a3-definitions/\nChapter B1 Residential Precincts → chapter-b1-residential-precincts/\nChapter B2 Neighbourhood Heritage Conservation Areas → chapter-b2-neighbourhood-heritage-conservation-areas/\nChapter B3 General Development Controls → chapter-b3-general-development-controls/\nChapter B4 Housing in accessible areas → chapter-b4-housing-in-accessible-areas/\nChapter C1 Paddington Heritage Conservation Area → chapter-c1-paddington-heritage-conservation-area/\nChapter C2 Woollahra Heritage Conservation Area → chapter-c2-woollahra-heritage-conservation-area/\nChapter C3 Watsons Bay Heritage Conservation Area → chapter-c3-watsons-bay-heritage-conservation-area/\nChapter D1 Neighbourhood Centres → chapter-d1-neighbourhood-centres/\nChapter D2 Mixed Use Centres → chapter-d2-mixed-use-centres/\nChapter D3 General Controls for Neighbourhood and Mixed Use Centres → chapter-d3-general-controls-for-neighbourhood-and-mixed-use-c/\nChapter D4 Edgecliff Centre → chapter-d4-edgecliff-centre/\nChapter D5 Double Bay Centre → chapter-d5-double-bay-centre/\nChapter D6 Rose Bay Centre → chapter-d6-rose-bay-centre/\nChapter E1 Parking and Access → chapter-e1-parking-and-access/\nChapter E2 Stormwater, Flood and Geotechnical Risk Management → chapter-e2-stormwater-flood-and-geotechnical-risk-management/\nChapter E3 Tree Management → chapter-e3-tree-management/\nChapter E4 Contaminated Land → chapter-e4-contaminated-land/\nChapter E5 Waste Management → chapter-e5-waste-management/\nChapter E6 Sustainability → chapter-e6-sustainability/\nChapter E7 Signage → chapter-e7-signage/\nChapter E8 Adaptable Housing → chapter-e8-adaptable-housing/\nChapter F1 Child Care Centres → chapter-f1-child-care-centres/\nChapter F2 Educational Establishments → chapter-f2-educational-establishments/\nChapter F3 Licensed Premises → chapter-f3-licensed-premises/\nChapter F4 Telecommunications → chapter-f4-telecommunications/\nChapter G1 Babworth House, Darling Point → chapter-g1-babworth-house-darling-point/\nChapter G10 136-148 New South Head Road, Edgecliff → chapter-g10-136-148-new-south-head-road-edgecliff/\nChapter G2 Kilmory, 6 Wentworth Street, Point Piper → chapter-g2-kilmory-6-wentworth-street-point-piper/\nChapter G3 Hawthornden, 6-12 Roslyndale Avenue, Woollahra → chapter-g3-hawthornden-6-12-roslyndale-avenue-woollahra/\nChapter G4 9A Cooper Park Road, Bellevue Hill → chapter-g4-9a-cooper-park-road-bellevue-hill/\nChapter G5 3-9 Sisters Lane, Edgecliff → chapter-g5-3-9-sisters-lane-edgecliff/\nChapter G6 4A Nelson Street and 118 Wallis Street, Woollahra → chapter-g6-4a-nelson-street-and-118-wallis-street-woollahra/\nChapter G7 Former Royal Women’s Hospital, Paddington → chapter-g7-former-royal-women-s-hospital-paddington/\nChapter G8 252-254 New South Head Road, Double Bay → chapter-g8-252-254-new-south-head-road-double-bay/\nChapter G9 488-492 Old South Head Road and 30 Albemarle Avenue Rose Bay → chapter-g9-488-492-old-south-head-road-and-30-albemarle-avenu/\nDouble Bay Centre Public Improvements Plan → supporting-guides/double-bay-centre-public-improvements-plan/\nOn site detention (OSD) of stormwater exemption area map → supporting-guides/on-site-detention-osd-of-stormwater-exemption-area/\nPublic Domain Lighting Strategy → supporting-guides/public-domain-lighting-strategy/\nPublic Domain Strategy → supporting-guides/public-domain-strategy/"
     },
     {
      "FieldName": "LandUses",
@@ -2631,7 +2631,7 @@
     },
     {
      "FieldName": "Flow_x0020_Note",
-     "FieldValue": "from _index.md · master status: Check · 38 chapter(s) published, 3 waiting for check."
+     "FieldValue": "from _index.md · master status: OK · 41 chapter(s) published; 3 checked by Tania."
     }
    ],
    "fill_if_blank": [
@@ -63764,6 +63764,76 @@
    ]
   },
   {
+   "MDPath": "woollahra-development-control-plan-2015/chapter-a1-introduction",
+   "Title": "DCP-NSW-WOOLLAHRA-2015--CHAPTER-A1-INTRODUCTION",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "woollahra-development-control-plan-2015",
+   "ParentDCP": "DCP-NSW-WOOLLAHRA-2015",
+   "Counci": "NSW-C-WOOLLAHRA",
+   "LEP": "LEP-NSW-WOOLLAHRA-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Woollahra Development Control Plan 2015 - Chapter A1 Introduction",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Woollahra Development Control Plan 2015"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Chapter A1 Introduction"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/woollahra-development-control-plan-2015/chapter-a1-introduction, chapter-a1-introduction"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "woollahra-development-control-plan-2015/chapter-a1-introduction"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2026-02-24"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "A1 Introduction → 01-a1-introduction.md\nA1.1 About this development control plan → 02-a1-1-about-this-development-control-plan.md\nA1.2 Structure of this development control plan → 03-a1-2-structure-of-this-development-control.md\nA1.3 The development assessment process → 04-a1-3-the-development-assessment-process.md\nA1.4 List of amendments → 05-a1-4-list-of-amendments.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.woollahra.nsw.gov.au/files/assets/public/v/14/plans-policies-publications/development-control-plans/woollahra-development-control-plan-2015-approved-version-amendment-36-chapter-a1-introduction.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/woollahra-development-control-plan-2015/chapter-a1-introduction, chapter-a1-introduction"
+    }
+   ]
+  },
+  {
    "MDPath": "woollahra-development-control-plan-2015/chapter-a3-definitions",
    "Title": "DCP-NSW-WOOLLAHRA-2015--CHAPTER-A3-DEFINITIONS",
    "RowLevel": "Chapter",
@@ -63904,6 +63974,76 @@
    ]
   },
   {
+   "MDPath": "woollahra-development-control-plan-2015/chapter-b2-neighbourhood-heritage-conservation-areas",
+   "Title": "DCP-NSW-WOOLLAHRA-2015--CHAPTER-B2-NEIGHBOURHOOD-HERITAGE-CONSERVATION-AREAS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "woollahra-development-control-plan-2015",
+   "ParentDCP": "DCP-NSW-WOOLLAHRA-2015",
+   "Counci": "NSW-C-WOOLLAHRA",
+   "LEP": "LEP-NSW-WOOLLAHRA-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Woollahra Development Control Plan 2015 - Chapter B2 Neighbourhood Heritage Conservation Areas",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Woollahra Development Control Plan 2015"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Chapter B2 Neighbourhood Heritage Conservation Areas"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/woollahra-development-control-plan-2015/chapter-b2-neighbourhood-heritage-conservation-areas, chapter-b2-neighbourhood-heritage-conservation-areas"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "woollahra-development-control-plan-2015/chapter-b2-neighbourhood-heritage-conservation-areas"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2023-12-22"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "B2 Neighbourhood HCAs → 01-b2-neighbourhood-hcas.md\nB2.1 Introduction → 02-b2-1-introduction.md\nB2.1.1 Land where this chapter applies → 03-b2-1-1-land-where-this-chapter-applies.md\nB2.1.2 Development to which this chapter applies → 04-b2-1-2-development-to-which-this-chapter.md\nB2.1.3 Objectives → 05-b2-1-3-objectives.md\nB2.1.4 Relationship to other parts of the DCP → 06-b2-1-4-relationship-to-other-parts-of-the-dcp.md\nB2.1.5 How to use this chapter → 07-b2-1-5-how-to-use-this-chapter.md\nB1 Residential Precincts → 08-b1-residential-precincts.md\nB2 Neighbourhood HCAs → 09-b2-neighbourhood-hcas.md\nB3 General Development Controls → 10-b3-general-development-controls.md\nB2.1.6 Definitions → 11-b2-1-6-definitions.md\nB2.1.7 General Development Controls → 12-b2-1-7-general-development-controls.md\nB2.2 Etham Avenue, Darling Point → 13-b2-2-etham-avenue-darling-point.md\nB2.3 Darling Point Road, Darling Point → 14-b2-3-darling-point-road-darling-point.md\nB2.4 Mona Road, Darling Point → 15-b2-4-mona-road-darling-point.md\nB2.5 Loftus Road and Mona Road, Darling Point → 16-b2-5-loftus-road-and-mona-road-darling-point.md\nB2.6 Aston Gardens, Bellevue Hill → 17-b2-6-aston-gardens-bellevue-hill.md\nB2.7 Victoria Road, Bellevue Hill → 18-b2-7-victoria-road-bellevue-hill.md\nB2.8 Balfour Road, Rose Bay/Bellevue Hill → 19-b2-8-balfour-road-rose-bay-bellevue-hill.md\nB2.9 Beresford Estate, Rose Bay → 20-b2-9-beresford-estate-rose-bay.md\nB2.10 Rose Bay Gardens Estate, Rose Bay → 21-b2-10-rose-bay-gardens-estate-rose-bay.md\nB2.11 Kent Road, Rose Bay → 22-b2-11-kent-road-rose-bay.md\nB2.12 Bell Street, Vaucluse → 23-b2-12-bell-street-vaucluse.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "heritage items and conservation areas"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.woollahra.nsw.gov.au/files/assets/public/v/2/plans-policies-publications/development-control-plans/chapter-b2-neighbourhood-hcas.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/woollahra-development-control-plan-2015/chapter-b2-neighbourhood-heritage-conservation-areas, chapter-b2-neighbourhood-heritage-conservation-areas"
+    }
+   ]
+  },
+  {
    "MDPath": "woollahra-development-control-plan-2015/chapter-b3-general-development-controls",
    "Title": "DCP-NSW-WOOLLAHRA-2015--CHAPTER-B3-GENERAL-DEVELOPMENT-CONTROLS",
    "RowLevel": "Chapter",
@@ -64040,6 +64180,76 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/woollahra-development-control-plan-2015/chapter-b4-housing-in-accessible-areas, chapter-b4-housing-in-accessible-areas"
+    }
+   ]
+  },
+  {
+   "MDPath": "woollahra-development-control-plan-2015/chapter-c1-paddington-heritage-conservation-area",
+   "Title": "DCP-NSW-WOOLLAHRA-2015--CHAPTER-C1-PADDINGTON-HERITAGE-CONSERVATION-AREA",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "woollahra-development-control-plan-2015",
+   "ParentDCP": "DCP-NSW-WOOLLAHRA-2015",
+   "Counci": "NSW-C-WOOLLAHRA",
+   "LEP": "LEP-NSW-WOOLLAHRA-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Woollahra Development Control Plan 2015 - Chapter C1 Paddington Heritage Conservation Area",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Woollahra Development Control Plan 2015"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Chapter C1 Paddington Heritage Conservation Area"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/woollahra-development-control-plan-2015/chapter-c1-paddington-heritage-conservation-area, chapter-c1-paddington-heritage-conservation-area"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "woollahra-development-control-plan-2015/chapter-c1-paddington-heritage-conservation-area"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2024-05-31"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "C1 Paddington HCA → 01-c1-paddington-hca.md\nC1.1 Introduction → 02-c1-1-introduction.md\nC1.2 Understanding the context → 03-c1-2-understanding-the-context.md\nC1.3 Building types → 04-c1-3-building-types.md\nC1.4 General controls for all development → 05-c1-4-general-controls-for-all-development.md\nC1.5 Specific policy for building and site elements → 06-c1-5-specific-policy-for-building-and-site.md\nC1.6 Public domain → 07-c1-6-public-domain.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "heritage items and conservation areas"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.woollahra.nsw.gov.au/files/assets/public/v/3/plans-policies-publications/development-control-plans/chapter-c1-paddington-hca.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/woollahra-development-control-plan-2015/chapter-c1-paddington-heritage-conservation-area, chapter-c1-paddington-heritage-conservation-area"
     }
    ]
   },
