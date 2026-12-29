@@ -1,0 +1,9 @@
+---
+title: "2.2 What type of flood information is available?"
+document_id: shoalhaven-development-control-plan-2014/supporting-guides/chapter-g9-support-doc-1/2-2-what-type-of-flood-information-is
+register_id: DCP-NSW-SHOALHAVEN-2014
+authoritative_url: "https://www.shoalhaven.nsw.gov.au/files/assets/public/v/1/documents/dcp/supporting-information/chapter-g9-support-doc-1.pdf"
+---
+### 2.2 What type of flood information is available?
+
+The controls that apply to development on flood prone land will depend on the hydraulic and hazard categorisations for a site, which can only be determined if flood information is available. Due to the large number of water bodies within the Shoalhaven, the information that is available for different catchments varies significantly and could range from historical information to very detailed flood modelling data formulated as part of the floodplain risk management process. It is necessary to determine the type of information available for your site, including whether or not a floodplain risk management plan has been adopted for your area.  This can be done by checking the most up to date flood maps on Council’s website at www.shoalhaven.nsw.gov.au For areas where sufficient flood information is available, you will be able to obtain a site specific Flood Certificate from Council (please refer to Schedule 2 of this Guideline for information on how to do this). There are a number of catchments within the Shoalhaven that have not been the subject of a detailed flood study and will not be studied in the near future.  Any development application proposing works within such an area must therefore be accompanied by a flood assessment report undertaken by a suitably qualified hydraulic engineer recognised under the National Engineers Register (NER) (please refer to Schedule 3 of this Guideline).

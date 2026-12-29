@@ -8,9 +8,9 @@ lep: "Wollongong Local Environmental Plan 2009"
 lep_id: LEP-NSW-WOLLONGONG-2009
 authoritative_url: "https://www.wollongong.nsw.gov.au/plan-and-build/development-policies-guidelines/development-control-plans"
 current_from: 2025-11-28
-chapters: 69
-status: OK
-flow_note: "69 chapter(s) published."
+chapters: 68
+status: Check
+flow_note: "68 chapter(s) published, 1 waiting for check, 8 PDF(s) missing."
 ---
 # Wollongong Development Control Plan 2009
 
@@ -59,7 +59,7 @@ Contents of this DCP as converted. Each chapter is an exact copy of the council'
 | Chapter D13 | [Wollongong City Centre](chapter-d13-wollongong-city-centre/_index.md) | Chapter | 2016-12-14 | Wollongong-DCP-2009-Chapter-D13-Wollongong-City-Centre-Precinct.pdf | https://wollongong.nsw.gov.au/__data/assets/pdf_file/0026/8963/Wollongong-DCP-2009-Chapter-D13-Wollongong-City-Centre-Precinct.pdf |
 | Chapter D14 | [Wollongong Innovation Campus](chapter-d14-wollongong-innovation-campus/_index.md) | Chapter | 2017-05-24 | Wollongong-DCP-2009-Chapter-D14-Wollongong-Innovation-Campus.pdf | https://wollongong.nsw.gov.au/__data/assets/pdf_file/0027/8964/Wollongong-DCP-2009-Chapter-D14-Wollongong-Innovation-Campus.pdf |
 | Chapter D15 | [Woonona (Edgewood Estate)](chapter-d15-woonona-edgewood-estate/_index.md) | Chapter | 2010-03-01 | Wollongong-DCP-2009-Chapter-D15-Woonona-Edgewood-Estate.pdf | https://wollongong.nsw.gov.au/__data/assets/pdf_file/0028/8965/Wollongong-DCP-2009-Chapter-D15-Woonona-Edgewood-Estate.pdf |
-| Chapter D16 | [West Dapto Release Area](chapter-d16-west-dapto-release-area/_index.md) | Chapter | 2025-06-23 | Wollongong-DCP-2009-Chapter-D16-West-Dapto-Release-Area.pdf | https://wollongong.nsw.gov.au/__data/assets/pdf_file/0029/8966/Chapter-D16-West-Dapto-Release-Area.pdf |
+| Chapter D16 | West Dapto Release Area - *waiting for check* | Chapter | 2025-06-23 | DCP-D16-Chapter-West-Dapto-Release-Area-December-2026.pdf | https://wollongong.nsw.gov.au/__data/assets/pdf_file/0029/8966/Chapter-D16-West-Dapto-Release-Area.pdf |
 | Chapter D17 | [Bulli Brickworks](chapter-d17-bulli-brickworks/_index.md) | Chapter | 2011-10-12 | Wollongong-DCP-2009-Chapter-D17-Bulli-Brickworks.pdf | https://wollongong.nsw.gov.au/__data/assets/pdf_file/0030/8967/Wollongong-DCP-2009-Chapter-D17-Bulli-Brickworks.pdf |
 | Chapter D18 | [Brickyard Point, Austinmer](chapter-d18-brickyard-point-austinmer/_index.md) | Chapter | 2015-03-04 | Wollongong-DCP-2009-Chapter-D18-Brickyard-Point-Austinmer-in-force-4-March-2015.pdf | https://wollongong.nsw.gov.au/__data/assets/pdf_file/0031/8968/Wollongong-DCP-2009-Chapter-D18-Brickyard-Point-Austinmer-in-force-4-March-2015.pdf |
 | Chapter D19 | [Former Corrimal Coke Works Site](chapter-d19-former-corrimal-coke-works-site/_index.md) | Chapter | 2022-08-09 | Wollongong-DCP-2009-Chapter-D19-Former-Corrimal-Coke-Works-Site.pdf | https://wollongong.nsw.gov.au/__data/assets/pdf_file/0021/170076/Wollongong-DCP-2009-Chapter-D19-Former-Corrimal-Coke-Works-Site.pdf |
@@ -87,3 +87,14 @@ Contents of this DCP as converted. Each chapter is an exact copy of the council'
 | Chapter E22 | [Soil Erosion and Sediment Control](chapter-e22-soil-erosion-and-sediment-control/_index.md) | Chapter | 2018-01-12 | Wollongong-DCP-2009-Chapter-E22-Soil-Erosion-and-Sedimentation.pdf | https://wollongong.nsw.gov.au/__data/assets/pdf_file/0031/8986/Wollongong-DCP-2009-Chapter-E22-Soil-Erosion-and-Sedimentation.pdf |
 | Chapter E23 | [Riparian Land Management](chapter-e23-riparian-land-management/_index.md) | Chapter | 2022-08-22 | Wollongong-DCP-2009-Chapter-E23-Riparian-Land-Management.pdf | https://wollongong.nsw.gov.au/__data/assets/pdf_file/0032/8987/Wollongong-DCP-2009-Ch-E23-Riparian-Land-Management.pdf |
 | Appendix 4 | [Definitions](appendix-04-definitions/_index.md) | Definitions | 2025-08-04 | Wollongong-DCP-Appendix-4.pdf | https://wollongong.nsw.gov.au/__data/assets/pdf_file/0024/8925/Wollongong-DCP-Appendix-4.pdf |
+
+## Not converted
+
+- Chapter D03 - Brompton Road - PDF missing (no PDF for this manifest line was found in the folder)
+- Chapter D10 - Mt Keira Valley Drive - PDF missing (no PDF for this manifest line was found in the folder)
+- Chapter D11 - Port Kembla Gloucester Boulevarde - PDF missing (no PDF for this manifest line was found in the folder)
+- Chapter E01 - Access for People With a Disability - PDF missing (no PDF for this manifest line was found in the folder)
+- Chapter E03 - Car Parking Access Servicing Loading Facilities - PDF missing (no PDF for this manifest line was found in the folder)
+- Chapter E08 - On-site Sewage Management - PDF missing (no PDF for this manifest line was found in the folder)
+- Chapter E09 - Hoardings Policy - PDF missing (no PDF for this manifest line was found in the folder)
+- Chapter E22 - Soil Erosion and Sedimentation - PDF missing (no PDF for this manifest line was found in the folder)

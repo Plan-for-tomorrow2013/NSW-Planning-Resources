@@ -1,0 +1,22 @@
+---
+title: "5.1 Existing Character"
+document_id: shoalhaven-development-control-plan-2014/chapter-n2-town-of-berry/5-1-existing-character
+register_id: DCP-NSW-SHOALHAVEN-2014
+current_from: 2026-03-24
+authoritative_url: "https://www.shoalhaven.nsw.gov.au/files/assets/public/v/2/documents/dcp/area-specific-chapters/north-shoalhaven/chapter-n2.pdf"
+---
+### 5.1 Existing Character
+
+Leafy and surrounded by rolling countryside, Berry is a charming historic town, set within a rural landscape at the confluence of Broughton Creek and Broughton Mill Creek. Its east-west aligned streets frame views of the escarpment and surrounding landscape. Berry’s history is reflected in its traditional grid layout, significant heritage buildings from the Victorian, Federation and Inter-war periods and notable early tree plantings along its streets. Queen Street is a traditional high street and the centre of retail, commercial and civic activity. Newer residential areas are located on the settlement edges to the south and west. Berry is the gateway to Shoalhaven and is highly accessible by road and train. It delights and welcomes locals and visitors alike with its boutique shops, heritage hotels, cafes, galleries, and restaurants. Town Centre Queen Street is characterised by historic one and two storey buildings comprising an early collection of masonry and weatherboard Victorian, Federation and Inter-war shops, interspersed with contemporary commercial buildings that reinforce the street wall. Buildings incorporate varying forms of façade articulation, pitched roofs, parapets and finishes that complement and do not dominate the heritage buildings. The significant two-storey Victorian heritage buildings at the intersections of Queen Street with Prince Alfred Street and Alexandra Street frame the high street. The collection of historic buildings and modest scale define the historic character of the Town Centre. A pedestrian friendly public domain lined with active shop fronts creates a vibrant, safe and welcoming atmosphere. Development at the periphery of the town centre is smaller scale with varied uses. Albert Street, Prince Alfred Street and Princess Street feature predominantly single storey, heritage dwellings occupied by commercial and residential uses. Queen Street, west of Alexandra Street, has a range of commercial, boutique retail, tourist and residential uses in contemporary and heritage buildings. Built form is one and two storey, with a variable setback pattern reflecting the variety of uses. Residential area Berry’s residential neighbourhoods are characterised by tree lined streets and historic, single storey dwellings in a garden/landscape setting. Lots are generally long and rectangular and occupied by a single dwelling. Dwellings from the Victorian, Federation and Inter-war periods define the streetscape. Characteristics of prevailing built form include:
+
+i. Modest building footprints that do not dominate the site.
+
+ii. Varying roof forms and elements that provide visual interest, such as pitched roofs, pavilions and roof overhangs.
+
+iii. Traditional materials and finishes such as timber, weatherboard, stonework, rendered masonry, tiles, shingles and corrugated iron.
+
+iv. Architectural elements and detailing on facades such as porches, verandahs and awnings.
+
+v. Low open fencing (timber or masonry), hedges or no fencing.
+
+Dwellings from the post-war and contemporary periods are found throughout the residential area, some up to two storeys in height, of both heritage style and contemporary architecture. Some dwellings are used for short term accommodation, catering to Berry’s appeal as a visitor destination. Open spaces, waterways and high-quality landscaping are woven into the residential fabric. Streets have an open feel with wide verges, moderate front setbacks and tree canopies embedded in front, rear and side boundary setbacks. Not all streets have kerb and gutter. Carports and garages are modest and do not dominate the dwelling or the street frontage. Newer development comprises mainly single dwellings, dual occupancies and alterations/additions to existing dwellings. Some new development complements the existing character by incorporating characteristics sympathetic to existing built form. However, there are examples with large bulk/scale, contemporary architectural styles and materials which are not sympathetic to the existing character.
