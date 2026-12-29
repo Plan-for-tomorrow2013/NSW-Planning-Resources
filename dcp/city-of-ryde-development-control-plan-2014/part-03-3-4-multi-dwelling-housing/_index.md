@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 3 3.4: Multi Dwelling Housing"
+title: "City of Ryde Development Control Plan 2014 - Part 3 3.4: Multi Dwelling Housing"
 document_id: city-of-ryde-development-control-plan-2014/part-03-3-4-multi-dwelling-housing
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

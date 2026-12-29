@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 3 3.2: Child Care Centres"
+title: "City of Ryde Development Control Plan 2014 - Part 3 3.2: Child Care Centres"
 document_id: city-of-ryde-development-control-plan-2014/part-03-3-2-child-care-centres
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

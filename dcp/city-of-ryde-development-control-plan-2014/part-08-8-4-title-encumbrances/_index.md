@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 8 8.4: Title Encumbrances"
+title: "City of Ryde Development Control Plan 2014 - Part 8 8.4: Title Encumbrances"
 document_id: city-of-ryde-development-control-plan-2014/part-08-8-4-title-encumbrances
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

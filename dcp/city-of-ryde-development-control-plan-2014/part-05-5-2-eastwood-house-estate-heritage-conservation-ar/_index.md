@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 5 5.2: Eastwood House Estate Heritage Conservation Area"
+title: "City of Ryde Development Control Plan 2014 - Part 5 5.2: Eastwood House Estate Heritage Conservation Area"
 document_id: city-of-ryde-development-control-plan-2014/part-05-5-2-eastwood-house-estate-heritage-conservation-ar
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

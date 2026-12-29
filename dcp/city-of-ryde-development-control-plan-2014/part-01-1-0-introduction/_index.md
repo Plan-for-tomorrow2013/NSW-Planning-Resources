@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 1 1.0: Introduction"
+title: "City of Ryde Development Control Plan 2014 - Part 1 1.0: Introduction"
 document_id: city-of-ryde-development-control-plan-2014/part-01-1-0-introduction
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

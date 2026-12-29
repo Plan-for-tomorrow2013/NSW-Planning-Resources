@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - North Ryde Station Precinct"
+title: "City of Ryde Development Control Plan 2014 - North Ryde Station Precinct"
 document_id: city-of-ryde-development-control-plan-2014/supporting-guides/north-ryde-station-precinct
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

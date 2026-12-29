@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 9 9.5: Tree Preservation"
+title: "City of Ryde Development Control Plan 2014 - Part 9 9.5: Tree Preservation"
 document_id: city-of-ryde-development-control-plan-2014/part-09-9-5-tree-preservation
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

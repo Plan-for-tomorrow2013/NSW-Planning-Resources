@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 4 4.3: West Ryde Town Centre"
+title: "City of Ryde Development Control Plan 2014 - Part 4 4.3: West Ryde Town Centre"
 document_id: city-of-ryde-development-control-plan-2014/part-04-4-3-west-ryde-town-centre
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

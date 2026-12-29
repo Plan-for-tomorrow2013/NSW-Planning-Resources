@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 7 7.1: Energy Smart, Water Wise"
+title: "City of Ryde Development Control Plan 2014 - Part 7 7.1: Energy Smart, Water Wise"
 document_id: city-of-ryde-development-control-plan-2014/part-07-7-1-energy-smart-water-wise
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

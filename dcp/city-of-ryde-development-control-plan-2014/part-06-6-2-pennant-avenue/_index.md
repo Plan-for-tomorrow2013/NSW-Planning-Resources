@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 6 6.2: Pennant Avenue"
+title: "City of Ryde Development Control Plan 2014 - Part 6 6.2: Pennant Avenue"
 document_id: city-of-ryde-development-control-plan-2014/part-06-6-2-pennant-avenue
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

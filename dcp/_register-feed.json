@@ -1,13 +1,13 @@
 {
  "feed_version": 1,
- "generated": "2026-12-29T19:53:51+13:00",
+ "generated": "2026-12-29T20:10:14+13:00",
  "master_folder": "00 NSW-Planning-Resources/dcp",
  "match_key": "MDPath",
- "entry_count": 1117,
+ "entry_count": 1118,
  "counts": {
   "DCP": 40,
   "Stand-alone plan": 3,
-  "Chapter": 911,
+  "Chapter": 912,
   "Supporting guide": 140,
   "Retired (replaced)": 23
  },
@@ -949,7 +949,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014",
+   "master_title": "City of Ryde Development Control Plan 2014",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -957,7 +957,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "Master_x0020_MD_x0020_Link",
@@ -973,7 +973,7 @@
     },
     {
      "FieldName": "Sections",
-     "FieldValue": "Part 1 1.0: Introduction → part-01-1-0-introduction/\nPart 3 3.1: Brothels → part-03-3-1-brothels/\nPart 3 3.2: Child Care Centres → part-03-3-2-child-care-centres/\nPart 3 3.3: Dwelling Houses and Dual Occupancy → part-03-3-3-dwelling-houses-and-dual-occupancy/\nPart 3 3.4: Multi Dwelling Housing → part-03-3-4-multi-dwelling-housing/\nPart 3 3.5: Boarding Houses → part-03-3-5-boarding-houses/\nPart 4 4.1: Eastwood Town Centre → part-04-4-1-eastwood-town-centre/\nPart 4 4.2: Shepherd's Bay, Meadowbank → part-04-4-2-shepherd-s-bay-meadowbank/\nPart 4 4.3: West Ryde Town Centre → part-04-4-3-west-ryde-town-centre/\nPart 4 4.4: Ryde Town Centre → part-04-4-4-ryde-town-centre/\nPart 4 4.5: Macquarie Park Corridor → part-04-4-5-macquarie-park-corridor/\nPart 4 4.6: Gladesville Town Centre and Victoria Road Corridor → part-04-4-6-gladesville-town-centre-and-victoria-road-corr/\nPart 5 5.1: Coronation Avenue and Trelawney Street, Eastwood Character Area → part-05-5-1-coronation-avenue-and-trelawney-street-eastwoo/\nPart 5 5.2: Eastwood House Estate Heritage Conservation Area → part-05-5-2-eastwood-house-estate-heritage-conservation-ar/\nPart 5 5.3: Tyrell Street, Gladesville, Character Area → part-05-5-3-tyrell-street-gladesville-character-area/\nPart 5 5.4: Blenheim Road Small Centre → part-05-5-4-blenheim-road-small-centre/\nPart 6 6.1: Blaxland Road → part-06-6-1-blaxland-road/\nPart 6 6.2: Pennant Avenue → part-06-6-2-pennant-avenue/\nPart 6 6.3 Second Avenue → part-06-6-3-second-avenue/\nPart 6 6.4: Blaxland Road → part-06-6-4-blaxland-road/\nPart 6 6.5: Victoria Road, Gladesville → part-06-6-5-victoria-road-gladesville/\nPart 6 6.6: 127-133 Ryedale Road & 4-14 Terry Road, Denistone → part-06-6-6-127-133-ryedale-road-4-14-terry-road-denistone/\nPart 7 7.1: Energy Smart, Water Wise → part-07-7-1-energy-smart-water-wise/\nPart 7 7.2: Waste Minimisation and Management → part-07-7-2-waste-minimisation-and-management/\nPart 8 8.1: Construction Activities → part-08-8-1-construction-activities/\nPart 8 8.2: Stormwater and Floodplain Management → part-08-8-2-stormwater-and-floodplain-management/\nPart 8 8.3: Driveways → part-08-8-3-driveways/\nPart 8 8.4: Title Encumbrances → part-08-8-4-title-encumbrances/\nPart 8 8.5: Public Civil Works → part-08-8-5-public-civil-works/\nPart 9 9.1: Signage → part-09-9-1-signage/\nPart 9 9.2: Access for People with Disabilities → part-09-9-2-access-for-people-with-disabilities/\nPart 9 9.3: Parking Controls → part-09-9-3-parking-controls/\nPart 9 9.4: Installation of Satellite Dishes and MDS-Microwave Antennae → part-09-9-4-installation-of-satellite-dishes-and-mds-micro/\nPart 9 9.5: Tree Preservation → part-09-9-5-tree-preservation/\nPart 10 10: Dictionary → part-10-10-dictionary/\nNorth Ryde Station Precinct → supporting-guides/north-ryde-station-precinct/\nTree Management Technical Manual → supporting-guides/tree-management-technical-manual/\nWater Sensitive Urban Design Guidelines → supporting-guides/water-sensitive-urban-design-guidelines/"
+     "FieldValue": "Part 1 1.0: Introduction → part-01-1-0-introduction/\nPart 3 3.1: Brothels → part-03-3-1-brothels/\nPart 3 3.2: Child Care Centres → part-03-3-2-child-care-centres/\nPart 3 3.3: Dwelling Houses and Dual Occupancy → part-03-3-3-dwelling-houses-and-dual-occupancy/\nPart 3 3.4: Multi Dwelling Housing → part-03-3-4-multi-dwelling-housing/\nPart 3 3.5: Boarding Houses → part-03-3-5-boarding-houses/\nPart 4 4.1: Eastwood Town Centre → part-04-4-1-eastwood-town-centre/\nPart 4 4.2: Shepherd's Bay, Meadowbank → part-04-4-2-shepherd-s-bay-meadowbank/\nPart 4 4.3: West Ryde Town Centre → part-04-4-3-west-ryde-town-centre/\nPart 4 4.4: Ryde Town Centre → part-04-4-4-ryde-town-centre/\nPart 4 4.5: Macquarie Park Corridor → part-04-4-5-macquarie-park-corridor/\nPart 4 4.6: Gladesville Town Centre and Victoria Road Corridor → part-04-4-6-gladesville-town-centre-and-victoria-road-corr/\nPart 5 5.1: Coronation Avenue and Trelawney Street, Eastwood Character Area → part-05-5-1-coronation-avenue-and-trelawney-street-eastwoo/\nPart 5 5.2: Eastwood House Estate Heritage Conservation Area → part-05-5-2-eastwood-house-estate-heritage-conservation-ar/\nPart 5 5.3: Tyrell Street, Gladesville, Character Area → part-05-5-3-tyrell-street-gladesville-character-area/\nPart 5 5.4: Blenheim Road Small Centre → part-05-5-4-blenheim-road-small-centre/\nPart 6 6.1: Blaxland Road → part-06-6-1-blaxland-road/\nPart 6 6.2: Pennant Avenue → part-06-6-2-pennant-avenue/\nPart 6 6.3 Second Avenue → part-06-6-3-second-avenue/\nPart 6 6.4: Blaxland Road → part-06-6-4-blaxland-road/\nPart 6 6.5: Victoria Road, Gladesville → part-06-6-5-victoria-road-gladesville/\nPart 6 6.6: 127-133 Ryedale Road & 4-14 Terry Road, Denistone → part-06-6-6-127-133-ryedale-road-4-14-terry-road-denistone/\nPart 7 7.1: Energy Smart, Water Wise → part-07-7-1-energy-smart-water-wise/\nPart 7 7.2: Waste Minimisation and Management → part-07-7-2-waste-minimisation-and-management/\nPart 8 8.1: Construction Activities → part-08-8-1-construction-activities/\nPart 8 8.2: Stormwater and Floodplain Management → part-08-8-2-stormwater-and-floodplain-management/\nPart 8 8.3: Driveways → part-08-8-3-driveways/\nPart 8 8.4: Title Encumbrances → part-08-8-4-title-encumbrances/\nPart 8 8.5: Public Civil Works → part-08-8-5-public-civil-works/\nPart 9 9.1: Signage → part-09-9-1-signage/\nPart 9 9.2: Access for People with Disabilities → part-09-9-2-access-for-people-with-disabilities/\nPart 9 9.3: Parking Controls → part-09-9-3-parking-controls/\nPart 9 9.4: Installation of Satellite Dishes and MDS-Microwave Antennae → part-09-9-4-installation-of-satellite-dishes-and-mds-micro/\nPart 9 9.5: Tree Preservation → part-09-9-5-tree-preservation/\nPart 10 10: Dictionary → part-10-10-dictionary/\nNorth Ryde Station Precinct → supporting-guides/north-ryde-station-precinct/\nTree Management Technical Manual → supporting-guides/tree-management-technical-manual/\nWater Sensitive Urban Design Guidelines → supporting-guides/water-sensitive-urban-design-guidelines/\nTitle page, table of contents and list of amendments → title-page-table-of-contents-and-list-of-amendment/"
     },
     {
      "FieldName": "LandUses",
@@ -981,7 +981,7 @@
     },
     {
      "FieldName": "Flow_x0020_Note",
-     "FieldValue": "from _index.md · master status: Check · 37 chapter(s) published, 2 waiting for check, 1 PDF(s) missing."
+     "FieldValue": "from _index.md · master status: Check · 39 chapter(s) published, 1 waiting for check."
     }
    ],
    "fill_if_blank": [
@@ -23875,7 +23875,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 1 1.0: Introduction",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 1 1.0: Introduction",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -23883,7 +23883,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -23945,7 +23945,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 3 3.1: Brothels",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 3 3.1: Brothels",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -23953,7 +23953,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -24015,7 +24015,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 3 3.2: Child Care Centres",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 3 3.2: Child Care Centres",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -24023,7 +24023,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -24085,7 +24085,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 3 3.3: Dwelling Houses and Dual Occupancy",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 3 3.3: Dwelling Houses and Dual Occupancy",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -24093,7 +24093,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -24155,7 +24155,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 3 3.4: Multi Dwelling Housing",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 3 3.4: Multi Dwelling Housing",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -24163,7 +24163,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -24225,7 +24225,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 3 3.5: Boarding Houses",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 3 3.5: Boarding Houses",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -24233,7 +24233,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -24295,7 +24295,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 4 4.1: Eastwood Town Centre",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 4 4.1: Eastwood Town Centre",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -24303,7 +24303,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -24365,7 +24365,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 4 4.2: Shepherd's Bay, Meadowbank",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 4 4.2: Shepherd's Bay, Meadowbank",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -24373,7 +24373,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -24435,7 +24435,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 4 4.3: West Ryde Town Centre",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 4 4.3: West Ryde Town Centre",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -24443,7 +24443,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -24505,7 +24505,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 4 4.4: Ryde Town Centre",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 4 4.4: Ryde Town Centre",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -24513,7 +24513,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -24575,7 +24575,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 4 4.5: Macquarie Park Corridor",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 4 4.5: Macquarie Park Corridor",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -24583,7 +24583,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -24645,7 +24645,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 4 4.6: Gladesville Town Centre and Victoria Road Corridor",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 4 4.6: Gladesville Town Centre and Victoria Road Corridor",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -24653,7 +24653,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -24715,7 +24715,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 5 5.1: Coronation Avenue and Trelawney Street, Eastwood Character Area",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 5 5.1: Coronation Avenue and Trelawney Street, Eastwood Character Area",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -24723,7 +24723,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -24785,7 +24785,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 5 5.2: Eastwood House Estate Heritage Conservation Area",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 5 5.2: Eastwood House Estate Heritage Conservation Area",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -24793,7 +24793,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -24855,7 +24855,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 5 5.3: Tyrell Street, Gladesville, Character Area",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 5 5.3: Tyrell Street, Gladesville, Character Area",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -24863,7 +24863,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -24925,7 +24925,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 5 5.4: Blenheim Road Small Centre",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 5 5.4: Blenheim Road Small Centre",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -24933,7 +24933,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -24995,7 +24995,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 6 6.1: Blaxland Road",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 6 6.1: Blaxland Road",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -25003,7 +25003,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -25065,7 +25065,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 6 6.2: Pennant Avenue",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 6 6.2: Pennant Avenue",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -25073,7 +25073,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -25135,7 +25135,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 6 6.3 Second Avenue",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 6 6.3 Second Avenue",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -25143,7 +25143,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -25205,7 +25205,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 6 6.4: Blaxland Road",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 6 6.4: Blaxland Road",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -25213,7 +25213,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -25275,7 +25275,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 6 6.5: Victoria Road, Gladesville",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 6 6.5: Victoria Road, Gladesville",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -25283,7 +25283,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -25345,7 +25345,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 6 6.6: 127-133 Ryedale Road & 4-14 Terry Road, Denistone",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 6 6.6: 127-133 Ryedale Road & 4-14 Terry Road, Denistone",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -25353,7 +25353,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -25415,7 +25415,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 7 7.1: Energy Smart, Water Wise",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 7 7.1: Energy Smart, Water Wise",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -25423,7 +25423,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -25485,7 +25485,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 7 7.2: Waste Minimisation and Management",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 7 7.2: Waste Minimisation and Management",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -25493,7 +25493,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -25555,7 +25555,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 8 8.1: Construction Activities",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 8 8.1: Construction Activities",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -25563,7 +25563,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -25625,7 +25625,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 8 8.2: Stormwater and Floodplain Management",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 8 8.2: Stormwater and Floodplain Management",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -25633,7 +25633,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -25695,7 +25695,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 8 8.3: Driveways",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 8 8.3: Driveways",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -25703,7 +25703,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -25765,7 +25765,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 8 8.4: Title Encumbrances",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 8 8.4: Title Encumbrances",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -25773,7 +25773,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -25835,7 +25835,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 8 8.5: Public Civil Works",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 8 8.5: Public Civil Works",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -25843,7 +25843,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -25905,7 +25905,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 9 9.1: Signage",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 9 9.1: Signage",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -25913,7 +25913,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -25975,7 +25975,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 9 9.2: Access for People with Disabilities",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 9 9.2: Access for People with Disabilities",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -25983,7 +25983,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -26045,7 +26045,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 9 9.3: Parking Controls",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 9 9.3: Parking Controls",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -26053,7 +26053,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -26115,7 +26115,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 9 9.4: Installation of Satellite Dishes and MDS-Microwave Antennae",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 9 9.4: Installation of Satellite Dishes and MDS-Microwave Antennae",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -26123,7 +26123,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -26185,7 +26185,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 9 9.5: Tree Preservation",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 9 9.5: Tree Preservation",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -26193,7 +26193,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -26255,7 +26255,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Part 10 10: Dictionary",
+   "master_title": "City of Ryde Development Control Plan 2014 - Part 10 10: Dictionary",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -26263,7 +26263,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -26310,6 +26310,76 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-10-10-dictionary, part-10-10-dictionary"
+    }
+   ]
+  },
+  {
+   "MDPath": "city-of-ryde-development-control-plan-2014/title-page-table-of-contents-and-list-of-amendment",
+   "Title": "DCP-NSW-CITY-OF-RYDE-2014--TITLE-PAGE-TABLE-OF-CONTENTS-AND-LIST-OF-AMENDMENT",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "city-of-ryde-development-control-plan-2014",
+   "ParentDCP": "DCP-NSW-CITY-OF-RYDE-2014",
+   "Counci": "NSW-C-RYDE",
+   "LEP": "LEP-NSW-RYDE-2014",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "City of Ryde Development Control Plan 2014 - Title page, table of contents and list of amendments",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "City of Ryde Development Control Plan 2014"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Title page, table of contents and list of amendments"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/title-page-table-of-contents-and-list-of-amendment, title-page-table-of-contents-and-list-of-amendment"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "city-of-ryde-development-control-plan-2014/title-page-table-of-contents-and-list-of-amendment"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2014-09-12"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "City of Ryde\nDevelopment Control Plan 2014\nPart: 1.0\nPreliminary\n1.0. Translation\n1 Devlin Street Ryde NSW 2112 www.ryde.nsw.gov.au"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-0.0-preliminary.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/title-page-table-of-contents-and-list-of-amendment, title-page-table-of-contents-and-list-of-amendment"
     }
    ]
   },
@@ -70867,7 +70937,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - North Ryde Station Precinct",
+   "master_title": "City of Ryde Development Control Plan 2014 - North Ryde Station Precinct",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -70875,7 +70945,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -70937,7 +71007,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Tree Management Technical Manual",
+   "master_title": "City of Ryde Development Control Plan 2014 - Tree Management Technical Manual",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -70945,7 +71015,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",
@@ -71007,7 +71077,7 @@
    "SEPPPrecinct": "",
    "index_file": "_index.md",
    "format": "new",
-   "master_title": "City Of Ryde Development Control Plan 2014 - Water Sensitive Urban Design Guidelines",
+   "master_title": "City of Ryde Development Control Plan 2014 - Water Sensitive Urban Design Guidelines",
    "set": [
     {
      "FieldName": "RowLevel",
@@ -71015,7 +71085,7 @@
     },
     {
      "FieldName": "DCPName",
-     "FieldValue": "City Of Ryde Development Control Plan 2014"
+     "FieldValue": "City of Ryde Development Control Plan 2014"
     },
     {
      "FieldName": "ChapterTitle",

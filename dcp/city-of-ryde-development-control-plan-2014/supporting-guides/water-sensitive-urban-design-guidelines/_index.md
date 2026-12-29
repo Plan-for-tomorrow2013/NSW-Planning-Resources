@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Water Sensitive Urban Design Guidelines"
+title: "City of Ryde Development Control Plan 2014 - Water Sensitive Urban Design Guidelines"
 document_id: city-of-ryde-development-control-plan-2014/supporting-guides/water-sensitive-urban-design-guidelines
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

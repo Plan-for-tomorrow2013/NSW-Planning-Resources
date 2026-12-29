@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 4 4.5: Macquarie Park Corridor"
+title: "City of Ryde Development Control Plan 2014 - Part 4 4.5: Macquarie Park Corridor"
 document_id: city-of-ryde-development-control-plan-2014/part-04-4-5-macquarie-park-corridor
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

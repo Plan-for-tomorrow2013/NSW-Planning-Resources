@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 5 5.3: Tyrell Street, Gladesville, Character Area"
+title: "City of Ryde Development Control Plan 2014 - Part 5 5.3: Tyrell Street, Gladesville, Character Area"
 document_id: city-of-ryde-development-control-plan-2014/part-05-5-3-tyrell-street-gladesville-character-area
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

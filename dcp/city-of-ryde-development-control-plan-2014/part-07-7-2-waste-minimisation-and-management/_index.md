@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 7 7.2: Waste Minimisation and Management"
+title: "City of Ryde Development Control Plan 2014 - Part 7 7.2: Waste Minimisation and Management"
 document_id: city-of-ryde-development-control-plan-2014/part-07-7-2-waste-minimisation-and-management
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

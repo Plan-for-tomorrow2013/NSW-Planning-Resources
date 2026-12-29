@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 5 5.1: Coronation Avenue and Trelawney Street, Eastwood Character Area"
+title: "City of Ryde Development Control Plan 2014 - Part 5 5.1: Coronation Avenue and Trelawney Street, Eastwood Character Area"
 document_id: city-of-ryde-development-control-plan-2014/part-05-5-1-coronation-avenue-and-trelawney-street-eastwoo
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

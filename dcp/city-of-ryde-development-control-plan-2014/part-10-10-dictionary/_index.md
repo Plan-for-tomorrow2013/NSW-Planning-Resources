@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 10 10: Dictionary"
+title: "City of Ryde Development Control Plan 2014 - Part 10 10: Dictionary"
 document_id: city-of-ryde-development-control-plan-2014/part-10-10-dictionary
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

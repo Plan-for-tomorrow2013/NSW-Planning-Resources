@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 3 3.5: Boarding Houses"
+title: "City of Ryde Development Control Plan 2014 - Part 3 3.5: Boarding Houses"
 document_id: city-of-ryde-development-control-plan-2014/part-03-3-5-boarding-houses
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

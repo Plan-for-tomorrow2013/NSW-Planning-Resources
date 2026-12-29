@@ -6,7 +6,7 @@ generated_by: build_indexes.py
 
 # Development control plans - index
 
-Council DCPs converted from the councils' PDFs, one folder per DCP (runner: `Python Scripts\DCP_pdf_to_md`). 39 titles. This file is generated; it is rewritten when a folder changes (the old copy is kept in `Python Scripts\build-indexes\old-version`). Do not edit it by hand.
+Council DCPs converted from the councils' PDFs, one folder per DCP (runner: `Python Scripts\DCP_pdf_to_md`). 40 titles. This file is generated; it is rewritten when a folder changes (the old copy is kept in `Python Scripts\build-indexes\old-version`). Do not edit it by hand.
 
 | Title | Council | ID | Current from | Markdown files | Last published | Folder |
 |---|---|---|---|---|---|---|
@@ -24,6 +24,7 @@ Council DCPs converted from the councils' PDFs, one folder per DCP (runner: `Pyt
 | [Canterbury-Bankstown Development Control Plan 2023](canterbury-bankstown-development-control-plan-2023/_index.md) | City of Canterbury Bankstown | DCP-NSW-CANTERBURY-BANKSTOWN-2023 | 2026-07-17 | 819 | 2026-11-21 | [canterbury-bankstown-development-control-plan-2023/](canterbury-bankstown-development-control-plan-2023/) |
 | [Central Coast Development Control Plan 2022](central-coast-development-control-plan-2022/_index.md) | Central Coast Council | DCP-NSW-CENTRAL-COAST-2022 | 2026-08-18 | 695 | 2026-11-21 | [central-coast-development-control-plan-2022/](central-coast-development-control-plan-2022/) |
 | [Cessnock Development Control Plan 2010](cessnock-development-control-plan-2010/_index.md) | Cessnock City Council | DCP-NSW-CESSNOCK-2010 | 2025-03-19 | 333 | 2026-11-21 | [cessnock-development-control-plan-2010/](cessnock-development-control-plan-2010/) |
+| [City of Ryde Development Control Plan 2014](city-of-ryde-development-control-plan-2014/_index.md) | City of Ryde | DCP-NSW-CITY-OF-RYDE-2014 | 2015-06-03 | 424 | 2026-12-29 | [city-of-ryde-development-control-plan-2014/](city-of-ryde-development-control-plan-2014/) |
 | [Cumberland Development Control Plan 2021](cumberland-development-control-plan-2021/_index.md) | Cumberland City Council | DCP-NSW-CUMBERLAND-2021 | 2026-12-09 | 84 | 2026-12-28 | [cumberland-development-control-plan-2021/](cumberland-development-control-plan-2021/) |
 | [Dungog Development Control Plan](dungog-development-control-plan/_index.md) | Dungog Shire Council | DCP-NSW-DUNGOG | 2018-07-04 | 339 | 2026-11-21 | [dungog-development-control-plan/](dungog-development-control-plan/) |
 | [Fairfield City Wide Development Control Plan 2024](fairfield-city-wide-development-control-plan-2024/_index.md) | Fairfield City Council | DCP-NSW-FAIRFIELD-CITY-WIDE-2024 | 2026-12-18 | 880 | 2026-12-19 | [fairfield-city-wide-development-control-plan-2024/](fairfield-city-wide-development-control-plan-2024/) |

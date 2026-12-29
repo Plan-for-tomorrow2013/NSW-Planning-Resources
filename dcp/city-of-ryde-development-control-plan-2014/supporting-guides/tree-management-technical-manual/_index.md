@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Tree Management Technical Manual"
+title: "City of Ryde Development Control Plan 2014 - Tree Management Technical Manual"
 document_id: city-of-ryde-development-control-plan-2014/supporting-guides/tree-management-technical-manual
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

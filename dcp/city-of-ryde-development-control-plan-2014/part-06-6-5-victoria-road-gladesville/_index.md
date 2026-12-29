@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 6 6.5: Victoria Road, Gladesville"
+title: "City of Ryde Development Control Plan 2014 - Part 6 6.5: Victoria Road, Gladesville"
 document_id: city-of-ryde-development-control-plan-2014/part-06-6-5-victoria-road-gladesville
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

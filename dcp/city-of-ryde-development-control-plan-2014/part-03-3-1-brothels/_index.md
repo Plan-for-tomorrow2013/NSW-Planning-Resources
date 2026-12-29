@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 3 3.1: Brothels"
+title: "City of Ryde Development Control Plan 2014 - Part 3 3.1: Brothels"
 document_id: city-of-ryde-development-control-plan-2014/part-03-3-1-brothels
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

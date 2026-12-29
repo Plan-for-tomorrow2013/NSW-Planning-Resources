@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 6 6.6: 127-133 Ryedale Road & 4-14 Terry Road, Denistone"
+title: "City of Ryde Development Control Plan 2014 - Part 6 6.6: 127-133 Ryedale Road & 4-14 Terry Road, Denistone"
 document_id: city-of-ryde-development-control-plan-2014/part-06-6-6-127-133-ryedale-road-4-14-terry-road-denistone
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

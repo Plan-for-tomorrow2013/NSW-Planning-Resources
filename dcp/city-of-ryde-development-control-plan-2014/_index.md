@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014"
+title: "City of Ryde Development Control Plan 2014"
 document_id: city-of-ryde-development-control-plan-2014
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 council: "City of Ryde"
@@ -8,20 +8,21 @@ lep: "Ryde Local Environmental Plan 2014"
 lep_id: LEP-NSW-RYDE-2014
 authoritative_url: "https://www.ryde.nsw.gov.au/Planning-and-Development/Planning-Controls/Development-Control-Plan"
 current_from: 2015-06-03
-chapters: 37
+chapters: 39
 status: Check
-flow_note: "37 chapter(s) published, 2 waiting for check, 1 PDF(s) missing."
+flow_note: "39 chapter(s) published, 1 waiting for check."
 ---
-# City Of Ryde Development Control Plan 2014
+# City of Ryde Development Control Plan 2014
 
 Contents of this DCP as converted. Each chapter is an exact copy of the council's PDF (or, where marked, of its web pages); pictures are marked where they appear.
 
 | Chapter | Title | Type | Current from | Source | Authoritative URL |
 |---|---|---|---|---|---|
+| Preliminary | [Title page, table of contents and list of amendments](title-page-table-of-contents-and-list-of-amendment/_index.md) | Chapter | 2014-09-12 | dcp-2014-0.0-preliminary.pdf | https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-0.0-preliminary.pdf |
 | Part 1 | [1.0: Introduction](part-01-1-0-introduction/_index.md) | Chapter |  | dcp-2014-1.0-introduction.pdf | https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-1.0-introduction.pdf |
 | Part 3 | [3.1: Brothels](part-03-3-1-brothels/_index.md) | Chapter |  | dcp-2014-3.1-brothels-sex-service-premises.pdf | https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-3.1-brothels-sex-service-premises.pdf |
 | Part 3 | [3.2: Child Care Centres](part-03-3-2-child-care-centres/_index.md) | Chapter |  | dcp-2014-3.2-child-care-centres.pdf | https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-3.2-child-care-centres.pdf |
-| Part 3 | 3.3: Dwelling Houses and Dual Occupancy - *waiting for check* | Chapter |  | dcp-2014-3.3-dwelling-houses-and-dual-occupancy.pdf | https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-3.3-dwelling-houses-and-dual-occupancy.pdf |
+| Part 3 | [3.3: Dwelling Houses and Dual Occupancy](part-03-3-3-dwelling-houses-and-dual-occupancy/_index.md) | Chapter |  | dcp-2014-3.3-dwelling-houses-and-dual-occupancy.pdf | https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-3.3-dwelling-houses-and-dual-occupancy.pdf |
 | Part 3 | [3.4: Multi Dwelling Housing](part-03-3-4-multi-dwelling-housing/_index.md) | Chapter |  | dcp-2014-3.4-multi-dwelling-housing-for-low-density-residential-zone.pdf | https://www.ryde.nsw.gov.au/files/assets/public/v/2/development/dcp/dcp-2014-3.4-multi-dwelling-housing-for-low-density-residential-zone.pdf |
 | Part 3 | [3.5: Boarding Houses](part-03-3-5-boarding-houses/_index.md) | Chapter |  | dcp-2014-3.5-boarding-houses.pdf | https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-3.5-boarding-houses.pdf |
 | Part 4 | [4.1: Eastwood Town Centre](part-04-4-1-eastwood-town-centre/_index.md) | Chapter |  | dcp-2014-4.1-eastwood-town-centre.pdf | https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-4.1-eastwood-town-centre.pdf |
@@ -57,7 +58,3 @@ Contents of this DCP as converted. Each chapter is an exact copy of the council'
 |  | [Water Sensitive Urban Design Guidelines](supporting-guides/water-sensitive-urban-design-guidelines/_index.md) | Supporting guide | 2015-06-03 | dcp-2014-8.2-wsud-guidelines.pdf | https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014-8.2-wsud-guidelines.pdf |
 |  | [Tree Management Technical Manual](supporting-guides/tree-management-technical-manual/_index.md) | Supporting guide | 2012-08-21 | tree-management-technical-manual.pdf | https://www.ryde.nsw.gov.au/files/assets/public/v/1/publications/environment/tree-management-technical-manual.pdf |
 |  | [North Ryde Station Precinct](supporting-guides/north-ryde-station-precinct/_index.md) | Supporting guide | 2013-12-04 | north-ryde-station-precinct-dcp.pdf | https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/north-ryde-station-precinct-dcp.pdf |
-
-## Not converted
-
-- Title page, table of contents and list of amendments - PDF missing (the PDF linked to it in the folder is a different document - see the other card)

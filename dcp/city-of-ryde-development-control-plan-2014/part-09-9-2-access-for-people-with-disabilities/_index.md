@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 9 9.2: Access for People with Disabilities"
+title: "City of Ryde Development Control Plan 2014 - Part 9 9.2: Access for People with Disabilities"
 document_id: city-of-ryde-development-control-plan-2014/part-09-9-2-access-for-people-with-disabilities
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"

@@ -1,5 +1,5 @@
 ---
-title: "City Of Ryde Development Control Plan 2014 - Part 8 8.5: Public Civil Works"
+title: "City of Ryde Development Control Plan 2014 - Part 8 8.5: Public Civil Works"
 document_id: city-of-ryde-development-control-plan-2014/part-08-8-5-public-civil-works
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 dcp: "City of Ryde Development Control Plan 2014"
