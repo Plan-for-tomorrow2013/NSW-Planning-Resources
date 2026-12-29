@@ -1,6 +1,6 @@
 ---
 title: "7 Access, Parking and Servicing"
-document_id: city-of-ryde-development-control-plan-2014/supporting-guides/north-ryde-station-precinct/7-access-parking-and-servicing
+document_id: city-of-ryde-development-control-plan-2014/supporting-guides/north-ryde-station-precinct/access-parking-and-servicing
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 current_from: 2013-12-04
 authoritative_url: "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/north-ryde-station-precinct-dcp.pdf"

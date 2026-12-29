@@ -10,7 +10,7 @@ authoritative_url: "https://www.shoalhaven.nsw.gov.au/Development-and-business/B
 current_from: 2026-04-01
 chapters: 108
 status: Check
-flow_note: "108 chapter(s) published, 22 waiting for check, 1 PDF(s) missing."
+flow_note: "108 chapter(s) published, 22 waiting for check, 1 not converted."
 ---
 # Shoalhaven Development Control Plan 2014
 
@@ -151,4 +151,4 @@ Contents of this DCP as converted. Each chapter is an exact copy of the council'
 
 ## Not converted
 
-- Chapter N6 - Map 1 - PDF missing (no PDF for this manifest line was found in the folder)
+- "Chapter N6 - Map 1" - not needed (the PDF was already converted)

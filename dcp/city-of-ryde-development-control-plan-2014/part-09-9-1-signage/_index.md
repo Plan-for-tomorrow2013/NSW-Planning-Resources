@@ -15,7 +15,7 @@ source_pdf: "dcp-2014-9.1-signage.pdf"
 ---
 # City of Ryde Development Control Plan 2014 - Part 9 9.1: Signage
 
-> This chapter is split into 5 section file(s), one per numbered heading, in the order they appear in the PDF.
+> This chapter is split into 4 section file(s), one per numbered heading, in the order they appear in the PDF.
 
 Source PDF: [dcp-2014-9.1-signage.pdf](https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/part-09-9-1-signage/dcp-2014-9.1-signage.pdf)
 
@@ -110,6 +110,5 @@ Part.
 
 1. [2.0 GENERAL REQUIREMENTS FOR ALL SIGNAGE](01-2-0-general-requirements-for-all-signage.md)
 2. [3.0 SIGNAGE REQUIREMENTS BY TYPE OF ZONE AND LOCATION](02-3-0-signage-requirements-by-type-of-zone-and.md)
-3. [3 Information about](03-information-about.md)
-4. [4.0 DEFINITIONS AND REQUIREMENTS FOR DIFFERENT TYPES OF SIGNAGE](04-4-0-definitions-and-requirements-for.md)
-5. [5.0 ASSESSMENT CRITERIA](05-5-0-assessment-criteria.md)
+3. [4.0 DEFINITIONS AND REQUIREMENTS FOR DIFFERENT TYPES OF SIGNAGE](03-4-0-definitions-and-requirements-for.md)
+4. [5.0 ASSESSMENT CRITERIA](04-5-0-assessment-criteria.md)

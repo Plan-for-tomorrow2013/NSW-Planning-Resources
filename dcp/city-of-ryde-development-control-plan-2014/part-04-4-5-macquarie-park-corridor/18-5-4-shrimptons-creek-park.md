@@ -4,27 +4,6 @@ document_id: city-of-ryde-development-control-plan-2014/part-04-4-5-macquarie-pa
 register_id: DCP-NSW-CITY-OF-RYDE-2014
 authoritative_url: "https://www.ryde.nsw.gov.au/files/assets/public/v/1/development/dcp/dcp-2014_4.5-macquarie-park-corridor.pdf"
 ---
-## 1. Recreational night -t ime use (Moonlight cinema, Aspect Studios image library)
-
-## 2. Group gatherings (BBQ area, Aspect Studios image library)
-
-## 3. Large turf area (Citroen Park, Paris, G. Clement, ‘Invented Landscapes’, p. 115)
-
-
-## 4. Seat ing wall steps (Garden of the Cercade Sao Bernado, ‘ Fieldwork, p. 117’ )
-
-
-## 5. Detention basin (Victoria Park, Sydney, Aspect Studios Image Library)
-
-
-## 6. Passive recreation area (Aspect Studios Image Library)
-
-
-## 7. Informal cafe/seating (‘New city spaces’, p.83)
-
-
-## 8. Main Plaza San Antonio - Shade structures
-
 ### 5.4 Shrimptons Creek Park
 
 ![Picture on page 33](images/part-04-4-5-macquarie-park-corridor-page-33-2.gif)
@@ -45,3 +24,11 @@ Source http://www.au.timeout.com/sydney/aroundtown/features/4300/best-picnic-spo
 
 
 #### Figure 5.4.6 Future Character Photos
+
+## 1. Bio-swale (Victoria Park, Sydney, Aspect Studios Image Library)
+
+## 2. Timber Bridge (Woolwash Park, Sydney, Aspect Studios Image Library)
+
+## 3. Planted Swale (Victoria Park, ‘ Contemporary Australian Landscape Design, p. 179)
+
+## 4. Endemic tree and understorey planting (Aspect Studios Image Library)

@@ -56,3 +56,64 @@ b.    Provide pedestrian connections in accordance with Figure 4.1.1 Access Netw
 > 2
 
 #### Figure 4.2.2 Pedestrian Bridge Examplars
+
+
+## 1. BP Bridge, Chicago
+
+
+## 2. Pedestrian Bridge, Zapallar Chile
+
+
+## 3. Smiths Creek Bridge
+
+b.	 Provide pedestrian connections in accordance with Figure 4.1.1 Access Network. Note:	 Master plan controls 8.1.a provide guidance on varying the locations of pedestrian connections.
+
+c.	 Pedestrian connections are to:
+
+i.	 Be a minimum of 6m wide comprising 4m wide paving and 2m wide soft landscaping as
+
+shown in Figure 4.2.1 (or as determined by Council).
+
+ii.	 Be designed with a 2m setback to any building.
+
+iii.	 Be publicly accessible at all times.
+
+iv.	 Provide a clear sightline from one end to the other for surveillance and accessibility;
+
+v.	 Maximise active frontages pedestrian connections
+
+vi.	 Be designed to consider pedestrian safety and the security of adjacent businesses,
+
+particularly at night.( For example, where pedestrian through-site links are provided
+
+between buildings, windows are to be provided between the internal ground floor space
+
+of the building and the pedestrian link)
+
+vii.	Extend and enhance the public domain and have a public domain character. Note: 	 Where pedestrian through-site links are adjacent a courtyard or public space, the design of the pedestrian link is to be integrated with the design of the open space, and access is provided between the two spaces.
+
+viii.	 Be in accordance with Part 9.2 of this DCP Access for People with Disabilities and
+
+designed to provide barrier-free access in accordance with AS1428 and the Disability
+
+Discrimination Act 1992;
+
+ix.	 Paving shall be in accordance with the Macquarie Park Public Domain Technical Manual.
+
+x.	 Remain in private ownership and be created as Rights-of-Way in favour of Council or similar
+
+mechanism.
+
+![Picture on page 20](images/part-04-4-5-macquarie-park-corridor-page-20-17.gif)
+
+> [Picture on page 20: a picture, saved as a picture (images/part-04-4-5-macquarie-park-corridor-page-20-17.gif, 150 dpi).]
+
+Figure 4.2.3	Through site links are to be integrated with the site desgin and consider pedestrian
+
+safety and security
+
+d.	 Each site is to provide for co-ordination of pedestrian connections with neighbouring sites,
+
+including level adjustments and detailed plans. Detailed plans, sections other material as
+
+necessary are to be provided together with the development application.

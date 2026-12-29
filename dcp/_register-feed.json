@@ -1,6 +1,6 @@
 {
  "feed_version": 1,
- "generated": "2026-12-29T20:10:14+13:00",
+ "generated": "2026-12-29T21:40:31+13:00",
  "master_folder": "00 NSW-Planning-Resources/dcp",
  "match_key": "MDPath",
  "entry_count": 1118,
@@ -2169,7 +2169,7 @@
     },
     {
      "FieldName": "Flow_x0020_Note",
-     "FieldValue": "from _index.md · master status: Check · 108 chapter(s) published, 22 waiting for check, 1 PDF(s) missing."
+     "FieldValue": "from _index.md · master status: Check · 108 chapter(s) published, 22 waiting for check, 1 not converted."
     }
    ],
    "fill_if_blank": [
@@ -24533,11 +24533,11 @@
     },
     {
      "FieldName": "Sections",
-     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n2.0 OBJECTIVES → 02-2-0-objectives.md\n3.0 PUBLIC DOMAIN → 03-3-0-public-domain.md\n4.0 ARCHITECTURE AND URBAN FORM → 04-4-0-architecture-and-urban-form.md\n5.0 HERITAGE → 05-5-0-heritage.md\n6.0 SUSTAINABLE DEVELOPMENT → 06-6-0-sustainable-development.md\n7.0 RESIDENTIAL AMENITY → 07-7-0-residential-amenity.md\n8.0 PRECINCTS → 08-8-0-precincts.md\n10 Low Density Residential Precinct that adjoins Ryde Park and Ryde Public → 09-10-low-density-residential-precinct-that.md\n7 PARKING → 10-7-parking.md\n3 Precinct 1 - Civic / Mixed Use → 11-3-precinct-1-civic-mixed-use.md\n3 Site Boundary Road Upgrades Entry Points Entry Points (underground) Exit Points Preferred Shareway → 12-3-site-boundary-road-upgrades-entry-points.md\n1 Public Domain → 13-1-public-domain.md\n3 Site Boundary Pedestrian Linkages Existing Pedestrian Overpass Weather Protection Zone → 14-3-site-boundary-pedestrian-linkages.md\n3 c.\t Buildings of 4-6 storeys are encouraged along Devlin Street and Parkes Street. A minimum 4 → 15-3-c-buildings-of-4-6-storeys-are.md\n12 By 1919, Blaxland Road (then Parkes Street) was a thriving main street with at least two banks, the School of Arts, a cluster of shops and the Town Hall (before relocation to the Civic Centre in 1964). Trams ran along both Blaxland Road and Church Street and as the village expanded, shops were naturally located along the tram route in Church Street. The Blaxland Road and Church Street are now characterised by two storey retail and commercial buildings, many dating from the early twentieth century. While the building stock and public domain is run down, the streetscape architectural charm is derived from the uniform scale and → 16-12-by-1919-blaxland-road-then-parkes-street.md\n3 Note: This plan indicates the built form layout of the → 17-3-note-this-plan-indicates-the-built-form.md\n6 Future Character → 18-6-future-character.md\n12 Note: This plan indicates the built form layout of the precinct. Uncoloured portions of the precinct are developed as residential flat buildings → 19-12-note-this-plan-indicates-the-built-form.md\n11 CENTRE → 20-11-centre.md\n3 Royal Hotel → 21-3-royal-hotel.md\n12 8.10.1\t Future Character → 22-12-8-10-1-future-character.md\n11 CENTRE → 23-11-centre.md\n7 PARKING → 24-7-parking.md"
+     "FieldValue": "1.0 INTRODUCTION → 01-1-0-introduction.md\n2.0 OBJECTIVES → 02-2-0-objectives.md\n3.0 PUBLIC DOMAIN → 03-3-0-public-domain.md\n4.0 ARCHITECTURE AND URBAN FORM → 04-4-0-architecture-and-urban-form.md\n5.0 HERITAGE → 05-5-0-heritage.md\n6.0 SUSTAINABLE DEVELOPMENT → 06-6-0-sustainable-development.md\n7.0 RESIDENTIAL AMENITY → 07-7-0-residential-amenity.md\n8.0 PRECINCTS → 08-8-0-precincts.md"
     },
     {
      "FieldName": "LandUses",
-     "FieldValue": "residential flat buildings, mixed use development, schools, hotel or motel accommodation, retail premises, shops, commercial premises, car parking, heritage items and conservation areas"
+     "FieldValue": "heritage items and conservation areas"
     },
     {
      "FieldName": "Flow_x0020_Note",
@@ -24603,7 +24603,7 @@
     },
     {
      "FieldName": "Sections",
-     "FieldValue": "1.1 Introduction → 01-1-1-introduction.md\n1.2 Citation → 02-1-2-citation.md\n1.3 Land Covered by this Part → 03-1-3-land-covered-by-this-part.md\n1.4 Relationship with other Plans and Policies → 04-1-4-relationship-with-other-plans-and.md\n1.5 Aims and Purpose of this Part → 05-1-5-aims-and-purpose-of-this-part.md\n1.6 How to us this Plan → 06-1-6-how-to-us-this-plan.md\n2.0 VISION → 07-2-0-vision.md\n3.1 Introduction → 08-3-1-introduction.md\n3.2 Urban Structure Plan → 09-3-2-urban-structure-plan.md\n4.0 ACCESS NETWORK → 10-4-0-access-network.md\n4.1 Streets → 11-4-1-streets.md\n4.2 Pedestrian Connections → 12-4-2-pedestrian-connections.md\n3 Smiths Creek Bridge → 13-3-smiths-creek-bridge.md\n4.3 Bicycle Network → 14-4-3-bicycle-network.md\n4.4 Sustainable Transport → 15-4-4-sustainable-transport.md\n5.1 Open Space Network → 16-5-1-open-space-network.md\n5.2 New open space → 17-5-2-new-open-space.md\n5.3 Central Park → 18-5-3-central-park.md\n1 Figure 5.3.4 Night markets Hyde Park → 19-1-figure-5-3-4-night-markets-hyde-park.md\n5.4 Shrimptons Creek Park → 20-5-4-shrimptons-creek-park.md\n5.5 Riverside Park → 21-5-5-riverside-park.md\n5.6 Thomas Holt Drive Park → 22-5-6-thomas-holt-drive-park.md\n5.7 Rail Station Plazas → 23-5-7-rail-station-plazas.md\n5.8 Street Trees, Front Setback Tree Planting, and Significant Trees → 24-5-8-street-trees-front-setback-tree-planting.md\n5.9 Community Facilities → 25-5-9-community-facilities.md\n5.10 Art in Publicly Accessible Places → 26-5-10-art-in-publicly-accessible-places.md\n6.0 IMPLEMENTATION – INFRASTRUCTURE, FACILITIES AND PUBLIC DOMAIN IMPROVEMENTS → 27-6-0-implementation-infrastructure-facilities.md\n7.0 BUILT FORM → 28-7-0-built-form.md\n7.1 Site Planning and Staging → 29-7-1-site-planning-and-staging.md\n7.2 Activity Centres → 30-7-2-activity-centres.md\n7.3 Active frontage → 31-7-3-active-frontage.md\n7.4 Setbacks and Build-to Lines → 32-7-4-setbacks-and-build-to-lines.md\n7.5 Awnings and Canopies → 33-7-5-awnings-and-canopies.md\n7.6 Rear and Side Setbacks → 34-7-6-rear-and-side-setbacks.md\n7.7 Building Separation → 35-7-7-building-separation.md\n7.8 Building Bulk and Design → 36-7-8-building-bulk-and-design.md\n8.1 Site Planning and Staging → 37-8-1-site-planning-and-staging.md\n8.2 Site Coverage, Deep Soil Areas and private open space → 38-8-2-site-coverage-deep-soil-areas-and.md\n8.3 Planting on Structures → 39-8-3-planting-on-structures.md\n8.4 Topography and Building Interface → 40-8-4-topography-and-building-interface.md\n8.5 Site Facilities → 41-8-5-site-facilities.md\n8.6 Vehicular Access → 42-8-6-vehicular-access.md\n8.7 On-site Parking → 43-8-7-on-site-parking.md\n8.8 Fencing → 44-8-8-fencing.md\n9.0 ENVIRONMENTAL PERFORMANCE → 45-9-0-environmental-performance.md\n9.1 Wind Impact → 46-9-1-wind-impact.md\n9.2 Noise and Vibration → 47-9-2-noise-and-vibration.md\n9.3 Bushfire Management → 48-9-3-bushfire-management.md\n9.4 Soil Management → 49-9-4-soil-management.md"
+     "FieldValue": "1.1 Introduction → 01-1-1-introduction.md\n1.2 Citation → 02-1-2-citation.md\n1.3 Land Covered by this Part → 03-1-3-land-covered-by-this-part.md\n1.4 Relationship with other Plans and Policies → 04-1-4-relationship-with-other-plans-and.md\n1.5 Aims and Purpose of this Part → 05-1-5-aims-and-purpose-of-this-part.md\n1.6 How to us this Plan → 06-1-6-how-to-us-this-plan.md\n2.0 VISION → 07-2-0-vision.md\n3.1 Introduction → 08-3-1-introduction.md\n3.2 Urban Structure Plan → 09-3-2-urban-structure-plan.md\n4.0 ACCESS NETWORK → 10-4-0-access-network.md\n4.1 Streets → 11-4-1-streets.md\n4.2 Pedestrian Connections → 12-4-2-pedestrian-connections.md\n4.3 Bicycle Network → 13-4-3-bicycle-network.md\n4.4 Sustainable Transport → 14-4-4-sustainable-transport.md\n5.1 Open Space Network → 15-5-1-open-space-network.md\n5.2 New open space → 16-5-2-new-open-space.md\n5.3 Central Park → 17-5-3-central-park.md\n5.4 Shrimptons Creek Park → 18-5-4-shrimptons-creek-park.md\n5.5 Riverside Park → 19-5-5-riverside-park.md\n5.6 Thomas Holt Drive Park → 20-5-6-thomas-holt-drive-park.md\n5.7 Rail Station Plazas → 21-5-7-rail-station-plazas.md\n5.8 Street Trees, Front Setback Tree Planting, and Significant Trees → 22-5-8-street-trees-front-setback-tree-planting.md\n5.9 Community Facilities → 23-5-9-community-facilities.md\n5.10 Art in Publicly Accessible Places → 24-5-10-art-in-publicly-accessible-places.md\n6.0 IMPLEMENTATION – INFRASTRUCTURE, FACILITIES AND PUBLIC DOMAIN IMPROVEMENTS → 25-6-0-implementation-infrastructure-facilities.md\n7.0 BUILT FORM → 26-7-0-built-form.md\n7.1 Site Planning and Staging → 27-7-1-site-planning-and-staging.md\n7.2 Activity Centres → 28-7-2-activity-centres.md\n7.3 Active frontage → 29-7-3-active-frontage.md\n7.4 Setbacks and Build-to Lines → 30-7-4-setbacks-and-build-to-lines.md\n7.5 Awnings and Canopies → 31-7-5-awnings-and-canopies.md\n7.6 Rear and Side Setbacks → 32-7-6-rear-and-side-setbacks.md\n7.7 Building Separation → 33-7-7-building-separation.md\n7.8 Building Bulk and Design → 34-7-8-building-bulk-and-design.md\n8.1 Site Planning and Staging → 35-8-1-site-planning-and-staging.md\n8.2 Site Coverage, Deep Soil Areas and private open space → 36-8-2-site-coverage-deep-soil-areas-and.md\n8.3 Planting on Structures → 37-8-3-planting-on-structures.md\n8.4 Topography and Building Interface → 38-8-4-topography-and-building-interface.md\n8.5 Site Facilities → 39-8-5-site-facilities.md\n8.6 Vehicular Access → 40-8-6-vehicular-access.md\n8.7 On-site Parking → 41-8-7-on-site-parking.md\n8.8 Fencing → 42-8-8-fencing.md\n9.0 ENVIRONMENTAL PERFORMANCE → 43-9-0-environmental-performance.md\n9.1 Wind Impact → 44-9-1-wind-impact.md\n9.2 Noise and Vibration → 45-9-2-noise-and-vibration.md\n9.3 Bushfire Management → 46-9-3-bushfire-management.md\n9.4 Soil Management → 47-9-4-soil-management.md"
     },
     {
      "FieldName": "LandUses",
@@ -24673,7 +24673,7 @@
     },
     {
      "FieldName": "Sections",
-     "FieldValue": "1.1 Introduction → 01-1-1-introduction.md\n1.2 Purpose of this Part → 02-1-2-purpose-of-this-part.md\n1.3 Land affected by this Part → 03-1-3-land-affected-by-this-part.md\n1.4 Relationship of this Part to other Plans and Policies → 04-1-4-relationship-of-this-part-to-other-plans.md\n1.5 Interpretation → 05-1-5-interpretation.md\n1.6 Structure of this Part → 06-1-6-structure-of-this-part.md\n2.1 Vision Statement → 07-2-1-vision-statement.md\n2.2 Vision Statement - Precincts → 08-2-2-vision-statement-precincts.md\n2.3 Public Domain → 09-2-3-public-domain.md\n3.1 Built Form → 10-3-1-built-form.md\n2 SETBACK D 4 → 11-2-setback-d-4.md\n3.2 Access → 12-3-2-access.md\n3.3 Public Domain → 13-3-3-public-domain.md\nIntroduction → 14-introduction.md\n4.1 Key Sites Introduction → 15-4-1-key-sites-introduction.md\n4.2 Key Sites Plan → 16-4-2-key-sites-plan.md\n4.3 Key Sites Built Form and Public Domain Controls → 17-4-3-key-sites-built-form-and-public-domain.md\n4 Building Setbacks → 18-4-building-setbacks.md\n4 no change in FSR 2.6:1 → 19-4-no-change-in-fsr-2-6-1.md\n2 WESTERN CRESCENT 6 → 20-2-western-crescent-6.md"
+     "FieldValue": "2.0 VISION → 01-2-0-vision.md\n3.0 OBJECTIVES AND CONTROLS → 02-3-0-objectives-and-controls.md\n4.0 KEY SITES → 03-4-0-key-sites.md"
     },
     {
      "FieldName": "LandUses",
@@ -25303,7 +25303,7 @@
     },
     {
      "FieldName": "Sections",
-     "FieldValue": "1.0 Introduction → 01-1-0-introduction.md\n2.0 DESIGN QUALITY → 02-2-0-design-quality.md\n3.0 PUBLIC DOMAIN → 03-3-0-public-domain.md\n4.0 TRAFFIC, ACCESS AND PARKING → 04-4-0-traffic-access-and-parking.md\n5.0 SITE SERVICES → 05-5-0-site-services.md\n2 CIV 09 → 06-2-civ-09.md\n2 CIV 12-1 → 07-2-civ-12-1.md\n2 SWD 02 → 08-2-swd-02.md\n2 SWD 05 → 09-2-swd-05.md\n2 SWD 08-1 → 10-2-swd-08-1.md\n2 SWD 09 → 11-2-swd-09.md\n2 SWD 12-1 → 12-2-swd-12-1.md\n2 SWD 13-2 → 13-2-swd-13-2.md\n6 SECTION → 14-6-section.md\n8 SECTION → 15-8-section.md\n2 ESC - 01 → 16-2-esc-01.md\n2 ESC-02-1 → 17-2-esc-02-1.md\n2 ESC-02-2 → 18-2-esc-02-2.md\n2 ESC-04-1 → 19-2-esc-04-1.md"
+     "FieldValue": "1.0 Introduction → 01-1-0-introduction.md\n2.0 DESIGN QUALITY → 02-2-0-design-quality.md\n3.0 PUBLIC DOMAIN → 03-3-0-public-domain.md\n4.0 TRAFFIC, ACCESS AND PARKING → 04-4-0-traffic-access-and-parking.md\n5.0 SITE SERVICES → 05-5-0-site-services.md"
     },
     {
      "FieldName": "LandUses",
@@ -25933,7 +25933,7 @@
     },
     {
      "FieldName": "Sections",
-     "FieldValue": "2.0 GENERAL REQUIREMENTS FOR ALL SIGNAGE → 01-2-0-general-requirements-for-all-signage.md\n3.0 SIGNAGE REQUIREMENTS BY TYPE OF ZONE AND LOCATION → 02-3-0-signage-requirements-by-type-of-zone-and.md\n3 Information about → 03-information-about.md\n4.0 DEFINITIONS AND REQUIREMENTS FOR DIFFERENT TYPES OF SIGNAGE → 04-4-0-definitions-and-requirements-for.md\n5.0 ASSESSMENT CRITERIA → 05-5-0-assessment-criteria.md"
+     "FieldValue": "2.0 GENERAL REQUIREMENTS FOR ALL SIGNAGE → 01-2-0-general-requirements-for-all-signage.md\n3.0 SIGNAGE REQUIREMENTS BY TYPE OF ZONE AND LOCATION → 02-3-0-signage-requirements-by-type-of-zone-and.md\n4.0 DEFINITIONS AND REQUIREMENTS FOR DIFFERENT TYPES OF SIGNAGE → 03-4-0-definitions-and-requirements-for.md\n5.0 ASSESSMENT CRITERIA → 04-5-0-assessment-criteria.md"
     },
     {
      "FieldName": "LandUses",
@@ -70965,7 +70965,7 @@
     },
     {
      "FieldName": "Sections",
-     "FieldValue": "1 Introduction → 01-introduction.md\nIntroduction → 02-introduction.md\n2 Vision for North Ryde Station Precinct → 03-2-vision-for-north-ryde-station-precinct.md\n3 Urban Structure → 04-3-urban-structure.md\n4 Public Domain → 05-4-public-domain.md\n5 Built Form → 06-5-built-form.md\n6 Pedestrian Amenity → 07-6-pedestrian-amenity.md\n7 Access, Parking and Servicing → 08-7-access-parking-and-servicing.md\n8 Environmental Management → 09-8-environmental-management.md"
+     "FieldValue": "1 Introduction → 01-introduction.md\n2 Vision for North Ryde Station Precinct → 02-vision-for-north-ryde-station-precinct.md\n3 Urban Structure → 03-urban-structure.md\n4 Public Domain → 04-public-domain.md\n5 Built Form → 05-built-form.md\n6 Pedestrian Amenity → 06-pedestrian-amenity.md\n7 Access, Parking and Servicing → 07-access-parking-and-servicing.md\n8 Environmental Management → 08-environmental-management.md"
     },
     {
      "FieldName": "LandUses",

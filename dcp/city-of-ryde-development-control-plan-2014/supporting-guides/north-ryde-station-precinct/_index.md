@@ -17,7 +17,7 @@ source_pdf: "north-ryde-station-precinct-dcp.pdf"
 ---
 # City of Ryde Development Control Plan 2014 - North Ryde Station Precinct
 
-> This chapter is split into 9 section file(s), one per numbered heading, in the order they appear in the PDF.
+> This chapter is split into 8 section file(s), one per numbered heading, in the order they appear in the PDF.
 
 Source PDF: [north-ryde-station-precinct-dcp.pdf](https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/city-of-ryde-development-control-plan-2014/supporting-guides/north-ryde-station-precinct/north-ryde-station-precinct-dcp.pdf)
 
@@ -35,11 +35,10 @@ Source PDF: [north-ryde-station-precinct-dcp.pdf](https://planfortomorrow.sharep
 ## Sections
 
 1. [1 Introduction](01-introduction.md)
-2. [Introduction](02-introduction.md)
-3. [2 Vision for North Ryde Station Precinct](03-2-vision-for-north-ryde-station-precinct.md)
-4. [3 Urban Structure](04-3-urban-structure.md)
-5. [4 Public Domain](05-4-public-domain.md)
-6. [5 Built Form](06-5-built-form.md)
-7. [6 Pedestrian Amenity](07-6-pedestrian-amenity.md)
-8. [7 Access, Parking and Servicing](08-7-access-parking-and-servicing.md)
-9. [8 Environmental Management](09-8-environmental-management.md)
+2. [2 Vision for North Ryde Station Precinct](02-vision-for-north-ryde-station-precinct.md)
+3. [3 Urban Structure](03-urban-structure.md)
+4. [4 Public Domain](04-public-domain.md)
+5. [5 Built Form](05-built-form.md)
+6. [6 Pedestrian Amenity](06-pedestrian-amenity.md)
+7. [7 Access, Parking and Servicing](07-access-parking-and-servicing.md)
+8. [8 Environmental Management](08-environmental-management.md)
