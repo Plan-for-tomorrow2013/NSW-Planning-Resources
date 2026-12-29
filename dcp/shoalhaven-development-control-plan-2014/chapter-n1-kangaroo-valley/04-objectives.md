@@ -1,6 +1,6 @@
 ---
 title: "4 Objectives"
-document_id: shoalhaven-development-control-plan-2014/chapter-n1-kangaroo-valley/4-objectives
+document_id: shoalhaven-development-control-plan-2014/chapter-n1-kangaroo-valley/objectives
 register_id: DCP-NSW-SHOALHAVEN-2014
 current_from: 2015-07-01
 authoritative_url: "https://www.shoalhaven.nsw.gov.au/files/assets/public/v/1/documents/dcp/area-specific-chapters/north-shoalhaven/chapter-n1.pdf"

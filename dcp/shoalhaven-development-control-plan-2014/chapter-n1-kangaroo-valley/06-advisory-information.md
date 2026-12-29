@@ -1,6 +1,6 @@
 ---
 title: "6 Advisory Information"
-document_id: shoalhaven-development-control-plan-2014/chapter-n1-kangaroo-valley/6-advisory-information
+document_id: shoalhaven-development-control-plan-2014/chapter-n1-kangaroo-valley/advisory-information
 register_id: DCP-NSW-SHOALHAVEN-2014
 current_from: 2015-07-01
 authoritative_url: "https://www.shoalhaven.nsw.gov.au/files/assets/public/v/1/documents/dcp/area-specific-chapters/north-shoalhaven/chapter-n1.pdf"
@@ -79,6 +79,6 @@ background information on the environmental
 
 management of the Shoalhaven River.
 
-![Chapter N1 Kangaroo Valley](images/kangaroo-valley-page-22.gif)
+![Chapter N1 Kangaroo Valley](images/chapter-n1-kangaroo-valley-page-22.gif)
 
-> [Picture of page 22: Chapter N1 Kangaroo Valley - a detailed map drawn with 213,953 lines, saved as a picture (images/kangaroo-valley-page-22.gif, 150 dpi); the street names and other labels are on the picture.]
+> [Picture of page 22: Chapter N1 Kangaroo Valley - a detailed map drawn with 213,953 lines, saved as a picture (images/chapter-n1-kangaroo-valley-page-22.gif, 150 dpi); the street names and other labels are on the picture.]

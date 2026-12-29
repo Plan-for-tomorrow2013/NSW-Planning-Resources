@@ -6,7 +6,7 @@ generated_by: build_indexes.py
 
 # Development control plans - index
 
-Council DCPs converted from the councils' PDFs, one folder per DCP (runner: `Python Scripts\DCP_pdf_to_md`). 38 titles. This file is generated; it is rewritten when a folder changes (the old copy is kept in `Python Scripts\build-indexes\old-version`). Do not edit it by hand.
+Council DCPs converted from the councils' PDFs, one folder per DCP (runner: `Python Scripts\DCP_pdf_to_md`). 39 titles. This file is generated; it is rewritten when a folder changes (the old copy is kept in `Python Scripts\build-indexes\old-version`). Do not edit it by hand.
 
 | Title | Council | ID | Current from | Markdown files | Last published | Folder |
 |---|---|---|---|---|---|---|
@@ -41,6 +41,7 @@ Council DCPs converted from the councils' PDFs, one folder per DCP (runner: `Pyt
 | [Penrith Development Control Plan 2014](penrith-development-control-plan-2014/_index.md) | Penrith City Council | DCP-NSW-PENRITH-2014 | 2026-10 | 759 | 2026-12-28 | [penrith-development-control-plan-2014/](penrith-development-control-plan-2014/) |
 | [Randwick Development Control Plan](randwick-development-control-plan/_index.md) | Randwick City Council | DCP-NSW-RANDWICK | 2026-07-27 | 796 | 2026-12-19 | [randwick-development-control-plan/](randwick-development-control-plan/) |
 | [Shellharbour Development Control Plan](shellharbour-development-control-plan/_index.md) | Shellharbour City Council | DCP-NSW-SHELLHARBOUR | 2013-06-26 | 349 | 2026-12-06 | [shellharbour-development-control-plan/](shellharbour-development-control-plan/) |
+| [Shoalhaven Development Control Plan 2014](shoalhaven-development-control-plan-2014/_index.md) | Shoalhaven City Council | DCP-NSW-SHOALHAVEN-2014 | 2026-04-01 | 834 | 2026-12-29 | [shoalhaven-development-control-plan-2014/](shoalhaven-development-control-plan-2014/) |
 | [Sydney Development Control Plan 2012](sydney-development-control-plan-2012/_index.md) | City of Sydney | DCP-NSW-SYDNEY-2012 | 2012-12-14 | 559 | 2026-12-28 | [sydney-development-control-plan-2012/](sydney-development-control-plan-2012/) |
 | [Hawkesbury City Council Growth Centres Precinct Development Control Plan 2017](vineyard-precinct-stage-1-development-control-plan/_index.md) | Hawkesbury City Council | SEPP-PRECINCT-HAWKESBURY | 2018-01-18 | 9 | 2026-12-19 | [vineyard-precinct-stage-1-development-control-plan/](vineyard-precinct-stage-1-development-control-plan/) |
 | [Walgett Shire Development Control Plan 2016](walgett-shire-development-control-plan-2016/_index.md) | Walgett Shire Council | DCP-NSW-WALGETT-SHIRE-2016 | 2016-08 | 55 | 2026-12-19 | [walgett-shire-development-control-plan-2016/](walgett-shire-development-control-plan-2016/) |

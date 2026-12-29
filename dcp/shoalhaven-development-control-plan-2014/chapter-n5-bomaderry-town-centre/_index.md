@@ -16,15 +16,15 @@ source_pdf: "chapter-n5.pdf"
 ---
 # Shoalhaven Development Control Plan 2014 - Chapter N5 Bomaderry Town Centre
 
-> This chapter is split into 5 section file(s), one per numbered heading, in the order they appear in the PDF.
+> This chapter is split into 6 section file(s), one per numbered heading, in the order they appear in the PDF.
 
 Source PDF: [chapter-n5.pdf](https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/shoalhaven-development-control-plan-2014/chapter-n5-bomaderry-town-centre/chapter-n5.pdf)
 
 NOTE: This Chapter should not be read in isolation. You may need to consider other chapters of this DCP when preparing your application.
 
-![Picture on page 1](images/bomaderry-town-centre-page-1-2.gif)
+![Picture on page 1](images/chapter-n5-bomaderry-town-centre-page-1-2.gif)
 
-> [Picture on page 1: a picture, saved as a picture (images/bomaderry-town-centre-page-1-2.gif, 150 dpi).]
+> [Picture on page 1: a picture, saved as a picture (images/chapter-n5-bomaderry-town-centre-page-1-2.gif, 150 dpi).]
 
 ### CHAPTER N5: BOMADERRY
 
@@ -46,7 +46,8 @@ Amendment history
 ## Sections
 
 1. [1 Purpose](01-purpose.md)
-2. [3 Context](02-3-context.md)
-3. [4 Key Objectives](03-4-key-objectives.md)
-4. [5 Controls](04-5-controls.md)
-5. [6 Advisory Information](05-6-advisory-information.md)
+2. [2 Application](02-application.md)
+3. [3 Context](03-context.md)
+4. [4 Key Objectives](04-key-objectives.md)
+5. [5 Controls](05-controls.md)
+6. [6 Advisory Information](06-advisory-information.md)

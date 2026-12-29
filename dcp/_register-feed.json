@@ -1,6 +1,6 @@
 {
  "feed_version": 1,
- "generated": "2026-12-29T16:20:22+13:00",
+ "generated": "2026-12-29T17:03:15+13:00",
  "master_folder": "00 NSW-Planning-Resources/dcp",
  "match_key": "MDPath",
  "entry_count": 1078,
@@ -52117,7 +52117,7 @@
     },
     {
      "FieldName": "Sections",
-     "FieldValue": "1 Purpose → 01-purpose.md\n3 Context → 02-3-context.md\n4 Objectives → 03-4-objectives.md\n5 Controls → 04-5-controls.md\n6 Advisory Information → 05-6-advisory-information.md"
+     "FieldValue": "1 Purpose → 01-purpose.md\n2 Application → 02-application.md\n3 Context → 03-context.md\n4 Objectives → 04-objectives.md\n5 Controls → 05-controls.md\n6 Advisory Information → 06-advisory-information.md"
     },
     {
      "FieldName": "LandUses",
@@ -53587,7 +53587,7 @@
     },
     {
      "FieldName": "Sections",
-     "FieldValue": "1 Purpose → 01-purpose.md\n3 Context → 02-3-context.md\n4 Key Objectives → 03-4-key-objectives.md\n5 Controls → 04-5-controls.md\n6 Advisory Information → 05-6-advisory-information.md"
+     "FieldValue": "1 Purpose → 01-purpose.md\n2 Application → 02-application.md\n3 Context → 03-context.md\n4 Key Objectives → 04-key-objectives.md\n5 Controls → 05-controls.md\n6 Advisory Information → 06-advisory-information.md"
     },
     {
      "FieldName": "LandUses",

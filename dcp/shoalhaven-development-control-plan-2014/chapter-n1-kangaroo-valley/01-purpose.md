@@ -19,13 +19,4 @@ Advisory note: in addition to the provisions outlined in
 
 this chapter, you must refer to the supporting map for
 
-![Figure 1: Subject Land Map](images/kangaroo-valley-page-4-8.gif)
-
-> [Picture on page 4: a picture, saved as a picture (images/kangaroo-valley-page-4-8.gif, 150 dpi).]
-> Words printed on the picture (title and legend, copied from the PDF):
-> This chapter applies to the village area of Kangaroo Valley and environs, and the smaller
-> settlement of Barrengarry as shown in Figure 1 below.
-
-Figure 1: Subject Land Map
-
 supplementary development controls.
