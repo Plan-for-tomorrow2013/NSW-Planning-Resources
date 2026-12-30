@@ -1,15 +1,15 @@
 {
  "feed_version": 1,
- "generated": "2026-12-29T22:17:20+13:00",
+ "generated": "2026-12-30T17:10:26+13:00",
  "master_folder": "00 NSW-Planning-Resources/dcp",
  "match_key": "MDPath",
- "entry_count": 1121,
+ "entry_count": 1124,
  "counts": {
   "DCP": 40,
   "Stand-alone plan": 3,
   "Chapter": 915,
   "Supporting guide": 140,
-  "Retired (replaced)": 23
+  "Retired (replaced)": 26
  },
  "issues": [],
  "entries": [
@@ -77247,6 +77247,84 @@
     {
      "FieldName": "Flow_x0020_Note",
      "FieldValue": "replaced 2026-11-01 - now in canterbury-bankstown-development-control-plan-2023/ch-07-02-city-west-bass-hill-birrong (old files kept in DCP-state old-version)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "cumberland-development-control-plan-2021/cumberland-development-control-plan-dcp-2021",
+   "Title": "DCP-NSW-CUMBERLAND-2021--CUMBERLAND-DEVELOPMENT-CONTROL-PLAN-DCP-2021",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "cumberland-development-control-plan-2021",
+   "retired_on": "2026-12-30",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/cumberland-development-control-plan-2021, replaced by cumberland-development-control-plan-2021"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-12-30 - now in cumberland-development-control-plan-2021 (old files kept in WSL NSW-Planning-Resources git history, commit 0c01cd113)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012/supporting-guides/3-childcare-centres",
+   "Title": "DCP-NSW-SYDNEY-2012--SG-3-CHILDCARE-CENTRES",
+   "RowLevel": "Supporting guide",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "sydney-development-control-plan-2012/supporting-guides/development-guidelines-child-care-centres",
+   "retired_on": "2026-12-30",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/development-guidelines-child-care-centres, replaced by development-guidelines-child-care-centres"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-12-30 - now in sydney-development-control-plan-2012/supporting-guides/development-guidelines-child-care-centres (old files kept in WSL NSW-Planning-Resources git history, commit 0c01cd113)"
+    }
+   ],
+   "fill_if_blank": []
+  },
+  {
+   "MDPath": "sydney-development-control-plan-2012/supporting-guides/development-guidelines",
+   "Title": "DCP-NSW-SYDNEY-2012--SG-DEVELOPMENT-GUIDELINES",
+   "RowLevel": "Supporting guide",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "",
+   "LEP": "",
+   "index_file": "",
+   "format": "retired",
+   "master_title": "",
+   "retired": true,
+   "replaced_by": "sydney-development-control-plan-2012/supporting-guides/development-guidelines-boarding-houses-including-s",
+   "retired_on": "2026-12-30",
+   "set": [
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/sydney-development-control-plan-2012/supporting-guides/development-guidelines-boarding-houses-including-s, replaced by development-guidelines-boarding-houses-including-s"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "replaced 2026-12-30 - now in sydney-development-control-plan-2012/supporting-guides/development-guidelines-boarding-houses-including-s (old files kept in WSL NSW-Planning-Resources git history, commit 0c01cd113)"
     }
    ],
    "fill_if_blank": []
