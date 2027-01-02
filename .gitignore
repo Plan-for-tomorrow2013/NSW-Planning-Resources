@@ -5,3 +5,6 @@
 ~$*
 *.tmp
 *.temp
+
+# Principles audit workbooks stay in SharePoint only
+/principles/**/principles_audit.xlsx

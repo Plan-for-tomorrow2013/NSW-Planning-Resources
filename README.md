@@ -19,7 +19,6 @@ Every title folder has numbered `.md` files (`00-title.md`, `01-part-1-...`, ...
 | `principles/` | Land and Environment Court planning principles, by topic | NSW Land and Environment Court | No runner; has its own `_index.md` and `_register-feed.json` |
 | `guide/` | Guides (Apartment Design Guide, complying development guides, Pattern Book, land use matrix and so on) | PDFs from NSW Government | No runner. PDFs live in SharePoint only; the repo holds the generated `_index.md` and any `.md` |
 | `ncc/` | National Construction Code volumes and related standards | PDFs from the ABCB | No runner. PDFs live in SharePoint only; the repo holds the generated `_index.md` |
-| `_flow-data/` | Payload and log files used by one-off Power Automate flows (register loads) | Generated | Not planning content |
 | `CONVERSION_GUIDE.md` | How documents are converted and laid out | - | - |
 
 ## How a document gets here
@@ -27,7 +26,7 @@ Every title folder has numbered `.md` files (`00-title.md`, `01-part-1-...`, ...
 1. **Drop.** Tania downloads the file(s) from the source herself and drops them in the runner's drop folder (table above, all under `01 Business Operations\Python Scripts\` on her PC). Then she walks away.
 2. **Convert.** A Windows task on her PC checks the drop folder every 10 minutes (it exits in about a second when there is nothing there). It converts the file, checks the result against the source word for word, and publishes the `.md` files into this repo (WSL). Anything it cannot publish waits in the runner's `Check` folder or goes to `XML-failed` with a note; pictures needing typed text wait for that text.
 3. **Nothing is lost.** Files a new version replaces or no longer has are moved to the runner's `old-version` folder, never deleted. The dropped XML is kept in `XML-processed`.
-4. **Sync.** **Markdown Synchronisation** (hourly) copies new and changed files to SharePoint `00 NSW-Planning-Resources`. **Git push** (hourly) commits the new and changed `.md` and images and pushes them to GitHub.
+4. **Sync.** **Markdown Synchronisation** (hourly) copies new and changed files to SharePoint `00 NSW-Planning-Resources`. **Git push** (hourly) commits new, changed and deleted files and pushes those changes to GitHub. When a file is deleted from the WSL repo, the next Git push removes it from GitHub too.
 5. **Notice.** Acts and Regulations post one line to Teams "NSW Resources - Updates" (in the 11:45 digest) when something is published or waiting.
 
 ### Drop what, exactly
