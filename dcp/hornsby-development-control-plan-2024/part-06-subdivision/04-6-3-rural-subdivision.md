@@ -93,17 +93,17 @@ Table 6.3.1-b: Minimum Boundary Setbacks
 | Minimum | HLEP Lot Size Map | HLEP Lot Size |
 |---|---|---|
 | Setbacks | Areas U and X | Map Areas Z, AA, AB and AB1 |
-| Front | 10m or the average of 15m to local the front setbacks of roads the nearest two 30m to neighbouring houses, designated whichever is the roads greater |  |
+| Front | 10m or the average of the front setbacks of the nearest two neighbouring houses, whichever is the greater | 15m to local roads 30m to designated roads |
 | Boundary |  |  |
 | (primary |  |  |
 | frontage) |  |  |
-| Secondary | 5m 10m |  |
+| Secondary | 5m | 10m |
 | boundary |  |  |
 | (on corner |  |  |
 | lots) |  |  |
-| Side | 5m 10m |  |
+| Side | 5m | 10m |
 | boundary |  |  |
-| Rear | 10m 15m |  |
+| Rear | 10m | 15m |
 | boundary |  |  |
 
 k. For a lot that adjoins parallel roads, the front boundary setback control applies to both the primary frontage and the parallel road boundary.

@@ -45,9 +45,9 @@ Table 6.4.1-a: Accessways to Low Density Residential and Rural Lots
 |---|---|---|---|
 | and/or | width (min) | width (min) | verge (min |
 | dwellings |  |  | total) |
-| 1 – 3 | 3.5m 3.0m 0.5m including kerbs |  |  |
-| 4 – 6 | 4m 3.0m 1m including kerbs |  |  |
-| 7 – 24 | 6.65m 5.65m 1m including kerbs |  |  |
+| 1 – 3 | 3.5m | 3.0m including kerbs | 0.5m |
+| 4 – 6 | 4m | 3.0m including kerbs | 1m |
+| 7 – 24 | 6.65m | 5.65m including kerbs | 1m |
 | >24 | Comply with Council’s H.S.C. Civil Works Design and Construction Specification |  |  |
 
 f. Carriageways should have a maximum grade of 25% at any point with a maximum average grade of 20% over the length of the carriageway for subdivisions of 1 to 3 lots. For subdivisions of 4 or more lots, the maximum gradient is 20%. Note:

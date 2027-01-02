@@ -163,11 +163,11 @@ Table 6.2.1-e: Dual occupancy lot sizes
 | Location | Dual occupancy (attached) |  | Dual occupancy (detached) |  |
 |---|---|---|---|---|
 |  | Original | Subdivided | Original | Subdivided |
-| Land | 700m2 350m2 800m2 400m2 |  |  |  |
+| Land | 700m2 | 350m2 | 800m2 | 400m2 |
 | not |  |  |  |  |
 | within |  |  |  |  |
 | an HCA |  |  |  |  |
-| Land | 800m2 400m2 900m2 450m2 |  |  |  |
+| Land | 800m2 | 400m2 | 900m2 | 450m2 |
 | within |  |  |  |  |
 | an HCA |  |  |  |  |
 
