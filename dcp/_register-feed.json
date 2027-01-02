@@ -1,13 +1,13 @@
 {
  "feed_version": 1,
- "generated": "2027-01-02T19:34:20+13:00",
+ "generated": "2027-01-02T20:47:37+13:00",
  "master_folder": "00 NSW-Planning-Resources/dcp",
  "match_key": "MDPath",
- "entry_count": 1124,
+ "entry_count": 1135,
  "counts": {
-  "DCP": 40,
+  "DCP": 41,
   "Stand-alone plan": 3,
-  "Chapter": 915,
+  "Chapter": 925,
   "Supporting guide": 140,
   "Retired (replaced)": 26
  },
@@ -1594,6 +1594,72 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hawkesbury-development-control-plan-2023, hawkesbury-development-control-plan-2023"
+    }
+   ]
+  },
+  {
+   "MDPath": "hornsby-development-control-plan-2024",
+   "Title": "DCP-NSW-HORNSBY-2024",
+   "RowLevel": "DCP",
+   "ParentMDPath": "",
+   "ParentDCP": "",
+   "Counci": "NSW-C-HORNSBY",
+   "LEP": "LEP-NSW-HORNSBY-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Hornsby Development Control Plan 2024",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "DCP"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Hornsby Development Control Plan 2024"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024, hornsby-development-control-plan-2024"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "hornsby-development-control-plan-2024"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2025-06-23"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "Part 1 General → part-01-general/\nPart 2 Rural → part-02-rural/\nPart 3 Residential → part-03-residential/\nPart 4 Business → part-04-business/\nPart 5 Industrial → part-05-industrial/\nPart 6 Subdivision → part-06-subdivision/\nPart 7 Community → part-07-community/\nPart 8 River Settlements → part-08-river-settlements/\nPart 9 Heritage → part-09-heritage/\nPart 10 Annexures → part-10-annexures/"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · master status: OK · 10 chapter(s) published, 1 not converted."
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.hornsby.nsw.gov.au/Property/Building-and-development/Policies-and-guidelines/Hornsby-Development-Control-Plan"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024, hornsby-development-control-plan-2024"
     }
    ]
   },
@@ -36110,6 +36176,706 @@
     {
      "FieldName": "LocalMDLink",
      "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hawkesbury-development-control-plan-2023/section-05-traffic-access-street-design-and-parking, section-05-traffic-access-street-design-and-parking"
+    }
+   ]
+  },
+  {
+   "MDPath": "hornsby-development-control-plan-2024/part-01-general",
+   "Title": "DCP-NSW-HORNSBY-2024--PART-01-GENERAL",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "hornsby-development-control-plan-2024",
+   "ParentDCP": "DCP-NSW-HORNSBY-2024",
+   "Counci": "NSW-C-HORNSBY",
+   "LEP": "LEP-NSW-HORNSBY-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Hornsby Development Control Plan 2024 - Part 1 General",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Hornsby Development Control Plan 2024"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 1 General"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-01-general, part-01-general"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "hornsby-development-control-plan-2024/part-01-general"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2025-06-23"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "1 General → 01-general.md\n1.1.1 Preamble → 02-1-1-1-preamble.md\n1.1.2 Commencement date → 03-1-1-2-commencement-date.md\n1.1.3 Objectives → 04-1-1-3-objectives.md\n1.1.4 Strategic context → 05-1-1-4-strategic-context.md\n1.1.5 Relationship to other plans and policies → 06-1-1-5-relationship-to-other-plans-and-policies.md\n1.1.6 Development contributions and planning agreements → 07-1-1-6-development-contributions-and-planning.md\n1.2.1 How to use this DCP → 08-1-2-1-how-to-use-this-dcp.md\n1.2.2 Desired outcomes, prescriptive measures, figure and notes → 09-1-2-2-desired-outcomes-prescriptive-measures.md\n1.2.3 Interpretation → 10-1-2-3-interpretation.md\n1.2.4 Submitting an application → 11-1-2-4-submitting-an-application.md\n1.2.5 Notification and exhibition → 12-1-2-5-notification-and-exhibition.md\n1.2.6 Tree and Vegetation Preservation → 13-1-2-6-tree-and-vegetation-preservation.md\n1.2.6.1 Tree Preservation → 14-1-2-6-1-tree-preservation.md\n1.2.6.2 Vegetation Preservation → 15-1-2-6-2-vegetation-preservation.md\n1.3 General Controls → 16-1-3-general-controls.md\n1.3.1.1 Biodiversity → 17-1-3-1-1-biodiversity.md\n1.3.1.2 Stormwater Management → 18-1-3-1-2-stormwater-management.md\n1.3.1.3 Watercourses → 19-1-3-1-3-watercourses.md\n1.3.1.4 Earthworks and Slope → 20-1-3-1-4-earthworks-and-slope.md\n1.3.2 Built Environment → 21-1-3-2-built-environment.md\n1.3.2.1 Transport and Parking → 22-1-3-2-1-transport-and-parking.md\n1.3.2.2 Accessible Design → 23-1-3-2-2-accessible-design.md\n1.3.2.3 Waste Management → 24-1-3-2-3-waste-management.md\n1.3.2.4 Effluent Disposal → 25-1-3-2-4-effluent-disposal.md\n1.3.2.5 Noise and Vibration → 26-1-3-2-5-noise-and-vibration.md\n1.3.2.6 Air Quality → 27-1-3-2-6-air-quality.md\n1.3.2.7 Crime Prevention → 28-1-3-2-7-crime-prevention.md\n1.3.2.8 Building Sustainability → 29-1-3-2-8-building-sustainability.md\n1.3.2.9 Landscaping → 30-1-3-2-9-landscaping.md\n1.3.2.10 Services and Lighting → 31-1-3-2-10-services-and-lighting.md\n1.3.2.11 Signage → 32-1-3-2-11-signage.md\n1.3.2.12 Avoiding Isolated Sites → 33-1-3-2-12-avoiding-isolated-sites.md\n1.3.3 Hazards → 34-1-3-3-hazards.md\n1.3.3.1 Bushfire → 35-1-3-3-1-bushfire.md\n1.3.3.2 Flooding → 36-1-3-3-2-flooding.md\n1.3.3.3 Acid Sulfate Soils → 37-1-3-3-3-acid-sulfate-soils.md\n1.3.3.4 Land Contamination → 38-1-3-3-4-land-contamination.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "car parking, signage, landscaping, trees, waste management, stormwater, flood-prone land, bushfire-prone land, contaminated land, noise"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.hornsby.nsw.gov.au/files/assets/public/v/2/documents/development/hdcp-part-1-final-23-june-2025.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-01-general, part-01-general"
+    }
+   ]
+  },
+  {
+   "MDPath": "hornsby-development-control-plan-2024/part-02-rural",
+   "Title": "DCP-NSW-HORNSBY-2024--PART-02-RURAL",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "hornsby-development-control-plan-2024",
+   "ParentDCP": "DCP-NSW-HORNSBY-2024",
+   "Counci": "NSW-C-HORNSBY",
+   "LEP": "LEP-NSW-HORNSBY-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Hornsby Development Control Plan 2024 - Part 2 Rural",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Hornsby Development Control Plan 2024"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 2 Rural"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-02-rural, part-02-rural"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "hornsby-development-control-plan-2024/part-02-rural"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "2 Rural → 01-2-rural.md\n2.1 Rural Buildings → 02-2-1-rural-buildings.md\n2.1.1 Scale → 03-2-1-1-scale.md\n2.1.2 Setbacks → 04-2-1-2-setbacks.md\n2.1.3 Landscaping → 05-2-1-3-landscaping.md\n2.1.4 Open Space → 06-2-1-4-open-space.md\n2.1.5 Vehicle Access and Parking → 07-2-1-5-vehicle-access-and-parking.md\n2.1.6 Design Details → 08-2-1-6-design-details.md\n2.2 Rural Land Uses → 09-2-2-rural-land-uses.md\n2.2.1 Intensive Plant Agriculture → 10-2-2-1-intensive-plant-agriculture.md\n2.2.2 Water Storage Facilities (Dams) → 11-2-2-2-water-storage-facilities-dams.md\n2.2.3 Garden Centres, Plant Nurseries and Landscaping Material → 12-2-2-3-garden-centres-plant-nurseries-and.md\n2.2.4 Animal Boarding or Training Establishments → 13-2-2-4-animal-boarding-or-training.md\n2.2.5 Rural Industry → 14-2-2-5-rural-industry.md\n2.2.6 Rural Workers’ Dwelling → 15-2-2-6-rural-workers-dwelling.md\n2.2.7 Secondary Dwelling → 16-2-2-7-secondary-dwelling.md\n2.2.8 Bed and Breakfast and Short → 17-2-2-8-bed-and-breakfast-and-short.md\n2.2.9 Attached Dual Occupancy → 18-2-2-9-attached-dual-occupancy.md\n2.2.10 Agritourism and Farm Stay Accommodation → 19-2-2-10-agritourism-and-farm-stay-accommodation.md\n2.3.1 Village Masterplans – General → 20-2-3-1-village-masterplans-general.md\n2.4 Dural Village → 21-2-4-dural-village.md\n2.4.1 Scale → 22-2-4-1-scale.md\n2.4.2 Setbacks → 23-2-4-2-setbacks.md\n2.4.3 Landscaping → 24-2-4-3-landscaping.md\n2.4.4 Open Space → 25-2-4-4-open-space.md\n2.4.5 Sunlight Access → 26-2-4-5-sunlight-access.md\n2.4.6 Privacy and Security → 27-2-4-6-privacy-and-security.md\n2.4.7 Vehicle Access and Parking → 28-2-4-7-vehicle-access-and-parking.md\n2.4.8 Design Details → 29-2-4-8-design-details.md\n2.5 Extractive Industries → 30-2-5-extractive-industries.md\n2.5.1 Setbacks → 31-2-5-1-setbacks.md\n2.5.2 Transport → 32-2-5-2-transport.md\n2.5.3 Water Resources → 33-2-5-3-water-resources.md\n2.5.4 Soil and Water Management → 34-2-5-4-soil-and-water-management.md\n2.5.5 Acoustic Environment → 35-2-5-5-acoustic-environment.md\n2.5.6 Air Quality → 36-2-5-6-air-quality.md\n2.5.7 Mitigation and Monitoring → 37-2-5-7-mitigation-and-monitoring.md\n2.5.8 Extraction Sequence → 38-2-5-8-extraction-sequence.md\n2.5.9 Rehabilitation → 39-2-5-9-rehabilitation.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "secondary dwellings, dual occupancies, bed and breakfast accommodation, vehicle sales/repair, car parking, animal boarding or training establishments, agriculture, rural land uses, farm stay accommodation, extractive industries, landscaping, noise"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.hornsby.nsw.gov.au/files/assets/public/v/3/property/building-and-development/policies-and-guidelines/hornsby-development-control-plan/documents/hdcp-2024-part-2-rural.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-02-rural, part-02-rural"
+    }
+   ]
+  },
+  {
+   "MDPath": "hornsby-development-control-plan-2024/part-03-residential",
+   "Title": "DCP-NSW-HORNSBY-2024--PART-03-RESIDENTIAL",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "hornsby-development-control-plan-2024",
+   "ParentDCP": "DCP-NSW-HORNSBY-2024",
+   "Counci": "NSW-C-HORNSBY",
+   "LEP": "LEP-NSW-HORNSBY-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Hornsby Development Control Plan 2024 - Part 3 Residential",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Hornsby Development Control Plan 2024"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 3 Residential"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-03-residential, part-03-residential"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "hornsby-development-control-plan-2024/part-03-residential"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2025-06-23"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "3 Residential → 01-3-residential.md\n3.1 Dwelling Houses and Dual Occupancies → 02-3-1-dwelling-houses-and-dual-occupancies.md\n3.1.1 Scale → 03-3-1-1-scale.md\n3.1.2 Setbacks → 04-3-1-2-setbacks.md\n3.1.3 Landscaping → 05-3-1-3-landscaping.md\n3.1.4 Open Space → 06-3-1-4-open-space.md\n3.1.5 Sunlight Access → 07-3-1-5-sunlight-access.md\n3.1.6 Privacy → 08-3-1-6-privacy.md\n3.1.7 Vehicle Access and Parking → 09-3-1-7-vehicle-access-and-parking.md\n3.1.8 Design Details → 10-3-1-8-design-details.md\n3.2 Medium Density Housing → 11-3-2-medium-density-housing.md\n3.2.1 Desired Future Character → 12-3-2-1-desired-future-character.md\n3.2.2 Site Requirements → 13-3-2-2-site-requirements.md\n3.2.3 Height → 14-3-2-3-height.md\n3.2.4 Setbacks → 15-3-2-4-setbacks.md\n3.2.5 Building Form and Separation → 16-3-2-5-building-form-and-separation.md\n3.2.6 Landscaping → 17-3-2-6-landscaping.md\n3.2.7 Open Spaces → 18-3-2-7-open-spaces.md\n3.2.8 Privacy and Security → 19-3-2-8-privacy-and-security.md\n3.2.9 Sunlight and Ventilation → 20-3-2-9-sunlight-and-ventilation.md\n3.2.10 Materials, Finishes and Services → 21-3-2-10-materials-finishes-and-services.md\n3.2.11 Housing Choice → 22-3-2-11-housing-choice.md\n3.2.12 Vehicle Access and Parking → 23-3-2-12-vehicle-access-and-parking.md\n3.2.13 Public Domain and Traffic Management Works → 24-3-2-13-public-domain-and-traffic-management.md\n3.2.14 Key Development Principles → 25-3-2-14-key-development-principles.md\n3.3 Residential Flat Buildings (3 Storeys) → 26-3-3-residential-flat-buildings-3-storeys.md\n3.3.1 Desired Future Character → 27-3-3-1-desired-future-character.md\n3.3.2 Design Quality → 28-3-3-2-design-quality.md\n3.3.3 Site Requirements → 29-3-3-3-site-requirements.md\n3.3.4 Height → 30-3-3-4-height.md\n3.3.5 Setbacks → 31-3-3-5-setbacks.md\n3.3.6 Building Form and Separation → 32-3-3-6-building-form-and-separation.md\n3.3.7 Landscaping → 33-3-3-7-landscaping.md\n3.3.8 Open Spaces → 34-3-3-8-open-spaces.md\n3.3.9 Privacy and Security → 35-3-3-9-privacy-and-security.md\n3.3.10 Materials, Finishes and Services → 36-3-3-10-materials-finishes-and-services.md\n3.3.11 Sunlight and Ventilation → 37-3-3-11-sunlight-and-ventilation.md\n3.3.12 Housing Choice → 38-3-3-12-housing-choice.md\n3.3.13 Vehicle Access and Parking → 39-3-3-13-vehicle-access-and-parking.md\n3.3.14 Public Domain and Traffic Management Works → 40-3-3-14-public-domain-and-traffic-management.md\n3.4 Residential Flat Buildings (5 Storeys) → 41-3-4-residential-flat-buildings-5-storeys.md\n3.4.1 Desired Future Character → 42-3-4-1-desired-future-character.md\n3.4.2 Design Quality → 43-3-4-2-design-quality.md\n3.4.3 Site Requirements → 44-3-4-3-site-requirements.md\n3.4.4 Height → 45-3-4-4-height.md\n3.4.5 Setbacks → 46-3-4-5-setbacks.md\n3.4.6 Building Form and Separation → 47-3-4-6-building-form-and-separation.md\n3.4.7 Landscaping → 48-3-4-7-landscaping.md\n3.4.8 Open Spaces → 49-3-4-8-open-spaces.md\n3.4.9 Privacy and Security → 50-3-4-9-privacy-and-security.md\n3.4.10 Materials, Finishes and Services → 51-3-4-10-materials-finishes-and-services.md\n3.4.11 Sunlight and Ventilation → 52-3-4-11-sunlight-and-ventilation.md\n3.4.12 Housing Choice → 53-3-4-12-housing-choice.md\n3.4.13 Vehicle Access and Parking → 54-3-4-13-vehicle-access-and-parking.md\n3.4.14 Public Domain and Traffic Management Works → 55-3-4-14-public-domain-and-traffic-management.md\n3.4.15 Key Development Principles → 56-3-4-15-key-development-principles.md\n3.5 Residential Flat Buildings (6 or more storeys) → 57-3-5-residential-flat-buildings-6-or-more.md\n3.5.1 Desired Future Character → 58-3-5-1-desired-future-character.md\n3.5.2 Design Quality → 59-3-5-2-design-quality.md\n3.5.3 Site Requirements → 60-3-5-3-site-requirements.md\n3.5.4 Height → 61-3-5-4-height.md\n3.5.5 Setbacks → 62-3-5-5-setbacks.md\n3.5.6 Building Form and Separation → 63-3-5-6-building-form-and-separation.md\n3.5.7 Landscaping → 64-3-5-7-landscaping.md\n3.5.8 Open Spaces → 65-3-5-8-open-spaces.md\n3.5.9 Privacy and Security → 66-3-5-9-privacy-and-security.md\n3.5.10 Materials, Finishes and Services → 67-3-5-10-materials-finishes-and-services.md\n3.5.11 Sunlight and Ventilation → 68-3-5-11-sunlight-and-ventilation.md\n3.5.12 Housing Choice → 69-3-5-12-housing-choice.md\n3.5.13 Vehicle Access and Parking → 70-3-5-13-vehicle-access-and-parking.md\n3.5.14 Public Domain and Traffic Management Works → 71-3-5-14-public-domain-and-traffic-management.md\n3.5.15 Key Development Principles → 72-3-5-15-key-development-principles.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "dwelling houses, dual occupancies, residential flat buildings, vehicle sales/repair, car parking, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.hornsby.nsw.gov.au/files/assets/public/v/3/property/building-and-development/policies-and-guidelines/hornsby-development-control-plan/documents/hdcp-2024-part-3-residential-26-june-2026-current.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-03-residential, part-03-residential"
+    }
+   ]
+  },
+  {
+   "MDPath": "hornsby-development-control-plan-2024/part-04-business",
+   "Title": "DCP-NSW-HORNSBY-2024--PART-04-BUSINESS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "hornsby-development-control-plan-2024",
+   "ParentDCP": "DCP-NSW-HORNSBY-2024",
+   "Counci": "NSW-C-HORNSBY",
+   "LEP": "LEP-NSW-HORNSBY-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Hornsby Development Control Plan 2024 - Part 4 Business",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Hornsby Development Control Plan 2024"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 4 Business"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-04-business, part-04-business"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "hornsby-development-control-plan-2024/part-04-business"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2025-06-23"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "4 Business → 01-4-business.md\n4.1.1 Commercial Centres Hierarchy → 02-4-1-1-commercial-centres-hierarchy.md\n4.2 Business Lands → 03-4-2-business-lands.md\n4.2.1 Scale → 04-4-2-1-scale.md\n4.2.2 Setbacks → 05-4-2-2-setbacks.md\n4.2.3 Open Spaces → 06-4-2-3-open-spaces.md\n4.2.4 Landscaping → 07-4-2-4-landscaping.md\n4.2.5 Privacy and Security → 08-4-2-5-privacy-and-security.md\n4.2.6 Sunlight and Ventilation → 09-4-2-6-sunlight-and-ventilation.md\n4.2.7 Housing Choice → 10-4-2-7-housing-choice.md\n4.2.8 Vehicle Access and Parking → 11-4-2-8-vehicle-access-and-parking.md\n4.2.9 Public Domain and Traffic Management Works → 12-4-2-9-public-domain-and-traffic-management.md\n4.2.10 Design Details → 13-4-2-10-design-details.md\n4.3.1 Town Centre Masterplans – General → 14-4-3-1-town-centre-masterplans-general.md\n4.4 Mixed Use Precincts → 15-4-4-mixed-use-precincts.md\n4.4.1 Desired Future Character → 16-4-4-1-desired-future-character.md\n4.4.2 Design Quality → 17-4-4-2-design-quality.md\n4.4.3 Site Requirements → 18-4-4-3-site-requirements.md\n4.4.4 Scale → 19-4-4-4-scale.md\n4.4.5 Setbacks → 20-4-4-5-setbacks.md\n4.4.6 Building Form and Separation → 21-4-4-6-building-form-and-separation.md\n4.4.7 Open Spaces → 22-4-4-7-open-spaces.md\n4.4.8 Privacy and Security → 23-4-4-8-privacy-and-security.md\n4.4.9 Sunlight and Ventilation → 24-4-4-9-sunlight-and-ventilation.md\n4.4.10 Housing Choice → 25-4-4-10-housing-choice.md\n4.4.11 Landscaping → 26-4-4-11-landscaping.md\n4.4.12 Vehicle Access and Parking → 27-4-4-12-vehicle-access-and-parking.md\n4.4.13 Public Domain and Traffic Management Works → 28-4-4-13-public-domain-and-traffic-management.md\n4.4.14 Key Development Principles → 29-4-4-14-key-development-principles.md\n4.5 Hornsby Town Centre → 30-4-5-hornsby-town-centre.md\n4.5.1 Desired Future Character → 31-4-5-1-desired-future-character.md\n4.5.2 Development within the Transport Corridor Precinct → 32-4-5-2-development-within-the-transport.md\n4.5.3 Urban structure → 33-4-5-3-urban-structure.md\n4.5.3.1 Development on Key Sites → 34-4-5-3-1-development-on-key-sites.md\n4.5.3.2 Lot Amalgamation → 35-4-5-3-2-lot-amalgamation.md\n4.5.3.3 Community facilities → 36-4-5-3-3-community-facilities.md\n4.5.3.4 Gateway areas → 37-4-5-3-4-gateway-areas.md\n4.5.3.5 Corner buildings → 38-4-5-3-5-corner-buildings.md\n4.5.3.6 Arrival points → 39-4-5-3-6-arrival-points.md\n4.5.3.7 Feature points → 40-4-5-3-7-feature-points.md\n4.5.3.8 Views and vistas → 41-4-5-3-8-views-and-vistas.md\n4.5.3.9 Active frontages and facades → 42-4-5-3-9-active-frontages-and-facades.md\n4.5.4 Design Quality → 43-4-5-4-design-quality.md\n4.5.5.1 Floor plates → 44-4-5-5-1-floor-plates.md\n4.5.5.2 Building and floor heights → 45-4-5-5-2-building-and-floor-heights.md\n4.5.5.3 Podium heights → 46-4-5-5-3-podium-heights.md\n4.5.5.4 Tower built forms → 47-4-5-5-4-tower-built-forms.md\n4.5.5.5 Setbacks and separation → 48-4-5-5-5-setbacks-and-separation.md\n4.5.6 Affordable housing and unit mix → 49-4-5-6-affordable-housing-and-unit-mix.md\n4.5.7.1 Materials and Finishes → 50-4-5-7-1-materials-and-finishes.md\n4.5.7.2 Privacy and Security → 51-4-5-7-2-privacy-and-security.md\n4.5.7.3 Landscaping in setbacks → 52-4-5-7-3-landscaping-in-setbacks.md\n4.5.7.4 Tree canopy cover → 53-4-5-7-4-tree-canopy-cover.md\n4.5.7.5 Green roofs and walls → 54-4-5-7-5-green-roofs-and-walls.md\n4.5.7.6 Communal open space → 55-4-5-7-6-communal-open-space.md\n4.5.7.7 Solar access and ventilation → 56-4-5-7-7-solar-access-and-ventilation.md\n4.5.7.8 Wind mitigation → 57-4-5-7-8-wind-mitigation.md\n4.5.7.9 Noise and Vibration → 58-4-5-7-9-noise-and-vibration.md\n4.5.7.10 Vehicle Access and Parking → 59-4-5-7-10-vehicle-access-and-parking.md\n4.5.8.1 Awnings → 60-4-5-8-1-awnings.md\n4.5.8.2 Outdoor Dining → 61-4-5-8-2-outdoor-dining.md\n4.5.8.3 Public art and interpretation → 62-4-5-8-3-public-art-and-interpretation.md\n4.5.9.1 Pedestrian Links → 63-4-5-9-1-pedestrian-links.md\n4.5.9.2 Cycling links → 64-4-5-9-2-cycling-links.md\n4.5.9.3 Shared zones → 65-4-5-9-3-shared-zones.md\n4.5.9.4 Traffic and transport works → 66-4-5-9-4-traffic-and-transport-works.md\n4.5.10.1 Public domain → 67-4-5-10-1-public-domain.md\n4.5.10.2 Public open spaces → 68-4-5-10-2-public-open-spaces.md\n4.5.10.3 Integration and connectivity → 69-4-5-10-3-integration-and-connectivity.md\n4.5.10.4 Smart places → 70-4-5-10-4-smart-places.md\n4.5.11 Integrated Water Cycle Management → 71-4-5-11-integrated-water-cycle-management.md\n4.5.12 Sustainability → 72-4-5-12-sustainability.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "mixed use development, outdoor dining, commercial premises, business premises, vehicle sales/repair, car parking, landscaping, trees, noise"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.hornsby.nsw.gov.au/files/assets/public/v/2/documents/development/hdcp-part-4-final-23-june-2025.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-04-business, part-04-business"
+    }
+   ]
+  },
+  {
+   "MDPath": "hornsby-development-control-plan-2024/part-05-industrial",
+   "Title": "DCP-NSW-HORNSBY-2024--PART-05-INDUSTRIAL",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "hornsby-development-control-plan-2024",
+   "ParentDCP": "DCP-NSW-HORNSBY-2024",
+   "Counci": "NSW-C-HORNSBY",
+   "LEP": "LEP-NSW-HORNSBY-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Hornsby Development Control Plan 2024 - Part 5 Industrial",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Hornsby Development Control Plan 2024"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 5 Industrial"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-05-industrial, part-05-industrial"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "hornsby-development-control-plan-2024/part-05-industrial"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "5 Industrial → 01-5-industrial.md\n5.1 Industrial Land → 02-5-1-industrial-land.md\n5.1.1 Scale → 03-5-1-1-scale.md\n5.1.2 Setbacks → 04-5-1-2-setbacks.md\n5.1.3 Landscaping → 05-5-1-3-landscaping.md\n5.1.4 Open Space → 06-5-1-4-open-space.md\n5.1.5 Sunlight → 07-5-1-5-sunlight.md\n5.1.6 Vehicle Access and Parking → 08-5-1-6-vehicle-access-and-parking.md\n5.1.7 Traffic Management Work → 09-5-1-7-traffic-management-work.md\n5.1.8 Design Details → 10-5-1-8-design-details.md\n5.2 Sex Service Premises → 11-5-2-sex-service-premises.md\n5.2.1 Location → 12-5-2-1-location.md\n5.2.2 Design Details → 13-5-2-2-design-details.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "industries, vehicle sales/repair, car parking, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.hornsby.nsw.gov.au/files/assets/public/v/1/documents/development/hdcp-2024-part-5-industrial.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-05-industrial, part-05-industrial"
+    }
+   ]
+  },
+  {
+   "MDPath": "hornsby-development-control-plan-2024/part-06-subdivision",
+   "Title": "DCP-NSW-HORNSBY-2024--PART-06-SUBDIVISION",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "hornsby-development-control-plan-2024",
+   "ParentDCP": "DCP-NSW-HORNSBY-2024",
+   "Counci": "NSW-C-HORNSBY",
+   "LEP": "LEP-NSW-HORNSBY-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Hornsby Development Control Plan 2024 - Part 6 Subdivision",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Hornsby Development Control Plan 2024"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 6 Subdivision"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-06-subdivision, part-06-subdivision"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "hornsby-development-control-plan-2024/part-06-subdivision"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2025-06-23"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "6 Subdivision → 01-6-subdivision.md\n6.1 General → 02-6-1-general.md\n6.2 Urban Subdivision → 03-6-2-urban-subdivision.md\n6.3 Rural Subdivision → 04-6-3-rural-subdivision.md\n6.4 Accessway Design → 05-6-4-accessway-design.md\n6.5 Road Design → 06-6-5-road-design.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "rural land uses, subdivision"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.hornsby.nsw.gov.au/files/assets/public/v/2/property/building-and-development/policies-and-guidelines/hornsby-development-control-plan/documents/hdcp-part-6-final-23-june-2025.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-06-subdivision, part-06-subdivision"
+    }
+   ]
+  },
+  {
+   "MDPath": "hornsby-development-control-plan-2024/part-07-community",
+   "Title": "DCP-NSW-HORNSBY-2024--PART-07-COMMUNITY",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "hornsby-development-control-plan-2024",
+   "ParentDCP": "DCP-NSW-HORNSBY-2024",
+   "Counci": "NSW-C-HORNSBY",
+   "LEP": "LEP-NSW-HORNSBY-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Hornsby Development Control Plan 2024 - Part 7 Community",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Hornsby Development Control Plan 2024"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 7 Community"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-07-community, part-07-community"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "hornsby-development-control-plan-2024/part-07-community"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "7 Community → 01-7-community.md\n7.1 Community Uses → 02-7-1-community-uses.md\n7.2 Community Housing → 03-7-2-community-housing.md\n7.3 Telecommunications → 04-7-3-telecommunications.md\n7.4 Temporary Events → 05-7-4-temporary-events.md\n7.5 Health Services Facility → 06-7-5-health-services-facility.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "telecommunications facilities, health services facilities"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.hornsby.nsw.gov.au/files/assets/public/v/1/documents/development/hdcp-2024-part-7-community.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-07-community, part-07-community"
+    }
+   ]
+  },
+  {
+   "MDPath": "hornsby-development-control-plan-2024/part-08-river-settlements",
+   "Title": "DCP-NSW-HORNSBY-2024--PART-08-RIVER-SETTLEMENTS",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "hornsby-development-control-plan-2024",
+   "ParentDCP": "DCP-NSW-HORNSBY-2024",
+   "Counci": "NSW-C-HORNSBY",
+   "LEP": "LEP-NSW-HORNSBY-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Hornsby Development Control Plan 2024 - Part 8 River Settlements",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Hornsby Development Control Plan 2024"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 8 River Settlements"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-08-river-settlements, part-08-river-settlements"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "hornsby-development-control-plan-2024/part-08-river-settlements"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "8 River Settlements → 01-8-river-settlements.md\n8.1 River Settlement Land → 02-8-1-river-settlement-land.md\n8.1.1 Desired Future Character → 03-8-1-1-desired-future-character.md\n8.1.2 Scale → 04-8-1-2-scale.md\n8.1.3 Setbacks → 05-8-1-3-setbacks.md\n8.1.4 Landscaping → 06-8-1-4-landscaping.md\n8.1.5 Open Space → 07-8-1-5-open-space.md\n8.1.6 Sunlight Access → 08-8-1-6-sunlight-access.md\n8.1.7 Privacy and Views → 09-8-1-7-privacy-and-views.md\n8.1.8 Design Details → 10-8-1-8-design-details.md\n8.2 River Settlement Uses → 11-8-2-river-settlement-uses.md\n8.2.1 Boat Sheds → 12-8-2-1-boat-sheds.md\n8.2.2 Water Recreation Structures → 13-8-2-2-water-recreation-structures.md\n8.2.3 Seawalls → 14-8-2-3-seawalls.md\n8.2.4 Tourist and Visitor Accommodation → 15-8-2-4-tourist-and-visitor-accommodation.md\n8.3.1 River Settlement Masterplans - General → 16-8-3-1-river-settlement-masterplans-general.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "tourist and visitor accommodation, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.hornsby.nsw.gov.au/files/assets/public/v/1/documents/heritage/hdcp-2024-part-8-river-settlements.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-08-river-settlements, part-08-river-settlements"
+    }
+   ]
+  },
+  {
+   "MDPath": "hornsby-development-control-plan-2024/part-09-heritage",
+   "Title": "DCP-NSW-HORNSBY-2024--PART-09-HERITAGE",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "hornsby-development-control-plan-2024",
+   "ParentDCP": "DCP-NSW-HORNSBY-2024",
+   "Counci": "NSW-C-HORNSBY",
+   "LEP": "LEP-NSW-HORNSBY-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Hornsby Development Control Plan 2024 - Part 9 Heritage",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Hornsby Development Control Plan 2024"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 9 Heritage"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-09-heritage, part-09-heritage"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "hornsby-development-control-plan-2024/part-09-heritage"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": "2025-06-23"
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "9 Heritage → 01-9-heritage.md\n9.1 General Overview → 02-9-1-general-overview.md\n9.2 Aboriginal Cultural Heritage → 03-9-2-aboriginal-cultural-heritage.md\n9.3 Historical Archaeology → 04-9-3-historical-archaeology.md\n9.4 Heritage Items → 05-9-4-heritage-items.md\n9.5 Landscape Heritage → 06-9-5-landscape-heritage.md\n9.6 Heritage Conservation Areas - General → 07-9-6-heritage-conservation-areas-general.md\n9.7 Beecroft-Cheltenham Heritage Conservation Area → 08-9-7-beecroft-cheltenham-heritage.md\n9.8 Hornsby West Side Heritage Conservation → 09-9-8-hornsby-west-side-heritage-conservation.md\n9.9 The Crescent, Pennant Hills Heritage → 10-9-9-the-crescent-pennant-hills-heritage.md\n9.10 Wahroonga Heritage Conservation Area → 11-9-10-wahroonga-heritage-conservation-area.md\n9.11 Wahroonga North Heritage Conservation → 12-9-11-wahroonga-north-heritage-conservation.md\n9.12 Barker College Conservation Area → 13-9-12-barker-college-conservation-area.md\n9.13 Development in the Vicinity of Heritage Items and Heritage Conservation Areas → 14-9-13-development-in-the-vicinity-of-heritage.md"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "heritage items and conservation areas, landscaping"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.hornsby.nsw.gov.au/files/assets/public/v/2/property/building-and-development/town-planning-advice-duty-planner/duty-planner-form/dual-occupancies-and-semi-detached-dwellings/documents/hdcp-part-9-final-23-june-2025.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-09-heritage, part-09-heritage"
+    }
+   ]
+  },
+  {
+   "MDPath": "hornsby-development-control-plan-2024/part-10-annexures",
+   "Title": "DCP-NSW-HORNSBY-2024--PART-10-ANNEXURES",
+   "RowLevel": "Chapter",
+   "ParentMDPath": "hornsby-development-control-plan-2024",
+   "ParentDCP": "DCP-NSW-HORNSBY-2024",
+   "Counci": "NSW-C-HORNSBY",
+   "LEP": "LEP-NSW-HORNSBY-2013",
+   "instrument_type": "LEP",
+   "SEPPPrecinct": "",
+   "index_file": "_index.md",
+   "format": "new",
+   "master_title": "Hornsby Development Control Plan 2024 - Part 10 Annexures",
+   "set": [
+    {
+     "FieldName": "RowLevel",
+     "FieldValue": "Chapter"
+    },
+    {
+     "FieldName": "DCPName",
+     "FieldValue": "Hornsby Development Control Plan 2024"
+    },
+    {
+     "FieldName": "ChapterTitle",
+     "FieldValue": "Part 10 Annexures"
+    },
+    {
+     "FieldName": "Master_x0020_MD_x0020_Link",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-10-annexures, part-10-annexures"
+    },
+    {
+     "FieldName": "MDPath",
+     "FieldValue": "hornsby-development-control-plan-2024/part-10-annexures"
+    },
+    {
+     "FieldName": "Current_x0020_From",
+     "FieldValue": ""
+    },
+    {
+     "FieldName": "Sections",
+     "FieldValue": "Hornsby Development Control\nPlan 2024\nPart 10 Annexures\nAppendix A: Glossary of terms\nAppendix B: Town Centre Linkage Diagrams\nAppendix C: Designated, State and Regional\nRoads in Hornsby Shire\nAppendix D: Beecroft-Cheltenham Heritage\nConservation Area Precinct\nBoundaries"
+    },
+    {
+     "FieldName": "LandUses",
+     "FieldValue": "heritage items and conservation areas"
+    },
+    {
+     "FieldName": "Flow_x0020_Note",
+     "FieldValue": "from _index.md · current_from not in master"
+    }
+   ],
+   "fill_if_blank": [
+    {
+     "FieldName": "AuthoritativeURL",
+     "FieldValue": "https://www.hornsby.nsw.gov.au/files/assets/public/v/1/documents/development/hdcp-2024-part-10-annexures.pdf"
+    },
+    {
+     "FieldName": "Appliesto",
+     "FieldValue": "Whole LGA"
+    },
+    {
+     "FieldName": "Status",
+     "FieldValue": "In-force"
+    },
+    {
+     "FieldName": "LocalMDLink",
+     "FieldValue": "https://planfortomorrow.sharepoint.com/sites/Planfortomorrow/Shared%20Documents/00%20NSW-Planning-Resources/dcp/hornsby-development-control-plan-2024/part-10-annexures, part-10-annexures"
     }
    ]
   },
